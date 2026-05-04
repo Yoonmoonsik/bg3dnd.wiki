@@ -5,6 +5,8 @@
 
 ---
 
+![01_header](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/01_header.svg)
+
 ## 📖 What is this mod?
 
 Baldur's Gate 3 was built on D&D 5e (2014). This mod upgrades your entire campaign to the **2024 Player's Handbook (5.5e)** standards — not just a patch, but a full mechanical reconstruction of how the game plays.
