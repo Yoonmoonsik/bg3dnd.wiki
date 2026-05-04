@@ -1,6 +1,6 @@
 ![04_new_classes](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/04_new_classes.svg)
 
-⚔️ Three entirely new classes have been added to Baldur's Gate 3 — not reworks of existing ones, but full original classes with their own mechanics, subclasses, and progression.
+Three entirely new classes have been added to Baldur's Gate 3 — not reworks of existing ones, but full original classes with their own mechanics, subclasses, and progression.
 
 ---
 
