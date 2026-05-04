@@ -161,4 +161,4 @@ New items with real locations: **Moon Sickle** at the Idol of Silvanus. **Holy A
 > *This is not a balance patch. This is not a quality-of-life mod.*
 > *This is Baldur's Gate 3 rebuilt on the ruleset it was always meant to run on.*
 >
-> *— [[DnD 5.5e All-in-One BEYOND]]*
+> *— [DnD 5.5e All-in-One BEYOND](https://github.com/Yoonmoonsik/dnd55e/wiki/DnD-5.5e-All%E2%80%90in%E2%80%90One-BEYOND)*
