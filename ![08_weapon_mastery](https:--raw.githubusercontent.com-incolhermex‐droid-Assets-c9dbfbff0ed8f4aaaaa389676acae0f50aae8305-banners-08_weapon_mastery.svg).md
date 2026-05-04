@@ -1,5 +1,5 @@
 ## 🏹 Weapon Mastery
-![08_weapon_mastery](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/08_weapon_mastery.svg)
+
 
 Every martial character now has access to **Weapon Mastery** — a set of special properties tied to specific weapon types that add a new layer of tactical decision-making to every encounter.
 
