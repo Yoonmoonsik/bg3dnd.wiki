@@ -1,3 +1,5 @@
+# DnD 5.5e All-in-One BEYOND — Wiki
+
 > **The most complete 2024 ruleset overhaul for Baldur's Gate 3.**  
 > Every class rebuilt. New classes added. New races, feats, spells, items, and foundational rules — all in a single, standalone mod.
 
@@ -53,3 +55,7 @@ If you've read the new PHB and wanted *that* game inside BG3, this is it.
 ---
 
 *Original mod by Yoonmoonsik · Spanish localization by @HermexVar*
+
+---
+
+← [[The Overhaul]] · [[Core Rules]] →
