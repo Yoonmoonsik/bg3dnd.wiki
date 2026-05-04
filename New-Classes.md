@@ -4,6 +4,8 @@
 
 ---
 
+![05_gunslinger](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/05_gunslinger.svg)
+
 ## 🔫 Gunslinger
 
 *Risk is in a Gunslinger's blood. Bold renegades who forge their own path with dangerous firearms — surviving by wits, split-second timing, and a considerable amount of luck.*
@@ -29,6 +31,8 @@ Gunslingers are a full martial class built around **firearms**, the **Risk** res
 | **White Hat** | The lawful gunslinger. Lay Down the Law, Steely-Eyed, Long Arm of the Law. |
 
 ---
+
+![06_illrigger](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/06_illrigger.svg)
 
 ## 😈 Illrigger
 
@@ -56,6 +60,8 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 | **Shadowmaster** | — | Assassination and stealth. Marked for Death, Strike from the Dark, Umbral Killer. |
 
 ---
+
+![07_artificer](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/07_artificer.svg)
 
 ## 🔧 Artificer
 
