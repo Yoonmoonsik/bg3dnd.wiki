@@ -1,4 +1,4 @@
-# 🧬 Races
+# 🧬 Races ![10_races](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/10_races.svg)
 
 All base races have been reworked with updated traits and spell progression by level. Four additional races are accessible by selecting a **Level 1 Passive as Human**.
 
