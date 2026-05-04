@@ -153,8 +153,8 @@ New items with real locations: **Moon Sickle** at the Idol of Silvanus. **Holy A
 | 🇺🇸 English | ✅ Built-in |
 | 🇪🇸 Spanish (ES + LatAm) | ✅ Built-in |
 | 🇰🇷 Korean | ✅ Built-in |
-| 🇷🇺 Russian | 📦 [External patch](https://mod.io/g/baldursgate3/m/dnd-55e-all-in-one-beyond-russian-localization) |
-| 🇨🇳 Chinese Simplified | 📦 [External patch](https://mod.io/g/baldursgate3/m/dnd-phb-2024-all-in-one-chs) |
+| 🇷🇺 Russian | 📦 [External patch — click to subscribe!](https://mod.io/g/baldursgate3/m/dnd-55e-all-in-one-beyond-russian-localization) ← |
+| 🇨🇳 Chinese Simplified | 📦 [External patch — click to subscribe!](https://mod.io/g/baldursgate3/m/dnd-phb-2024-all-in-one-chs) ← |
 
 ---
 
