@@ -1,3 +1,4 @@
+🏹 Weapon Mastery
 
 Every martial character now has access to **Weapon Mastery** — a set of special properties tied to specific weapon types that add a new layer of tactical decision-making to every encounter.
 
