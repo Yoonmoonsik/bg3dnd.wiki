@@ -30,7 +30,7 @@ Gunslingers are a full martial class built around **firearms**, the **Risk** res
 
 ---
 
-## 😈 Illrigger ![06_illrigger](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/06_illrigger.svg)
+## ![06_illrigger](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/06_illrigger.svg)
 
 *Knights, assassins, and terror-commandos of Hell. Illriggers carry out their archdevil's infernal will — commanding the battlefield through a unique Seal system.*
 
@@ -57,7 +57,7 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 
 ---
 
-## 🔧 Artificer ![07_artificer](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/07_artificer.svg)
+## ![07_artificer](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/07_artificer.svg)
 
 *Masters of magical invention. Artificers use their genius to create wonders — and to turn those wonders into weapons.*
 
