@@ -82,6 +82,7 @@ The Artificer is a half-caster class that combines spellcasting with magical ite
 | **Artillerist** | Eldritch Cannon, Arcane Firearm, Explosive Cannon. |
 
 ---
+![13_coming_soon](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/13_coming_soon.svg)
 
 ## 🔮 Coming Soon
 
