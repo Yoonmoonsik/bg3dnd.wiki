@@ -1,3 +1,4 @@
+🧙 Classes
 
 All 12 base classes have been fully redesigned to match the **2024 Player's Handbook** standards. Every subclass now unlocks at **Level 3** for unified progression across all classes.
 
