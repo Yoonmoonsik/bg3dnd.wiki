@@ -4,7 +4,7 @@ Three entirely new classes have been added to Baldur's Gate 3 — not reworks of
 
 ---
 
-## 🔫 Gunslinger ![05_gunslinger](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/05_gunslinger.svg)
+## ![05_gunslinger](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/05_gunslinger.svg)
 
 *Risk is in a Gunslinger's blood. Bold renegades who forge their own path with dangerous firearms — surviving by wits, split-second timing, and a considerable amount of luck.*
 
