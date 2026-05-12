@@ -2,8 +2,6 @@
 
 > Complete list of version bumps and maintenance commits. Use this as a quick reference for release dates.
 
-> **Total releases:** 77
-
 ---
 
 
