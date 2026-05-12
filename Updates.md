@@ -7,10 +7,15 @@
 
 ## May 12, 2026
 
+### 🔵 Update1.0.5 spanish.xml
+
+[`b18297e`](https://github.com/Yoonmoonsik/dnd55e/commit/b18297e62424dae77913955eec3fdbf9aff57260) · *incolhermex-droid*
+
+Added Spanish localization entry for Vow of Enmity (“Voto de Enemistad”).
+
+Linked the missing translation handle to ensure proper Paladin feature name display in the UI.
+
 ---
-
-
-
 ---
 
 ## May 11, 2026
