@@ -5,6 +5,19 @@
 
 ---
 
+## May 12, 2026
+
+---
+
+### 🔴 Merge pull request #230 from incolhermex-droid/patch-10
+
+[`73516be`](https://github.com/Yoonmoonsik/dnd55e/commit/73516befd0da7a9a10945d6204c898ff5bb3a690) · *Yoonmoonsik*
+
+Added Spanish (Latin American) localization entry for Vow of Enmity (“Voto de Enemistad”).
+
+Linked missing translation handle to ensure proper display in UI for the Paladin feature.
+
+---
 
 ## May 11, 2026
 
