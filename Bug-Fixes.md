@@ -2,8 +2,6 @@
 
 > All bug fixes and corrections applied to the mod. Sorted from newest to oldest.
 
-> **Total:** 163 entries
-
 
 ---
 
