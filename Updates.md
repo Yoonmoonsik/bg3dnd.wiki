@@ -2,8 +2,6 @@
 
 > All updates, revisions, and improvements to existing content. Includes class updates, spell revisions, localization updates, and UI improvements.
 
-> **Total:** 159 entries
-
 
 ---
 
