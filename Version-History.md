@@ -5,6 +5,20 @@
 ---
 
 
+## May 12, 2026
+
+### ⚪ 4.3.12.13
+
+[`f0ccbfe`](https://github.com/Yoonmoonsik/dnd55e/commit/f0ccbfe746260dc0a958608c4963af4ffa158686) · *yoonmoonsik*
+
+Bumped mod version to 4.3.12.13 for release tracking and deployment.
+
+Updated MD5 checksum and Version64 metadata to reflect the new build state and ensure mod.io integrity validation
+
+---
+
+---
+
 ## May 10, 2026
 
 ### ⚪ 4.3.12.11
