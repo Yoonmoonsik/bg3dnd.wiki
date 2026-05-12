@@ -7,6 +7,20 @@
 
 ## May 12, 2026
 
+### 🔴 4.3.13.1 minor fix
+
+[`bcfa7c6`](https://github.com/Yoonmoonsik/dnd55e/commit/bcfa7c61763a5cd216768499518592298a1c4850) · *yoonmoonsik*
+
+Fixed inherited ExtraDescription data on Bladesong by explicitly clearing unused description inheritance.
+
+Updated generated shout spell data to ensure clean tooltip behavior and prevent unintended inherited text display.
+
+Bumped mod metadata to 4.3.13.1 and updated build checksum/version tracking data.
+
+
+---
+---
+
 ### 🔴 fix #228
 
 [`d10cf9d`](https://github.com/Yoonmoonsik/dnd55e/commit/d10cf9da022799217780b0a4c0e0422a0b0a8bc3) · *yoonmoonsik*
