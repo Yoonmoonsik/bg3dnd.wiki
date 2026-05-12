@@ -7,6 +7,18 @@
 
 ## May 12, 2026
 
+### 🔴 fix EldritchSmite
+
+[`cc705bc`](https://github.com/Yoonmoonsik/dnd55e/commit/cc705bccfd55deba99b3645b41e24b43ebfbd672) · *yoonmoonsik*
+
+Fixed Eldritch Smite passive unlock logic by correcting UnlockSpell parameters and adding missing spell identifier reference.
+
+Updated both raw and generated passive data to ensure consistent spell unlocking behavior for Warlock Pact of the Blade progression.
+
+---
+
+---
+
 ### 🔴 Merge pull request #230 from incolhermex-droid/patch-10
 
 [`73516be`](https://github.com/Yoonmoonsik/dnd55e/commit/73516befd0da7a9a10945d6204c898ff5bb3a690) · *Yoonmoonsik*
@@ -14,6 +26,8 @@
 Added Spanish (Latin American) localization entry for Vow of Enmity (“Voto de Enemistad”).
 
 Linked missing translation handle to ensure proper display in UI for the Paladin feature.
+
+---
 
 ---
 
