@@ -4,7 +4,20 @@
 
 
 ---
+## May 12, 2026
 
+### 🟢 4.3.13.0 Add Kensei Monk #234
+
+[`2ddc2d6`](https://github.com/Yoonmoonsik/dnd55e/commit/2ddc2d67ccaf023e28d5f801d4e56e1f9315d781) · *yoonmoonsik*
+
+Added full Way of the Kensei Monk subclass implementation, including progression data, passives, interrupts, statuses, and shout abilities.
+
+Introduced new Kensei-specific action resources and integrated subclass features into Monk class progression and combat systems.
+
+Added English localization, generated runtime data, and updated Monk class documentation to support the new subclass release.
+
+---
+---
 
 ## May 11, 2026
 
