@@ -7,6 +7,22 @@
 
 ## May 12, 2026
 
+### 🔴 fix #228
+
+[`d10cf9d`](https://github.com/Yoonmoonsik/dnd55e/commit/d10cf9da022799217780b0a4c0e0422a0b0a8bc3) · *yoonmoonsik*
+
+Added Melee sheathing classification to Shout spell definitions to properly categorize its casting behavior.
+
+Updated GLEAM_OF_WRATH status to override weapon damage type to Radiant and ensure consistent magical + light-based effect behavior.
+
+Fixed generated Spell_Shout and Status_BOOST data to synchronize sheathing, damage override, and status behavior across runtime and source definitions.
+
+Adjusted internal status node formatting to maintain consistency in generated data structure.
+
+---
+
+---
+
 ### 🔴 fix EldritchSmite
 
 [`cc705bc`](https://github.com/Yoonmoonsik/dnd55e/commit/cc705bccfd55deba99b3645b41e24b43ebfbd672) · *yoonmoonsik*
