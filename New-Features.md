@@ -2,8 +2,6 @@
 
 > All new content added to the mod. Includes new classes, subclasses, spells, races, feats, weapons, and mechanics.
 
-> **Total:** 94 entries
-
 
 ---
 
