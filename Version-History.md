@@ -6,7 +6,7 @@
 
 ---
 ## May 19, 2026
-**Merge branch 'main' of https://github.com/Yoonmoonsik/dnd55e** [`7591924`]https://github.com/Yoonmoonsik/dnd55e/commit/7591924273cf4dbb9262c05c2f395ff266cec07a) · *yoonmoonsik*
+**Merge branch 'main' of [https://github.com/Yoonmoonsik/dnd55e]** [`7591924`](https://github.com/Yoonmoonsik/dnd55e/commit/7591924273cf4dbb9262c05c2f395ff266cec07a) · *yoonmoonsik*
 
 Merged the latest changes from the main branch, syncing recent fixes, translations, and gameplay updates into the current working branch.
 
