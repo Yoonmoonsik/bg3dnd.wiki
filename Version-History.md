@@ -5,8 +5,22 @@
 > Raw Commits Page: [`Here`](https://github.com/Yoonmoonsik/dnd55e/commits/main/)
 
 ---
+## May 19, 2026
+**Merge branch 'main' of https://github.com/Yoonmoonsik/dnd55e** [`7591924`]https://github.com/Yoonmoonsik/dnd55e/commit/7591924273cf4dbb9262c05c2f395ff266cec07a) · *yoonmoonsik*
 
-## 17 de mayo de 2026
+Merged the latest changes from the main branch, syncing recent fixes, translations, and gameplay updates into the current working branch.
+
+---
+---
+
+**4.3.13.3** [`5b94922`](https://github.com/Yoonmoonsik/dnd55e/commit/5b949225bcd45b1a774929eccd29bc34e4ce2a8d) · *yoonmoonsik*
+
+Updated the mod to internal version 4.3.13.3 with the latest fixes, subclass additions, and localization improvements.
+
+---
+---
+
+## May 17, 2026
 
 ### ⚪ 4.3.13.2
 [`2775217`](https://github.com/Yoonmoonsik/dnd55e/commit/27752172d7db30d38ed91ce4a67325ac4a4232e1) · *yoonmoonsik*
