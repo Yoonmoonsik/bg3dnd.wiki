@@ -4,6 +4,26 @@
 
 
 ---
+## May 18, 2026
+
+### 🔵 Update 1.0.7 주간 기술 검토 spanish.xml
+
+[`12b23aa`](https://github.com/Yoonmoonsik/dnd55e/commit/12b23aabac70618ee983142b4b2948245635e29a) · *incolhermex-droid*
+
+Updated Spanish localization entries for version 1.0.7, improving wording consistency, translation accuracy, and synchronization with the latest gameplay changes and recently added features.
+
+---
+---
+
+### 🔵 Update latinSpanish.xml
+
+[`f5620a1`](https://github.com/Yoonmoonsik/dnd55e/commit/f5620a150ff3b20b5f344965a0f9f45780361833) · *incolhermex-droid*
+
+Refined Latin Spanish localization strings with corrected terminology, updated feature descriptions, and improved consistency across newly added class and gameplay content.
+
+---
+---
+
 ## May 12, 2026
 
 ### 🔵 Update1.0.5 spanish.xml
