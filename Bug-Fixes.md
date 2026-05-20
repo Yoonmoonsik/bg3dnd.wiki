@@ -4,6 +4,35 @@
 
 
 ---
+## May 19, 2026
+
+### 🔴 Merge pull request #270 from incolhermex-droid/patch-20
+
+[`4d1583f`](https://github.com/Yoonmoonsik/dnd55e/commit/4d1583fa85c664eff7f134f2d9b02c260062d774) · *yoonmoonsik*
+
+Merged community localization updates from patch-20, including additional translation corrections, terminology cleanup, and synchronization with the latest gameplay additions.
+
+---
+---
+
+### 🔴 Merge pull request #269 from incolhermex-droid/patch-19
+
+[`f909801`](https://github.com/Yoonmoonsik/dnd55e/commit/f909801e0a17855b876f58c4a45c05a7d93fd8dc) · *yoonmoonsik*
+
+Integrated patch-19 localization improvements with updated translated entries, refined wording consistency, and support for recently added subclass and feature content.
+
+---
+---
+
+### 🔴 fix #266
+
+[`780fba9`](https://github.com/Yoonmoonsik/dnd55e/commit/780fba91892e91449dfb8b29e750c00f1369c341) · *yoonmoonsik*
+
+Fixed issue #266 by correcting gameplay-related data behavior and synchronizing affected generated configuration entries to ensure proper in-game functionality.
+
+---
+---
+
 ## May 17, 2026
 
 ### 🔴 Merge pull request #246 from incolhermex-droid/patch-18
