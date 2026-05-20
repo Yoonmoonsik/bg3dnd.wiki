@@ -6,14 +6,16 @@
 
 ---
 ## May 19, 2026
-**Merge branch 'main' of [`dnd55e`](https://github.com/Yoonmoonsik/dnd55e)** [`7591924`](https://github.com/Yoonmoonsik/dnd55e/commit/7591924273cf4dbb9262c05c2f395ff266cec07a) · *yoonmoonsik*
+### ⚪**Merge branch 'main' of [`dnd55e`](https://github.com/Yoonmoonsik/dnd55e)** 
+[`7591924`](https://github.com/Yoonmoonsik/dnd55e/commit/7591924273cf4dbb9262c05c2f395ff266cec07a) · *yoonmoonsik*
 
 Merged the latest changes from the main branch, syncing recent fixes, translations, and gameplay updates into the current working branch.
 
 ---
 ---
 
-**4.3.13.3** [`5b94922`](https://github.com/Yoonmoonsik/dnd55e/commit/5b949225bcd45b1a774929eccd29bc34e4ce2a8d) · *yoonmoonsik*
+### ⚪**4.3.13.3**
+[`5b94922`](https://github.com/Yoonmoonsik/dnd55e/commit/5b949225bcd45b1a774929eccd29bc34e4ce2a8d) · *yoonmoonsik*
 
 Updated the mod to internal version 4.3.13.3 with the latest fixes, subclass additions, and localization improvements.
 
