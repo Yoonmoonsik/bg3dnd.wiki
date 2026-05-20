@@ -4,6 +4,21 @@
 
 
 ---
+## May 19, 2026
+
+### 🟢 4.3.14.0 Add Battle Smith Artificer
+
+[`0d59a47`](https://github.com/Yoonmoonsik/dnd55e/commit/0d59a47456be642f8e9440b3bf6319a8bd907967) · *yoonmoonsik*
+
+Added the Battle Smith Artificer subclass with full progression support, including subclass features, passives, spell integration, Steel Defender functionality, action resources, localization entries, and generated gameplay data.
+
+Updated related progression tables, class descriptions, status definitions, interrupts, and spell configurations to fully integrate Battle Smith mechanics into the mod.
+
+Included metadata, GUI, and generated data updates required for proper runtime behavior and subclass compatibility.
+
+---
+---
+
 ## May 12, 2026
 
 ### 🟢 4.3.13.0 Add Kensei Monk #234
