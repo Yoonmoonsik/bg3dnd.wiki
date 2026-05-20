@@ -4,13 +4,6 @@
 
 
 ---
-## May 19, 2026
-🔵 **Update README.md** [`8efc4cf`](https://github.com/Yoonmoonsik/dnd55e/commit/8efc4cfe83e69b8c6d0d18b3c817cb0ab6d94210) · *incolhermex-droid*
-
-Updated the README.md documentation with revised information, formatting improvements, and recent feature details.
-
----
----
 ## May 12, 2026
 
 ### 🔵 Update1.0.5 spanish.xml
