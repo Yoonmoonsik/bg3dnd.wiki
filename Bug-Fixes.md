@@ -4,6 +4,55 @@
 
 
 ---
+## May 17, 2026
+
+### 🔴 Merge pull request #246 from incolhermex-droid/patch-18
+
+[`f96b529`](https://github.com/Yoonmoonsik/dnd55e/commit/f96b52930a5077ccc6f3ed62a53d08e2247a5ae1) · *yoonmoonsik*
+
+Merged community localization updates from patch-18, including recent Spanish translation fixes and text consistency improvements.
+
+---
+---
+
+### 🔴 Merge pull request #244 from incolhermex-droid/patch-17
+
+[`1d89490`](https://github.com/Yoonmoonsik/dnd55e/commit/1d89490298de1cbf926e473b22256d8871b30958) · *yoonmoonsik*
+
+Merged additional Spanish localization improvements and updated translated entries for recently added gameplay content.
+
+---
+
+---
+
+### 🔴 Merge pull request #243 from incolhermex-droid/patch-16
+
+[`4151164`](https://github.com/Yoonmoonsik/dnd55e/commit/4151164272551654ca7785d1503128e048cf3151) · *yoonmoonsik*
+
+Integrated community translation fixes and synchronization updates for localized game text entries.
+
+---
+
+---
+
+### 🔴 fix #256
+
+[`b08aeb5`](https://github.com/Yoonmoonsik/dnd55e/commit/b08aeb52af3a99bc24e76d0b9d216488a5702bc6) · *yoonmoonsik*
+
+Fixed issue #256 with gameplay/stat behavior adjustments and synchronized generated data definitions.
+
+---
+
+---
+
+### 🔴 fix #254
+
+[`b68582a`](https://github.com/Yoonmoonsik/dnd55e/commit/b68582a258a5bbf6a274dd8a27606e1c3ce4be7d) · *yoonmoonsik*
+
+Resolved issue #254 by correcting affected gameplay data and updating related runtime configuration entries.
+
+---
+---
 
 ## May 12, 2026
 
