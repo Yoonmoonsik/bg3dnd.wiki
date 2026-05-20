@@ -6,6 +6,16 @@
 
 ---
 
+## 17 de mayo de 2026
+
+### ⚪ 4.3.13.2
+[`2775217`](https://github.com/Yoonmoonsik/dnd55e/commit/27752172d7db30d38ed91ce4a67325ac4a4232e1)
+
+Updated the mod to internal version 4.3.13.2, including accumulated fixes, localization updates, and recent gameplay adjustments.
+
+---
+
+---
 
 ## May 12, 2026
 
