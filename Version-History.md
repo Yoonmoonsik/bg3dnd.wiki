@@ -6,10 +6,11 @@
 
 ---
 ## May 19, 2026
-### ⚪**Merge branch 'main' of [`dnd55e`](https://github.com/Yoonmoonsik/dnd55e)** 
+### ⚪**Weekly Review: [`dnd55e`](https://github.com/Yoonmoonsik/dnd55e)** 
 [`7591924`](https://github.com/Yoonmoonsik/dnd55e/commit/7591924273cf4dbb9262c05c2f395ff266cec07a) · *yoonmoonsik*
 
-Merged the latest changes from the main branch, syncing recent fixes, translations, and gameplay updates into the current working branch.
+
+Improved text consistency, improved use of uppercase and lowercase letters, spelling correction, correction of inconsistent terminology (standardization)
 
 ---
 ---
