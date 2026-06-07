@@ -68,13 +68,31 @@ Track every change made to the mod — organized by type for easy navigation.
 
 Every base class has been **rebuilt from scratch** to match the 2024 PHB — not patched, rebuilt. Three brand new classes have also been added.
 
-- All 12 PHB classes fully updated
-- **3 new classes:** Gunslinger · Illrigger · Artificer
-- Subclasses revised and expanded
-- Full Extra Attack and multiclassing support
+- All 12 PHB classes fully updated · **3 new classes:** Gunslinger · Illrigger · Artificer
+- Subclasses revised and expanded · Full Extra Attack and multiclassing support
 
-> **Warlock** now includes 6 fully implemented subclasses with complete descriptions and progressions: 
-Archfey Patron · Celestial Patron · Fiend Patron · Great Old One Patron · [[Hexblade Patron]] · [[Undead Patron]].
+<details>
+<summary>📋 View all subclasses by class</summary>
+
+| CLASS | SUBCLASSES |
+|---|---|
+| **Barbarian** | Berserker · Wildheart · Wild Magic · Zealot · Giant · World Tree |
+| **Bard** | Lore · Valour · Swords · Glamour · Spirits · Eloquence |
+| **Cleric** | Life · Light · Trickery · Knowledge · Nature · Tempest · War · Death · Spore · Order |
+| **Druid** | Land · Moon · Spore · Stars · Sea |
+| **Fighter** | Battle Master · Eldritch Knight · Champion · Arcane Archer · Monster Hunter |
+| **Monk** | Open Hand · Shadow · Four Elements · Kensei |
+| **Paladin** | Devotion · Ancients · Oathbreaker · Glory · Vengeance |
+| **Ranger** | Hunter · Beast Master · Gloom Stalker · Swarmkeeper · Drakewarden |
+| **Rogue** | Thief · Arcane Trickster · Assassin · Soulknife |
+| **Sorcerer** | Wild Magic · Draconic · Storm · Shadow · Divine Soul |
+| **Warlock** | Archfey · Celestial · Fiend · Great Old One · [[Hexblade Patron]] · [[Undead Patron]] |
+| **Wizard** | Abjuration · Conjuration · Divination · Enchantment · Evocation · Illusion · Necromancy · Transmutation · Bladesinging |
+| **Gunslinger** *(new)* | High Roller · Spellslinger · White Hat |
+| **Illrigger** *(new)* | Hellspeaker · Painkiller · Sanguine Knight · Shadowmaster |
+| **Artificer** *(new)* | Alchemist · Armorer · Artillerist |
+
+</details>
 
 ### [New Classes](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Classes)
 
