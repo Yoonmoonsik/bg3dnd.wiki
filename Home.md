@@ -73,7 +73,8 @@ Every base class has been **rebuilt from scratch** to match the 2024 PHB — not
 - Subclasses revised and expanded
 - Full Extra Attack and multiclassing support
 
-> **Warlock** now includes 6 fully implemented subclasses with complete descriptions and progressions: Archfey Patron · Celestial Patron · Fiend Patron · Great Old One Patron · Hexblade Patron · Undead Patron.
+> **Warlock** now includes 6 fully implemented subclasses with complete descriptions and progressions: 
+Archfey Patron · Celestial Patron · Fiend Patron · Great Old One Patron · [[Hexblade Patron]] · Undead Patron.
 
 ### [New Classes](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Classes)
 
