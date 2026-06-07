@@ -122,4 +122,4 @@
 
 ---
 
-← [[Core Rules]] · [[New Classes]] →
+← [[Core Rules]] · [[Spell Scroll Usage Restrictions]] →
