@@ -122,4 +122,4 @@
 
 ---
 
-← [[Core Rules]] · [[New Classes]] →
+← [Spell Scroll Usage Restrictions](https://github.com/Yoonmoonsik/dnd55e/wiki/Spell-Scroll-Restrictions) · [[New Classes]] →
