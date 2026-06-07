@@ -78,7 +78,7 @@ This mod is a **complete overhaul** of Baldur's Gate 3's ruleset to match the **
 | One Spell Slot Spell per Turn | ✅ |
 | Prone | ✅ |
 | Weapon Mastery | ✅ |
-| Spell Scroll Usage Limitation | 🔄 In Progress |
+| Spell Scroll Usage Limitation | ✅ |
 
 ## 🎲 Common Actions Implemented
 
@@ -120,7 +120,6 @@ The monsters you face play by the same rules you do — rebuilt for 2024.
 - **Dire Wolf** — Action resources corrected across all variants
 - **Wolf** — Action resources corrected across all variants (companion, wildshape, enemy)
 - **Worg** — Action resources corrected across all variants
-
 
 
 ### [Feats](./README/README_Feat.MD)
