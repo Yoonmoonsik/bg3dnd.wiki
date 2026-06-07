@@ -88,8 +88,8 @@ Every base class has been **rebuilt from scratch** to match the 2024 PHB — not
 | **Sorcerer** | Wild Magic · Draconic · Storm · Shadow · Divine Soul |
 | **Warlock** | Archfey · Celestial · Fiend · Great Old One · [[Hexblade Patron]] · [[Undead Patron]] |
 | **Wizard** | Abjuration · Conjuration · Divination · Enchantment · Evocation · Illusion · Necromancy · Transmutation · Bladesinging |
-| **Gunslinger** *(new)* | High Roller · Spellslinger · White Hat |
-| **Illrigger** *(new)* | Hellspeaker · Painkiller · Sanguine Knight · Shadowmaster |
+| **[[Gunslinger]]** *(new)* | High Roller · Spellslinger · White Hat |
+| **[[Illrigger]]** *(new)* | Hellspeaker · Painkiller · Sanguine Knight · Shadowmaster |
 | **Artificer** *(new)* | Alchemist · Armorer · Artillerist |
 
 </details>
