@@ -80,7 +80,7 @@ Archfey Patron · Celestial Patron · Fiend Patron · Great Old One Patron · [[
 
 Three entirely original classes built from the ground up — new mechanics, new subclasses, new identity.
 
-`Gunslinger` · `[[Illrigger]]` · `Artificer`
+`Gunslinger` · [[Illrigger]] · `Artificer`
 
 ### [Character Backgrounds](https://github.com/Yoonmoonsik/dnd55e/wiki/Backgrounds)
 
