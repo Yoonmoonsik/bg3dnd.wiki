@@ -125,7 +125,7 @@ Hundreds of spells revised to their 2024 versions. Key changes include:
 - Summoning spells overhauled (Summon Beast, Summon Fey)
 - New spells added: Steel Wind Strike, Mind Sliver, and more
 
-### Spell Scroll Usage Restrictions
+### [Spell Scroll Usage Restrictions] (https://github.com/Yoonmoonsik/dnd55e/wiki/Spell-Scroll-Restrictions)
 
 Spell scrolls now enforce **class restrictions** matching the 2024 PHB. Each scroll can only be used by classes that have the spell on their list.
 
