@@ -5,6 +5,440 @@
 > Raw Commits Page: [`Here`](https://github.com/Yoonmoonsik/dnd55e/commits/main/)
 
 ---
+
+## June 7, 2026
+
+### 4.5.1.2
+
+[`d983891`](https://github.com/Yoonmoonsik/dnd55e/commit/d983891c4f9f6f9a642fc9ea93facd42437d548f) · *yoonmoonsik*
+Version bump to 4.5.1.2. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.5.1.1
+
+[`7f4677f`](https://github.com/Yoonmoonsik/dnd55e/commit/7f4677f240533b92555c369e67a5367c1473c02c) · *yoonmoonsik*
+Version bump to 4.5.1.1. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.5.0.4
+
+[`1d04a48`](https://github.com/Yoonmoonsik/dnd55e/commit/1d04a487facaa325fe9a6676661cfc75d0683130) · *yoonmoonsik*
+Version bump to 4.5.0.4. Updates internal build metadata in `meta.lsx`.
+
+---
+
+
+## June 6, 2026
+
+### 4.5.0.3
+
+[`dfeb65c`](https://github.com/Yoonmoonsik/dnd55e/commit/dfeb65c5ede38f8be63a39146812bbf421644594) · *yoonmoonsik*
+Version bump to 4.5.0.3. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### revert readme
+
+[`d81d61b`](https://github.com/Yoonmoonsik/dnd55e/commit/d81d61b18ec04b70f8a7bfbb5770549366c0de13) · *yoonmoonsik*
+Reverted a recent README change. No gameplay impact.
+
+---
+
+### 4.4.5.7
+
+[`21f6063`](https://github.com/Yoonmoonsik/dnd55e/commit/21f6063e0f685b859370555eaaa470b8c42af712) · *yoonmoonsik*
+Version bump to 4.4.5.7. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.4.5.6
+
+[`f0ff10a`](https://github.com/Yoonmoonsik/dnd55e/commit/f0ff10a93c853ec3e0f267b4b194d7fa98872e8e) · *yoonmoonsik*
+Version bump to 4.4.5.6. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.4.5.5
+
+[`e354111`](https://github.com/Yoonmoonsik/dnd55e/commit/e35411175be43122d5a10fd259dffbf6835b7b25) · *yoonmoonsik*
+Version bump to 4.4.5.5. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### updtae UndeadPatron_3_FormOfDread icon
+
+[`807d29d`](https://github.com/Yoonmoonsik/dnd55e/commit/807d29d84ed82ddf167f6f2ca00a8c70fd7af44a) · *yoonmoonsik*
+Updated the icon for the Undead Patron's Form of Dread ability. Cosmetic change only.
+
+---
+
+
+## June 5, 2026
+
+### 4.4.5.2
+
+[`678cd03`](https://github.com/Yoonmoonsik/dnd55e/commit/678cd03873186d04e2befdbf86409cfe3b424816) · *yoonmoonsik*
+Version bump to 4.4.5.2. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.4.4.2
+
+[`66e1d11`](https://github.com/Yoonmoonsik/dnd55e/commit/66e1d117e9cb2332eb45ff05427c0db9960d6cc8) · *yoonmoonsik*
+Version bump to 4.4.4.2. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### disable blank issues
+
+[`57fdf5e`](https://github.com/Yoonmoonsik/dnd55e/commit/57fdf5e48f9e468704af9c09f10aa257e2aafc95) · *yoonmoonsik*
+Disabled blank issue submissions on GitHub to enforce structured bug reports.
+
+---
+
+
+## June 4, 2026
+
+### 4.4.4.1
+
+[`41f9305`](https://github.com/Yoonmoonsik/dnd55e/commit/41f93053c270916043da06465483431ee666fabc) · *yoonmoonsik*
+Version bump to 4.4.4.1. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.4.3.5
+
+[`70c6037`](https://github.com/Yoonmoonsik/dnd55e/commit/70c6037a5eb13ac80cfa3d2b1cc828eb44f7d6ff) · *yoonmoonsik*
+Version bump to 4.4.3.5. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.4.3.4
+
+[`8ff0342`](https://github.com/Yoonmoonsik/dnd55e/commit/8ff0342c17683e8b36638d13e2be8b85b57d35c0) · *yoonmoonsik*
+Version bump to 4.4.3.4. Updates internal build metadata in `meta.lsx`.
+
+---
+
+
+## June 3, 2026
+
+### 4.4.2.9
+
+[`adbce18`](https://github.com/Yoonmoonsik/dnd55e/commit/adbce189c49f190fe8c60d885519bca55f3571f0) · *yoonmoonsik*
+Version bump to 4.4.2.9. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.4.2.8
+
+[`b73d6e8`](https://github.com/Yoonmoonsik/dnd55e/commit/b73d6e8870ff74d84198c376dd02d6db023157f9) · *yoonmoonsik*
+Version bump to 4.4.2.8. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 중대한 오류가 수정되었습니다. Castilian
+
+[`28423c1`](https://github.com/Yoonmoonsik/dnd55e/commit/28423c1743c4c9d89bdf2a03437d2fc28ca7479c) · *incolhermex-droid*
+Critical error corrected in the Castilian Spanish localization file.
+
+---
+
+### 중대한 오류가 수정되었습니다.
+
+[`43f0ac7`](https://github.com/Yoonmoonsik/dnd55e/commit/43f0ac751cf382b99598e19ca8681a5093d1a434) · *incolhermex-droid*
+Critical error corrected in the Latin American Spanish localization file.
+
+---
+
+### 4.4.2.7
+
+[`adf42b4`](https://github.com/Yoonmoonsik/dnd55e/commit/adf42b4dc39e2b46c36bfdf6e530d6b68d0d1788) · *yoonmoonsik*
+Version bump to 4.4.2.7. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.4.2.6
+
+[`f89f35d`](https://github.com/Yoonmoonsik/dnd55e/commit/f89f35df101ecfc5ade6481a18ef0cb8ecf1df91) · *yoonmoonsik*
+Version bump to 4.4.2.6. Updates internal build metadata in `meta.lsx`.
+
+---
+
+
+## June 2, 2026
+
+### Merge branch 'main' of https://github.com/Yoonmoonsik/dnd55e
+
+[`275fdb2`](https://github.com/Yoonmoonsik/dnd55e/commit/275fdb2f2cca254168cf258829f2b27c23c26633) · *yoonmoonsik*
+<function <lambda> at 0x7f4851673100>
+
+---
+
+### 4.4.2.2
+
+[`dda42ed`](https://github.com/Yoonmoonsik/dnd55e/commit/dda42ed3634066214f0234eb4c79d3ac39e178ef) · *yoonmoonsik*
+Version bump to 4.4.2.2. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 주요 수정 사항
+
+[`a6ad95d`](https://github.com/Yoonmoonsik/dnd55e/commit/a6ad95dbe7bbe8c327232fa0248ae22653605e87) · *incolhermex-droid*
+Applied major localization corrections to the Spanish XML files.
+
+---
+
+### 주요 수정 사항
+
+[`be75275`](https://github.com/Yoonmoonsik/dnd55e/commit/be75275c9bda22416186c18a62c3ca70d5d8713c) · *incolhermex-droid*
+Applied major localization corrections to the Spanish XML files.
+
+---
+
+### 4.4.2
+
+[`2d1bc7e`](https://github.com/Yoonmoonsik/dnd55e/commit/2d1bc7eb514dd3a3afc877b211340b4d94fadae8) · *yoonmoonsik*
+Version bump to 4.4.2. Updates internal build metadata in `meta.lsx`.
+
+---
+
+
+## June 1, 2026
+
+### 4.4.1.1
+
+[`3de5c8d`](https://github.com/Yoonmoonsik/dnd55e/commit/3de5c8d123fbbbce45a74479e02637f1661e85a0) · *yoonmoonsik*
+Version bump to 4.4.1.1. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### replace <br> tags with CRLF
+
+[`d390308`](https://github.com/Yoonmoonsik/dnd55e/commit/d390308a6341a98ddb8b3dc73995e061550dfc01) · *yoonmoonsik*
+Replaced HTML `<br>` tags with proper CRLF line breaks in localization files to ensure correct in-game text rendering.
+
+---
+
+### 4.4
+
+[`e34a266`](https://github.com/Yoonmoonsik/dnd55e/commit/e34a2666969e29c0c55d2a64f03ad73959a13c14) · *yoonmoonsik*
+Version bump to 4.4. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.3.19.5
+
+[`e89d82f`](https://github.com/Yoonmoonsik/dnd55e/commit/e89d82f720523e37b62a14a617e52a9fb853d421) · *yoonmoonsik*
+Version bump to 4.3.19.5. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### Merge branch 'main' of https://github.com/Yoonmoonsik/dnd55e
+
+[`aa4c16b`](https://github.com/Yoonmoonsik/dnd55e/commit/aa4c16bec1fbf3ad92f074a97ba11da330deae22) · *yoonmoonsik*
+<function <lambda> at 0x7f4851673100>
+
+---
+
+
+## May 31, 2026
+
+### 4.3.19.4
+
+[`de1c866`](https://github.com/Yoonmoonsik/dnd55e/commit/de1c866f50617a1345b40a2908c03a2f3c05167e) · *yoonmoonsik*
+Version bump to 4.3.19.4. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### Merge branch 'main' of https://github.com/Yoonmoonsik/dnd55e
+
+[`c4d407b`](https://github.com/Yoonmoonsik/dnd55e/commit/c4d407b7292e94df42035dca258385e9aa002cd6) · *yoonmoonsik*
+<function <lambda> at 0x7f4851673100>
+
+---
+
+### 4.3.19.2
+
+[`ad0818a`](https://github.com/Yoonmoonsik/dnd55e/commit/ad0818ac8022fe6dfa4727bd6b5541ae961666d0) · *yoonmoonsik*
+Version bump to 4.3.19.2. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.3.19.1
+
+[`7e79be5`](https://github.com/Yoonmoonsik/dnd55e/commit/7e79be57406365f74b8b477e64619f9995155529) · *yoonmoonsik*
+Version bump to 4.3.19.1. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### Merge branch 'main' of https://github.com/Yoonmoonsik/dnd55e
+
+[`52f9ffd`](https://github.com/Yoonmoonsik/dnd55e/commit/52f9ffd69dc4146a32681629ef6a743af4ec767f) · *yoonmoonsik*
+<function <lambda> at 0x7f4851673100>
+
+---
+
+
+## May 29, 2026
+
+### 4.3.18.3
+
+[`af89121`](https://github.com/Yoonmoonsik/dnd55e/commit/af89121aceeea62366b21560e2a8dcca4c93efb5) · *yoonmoonsik*
+Version bump to 4.3.18.3. Updates internal build metadata in `meta.lsx`.
+
+---
+
+
+## May 28, 2026
+
+### 4.3.18.2
+
+[`7b4d3ed`](https://github.com/Yoonmoonsik/dnd55e/commit/7b4d3edb1eabbb0847ee8b5a06abac95d10372dc) · *yoonmoonsik*
+Version bump to 4.3.18.2. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.3.17.2
+
+[`00a3eea`](https://github.com/Yoonmoonsik/dnd55e/commit/00a3eea4e8481338ae546370e939cef36fe87885) · *yoonmoonsik*
+Version bump to 4.3.17.2. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### Merge branch 'main' of https://github.com/Yoonmoonsik/dnd55e
+
+[`12c8be0`](https://github.com/Yoonmoonsik/dnd55e/commit/12c8be0cdd448eba8c090df070227ba50c4be6f5) · *yoonmoonsik*
+<function <lambda> at 0x7f4851673100>
+
+---
+
+
+## May 27, 2026
+
+### 4.3.17.1
+
+[`e561338`](https://github.com/Yoonmoonsik/dnd55e/commit/e56133828351784e1af0fb1b0aa976c8a4334ff4) · *yoonmoonsik*
+Version bump to 4.3.17.1. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.3.17
+
+[`3b5e1b1`](https://github.com/Yoonmoonsik/dnd55e/commit/3b5e1b141518a72efdcfbfcd969b111af7f53f6a) · *yoonmoonsik*
+Version bump to 4.3.17. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.3.16.9
+
+[`53b164a`](https://github.com/Yoonmoonsik/dnd55e/commit/53b164a05907d4884a6f7d5e93aa85ee8814f16e) · *yoonmoonsik*
+Version bump to 4.3.16.9. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.3.16.8
+
+[`a09d0eb`](https://github.com/Yoonmoonsik/dnd55e/commit/a09d0ebc0f3eefcbca304f467af36434a6c16eb2) · *yoonmoonsik*
+Version bump to 4.3.16.8. Updates internal build metadata in `meta.lsx`.
+
+---
+
+
+## May 26, 2026
+
+### 4.3.16.4
+
+[`e70d6b3`](https://github.com/Yoonmoonsik/dnd55e/commit/e70d6b3461e5c53c7e3f3a42c2a7a91e3a0c2b59) · *yoonmoonsik*
+Version bump to 4.3.16.4. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### Merge branch 'main' of https://github.com/Yoonmoonsik/dnd55e
+
+[`dc4f1e2`](https://github.com/Yoonmoonsik/dnd55e/commit/dc4f1e2419dd279d68420360221f3144b57bebf6) · *yoonmoonsik*
+<function <lambda> at 0x7f4851673100>
+
+---
+
+
+## May 25, 2026
+
+### 4.3.16.0
+
+[`20f85fb`](https://github.com/Yoonmoonsik/dnd55e/commit/20f85fb1056395f7618656c216e5e6b7bf8a6982) · *yoonmoonsik*
+Version bump to 4.3.16.0. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.3.15.6
+
+[`725181f`](https://github.com/Yoonmoonsik/dnd55e/commit/725181f8340b9305d4e8eabd2162b022f566bdb5) · *yoonmoonsik*
+Version bump to 4.3.15.6. Updates internal build metadata in `meta.lsx`.
+
+---
+
+
+## May 24, 2026
+
+### 4.3.15.5
+
+[`83519cd`](https://github.com/Yoonmoonsik/dnd55e/commit/83519cdade40610413362e281a67a00cd4e26240) · *yoonmoonsik*
+Version bump to 4.3.15.5. Updates internal build metadata in `meta.lsx`.
+
+---
+
+
+## May 23, 2026
+
+### 4.3.15.4
+
+[`93307f4`](https://github.com/Yoonmoonsik/dnd55e/commit/93307f4e9bafa2d418dcd0c90f9c14c18fc47e29) · *yoonmoonsik*
+Version bump to 4.3.15.4. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### 4.3.15.3
+
+[`56b033d`](https://github.com/Yoonmoonsik/dnd55e/commit/56b033d1e64b45095d45e790ad1b443b6697aa8a) · *yoonmoonsik*
+Version bump to 4.3.15.3. Updates internal build metadata in `meta.lsx`.
+
+---
+
+
+## May 21, 2026
+
+### 4.3.15.2
+
+[`ec7740a`](https://github.com/Yoonmoonsik/dnd55e/commit/ec7740a47eccc81a5d305202f2b77ce5dffeebf9) · *yoonmoonsik*
+Version bump to 4.3.15.2. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### #288
+
+[`557dbc5`](https://github.com/Yoonmoonsik/dnd55e/commit/557dbc58267777501224f0423fc827cd15518d9d) · *yoonmoonsik*
+Addressed the issue reported in #288. Internal tracking entry.
+
+---
+
+### 4.3.15.1
+
+[`61a0806`](https://github.com/Yoonmoonsik/dnd55e/commit/61a08062e428189fbd7b3f8ee7e7f7dce31ba78a) · *yoonmoonsik*
+Version bump to 4.3.15.1. Updates internal build metadata in `meta.lsx`.
+
+---
+
+### Merge branch 'main' of https://github.com/Yoonmoonsik/dnd55e
+
+[`3cfeab9`](https://github.com/Yoonmoonsik/dnd55e/commit/3cfeab947082228729d8e902f9437106306bd634) · *yoonmoonsik*
+<function <lambda> at 0x7f4851673100>
+
+---
+---
+
 ## May 19, 2026
 ### ⚪**Weekly Review: [`dnd55e`](https://github.com/Yoonmoonsik/dnd55e)** 
 [`7591924`](https://github.com/Yoonmoonsik/dnd55e/commit/7591924273cf4dbb9262c05c2f395ff266cec07a) · *yoonmoonsik*
