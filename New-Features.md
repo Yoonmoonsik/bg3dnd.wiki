@@ -2,8 +2,310 @@
 
 > All new content added to the mod. Includes new classes, subclasses, spells, races, feats, weapons, and mechanics.
 
+---
+
+
+## June 7, 2026
+
+### update Warlock subclass displayname and description
+
+[`6259356`](https://github.com/Yoonmoonsik/dnd55e/commit/6259356e9de2408473ec91f48eb5b7ef69372b6b) · *yoonmoonsik*
+Updated display names and descriptions for Warlock subclasses to improve clarity and consistency with 2024 PHB terminology.
 
 ---
+
+
+## June 6, 2026
+
+### Add multiple class eligibility entries in latinSpanish.xml
+
+[`fc3dda5`](https://github.com/Yoonmoonsik/dnd55e/commit/fc3dda5df3b134e0c3ebd65e90b103000d8756a3) · *incolhermex-droid*
+Added multiple 'Apto para:' class eligibility entries to the Latin American Spanish localization, covering newly translated spell and ability descriptions.
+
+---
+
+### Add new content for spell class eligibility in Spanish
+
+[`7a60c30`](https://github.com/Yoonmoonsik/dnd55e/commit/7a60c3074496c752da1f6bbd447b03bfef766d53) · *incolhermex-droid*
+Added new Spanish localization entries for spell class eligibility descriptions, ensuring players see which classes can use each spell.
+
+---
+
+### add spell Astral Flood
+
+[`6297779`](https://github.com/Yoonmoonsik/dnd55e/commit/6297779a7d64cb707ce6aec2b91dc0a14018c819) · *yoonmoonsik*
+Added the **Astral Flood** spell. Implements its area-of-effect targeting, force damage, and push mechanic.
+
+---
+
+
+## June 5, 2026
+
+### add Undead Patron Warlock
+
+[`08b4e81`](https://github.com/Yoonmoonsik/dnd55e/commit/08b4e81aa783b35fff5a4574deaf691e0bf6701f) · *yoonmoonsik*
+Added the **Undead Patron** as a new Warlock patron option. Implements its full 2024 feature set including Form of Dread, Grave Touched, Necrotic Husk, and Spirit Projection.
+
+---
+
+### add spell Danse Macabre
+
+[`17422a3`](https://github.com/Yoonmoonsik/dnd55e/commit/17422a387006baac979152dba2215700508c3f8d) · *yoonmoonsik*
+Added the **Danse Macabre** spell. Implements its necromancy effect that animates up to five Small or Medium corpses as undead servants.
+
+---
+
+### Add content for Warlock spell damage modifier
+
+[`f3dcbc1`](https://github.com/Yoonmoonsik/dnd55e/commit/f3dcbc1dd3658b5d10d7241c4ca0b50cb8fbbbd4) · *incolhermex-droid*
+Added Spanish localization entries for the Warlock spell damage modifier passive, explaining the Charisma bonus applied to Eldritch Blast damage.
+
+---
+
+### Add content for Warlock spell damage modifier
+
+[`2e1ab25`](https://github.com/Yoonmoonsik/dnd55e/commit/2e1ab250d8fa72188ce21921e62ef54cb8359a22) · *incolhermex-droid*
+Added Spanish localization entries for the Warlock spell damage modifier passive, explaining the Charisma bonus applied to Eldritch Blast damage.
+
+---
+
+
+## June 4, 2026
+
+### LatinSpanish Update 1.1.7: Add new content for Guardian Hollow
+
+[`97f68be`](https://github.com/Yoonmoonsik/dnd55e/commit/97f68bef916cd4ff80cbe4e411e794a0a0d8eade) · *incolhermex-droid*
+Added Latin American Spanish localization for the **Hollow Warden Ranger** Guardian Hollow subclass features.
+
+---
+
+### Update 1.1.7: Add new content for Guardian Hollow
+
+[`59f335b`](https://github.com/Yoonmoonsik/dnd55e/commit/59f335bae2cc949b9059cd181f44de756be1a0b8) · *incolhermex-droid*
+Added Castilian Spanish localization for the **Hollow Warden Ranger** Guardian Hollow subclass features.
+
+---
+
+### 4.4.4 Add Hollow Warden Ranger
+
+[`14dfaad`](https://github.com/Yoonmoonsik/dnd55e/commit/14dfaad2989fed3a8df2821848304560c645392d) · *yoonmoonsik*
+Added the **Hollow Warden** as a new Ranger subclass. Implements its full feature set centered around a bound guardian spirit companion.
+
+---
+
+### Add Tomb Domain Spanish.xml update 1.1.6
+
+[`890b1b4`](https://github.com/Yoonmoonsik/dnd55e/commit/890b1b4695015fd5d867f6e0a79f8971181514f7) · *incolhermex-droid*
+Added Castilian Spanish localization for the **Grave Domain Cleric** (Tomb Domain) subclass features.
+
+---
+
+### Add Tomb Domain LatinSpanish.xml update 1.1.6
+
+[`a8c1b9e`](https://github.com/Yoonmoonsik/dnd55e/commit/a8c1b9e221f600ccc0412ae26481842bde7b736b) · *incolhermex-droid*
+Added Latin American Spanish localization for the **Grave Domain Cleric** subclass features.
+
+---
+
+### Add Grave Domain Cleric
+
+[`5a5a7c0`](https://github.com/Yoonmoonsik/dnd55e/commit/5a5a7c0b17d29c98ff8445b1488adc7bc585437f) · *yoonmoonsik*
+Added the **Grave Domain Cleric** subclass implementing its full 2024 feature set including Circle of Mortality, Eyes of the Grave, Sentinel at Death's Door, Potent Spellcasting, and Keeper of Souls.
+
+---
+
+
+## June 3, 2026
+
+### add new subclass icons
+
+[`e1fd503`](https://github.com/Yoonmoonsik/dnd55e/commit/e1fd503b70a599b81d437bfe6376b2531b3cb8c1) · *yoonmoonsik*
+Added custom icons for newly implemented subclasses, ensuring all new subclass options display proper visuals in the character creation UI.
+
+---
+
+### Spanish.xml 파일에 대한 중요한 업데이트 및 수정 사항입니다.
+
+[`4f6d3e7`](https://github.com/Yoonmoonsik/dnd55e/commit/4f6d3e754d4cfbdcdc76095b3d509365dbbe9cfa) · *incolhermex-droid*
+Major update and fixes to `Spanish.xml`, addressing translation errors and adding new localization entries.
+
+---
+
+### Latin Spanish.xml 파일에 대한 중요한 업데이트 및 수정 사항입니다.
+
+[`2967134`](https://github.com/Yoonmoonsik/dnd55e/commit/2967134d4a15d36960f9906334129f81e4fed14c) · *incolhermex-droid*
+Major update and fixes to `Spanish.xml`, addressing translation errors and adding new localization entries.
+
+---
+
+
+## June 2, 2026
+
+### 주요 업데이트, 1.0.5 Spanish.xml
+
+[`a319516`](https://github.com/Yoonmoonsik/dnd55e/commit/a319516c7d8a28bb4e867502f51b66874e35d2f3) · *incolhermex-droid*
+Major Spanish localization update 1.0.5, covering a broad set of new and revised content entries.
+
+---
+
+### 주요 업데이트, 1.0.5 LatamSpanish.xml
+
+[`042a29c`](https://github.com/Yoonmoonsik/dnd55e/commit/042a29cbc9abceb6ca16f01870c855a1bd0e6390) · *incolhermex-droid*
+Major Latin American Spanish localization update 1.0.5, covering a broad set of new and revised content entries.
+
+---
+
+### Add Voltedge
+
+[`8cf1131`](https://github.com/Yoonmoonsik/dnd55e/commit/8cf1131d901b664db69dd36c38924a72254e9fb4) · *yoonmoonsik*
+Added **Voltedge**, a new magic weapon that deals lightning damage and applies an electrified condition on hit.
+
+---
+
+### add Frost Sorcery Sorcerer
+
+[`1935889`](https://github.com/Yoonmoonsik/dnd55e/commit/193588980e3cf9d1a13c3521fae217d0fd9b6674) · *yoonmoonsik*
+Added the **Frost Sorcery Sorcerer** as a new subclass. Implements its cold-themed feature set including Frost Fingers, Glacial Defense, and Blizzard abilities.
+
+---
+
+### Add new Spanish localization content
+
+[`d5ce482`](https://github.com/Yoonmoonsik/dnd55e/commit/d5ce482e81b8569b323dafbc6f15c195197d473e) · *incolhermex-droid*
+Added new Castilian Spanish localization entries covering recently added classes, subclasses, and abilities.
+
+---
+
+
+## June 1, 2026
+
+### add Occultist Guild Monster Hunter
+
+[`4e40e3e`](https://github.com/Yoonmoonsik/dnd55e/commit/4e40e3e7851d56ebdd31c43a1c332271404c4e35) · *yoonmoonsik*
+Added the **Occultist Guild** as a new Monster Hunter subclass, implementing its arcane-focused monster-hunting feature set.
+
+---
+
+### Add banner image to Creatures section
+
+[`a130909`](https://github.com/Yoonmoonsik/dnd55e/commit/a130909e4ed1d4dc8b7b2767278760e1b2b75d08) · *incolhermex-droid*
+Added a banner image to the Creatures section of the README for visual consistency.
+
+---
+
+
+## May 31, 2026
+
+### add Devourer Guild Monster Hunter
+
+[`115ba68`](https://github.com/Yoonmoonsik/dnd55e/commit/115ba68c3b554c893335622245c59c9135c6bf6a) · *yoonmoonsik*
+Added the **Devourer Guild** as a new Monster Hunter subclass, implementing its savage, predator-themed feature set.
+
+---
+
+
+## May 29, 2026
+
+### Revise Latin Spanish content for abilities and damage
+
+[`85b3631`](https://github.com/Yoonmoonsik/dnd55e/commit/85b363157609510bce52b614731494f8a772f179) · *incolhermex-droid*
+Revised Latin American Spanish localization for ability and damage description entries to improve translation accuracy.
+
+---
+
+
+## May 27, 2026
+
+### Add Ice Elf content to Spanish.xml
+
+[`e3329e2`](https://github.com/Yoonmoonsik/dnd55e/commit/e3329e215c7fa75384a299db2ef7448fe408a04f) · *incolhermex-droid*
+Added Castilian Spanish localization for the new **Ice Elf** race, covering all racial traits and ability descriptions.
+
+---
+
+### Add Ice Elf content to LatinSpanish.xml
+
+[`852fb20`](https://github.com/Yoonmoonsik/dnd55e/commit/852fb200426a6eacb2de9f9bbe5d7327d960c4bf) · *incolhermex-droid*
+Added Latin American Spanish localization for the **Ice Elf** race.
+
+---
+
+### add Ice Elf
+
+[`a6a1efb`](https://github.com/Yoonmoonsik/dnd55e/commit/a6a1efbac6c2daab40c63d127808b37c81d0af97) · *yoonmoonsik*
+Added **Ice Elf** as a new playable race. Implements its full racial feature set including cold resistance, ice-themed innate spells, and tundra survival traits.
+
+---
+
+
+## May 25, 2026
+
+### Add viking fighter
+
+[`90551d9`](https://github.com/Yoonmoonsik/dnd55e/commit/90551d94dbb772f290e3b574ee650b9f495bd4da) · *yoonmoonsik*
+Added the **Viking Fighter** as a new subclass. Implements its Norse-themed feature set including rage-adjacent combat abilities and Weapon Mastery bonuses.
+
+---
+
+### Add new War Mage abilities in Spanish localization
+
+[`2385566`](https://github.com/Yoonmoonsik/dnd55e/commit/2385566b9b2769922a40831b0c01492aa751a3ee) · *incolhermex-droid*
+Added Spanish localization entries for the War Mage Wizard subclass newly implemented abilities.
+
+---
+
+### Add new War Mage abilities in Latin Spanish localization
+
+[`bd98d73`](https://github.com/Yoonmoonsik/dnd55e/commit/bd98d7344f27188acf7e5a7fce0672c65e2ea053) · *incolhermex-droid*
+Added Latin American Spanish localization entries for War Mage Wizard subclass abilities.
+
+---
+
+
+## May 23, 2026
+
+### Add Spanish localization for invisibility effect
+
+[`6a17c47`](https://github.com/Yoonmoonsik/dnd55e/commit/6a17c47ee7b14201e49ae53729e57d6576dd50ca) · *incolhermex-droid*
+Added Spanish localization entries for the invisibility status effect description.
+
+---
+
+### Add content for invisibility effect in Latin Spanish update 1.1.0
+
+[`bb84b63`](https://github.com/Yoonmoonsik/dnd55e/commit/bb84b6380cbe62525fc18003efe6eb7c57e852c4) · *incolhermex-droid*
+Added Latin American Spanish localization for the invisibility effect in update 1.1.0.
+
+---
+
+
+## May 21, 2026
+
+### 4.3.15.0 Add Monster Hunter Class and Carver Guild Subclass
+
+[`cddd662`](https://github.com/Yoonmoonsik/dnd55e/commit/cddd66257cf03a7e49f96f254385e29001895307) · *yoonmoonsik*
+Added the **Monster Hunter** as a new base class and the **Carver Guild** as its first subclass. Implements the full class progression including Studied Response, Monster's Bane, and Hunter's Prey.
+
+---
+
+
+## May 20, 2026
+
+### 1.0.8 업데이트에서 전투 대장장이가 추가되었습니다 spanish.xml
+
+[`a19d8ab`](https://github.com/Yoonmoonsik/dnd55e/commit/a19d8ab036e56c8b658321d52548c5f707ba0736) · *incolhermex-droid*
+Added Battle Smith Artificer subclass content to the Castilian Spanish localization in update 1.0.8.
+
+---
+
+### 1.0.8 업데이트에서 전투 대장장이가 추가되었습니다 latinSpanish.xml
+
+[`4e6dad0`](https://github.com/Yoonmoonsik/dnd55e/commit/4e6dad0ba6d7ba52e884db2f7426292e234c324b) · *incolhermex-droid*
+Added Battle Smith Artificer subclass content to the Latin American Spanish localization in update 1.0.8.
+
+---
+---
+
 ## May 19, 2026
 
 ### 🟢 4.3.14.0 Add Battle Smith Artificer
