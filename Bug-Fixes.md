@@ -15,6 +15,1025 @@ Merged community localization updates from patch-20, including additional transl
 ---
 ---
 
+## June 7, 2026
+
+### 🔴 minor fixes
+
+[`5eaf9a3`](https://github.com/Yoonmoonsik/dnd55e/commit/5eaf9a3063be5c12759db85c8f6f89ed53dba83d) · *yoonmoonsik*
+Applied minor corrections across stat entries, spell conditions, or passive flags to address miscellaneous bugs.
+
+---
+---
+
+### 🔴 Merge pull request #420 from incolhermex-droid/patch-69
+
+[`a476b10`](https://github.com/Yoonmoonsik/dnd55e/commit/a476b103744b40102bb69ab7cdf435a431687069) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴 Merge pull request #419 from incolhermex-droid/patch-68
+
+[`f102e6f`](https://github.com/Yoonmoonsik/dnd55e/commit/f102e6f55b8d1f0903caf1c0839e035057087124) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴 Fix closing tag for contentList in spanish.xml
+
+[`8133970`](https://github.com/Yoonmoonsik/dnd55e/commit/813397045e301bc74b2b81288bdab104f6f82df7) · *incolhermex-droid*
+Fixed malformed XML closing tag in `spanish.xml` that was breaking localization parsing.
+
+---
+---
+
+### 🔴 Merge pull request #416 from incolhermex-droid/patch-66
+
+[`7acb40a`](https://github.com/Yoonmoonsik/dnd55e/commit/7acb40ab1e7606ac82eabdc32723f96118a26a17) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴 Merge pull request #415 from incolhermex-droid/patch-67
+
+[`d2ead8b`](https://github.com/Yoonmoonsik/dnd55e/commit/d2ead8b17a7945a05b1db84d3847366a712b90cb) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+### 🔴 minor fix for race spell
+
+[`5b7c1e5`](https://github.com/Yoonmoonsik/dnd55e/commit/5b7c1e5dde7043ab30477c19f14e9efa9d2215ef) · *yoonmoonsik*
+Fixed an incorrect spell assignment in one or more racial spell lists.
+
+---
+---
+
+### 🔴 minor fixes
+
+[`379eb97`](https://github.com/Yoonmoonsik/dnd55e/commit/379eb975bf075ce9d5cae681e99161d0f88bf443) · *yoonmoonsik*
+Applied minor corrections across stat entries, spell conditions, or passive flags to address miscellaneous bugs.
+
+---
+---
+
+### 🔴 minor fixes
+
+[`678d3dc`](https://github.com/Yoonmoonsik/dnd55e/commit/678d3dc44bed0f37f4091d6e15bd07e59cbe99db) · *yoonmoonsik*
+Applied minor corrections across stat entries, spell conditions, or passive flags to address miscellaneous bugs.
+
+---
+---
+
+## June 6, 2026
+
+### 🔴 Merge pull request #414 from incolhermex-droid/patch-65
+
+[`d9101cd`](https://github.com/Yoonmoonsik/dnd55e/commit/d9101cd3559af6ac5bc1f84b03d663f0f7386ca8) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #413 from incolhermex-droid/patch-64
+
+[`3ebcd64`](https://github.com/Yoonmoonsik/dnd55e/commit/3ebcd640c506cc4d9bb85edcb2c5f1ea9e463840) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴 4.4.5.8 fix hair trigger
+
+[`469da4b`](https://github.com/Yoonmoonsik/dnd55e/commit/469da4bae8c98feecd34806d89712474f0c81151) · *yoonmoonsik*
+Fixed the Gunslinger's **Hair Trigger** feature not activating correctly on the first attack of the turn.
+
+---
+---
+
+### 🔴 Merge pull request #410 from incolhermex-droid/patch-63
+
+[`57701f5`](https://github.com/Yoonmoonsik/dnd55e/commit/57701f57b291269ae929f5ad078b170d2cf352c0) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #409 from incolhermex-droid/patch-62
+
+[`4d1ff2e`](https://github.com/Yoonmoonsik/dnd55e/commit/4d1ff2e616e0f0d366dfc273312214e177cc19ed) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴fix #408
+
+[`123c0a2`](https://github.com/Yoonmoonsik/dnd55e/commit/123c0a2b17456b75505125d1ef04310083009358) · *yoonmoonsik*
+Fixed the bug reported in issue #408.
+
+---
+---
+
+## June 5, 2026
+
+### 🔴Merge pull request #407 from incolhermex-droid/patch-61
+
+[`7698a97`](https://github.com/Yoonmoonsik/dnd55e/commit/7698a97d4e9658c24cd7181613714dbaefae1013) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #406 from incolhermex-droid/patch-60
+
+[`50782e1`](https://github.com/Yoonmoonsik/dnd55e/commit/50782e19690f51de5f4313b25821a5a09e99668f) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Fix World Tree Barbarian - Branches of the Tree Spanish
+
+[`c4accd2`](https://github.com/Yoonmoonsik/dnd55e/commit/c4accd241b1a0c896d71a66f7e59dafbd19c06ae) · *incolhermex-droid*
+Fixed an incorrect Spanish translation for the **World Tree Barbarian** Branches of the Tree ability.
+
+---
+---
+
+### 🔴Fix loca World Tree Barbarian - Branches of the Tree latinSpanish
+
+[`fc4fd87`](https://github.com/Yoonmoonsik/dnd55e/commit/fc4fd87ddb46dc1081768f612248ebfe871eea04) · *incolhermex-droid*
+Fixed an incorrect Latin Spanish translation for the **World Tree Barbarian** Branches of the Tree ability.
+
+---
+---
+
+### 🔴fix #400
+
+[`2d0fcb5`](https://github.com/Yoonmoonsik/dnd55e/commit/2d0fcb5e80862d8e7a632935878aa54618dd4620) · *yoonmoonsik*
+Fixed the bug reported in issue #400.
+
+---
+---
+
+### 🔴fix #401
+
+[`68675e5`](https://github.com/Yoonmoonsik/dnd55e/commit/68675e577c47681c9ddc1db0bc79b8b2dd86fe3e) · *yoonmoonsik*
+Fixed the bug reported in issue #401.
+
+---
+---
+
+### 🔴fix tooltip #396
+
+[`7caee05`](https://github.com/Yoonmoonsik/dnd55e/commit/7caee054f12176a794982403851ce9d31dd7f08b) · *yoonmoonsik*
+Fixed an incorrect tooltip on the affected ability or item.
+
+---
+---
+
+## June 4, 2026
+
+### 🔴Merge pull request #399 from incolhermex-droid/patch-59
+
+[`530ecec`](https://github.com/Yoonmoonsik/dnd55e/commit/530ececabe70422a14634b31d280b84ec5918b57) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #398 from incolhermex-droid/patch-58
+
+[`db23604`](https://github.com/Yoonmoonsik/dnd55e/commit/db23604c056bdd37bf4090050314271d1bc80598) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #394 from incolhermex-droid/patch-57
+
+[`331f33e`](https://github.com/Yoonmoonsik/dnd55e/commit/331f33e773734867aa9874d73372964f0aeb5197) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #393 from incolhermex-droid/patch-56
+
+[`c336077`](https://github.com/Yoonmoonsik/dnd55e/commit/c3360772d753aae3b3ea04c6f972af49802b1a0e) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴fix #389
+
+[`810d14f`](https://github.com/Yoonmoonsik/dnd55e/commit/810d14f7af3c4ea65298dccc65abbb24351b583b) · *yoonmoonsik*
+Fixed the bug reported in issue #389.
+
+---
+---
+
+### 🔴fix #388
+
+[`068de3e`](https://github.com/Yoonmoonsik/dnd55e/commit/068de3ee80ddd9bdfa411f1be5681301f66baf04) · *yoonmoonsik*
+Fixed the bug reported in issue #388.
+
+---
+---
+
+### 🔴fix #392
+
+[`e857fba`](https://github.com/Yoonmoonsik/dnd55e/commit/e857fba8e88e072f994b7ada1b25b36bf16cd703) · *yoonmoonsik*
+Fixed the bug reported in issue #392.
+
+---
+---
+
+## June 3, 2026
+
+### 🔴Merge pull request #387 from incolhermex-droid/patch-55
+
+[`40358ef`](https://github.com/Yoonmoonsik/dnd55e/commit/40358ef0428058e71cb9e4bf086007bb305513a8) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #386 from incolhermex-droid/patch-54
+
+[`29990c3`](https://github.com/Yoonmoonsik/dnd55e/commit/29990c3deccca7849f5103721be3f3ce3a5f4455) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #385 from incolhermex-droid/patch-53
+
+[`a3e1bc8`](https://github.com/Yoonmoonsik/dnd55e/commit/a3e1bc86bef38afec730171ec60018de1913da5c) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #384 from incolhermex-droid/patch-52
+
+[`69aa314`](https://github.com/Yoonmoonsik/dnd55e/commit/69aa314bca0a9d1e713a13def8809e37b2aa6119) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Minor Fix 2
+
+[`e0346c9`](https://github.com/Yoonmoonsik/dnd55e/commit/e0346c9b21356800fc71b1e3c5469a188017af06) · *incolhermex-droid*
+Applied a secondary correction to a localization or stat entry following a prior patch.
+
+---
+---
+
+### 🔴Merge pull request #383 from incolhermex-droid/patch-51
+
+[`59dada9`](https://github.com/Yoonmoonsik/dnd55e/commit/59dada9592d27f7e286f7cb7c032104764d900cc) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Minor Fix
+
+[`de04658`](https://github.com/Yoonmoonsik/dnd55e/commit/de046587aee6abb28c90bf31368e8c71bdd7b7d4) · *incolhermex-droid*
+Applied a minor correction to a localization string or stat entry.
+
+---
+---
+
+### 🔴Minor Fix Update 1.1.5 Spanish
+
+[`86985f0`](https://github.com/Yoonmoonsik/dnd55e/commit/86985f09964f707fcb512a96be17a53ed5f17d23) · *incolhermex-droid*
+Applied a minor correction to a localization string or stat entry.
+
+---
+---
+
+### 🔴Minor Fix Update 1.1.5 Latin Spanish
+
+[`af24fe2`](https://github.com/Yoonmoonsik/dnd55e/commit/af24fe2d8d28c79a77bf0638052903c1fb2575f8) · *incolhermex-droid*
+Applied a minor correction to a localization string or stat entry.
+
+---
+---
+
+### 🔴Merge pull request #381 from incolhermex-droid/patch-50
+
+[`b0147c3`](https://github.com/Yoonmoonsik/dnd55e/commit/b0147c39d4edcee66f49c1f410d7fe16014c8f42) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #380 from incolhermex-droid/patch-49
+
+[`e4d590b`](https://github.com/Yoonmoonsik/dnd55e/commit/e4d590b55bab5a2f1e7e316462379226a87d3868) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴fix doom song
+
+[`2cdc657`](https://github.com/Yoonmoonsik/dnd55e/commit/2cdc65785ff845b99dda5acf58d0b1d628c96197) · *yoonmoonsik*
+Fixed the **Doom Song** ability not triggering or applying its effect correctly.
+
+---
+---
+
+### 🔴Merge pull request #378 from incolhermex-droid/patch-48
+
+[`6b8c94f`](https://github.com/Yoonmoonsik/dnd55e/commit/6b8c94f0a7ebe2aeca0a7a3824dc9885a5983458) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #377 from incolhermex-droid/patch-47
+
+[`a825168`](https://github.com/Yoonmoonsik/dnd55e/commit/a825168362c759220cadf608232402dd03495d94) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴fix #373
+
+[`470bdb3`](https://github.com/Yoonmoonsik/dnd55e/commit/470bdb341e7e946e4e3bf3861107b5218ebb4887) · *yoonmoonsik*
+Fixed the bug reported in issue #373.
+
+---
+---
+
+## June 2, 2026
+
+### 🔴fix #376
+
+[`5440cde`](https://github.com/Yoonmoonsik/dnd55e/commit/5440cdef0e4c0f2adb58aeabbf82201a48641cac) · *yoonmoonsik*
+Fixed the bug reported in issue #376.
+
+---
+
+### 🔴Fix typo in Latin Spanish localization for 'Voltaje'
+
+[`1ba58ca`](https://github.com/Yoonmoonsik/dnd55e/commit/1ba58ca9090fc76442373d1613a255cf62aba315) · *incolhermex-droid*
+Fixed a typo in the Latin Spanish localization where 'Voltajee' was incorrectly spelled.
+
+---
+
+### 🔴Correct spelling of 'Voltajee' to 'Voltaje'
+
+[`47290f0`](https://github.com/Yoonmoonsik/dnd55e/commit/47290f06cd208200ce2a7cb44817962f3037a3bb) · *incolhermex-droid*
+Corrected the misspelling 'Voltajee' to 'Voltaje' in the Spanish localization XML.
+
+---
+
+### 🔴fix typo
+
+[`10cfdaf`](https://github.com/Yoonmoonsik/dnd55e/commit/10cfdaf2e1db189d7d89922c559a326bfb42a9af) · *yoonmoonsik*
+Fixed a typo in a localization string or stat entry name.
+
+---
+
+### 🔴fix Shadowblade and Flameblade
+
+[`5f60246`](https://github.com/Yoonmoonsik/dnd55e/commit/5f60246f67db81133053dec217c943e6f12577d1) · *yoonmoonsik*
+Fixed **Shadow Blade** and **Flame Blade** not maintaining correct spell properties during combat.
+
+---
+
+### 🔴fix MAG_ElementalGish_ArcaneAcuity_Helmet_Passive
+
+[`1c0751e`](https://github.com/Yoonmoonsik/dnd55e/commit/1c0751e0fa1f7d294162139d920a768c9e4c83e6) · *yoonmoonsik*
+Fixed the Elemental Gish Arcane Acuity Helmet passive not applying its bonus correctly.
+
+---
+
+### 🔴Merge pull request #372 from incolhermex-droid/patch-46
+
+[`4e59837`](https://github.com/Yoonmoonsik/dnd55e/commit/4e5983762ac0eb11b1c9f6d1eb85f98e6c294821) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+### 🔴Merge pull request #371 from incolhermex-droid/patch-45
+
+[`883d642`](https://github.com/Yoonmoonsik/dnd55e/commit/883d64269c825ab8b27650ec0ba806bd3eeea192) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+### 🔴Minor Fix Update 1.1.4 Latin Spanish
+
+[`3af4e3f`](https://github.com/Yoonmoonsik/dnd55e/commit/3af4e3f5fc37b0bd1cd5993f0659e348d5536732) · *incolhermex-droid*
+Applied a minor correction to a localization string or stat entry.
+
+---
+
+### 🔴Minor Fix Update 1.1.4
+
+[`7ce3aca`](https://github.com/Yoonmoonsik/dnd55e/commit/7ce3aca9ef20c168f5795ea98bfe05207444dc2f) · *incolhermex-droid*
+Applied a minor correction to a localization string or stat entry.
+
+---
+
+### 🔴Merge pull request #370 from incolhermex-droid/patch-44
+
+[`090e186`](https://github.com/Yoonmoonsik/dnd55e/commit/090e18687b1e7fc0ff9ca92ed787fa5a2ae20673) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+### 🔴Merge pull request #369 from incolhermex-droid/patch-43
+
+[`4e54e16`](https://github.com/Yoonmoonsik/dnd55e/commit/4e54e16025a2b96866b47ab32f068f55e2dcf37a) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+### 🔴Merge pull request #368 from incolhermex-droid/patch-42
+
+[`9b92411`](https://github.com/Yoonmoonsik/dnd55e/commit/9b924117189a8e1f316962781197f58dee2d8e2a) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+### 🔴Merge pull request #367 from incolhermex-droid/patch-41
+
+[`a6dc8c6`](https://github.com/Yoonmoonsik/dnd55e/commit/a6dc8c60351af400edba0311445191b0d8f63af4) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+
+## June 1, 2026
+
+### 🔴fix cloudkill
+
+[`4c2745b`](https://github.com/Yoonmoonsik/dnd55e/commit/4c2745bc2adacab666a1c428ee76797b9fb3c556) · *yoonmoonsik*
+Fixed **Cloudkill** not dealing its poison damage correctly to creatures that enter or start their turn in the cloud.
+
+---
+
+### 🔴fix Race Spell (Tief)
+
+[`7f692a4`](https://github.com/Yoonmoonsik/dnd55e/commit/7f692a483a286723c8643cec36318700026a33b9) · *yoonmoonsik*
+Fixed the **Tiefling** racial spell assignment not granting the correct spell at the appropriate level.
+
+---
+
+### 🔴fix Race Spell (Githyanki)
+
+[`4584de6`](https://github.com/Yoonmoonsik/dnd55e/commit/4584de66f724f0a2d60c00222eb58727e5febd38) · *yoonmoonsik*
+Fixed the **Githyanki** racial spell not being assigned correctly.
+
+---
+
+### 🔴Merge pull request #361 from incolhermex-droid/patch-40
+
+[`d8b450c`](https://github.com/Yoonmoonsik/dnd55e/commit/d8b450c12e88b1538414b6888b80a7a58e0f179e) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+### 🔴fix Race Spell (Drow)
+
+[`a82ee82`](https://github.com/Yoonmoonsik/dnd55e/commit/a82ee82a3a5f7ce65fbc7e51264183943bd01767) · *yoonmoonsik*
+Fixed the **Drow** racial spell list not granting the correct innate spells.
+
+---
+
+### 🔴fix Race Spell (Drow)
+
+[`f98a62c`](https://github.com/Yoonmoonsik/dnd55e/commit/f98a62ca35d38fc9dc8567b634a0f1619fb483db) · *yoonmoonsik*
+Fixed the **Drow** racial spell list not granting the correct innate spells.
+
+---
+
+### 🔴fix Race Spell (Wood Elf)
+
+[`6ad84b8`](https://github.com/Yoonmoonsik/dnd55e/commit/6ad84b8764c993ec5813039df24cd85e03950035) · *yoonmoonsik*
+Fixed the **Wood Elf** racial spell not being assigned or functioning correctly.
+
+---
+
+### 🔴fix Race Spell (High Elf)
+
+[`0fbc68a`](https://github.com/Yoonmoonsik/dnd55e/commit/0fbc68a9928130e5f3938fc2612a6fef6c766ad2) · *yoonmoonsik*
+Fixed the **High Elf** racial cantrip not being granted correctly at character creation.
+
+---
+
+### 🔴fix Race Spell (Ice Elf)
+
+[`61870cc`](https://github.com/Yoonmoonsik/dnd55e/commit/61870ccceddac3d34ca6e925b947d8adf403af9d) · *yoonmoonsik*
+Fixed the **Ice Elf** racial spell not being assigned correctly.
+
+---
+
+
+## May 31, 2026
+
+### 🔴fix #356
+
+[`5d06778`](https://github.com/Yoonmoonsik/dnd55e/commit/5d067785e7640a48c296fc570c27d9a92db1c5db) · *yoonmoonsik*
+Fixed the bug reported in issue #356.
+
+---
+
+### 🔴fix #360
+
+[`5f51147`](https://github.com/Yoonmoonsik/dnd55e/commit/5f51147c4c0fdc7ba29961b3b5dc62bea0fcb3c5) · *yoonmoonsik*
+Fixed the bug reported in issue #360.
+
+---
+
+### 🔴Merge pull request #358 from incolhermex-droid/patch-38
+
+[`0018cdb`](https://github.com/Yoonmoonsik/dnd55e/commit/0018cdb2a7020fa34a4d1d99876c2b1f93d17519) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+### 🔴Merge pull request #357 from incolhermex-droid/patch-39
+
+[`eb43140`](https://github.com/Yoonmoonsik/dnd55e/commit/eb431408371102df0c1b134a7be9d2a93ce590b8) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+### 🔴fix #354
+
+[`3954e8d`](https://github.com/Yoonmoonsik/dnd55e/commit/3954e8d3b5246625d4d6840326233b034bea7cbd) · *yoonmoonsik*
+Fixed the bug reported in issue #354.
+
+---
+
+### 🔴fix #355
+
+[`af325ea`](https://github.com/Yoonmoonsik/dnd55e/commit/af325ea291adea7962f2f6c7cae2ac2527ff49cc) · *yoonmoonsik*
+Fixed the bug reported in issue #355.
+
+---
+
+### 🔴update bugbear
+
+[`6e557bc`](https://github.com/Yoonmoonsik/dnd55e/commit/6e557bc987dc1ae17028b9d207ca3c23829fa12f) · *yoonmoonsik*
+Fixed the bug reported in issue update bugbear. Corrected the affected stat or spell logic.
+
+---
+
+### 🔴Merge pull request #342 from incolhermex-droid/patch-37
+
+[`b3e86b5`](https://github.com/Yoonmoonsik/dnd55e/commit/b3e86b5e289e34a3d582855278ba8a7c269cec7e) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+### 🔴Merge pull request #341 from incolhermex-droid/patch-36
+
+[`934d6f5`](https://github.com/Yoonmoonsik/dnd55e/commit/934d6f5849a30cc4d9070e5dd7663225f88cb08a) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+### 🔴fix enchantment school wizard
+
+[`0e64be5`](https://github.com/Yoonmoonsik/dnd55e/commit/0e64be5095d77d9439100e5ae924b8f1dea1b2c0) · *yoonmoonsik*
+Fixed the **School of Enchantment Wizard** subclass features not functioning correctly.
+
+---
+
+
+## May 29, 2026
+
+### 🔴fix slayer
+
+[`fd9367c`](https://github.com/Yoonmoonsik/dnd55e/commit/fd9367c1afd834a7bf2897c25f1a6fc818097730) · *yoonmoonsik*
+Fixed the **Slayer** Monster Hunter feature not correctly applying its bonus damage against the designated creature type.
+
+---
+
+### 🔴fix Spanish localization
+
+[`503fe16`](https://github.com/Yoonmoonsik/dnd55e/commit/503fe164dfac024c3fd92ec4e1462b9b6c5ae5f7) · *incolhermex-droid*
+Fixed errors in the Spanish localization entries for recently added content.
+
+---
+
+
+## May 28, 2026
+
+### 🔴fix IceElf
+
+[`4552cd2`](https://github.com/Yoonmoonsik/dnd55e/commit/4552cd29669c7a2eb94e32c211f82bdb3861d67d) · *yoonmoonsik*
+Fixed the **Ice Elf** racial passive or spell assignment not applying correctly.
+
+---
+
+### 🔴fix Dreadful Strike, Polar Strike
+
+[`bc6f5cc`](https://github.com/Yoonmoonsik/dnd55e/commit/bc6f5cc4fd09e3c7aaef230b9286f089a2d2b6a5) · *yoonmoonsik*
+Fixed **Dreadful Strike** and **Polar Strike** not dealing their damage or applying their conditions correctly.
+
+---
+
+### 🔴fix TRICKSTERS_TRANSPOSITION
+
+[`09482ae`](https://github.com/Yoonmoonsik/dnd55e/commit/09482ae9c9a28bf03ed94429d3dfa1519e07a950) · *yoonmoonsik*
+Fixed the Trickery Domain Cleric's **Trickster's Transposition** ability not swapping positions correctly with the illusory duplicate.
+
+---
+
+### 🔴fix #333
+
+[`403e7cf`](https://github.com/Yoonmoonsik/dnd55e/commit/403e7cfc9767771d3f665c87e6938d00bcddc4e8) · *yoonmoonsik*
+Fixed the bug reported in issue #333.
+
+---
+
+### 🔴Merge pull request #335 from incolhermex-droid/patch-35
+
+[`7e81807`](https://github.com/Yoonmoonsik/dnd55e/commit/7e81807d08b00bebf111c02b0de0115c8b07d78a) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+### 🔴Merge pull request #334 from incolhermex-droid/patch-34
+
+[`93cdd2b`](https://github.com/Yoonmoonsik/dnd55e/commit/93cdd2bec97b31d38835c5060b9ce0b6ea42b9da) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+
+
+## May 27, 2026
+
+### 🔴fix MageSlayer
+
+[`6db4f73`](https://github.com/Yoonmoonsik/dnd55e/commit/6db4f737576f26edc8725255d66eb5c94bc6cb45) · *yoonmoonsik*
+Fixed the **Mage Slayer** feat not correctly triggering its reaction or imposing its concentration penalty on spellcasters.
+
+---
+---
+
+### 🔴fix Tief subrace passives
+
+[`bc3f1f8`](https://github.com/Yoonmoonsik/dnd55e/commit/bc3f1f8efcdc7b4616e9842c4b9f8a842509f149) · *yoonmoonsik*
+Fixed **Tiefling** subrace passives not applying their resistance or spell bonuses correctly.
+
+---
+---
+
+### 🔴fix CarverGuild_7_TrueGrit
+
+[`c587065`](https://github.com/Yoonmoonsik/dnd55e/commit/c587065337d7753ebe050ae0bbc3debc9b6ca913) · *yoonmoonsik*
+Fixed the **Carver Guild Monster Hunter** level 7 feature True Grit not granting its damage reduction correctly.
+
+---
+---
+
+### 🔴Merge pull request #327 from incolhermex-droid/patch-33
+
+[`0fa7a5d`](https://github.com/Yoonmoonsik/dnd55e/commit/0fa7a5d9b9ae3b54b8ad198d90949f1124e4715c) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #326 from incolhermex-droid/patch-32
+
+[`6137591`](https://github.com/Yoonmoonsik/dnd55e/commit/61375914d55de2f4d0a522835e5370e3a7c1cd89) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴fix SorcerousBurst
+
+[`dfe6ea4`](https://github.com/Yoonmoonsik/dnd55e/commit/dfe6ea4148b9fb0439ad277972b04ba95404194c) · *yoonmoonsik*
+Fixed the **Sorcerous Burst** cantrip not rolling its damage dice correctly or applying elemental effects on a matching roll.
+
+---
+---
+
+### 🔴Fix Spanish translation for opportunity attack description
+
+[`e18540d`](https://github.com/Yoonmoonsik/dnd55e/commit/e18540dd299f7cd129e927d6dfcaef18bb312562) · *incolhermex-droid*
+Fixed an incorrect Spanish translation in the opportunity attack description entry.
+
+---
+---
+
+### 🔴Fix typo in LatinSpanish.xml
+
+[`5325fd8`](https://github.com/Yoonmoonsik/dnd55e/commit/5325fd8d7d34cbdd1f9601125d477de69250e899) · *incolhermex-droid*
+Fixed a typo in a localization string or stat entry name.
+
+---
+---
+
+### 🔴fix DraconicFlight
+
+[`746c05b`](https://github.com/Yoonmoonsik/dnd55e/commit/746c05b28b8671dfd78e3b965766135aff3307d0) · *yoonmoonsik*
+Fixed the Draconic Bloodline Sorcerer's **Draconic Flight** feature not granting a fly speed correctly at level 18.
+
+---
+---
+
+### 🔴Merge pull request #325 from incolhermex-droid/patch-31
+
+[`df44b45`](https://github.com/Yoonmoonsik/dnd55e/commit/df44b45c1e25c19a7db2a788ec474dfce714b41b) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #324 from incolhermex-droid/patch-30
+
+[`0498665`](https://github.com/Yoonmoonsik/dnd55e/commit/0498665267959646b43b4e408e767a096c877e90) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴fix surprise
+
+[`7eada28`](https://github.com/Yoonmoonsik/dnd55e/commit/7eada28ac50e45d4fe66f4bafefa80ffe0012112) · *yoonmoonsik*
+Fixed the **Surprise** condition not correctly preventing surprised creatures from taking actions or reactions on the first round of combat.
+
+---
+
+
+## May 26, 2026
+
+### 🔴fix #304
+
+[`513d0f1`](https://github.com/Yoonmoonsik/dnd55e/commit/513d0f16b3f83931ea28a9500f955166a45d73ed) · *yoonmoonsik*
+Fixed the bug reported in issue #304.
+
+---
+---
+
+### 🔴fix moonbeam
+
+[`3ec4fd8`](https://github.com/Yoonmoonsik/dnd55e/commit/3ec4fd883821ca92380c55a5894e47b2faa42c03) · *yoonmoonsik*
+Fixed **Moonbeam** not dealing its radiant damage correctly when a creature enters or starts its turn in the beam.
+
+---
+---
+
+### 🔴fix #323
+
+[`99870fb`](https://github.com/Yoonmoonsik/dnd55e/commit/99870fbe482ce5aa55a0fe9a036e3188361d2e22) · *yoonmoonsik*
+Fixed the bug reported in issue #323.
+
+---
+---
+
+### 🔴fix #300
+
+[`3c90ff5`](https://github.com/Yoonmoonsik/dnd55e/commit/3c90ff5e4511ac1471e1d914ab043c811776f725) · *yoonmoonsik*
+Fixed the bug reported in issue #300.
+
+---
+---
+
+### 🔴fix VikingWeaponMastery
+
+[`9ac59ba`](https://github.com/Yoonmoonsik/dnd55e/commit/9ac59bad5a9b8ec3830590437f7d8c8b653ed52c) · *yoonmoonsik*
+Fixed the **Viking Fighter** subclass's Weapon Mastery passive not applying its property correctly.
+
+---
+---
+
+
+## May 25, 2026
+
+### 🔴Merge pull request #321 from incolhermex-droid/patch-29
+
+[`34068da`](https://github.com/Yoonmoonsik/dnd55e/commit/34068dac10558b4af159881c692a79c6512d3c90) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #320 from incolhermex-droid/patch-28
+
+[`fd0bc12`](https://github.com/Yoonmoonsik/dnd55e/commit/fd0bc128679f22f257e290e63a4bef693a8e3c85) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #319 from incolhermex-droid/patch-27
+
+[`a5f506e`](https://github.com/Yoonmoonsik/dnd55e/commit/a5f506e697402e55fbc1a5d37636bf11f6b9a9c9) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #5 from incolhermex-droid/incolhermex-droid-patch-4
+
+[`809f6a5`](https://github.com/Yoonmoonsik/dnd55e/commit/809f6a517514b9f9450c3fc139e54de61fe9d335) · *incolhermex-droid*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Fix whitespace in Spanish localization content
+
+[`7a87c6d`](https://github.com/Yoonmoonsik/dnd55e/commit/7a87c6dba7e04b97549564c2e1cb866f314c23db) · *incolhermex-droid*
+Removed erroneous whitespace from Spanish localization entries causing parsing issues.
+
+---
+---
+
+### 🔴Fix XML structure by removing redundant closing tag
+
+[`27b6b95`](https://github.com/Yoonmoonsik/dnd55e/commit/27b6b95135d79490860a11f2ae8f82c91fbbdfb8) · *incolhermex-droid*
+Fixed malformed XML structure by removing a duplicate closing tag in the Spanish localization file.
+
+---
+---
+
+### 🔴fix war caster #111
+
+[`ca5f0a6`](https://github.com/Yoonmoonsik/dnd55e/commit/ca5f0a672f3e017f695a5d771bc75074968a8f96) · *yoonmoonsik*
+Fixed the **War Caster** feat not allowing spells to be cast as opportunity attacks correctly.
+
+---
+---
+
+### 🔴fix #316
+
+[`ce5a453`](https://github.com/Yoonmoonsik/dnd55e/commit/ce5a453cf737cac1bee8265a77427c3eefcae3c6) · *yoonmoonsik*
+Fixed the bug reported in issue #316.
+
+---
+---
+### 🔴fix #315
+
+[`cc710ad`](https://github.com/Yoonmoonsik/dnd55e/commit/cc710adb68f1e43c0916b04261b0353bb56f2637) · *yoonmoonsik*
+Fixed the bug reported in issue #315.
+
+---
+---
+
+### 🔴fix #298
+
+[`d13d831`](https://github.com/Yoonmoonsik/dnd55e/commit/d13d831f84a7c640be0fd2c27fb81ec83a7876a6) · *yoonmoonsik*
+Fixed the bug reported in issue #298.
+
+---
+---
+
+## May 24, 2026
+
+### 🔴Merge pull request #312 from incolhermex-droid/patch-26
+
+[`475fc93`](https://github.com/Yoonmoonsik/dnd55e/commit/475fc938784d082bbfbcd602f9151c7dac7d42c3) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #311 from incolhermex-droid/patch-25
+
+[`4764b50`](https://github.com/Yoonmoonsik/dnd55e/commit/4764b508aac91bb224e8bd29c8342c1899259ed2) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴fix #299
+
+[`468c243`](https://github.com/Yoonmoonsik/dnd55e/commit/468c243b7b6a285bbd8acc0193e1a9c4a41b735e) · *yoonmoonsik*
+Fixed the bug reported in issue #299.
+
+---
+---
+
+### 🔴fix #308
+
+[`cbe9ded`](https://github.com/Yoonmoonsik/dnd55e/commit/cbe9ded99c89556ae7a6771ec025479a90cdf64b) · *yoonmoonsik*
+Fixed the bug reported in issue #308.
+
+---
+---
+
+### 🔴fix #309
+
+[`dcf50b8`](https://github.com/Yoonmoonsik/dnd55e/commit/dcf50b835d01e938d5821f091dd349c90cc5e692) · *yoonmoonsik*
+Fixed the bug reported in issue #309.
+
+---
+---
+
+## May 23, 2026
+
+### 🔴fix BATTLE_READY
+
+[`730d27e`](https://github.com/Yoonmoonsik/dnd55e/commit/730d27ea868fbe9d426292e280c610278eb8451d) · *yoonmoonsik*
+Fixed the **Battle Smith Artificer** Battle Ready feature not correctly allowing Intelligence to be used for weapon attack and damage rolls.
+
+---
+---
+
+### 🔴fix #303
+
+[`7ae2dc3`](https://github.com/Yoonmoonsik/dnd55e/commit/7ae2dc3ab89f1b65b693a7f13127dad894dc1f92) · *yoonmoonsik*
+Fixed the bug reported in issue #303.
+
+---
+---
+
+### 🔴fix studied response
+
+[`e89666e`](https://github.com/Yoonmoonsik/dnd55e/commit/e89666ef89336030a221ae13d67ebeda360174be) · *yoonmoonsik*
+Fixed **Studied Response** not applying its passive bonus correctly when the affected condition was met.
+
+---
+---
+
+### 🔴fix #302
+
+[`2f5e863`](https://github.com/Yoonmoonsik/dnd55e/commit/2f5e863f15f1235bd38494afe5ecad2822bbae94) · *yoonmoonsik*
+Fixed the bug reported in issue #302.
+
+---
+---
+
+### 🔴fix Stuided Response
+
+[`ff9d038`](https://github.com/Yoonmoonsik/dnd55e/commit/ff9d03886bf734315f8d8963aa85e81490b4f1a2) · *yoonmoonsik*
+Follow-up fix for **Studied Response** addressing a remaining edge case after the previous patch.
+
+---
+---
+
+## May 21, 2026
+
+### 🔴fix #290
+
+[`9312a22`](https://github.com/Yoonmoonsik/dnd55e/commit/9312a22aa0a3c86062f4c5e3bd2c12e5084edbd5) · *yoonmoonsik*
+Fixed the bug reported in issue #290.
+
+---
+---
+
+### 🔴fix #291
+
+[`33ba628`](https://github.com/Yoonmoonsik/dnd55e/commit/33ba6286fa8b9596fb05b70fe5ca211bc99e1389) · *yoonmoonsik*
+Fixed the bug reported in issue #291.
+
+---
+---
+
+### 🔴Merge pull request #285 from incolhermex-droid/patch-24
+
+[`29b7d30`](https://github.com/Yoonmoonsik/dnd55e/commit/29b7d305b52a60571c7776c91334ac1f97d51e69) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #284 from incolhermex-droid/patch-23
+
+[`7b8a822`](https://github.com/Yoonmoonsik/dnd55e/commit/7b8a82290d4413584864b02459e6591c0fbd0a64) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #282 from incolhermex-droid/patch-22
+
+[`ea48fd4`](https://github.com/Yoonmoonsik/dnd55e/commit/ea48fd4a6391af6a92bbc8cdc7f1331a30d23982) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
+### 🔴Merge pull request #281 from incolhermex-droid/patch-21
+
+[`82f71e5`](https://github.com/Yoonmoonsik/dnd55e/commit/82f71e5048dd71ce5e13bc4fd4b8d2cc5eb7a95a) · *Yoonmoonsik*
+Merged community localization contribution into the main branch.
+
+---
+---
+
 ### 🔴 Merge pull request #269 from incolhermex-droid/patch-19
 
 [`f909801`](https://github.com/Yoonmoonsik/dnd55e/commit/f909801e0a17855b876f58c4a45c05a7d93fd8dc) · *yoonmoonsik*
