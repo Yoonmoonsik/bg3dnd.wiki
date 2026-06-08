@@ -2,6 +2,282 @@
 
 > All updates, revisions, and improvements to existing content. Includes class updates, spell revisions, localization updates, and UI improvements.
 
+---
+
+
+## June 7, 2026
+
+### Update 1.2.0 LatinSpanish.xml
+
+[`43bfdeb`](https://github.com/Yoonmoonsik/dnd55e/commit/43bfdeb935698324014e38f7ca61af6f16ab6c01) · *incolhermex-droid*
+Updated Latin American Spanish localization to version 1.2.0, covering new and revised content entries.
+
+---
+
+### Update 1.2.0 Spanish.xml
+
+[`37c5cfc`](https://github.com/Yoonmoonsik/dnd55e/commit/37c5cfca21f0fa155dbbedaad6606ff502376f43) · *incolhermex-droid*
+Updated Castilian Spanish localization to version 1.2.0 with new and revised translation entries.
+
+---
+
+### update hexblade warlock
+
+[`832e351`](https://github.com/Yoonmoonsik/dnd55e/commit/832e351dabeef09931a81a8b5d6c11f3e61ea52c) · *yoonmoonsik*
+Updated the **Hexblade Warlock** patron with revised feature logic for Hexblade's Curse, Accursed Specter, and Armor of Hexes.
+
+---
+
+### Update Spanish localization for ice terrain ability
+
+[`100485f`](https://github.com/Yoonmoonsik/dnd55e/commit/100485f9c98a19561edec35cfd1a35e4901d1b5a) · *incolhermex-droid*
+Updated the Spanish localization for the ice terrain ability to correct terminology and description accuracy.
+
+---
+
+### Update ice creation ability description in Spanish
+
+[`54a1fb5`](https://github.com/Yoonmoonsik/dnd55e/commit/54a1fb5e1e05627ea8ba44a6642706edc9bd7c87) · *incolhermex-droid*
+Updated the Spanish description for the ice creation ability with improved phrasing.
+
+---
+
+### Update 'No-Muerto' to 'El No Muerto' in Spanish localization
+
+[`8b48b46`](https://github.com/Yoonmoonsik/dnd55e/commit/8b48b465e3f1b7ebc54db696a1859288a327105d) · *incolhermex-droid*
+Corrected the Undead Patron name from 'No-Muerto' to 'El No Muerto' for grammatical accuracy in Spanish.
+
+---
+
+### Update content versions in latinSpanish.xml
+
+[`bde9a73`](https://github.com/Yoonmoonsik/dnd55e/commit/bde9a73b00b5583d9989586b56bf266fa6f980b0) · *incolhermex-droid*
+Bumped internal content version numbers in `latinSpanish.xml` to sync with the latest mod release.
+
+---
+
+### Update version of No-Muerto content in spanish.xml
+
+[`b6f9c4c`](https://github.com/Yoonmoonsik/dnd55e/commit/b6f9c4c002fea4911bbc47638927c1ef4b27d2cd) · *incolhermex-droid*
+Updated the version identifier for the Undead Patron content block in `spanish.xml`.
+
+---
+
+### Update version for Celestial content in Spanish localization
+
+[`93a9bbc`](https://github.com/Yoonmoonsik/dnd55e/commit/93a9bbc2b0e5ade95d592b08b5156021c7237a47) · *incolhermex-droid*
+Updated the version identifier for the Celestial Warlock content block in the Spanish localization file.
+
+---
+
+### Update 1.1.9 LatinSpanish.xml
+
+[`b71ea81`](https://github.com/Yoonmoonsik/dnd55e/commit/b71ea81d4e668a4edc2f8aa1d12ea2ae08580b67) · *incolhermex-droid*
+Updated Latin American Spanish localization to version 1.1.9.
+
+---
+
+### Update 1.1.9 Spanish.xml
+
+[`8579f07`](https://github.com/Yoonmoonsik/dnd55e/commit/8579f0770e84853b6a02368e020ce1c291f26f98) · *incolhermex-droid*
+Updated Castilian Spanish localization to version 1.1.9.
+
+---
+
+
+## June 6, 2026
+
+### update spell scroll usage restrictions
+
+[`e45a57b`](https://github.com/Yoonmoonsik/dnd55e/commit/e45a57b356d7b3ba012e610d6bb9a18cd0a4d3fd) · *yoonmoonsik*
+Updated the spell scroll usage restriction system to properly enforce class eligibility when attempting to use scrolls outside the character's spell list.
+
+---
+
+### Update 1.1.8 LatinSpanish.xml
+
+[`56cfcc8`](https://github.com/Yoonmoonsik/dnd55e/commit/56cfcc843b6cb762ba53eb1798589b4faaa0ab9f) · *incolhermex-droid*
+Updated Latin American Spanish localization to version 1.1.8.
+
+---
+
+### Update 1.1.8 Spanish.xml
+
+[`5219af9`](https://github.com/Yoonmoonsik/dnd55e/commit/5219af95a92e8296a2a53810399070985066d8cd) · *incolhermex-droid*
+Updated Castilian Spanish localization to version 1.1.8.
+
+---
+
+
+## June 5, 2026
+
+### Update issue templates
+
+[`b1b2841`](https://github.com/Yoonmoonsik/dnd55e/commit/b1b28413bb0598aa6f7cc02135cb69ad496081db) · *Yoonmoonsik*
+Updated GitHub issue templates to improve bug report structure and guide users toward providing relevant information.
+
+---
+
+### Update issue templates
+
+[`79b5c1b`](https://github.com/Yoonmoonsik/dnd55e/commit/79b5c1b2593a087a33f2c242a14ff9e4b5a7d820) · *Yoonmoonsik*
+Updated GitHub issue templates to improve bug report structure and guide users toward providing relevant information.
+
+---
+
+
+## June 3, 2026
+
+### Update Spanish
+
+[`f031f9d`](https://github.com/Yoonmoonsik/dnd55e/commit/f031f9d1f152999995fbcecc62ca4a5a8a2b4d6c) · *incolhermex-droid*
+Updated Spanish with revised logic or localization entries.
+
+---
+
+### Update latinSpanish.xml
+
+[`5967f00`](https://github.com/Yoonmoonsik/dnd55e/commit/5967f00dc89af41df7f132df17dac275c9d46ff8) · *incolhermex-droid*
+Updated latinSpanish.xml with revised logic or localization entries.
+
+---
+
+### update MAG_BoundToBeBonded_Passive
+
+[`5ab3eaf`](https://github.com/Yoonmoonsik/dnd55e/commit/5ab3eafe1c53455c1faa8ee74eca990ebc799c7a) · *yoonmoonsik*
+Updated the **Bound to Be Bonded** passive to correctly apply its bonus when the weapon bond condition is active.
+
+---
+
+
+## June 1, 2026
+
+### Update 1.1.3 latinSpanish.xml
+
+[`d6d2ca6`](https://github.com/Yoonmoonsik/dnd55e/commit/d6d2ca6922e1b2ca92225b22485014d496d090ed) · *incolhermex-droid*
+Updated Latin American Spanish localization to version 1.1.3.
+
+---
+
+### Update 1.1.3 spanish.xml
+
+[`a5ac4e9`](https://github.com/Yoonmoonsik/dnd55e/commit/a5ac4e913da9d8ea4a1af3cc9794e6f27763fabc) · *incolhermex-droid*
+Updated Castilian Spanish localization to version 1.1.3.
+
+---
+
+### update apocalypse domain cleric
+
+[`4840f92`](https://github.com/Yoonmoonsik/dnd55e/commit/4840f926ae524540428de32828543c44ef4f979a) · *yoonmoonsik*
+Updated the **Apocalypse Domain Cleric** subclass with revised feature logic for its domain spells, Channel Divinity, and passive bonuses.
+
+---
+
+### Enhance README with dividers and creature updates
+
+[`4c01094`](https://github.com/Yoonmoonsik/dnd55e/commit/4c01094cb4685205dbf40ff69d30fdeefd90326d) · *incolhermex-droid*
+Enhanced the README with decorative dividers and updated creature documentation sections.
+
+---
+
+### Update README with 2024 creatures
+
+[`c11cde4`](https://github.com/Yoonmoonsik/dnd55e/commit/c11cde4bb283a1b6811d4ddca1a37fe9d30da1af) · *incolhermex-droid*
+Updated the README to document newly implemented 2024 Monster Manual creature stat blocks.
+
+---
+
+
+## May 31, 2026
+
+### Update 1.1.2 Spanish.xml
+
+[`cfa6bed`](https://github.com/Yoonmoonsik/dnd55e/commit/cfa6bed965e06a194c4353cc93dd4754681c9b9c) · *incolhermex-droid*
+Updated Castilian Spanish localization to version 1.1.2.
+
+---
+
+### Update 1.1.2 LatinSpanish.xml
+
+[`3e84029`](https://github.com/Yoonmoonsik/dnd55e/commit/3e84029b8c6ddbdad7bf2dda79c05cd4a2ca6d22) · *incolhermex-droid*
+Updated Latin American Spanish localization to version 1.1.2.
+
+---
+
+### update wolf
+
+[`a7791ee`](https://github.com/Yoonmoonsik/dnd55e/commit/a7791ee1331ecc908428db6e8b8cc6be56334afd) · *yoonmoonsik*
+Updated the **Wolf** creature stat block to align with the 2024 Monster Manual values.
+
+---
+
+### update worg
+
+[`437746a`](https://github.com/Yoonmoonsik/dnd55e/commit/437746a200c6c994de8ada7acc9c3a8282bdb8ae) · *yoonmoonsik*
+Updated the **Worg** creature stat block to align with the 2024 Monster Manual values.
+
+---
+
+
+## May 28, 2026
+
+### update PTBR
+
+[`cfde73f`](https://github.com/Yoonmoonsik/dnd55e/commit/cfde73fb8f5dea8806562b4b6203cab34eccf567) · *yoonmoonsik*
+Updated the Brazilian Portuguese localization file with new or corrected translation entries.
+
+---
+
+
+## May 27, 2026
+
+### Update 1.1.1 Spanish.xml
+
+[`fe3117b`](https://github.com/Yoonmoonsik/dnd55e/commit/fe3117b0ee58bb02e0205feea8d830649b6fba79) · *incolhermex-droid*
+Updated Castilian Spanish localization to version 1.1.1.
+
+---
+
+### Update 1.1.1 LatinSpanish.xml
+
+[`0cc0323`](https://github.com/Yoonmoonsik/dnd55e/commit/0cc0323483b737b57cea13877466a552a736ab85) · *incolhermex-droid*
+Updated Latin American Spanish localization to version 1.1.1.
+
+---
+
+
+## May 25, 2026
+
+### Update spell name from 'Puño del Trueno' to 'Agarre Electrizante'
+
+[`a4ba477`](https://github.com/Yoonmoonsik/dnd55e/commit/a4ba47755a868e7a953f4f828000b32f7748c19c) · *incolhermex-droid*
+Corrected the Spanish name for the **Voltedge** spell from 'Puño del Trueno' to the accurate translation 'Agarre Electrizante'.
+
+---
+
+### Update Spanish localization for War Mage abilities
+
+[`e14c02a`](https://github.com/Yoonmoonsik/dnd55e/commit/e14c02af93be837d0ba8ed994bbe4c7b2ab820a1) · *incolhermex-droid*
+Updated Spanish localization entries for the War Mage Wizard subclass abilities.
+
+---
+
+
+## May 21, 2026
+
+### Update  사냥꾼 직업과 조각가 길드 Latin Spanish
+
+[`3ed4413`](https://github.com/Yoonmoonsik/dnd55e/commit/3ed4413df982e949a48424e2102a54e56cbd1cc9) · *incolhermex-droid*
+Updated Latin American Spanish localization for the Monster Hunter class and Carver Guild subclass content.
+
+---
+
+### Update 1.0.9   사냥꾼 직업과 조각가 길드 Spanish localization
+
+[`da92785`](https://github.com/Yoonmoonsik/dnd55e/commit/da92785696dd6a770de4fc92f76bf62425075ab5) · *incolhermex-droid*
+Updated Castilian Spanish localization to version 1.0.9, covering Monster Hunter and Carver Guild content.
+
+---
 
 ---
 ## May 18, 2026
