@@ -78,7 +78,7 @@ Every base class has been **rebuilt from scratch** to match the 2024 PHB — not
 |---|---|
 | **Barbarian** | Berserker · Wildheart · Wild Magic · Zealot · Giant · World Tree |
 | **Bard** | Lore · Valour · Swords · Glamour · Spirits · Eloquence |
-| **Cleric** | Life · Light · Trickery · Knowledge · Nature · Tempest · War · Death · Spore · Order |
+| **[[Cleric]]** | Life · Light · Trickery · Knowledge · Nature · Tempest · War · Death · Spore · Order |
 | **Druid** | Land · Moon · Spore · Stars · Sea |
 | **Fighter** | Battle Master · Eldritch Knight · Champion · Arcane Archer · Monster Hunter |
 | **Monk** | Open Hand · Shadow · Four Elements · Kensei |
