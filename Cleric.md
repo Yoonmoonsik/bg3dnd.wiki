@@ -133,5 +133,3 @@ What makes a Cleric dangerous is the combination of **spell preparation flexibil
 
 *For individual Domain breakdowns, click any Domain in the table above.*
 *For the full class list, see [[Classes]].*
-
-← [[Classes]] · [[New Classes]] →
