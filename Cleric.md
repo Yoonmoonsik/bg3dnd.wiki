@@ -107,7 +107,7 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 | **Grave Domain** | Balance · Death's Edge · Protection | [[Grave]] |
 | **Knowledge Domain** | Lore · Mind Magic · Insight | [[Knowledge]] |
 | **Life Domain** | Healing · Restoration · Preservation | [[Life]] |
-| **Light Domain** | Radiance · Dawn · Sacred Fire | [[Light Domain]] |
+| **Light Domain** | Radiance · Dawn · Sacred Fire | [[Light]] |
 | **Nature Domain** | Wilderness · Beasts · Natural Order | [[Nature Domain]] |
 | **Tempest Domain** | Storm · Thunder · Lightning | [[Tempest Domain]] |
 | **Trickery Domain** | Deception · Stealth · Illusion | [[Trickery Domain]] |
