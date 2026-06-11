@@ -71,8 +71,8 @@ Every base class has been **rebuilt from scratch** to match the 2024 PHB — not
 - All 12 PHB classes fully updated · **3 new classes:** Gunslinger · Illrigger · Artificer
 - Subclasses revised and expanded · Full Extra Attack and multiclassing support
 
-<details>
-📋 View all subclasses by class</summary>
+
+## 📋 View all subclasses by class</summary>
 
 | CLASS | SUBCLASSES |
 |---|---|
@@ -92,7 +92,6 @@ Every base class has been **rebuilt from scratch** to match the 2024 PHB — not
 | **[[Illrigger]]** *(new)* | Hellspeaker · Painkiller · Sanguine Knight · Shadowmaster |
 | **Artificer** *(new)* | Alchemist · Armorer · Artillerist |
 
-</details>
 
 ### [New Classes](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Classes)
 
