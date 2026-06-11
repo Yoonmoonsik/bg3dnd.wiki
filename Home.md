@@ -72,7 +72,7 @@ Every base class has been **rebuilt from scratch** to match the 2024 PHB — not
 - Subclasses revised and expanded · Full Extra Attack and multiclassing support
 
 <details>
-<summary>📋 View all subclasses by class</summary>
+📋 View all subclasses by class</summary>
 
 | CLASS | SUBCLASSES |
 |---|---|
