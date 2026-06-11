@@ -105,7 +105,7 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 | **Astral Domain** | Planes · Void · Spatial Magic | [[Astral Domain]] |
 | **Death Domain** | Necromancy · Undeath · Dark Power | [[Death Domain]] |
 | **Grave Domain** | Balance · Death's Edge · Protection | [[Grave]] |
-| **Knowledge Domain** | Lore · Mind Magic · Insight | [[Knowledge Domain]] |
+| **Knowledge Domain** | Lore · Mind Magic · Insight | [[Knowledge]] |
 | **Life Domain** | Healing · Restoration · Preservation | [[Life Domain]] |
 | **Light Domain** | Radiance · Dawn · Sacred Fire | [[Light Domain]] |
 | **Nature Domain** | Wilderness · Beasts · Natural Order | [[Nature Domain]] |
