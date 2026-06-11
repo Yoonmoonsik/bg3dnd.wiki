@@ -101,17 +101,17 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 
 | DOMAIN | IDENTITY | PAGE |
 |---|---|---|
-| **Apocalypse** | Destruction · Doom · Annihilation | [[Apocalypse Domain]] |
-| **Astral** | Planes · Void · Spatial Magic | [[Astral Domain]] |
-| **Death** | Necromancy · Undeath · Dark Power | [[Death Domain]] |
-| **Grave** | Balance · Death's Edge · Protection | [[Grave Domain]] |
-| **Knowledge** | Lore · Mind Magic · Insight | [[Knowledge Domain]] |
-| **Life** | Healing · Restoration · Preservation | [[Life Domain]] |
-| **Light** | Radiance · Dawn · Sacred Fire | [[Light Domain]] |
-| **Nature** | Wilderness · Beasts · Natural Order | [[Nature Domain]] |
-| **Tempest** | Storm · Thunder · Lightning | [[Tempest Domain]] |
-| **Trickery** | Deception · Stealth · Illusion | [[Trickery Domain]] |
-| **War** | Combat · Strength · Victory | [[War Domain]] |
+| **Apocalypse Domain** | Destruction · Doom · Annihilation | [[Apocalypse Domain]] |
+| **Astral Domain** | Planes · Void · Spatial Magic | [[Astral Domain]] |
+| **Death Domain** | Necromancy · Undeath · Dark Power | [[Death Domain]] |
+| **Grave Domain** | Balance · Death's Edge · Protection | [[Grave]] |
+| **Knowledge Domain** | Lore · Mind Magic · Insight | [[Knowledge Domain]] |
+| **Life Domain** | Healing · Restoration · Preservation | [[Life Domain]] |
+| **Light Domain** | Radiance · Dawn · Sacred Fire | [[Light Domain]] |
+| **Nature Domain** | Wilderness · Beasts · Natural Order | [[Nature Domain]] |
+| **Tempest Domain** | Storm · Thunder · Lightning | [[Tempest Domain]] |
+| **Trickery Domain** | Deception · Stealth · Illusion | [[Trickery Domain]] |
+| **War Domain** | Combat · Strength · Victory | [[War Domain]] |
 
 ![Cleric Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/cleric-divider.svg)
 
