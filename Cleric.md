@@ -102,7 +102,7 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 | DOMAIN | IDENTITY | PAGE |
 |---|---|---|
 | **Apocalypse Domain** | Destruction · Doom · Annihilation | [[Apocalypse]] |
-| **Astral Domain** | Planes · Void · Spatial Magic | [[Astral Domain]] |
+| **Astral Domain** | Planes · Void · Spatial Magic | [[Astral]] |
 | **Death Domain** | Necromancy · Undeath · Dark Power | [[Death Domain]] |
 | **Grave Domain** | Balance · Death's Edge · Protection | [[Grave]] |
 | **Knowledge Domain** | Lore · Mind Magic · Insight | [[Knowledge]] |
