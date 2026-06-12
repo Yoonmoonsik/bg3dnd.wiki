@@ -111,7 +111,7 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 | **Nature Domain** | Wilderness · Beasts · Natural Order | [[Nature Domain]] |
 | **Tempest Domain** | Storm · Thunder · Lightning | [[Tempest Domain]] |
 | **Trickery Domain** | Deception · Stealth · Illusion | [[Trickery Domain]] |
-| **War Domain** | Combat · Strength · Victory | [[War Domain]] |
+| **War Domain** | Combat · Strength · Victory | [[War]] |
 
 ![Cleric Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/cleric-divider.svg)
 
