@@ -91,7 +91,21 @@ Every martial character — Barbarian, Fighter, Paladin, Ranger, Rogue, Monk, an
 
 Each weapon type carries a Mastery property. You choose which ones to activate.
 
-**Cleave** hits a second adjacent target on the same attack. **Graze** deals damage even on a miss. **Topple** knocks prone on a failed save. **Nick** gives Light weapons an extra attack that doesn't cost your Bonus Action. **Vex** grants Advantage on your next attack against the same target. **Sap** leaves them with Disadvantage on their next roll. **Push** sends them 10 feet back. **Slow** cuts their speed. **Flex** changes your damage die depending on whether you go one-handed or two.
+**Cleave** hits a second adjacent target on the same attack. 
+
+**Graze** deals damage even on a miss. 
+
+**Topple** knocks prone on a failed save. 
+
+**Nick** gives Light weapons an extra attack that doesn't cost your Bonus Action. 
+
+**Vex** grants Advantage on your next attack against the same target. 
+
+**Sap** leaves them with Disadvantage on their next roll. **Push** sends them 10 feet back. 
+
+**Slow** cuts their speed. 
+
+**Flex** changes your damage die depending on whether you go one-handed or two.
 
 Combat has layers now. Every weapon choice is a decision.
 
