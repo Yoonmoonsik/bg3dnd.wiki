@@ -68,7 +68,7 @@ Track every change made to the mod — organized by type for easy navigation.
 
 Every base class has been **rebuilt from scratch** to match the 2024 PHB — not patched, rebuilt. Three brand new classes have also been added.
 
-- All 12 PHB classes fully updated · **3 new classes:** Gunslinger · Illrigger · Artificer
+- All 12 PHB classes fully updated · **4 new classes:** Gunslinger · Illrigger · Artificer · Monster Hunter.
 - Subclasses revised and expanded · Full Extra Attack and multiclassing support
 
 
