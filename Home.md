@@ -81,7 +81,7 @@ Every base class has been **rebuilt from scratch** to match the 2024 PHB — not
 | **[[Cleric]]** | [[Life]] · [[Apocalypse]] · [[Astral]] · Death · [[Grave]] · [[Knowledge]] · [[Light]] · Nature · Tempest · [[Trickery]] · [[War]] |
 | **Druid** | Land · Moon · Spore · Stars · Sea |
 | **Fighter** | Battle Master · Eldritch Knight · Champion · Arcane Archer · Monster Hunter |
-| **Monk** | Open Hand · Shadow · Four Elements · Kensei |
+| **[[Monk]]** | Open Hand · Shadow · Four Elements · Kensei |
 | **Paladin** | Devotion · Ancients · Oathbreaker · Glory · Vengeance |
 | **Ranger** | Hunter · Beast Master · Gloom Stalker · Swarmkeeper · Drakewarden |
 | **Rogue** | Thief · Arcane Trickster · Assassin · Soulknife |
