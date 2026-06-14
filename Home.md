@@ -80,18 +80,18 @@ Every base class has been **rebuilt from scratch** to match the 2024 PHB — not
 | **Bard** | Lore · Valour · Swords · Glamour · Spirits · Eloquence |
 | **[[Cleric]]** | [[Life]] · [[Apocalypse]] · [[Astral]] · Death · [[Grave]] · [[Knowledge]] · [[Light]] · Nature · Tempest · [[Trickery]] · [[War]] |
 | **Druid** | Land · Moon · Spore · Stars · Sea |
-| **Fighter** | Battle Master · Eldritch Knight · Champion · Arcane Archer · Monster Hunter |
-| **[[Monk]]** | Open Hand · Shadow · Four Elements · Kensei |
+| **Fighter** | Battle Master · Eldritch Knight · Champion · Arcane Archer |
+| **[[Monk]]** | [[Way of Open Hand]] · [[Way of Shadow]] · [[Way of Four Elements]] · [[Way of Kensei]] |
 | **Paladin** | Devotion · Ancients · Oathbreaker · Glory · Vengeance |
 | **Ranger** | Hunter · Beast Master · Gloom Stalker · Swarmkeeper · Drakewarden |
 | **Rogue** | Thief · Arcane Trickster · Assassin · Soulknife |
 | **Sorcerer** | Wild Magic · Draconic · Storm · Shadow · Divine Soul |
 | **Warlock** | Archfey · Celestial · Fiend · Great Old One · [[Hexblade Patron]] · [[Undead Patron]] |
 | **Wizard** | Abjuration · Conjuration · Divination · Enchantment · Evocation · Illusion · Necromancy · Transmutation · Bladesinging |
-| **[[Gunslinger]]** *(new)* | High Roller · Spellslinger · White Hat |
-| **[[Illrigger]]** *(new)* | Hellspeaker · Painkiller · Sanguine Knight · Shadowmaster |
-| **Artificer** *(new)* | Alchemist · Armorer · Artillerist |
-
+| **[[Gunslinger]]** *(NEW)* | High Roller · Spellslinger · White Hat |
+| **[[Illrigger]]** *(NEW)* | Hellspeaker · Painkiller · Sanguine Knight · Shadowmaster |
+| **Artificer** *(NEW)* | Alchemist · Armorer · Artillerist |
+| **Monster Hunter** *(NEW)*
 
 ### [New Classes](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Classes)
 
