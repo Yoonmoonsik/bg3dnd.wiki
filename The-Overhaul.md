@@ -42,13 +42,13 @@ Not updated. Not adjusted. **Rebuilt.** Every subclass now unlocks at Level 3 fo
 
 **Bard** recovers Bardic Inspiration on a Short Rest from Level 5. Font of Inspiration changes the whole pacing of how you support your party.
 
-**Cleric** chooses a Divine Order at Level 1 — Protector or Thaumaturge — before you even pick a subclass. The identity starts immediately.
+**[[Cleric]]** chooses a Divine Order at Level 1 — Protector or Thaumaturge — before you even pick a subclass. The identity starts immediately.
 
 **Druid** gets Wild Resurgence at Level 5: spend a spell slot to get Wild Shape back, or burn Wild Shape to recover a spell slot. The loop is real.
 
 **Fighter** gains a full Tactical suite — Tactical Mind, Tactical Shift, Tactical Master — turning Second Wind from a panic button into a genuine tactical resource.
 
-**Monk** replaces Ki with Monk's Focus, gains Uncanny Metabolism on Initiative rolls, and Deflect Attacks at Level 3 that lets you redirect incoming damage as a thrown projectile.
+**[[Monk]]** replaces Ki with Monk's Focus, gains Uncanny Metabolism on Initiative rolls, and Deflect Attacks at Level 3 that lets you redirect incoming damage as a thrown projectile.
 
 **Paladin** Divine Smite is now a prepared spell. No more dumping every slot into smites on a single nova turn. It's a choice now, and it feels better for it.
 
