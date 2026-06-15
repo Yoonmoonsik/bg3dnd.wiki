@@ -141,7 +141,7 @@ The Undead Patron is a **Charisma-based control and necrotic striker** that beco
 
 ---
 
-*For other Warlock subclasses, see [[Hexblade Patron]].*
+*For other Warlock subclasses, see [[Hexblade]].*
 *For the full Warlock class breakdown, see [[Classes]].*
 
-← [[Classes]] · [[New Classes]] →
+← [[Warlock]] · [[New Classes]] →
