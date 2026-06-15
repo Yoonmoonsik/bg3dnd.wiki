@@ -185,3 +185,5 @@ The Hexblade is a **Charisma-first melee striker** with strong curse-based debuf
 
 *For other Warlock subclasses, see [[Home]] and consult Content Overview/Classes.*
 *For the full Warlock class breakdown, see [[Classes]].*
+
+← [[Warlock]] · [[Undead]] →
