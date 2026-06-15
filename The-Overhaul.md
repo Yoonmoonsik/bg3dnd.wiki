@@ -1,5 +1,4 @@
 ![01_header](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/01_header.svg)
-# The Overhaul
 
 Baldur's Gate 3 shipped with D&D 5e (2014). Good game. Outdated ruleset.
 
