@@ -86,7 +86,7 @@ Every base class has been **rebuilt from scratch** to match the 2024 PHB — not
 | **Ranger** | Hunter · Beast Master · Gloom Stalker · Swarmkeeper · Drakewarden |
 | **Rogue** | Thief · Arcane Trickster · Assassin · Soulknife |
 | **Sorcerer** | Wild Magic · Draconic · Storm · Shadow · Divine Soul |
-| **Warlock** | Archfey · Celestial · Fiend · Great Old One · [[Hexblade Patron]] · [[Undead Patron]] |
+| **Warlock** | Archfey · Celestial · Fiend · Great Old One · [[Hexblade]] · [[Undead]] |
 | **Wizard** | Abjuration · Conjuration · Divination · Enchantment · Evocation · Illusion · Necromancy · Transmutation · Bladesinging |
 | **[[Gunslinger]]** *(NEW)* | High Roller · Spellslinger · White Hat |
 | **[[Illrigger]]** *(NEW)* | Hellspeaker · Painkiller · Sanguine Knight · Shadowmaster |
