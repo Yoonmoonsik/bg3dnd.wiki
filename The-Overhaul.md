@@ -1,3 +1,4 @@
+<div align="center">
 ![01_header](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/01_header.svg)
 
 Baldur's Gate 3 shipped with D&D 5e (2014). Good game. Outdated ruleset.
@@ -5,7 +6,7 @@ Baldur's Gate 3 shipped with D&D 5e (2014). Good game. Outdated ruleset.
 This mod fixes that. Every mechanic you know has been looked at, questioned, and either rebuilt from scratch or replaced entirely with the 2024 Player's Handbook standard. Not patched. Not tweaked. **Rebuilt.**
 
 This is what BG3 plays like when someone refuses to leave well enough alone.
-
+</div>
 ---
 
 ## ⚡ The Ground Rules Changed First
