@@ -215,6 +215,6 @@ The **Pact Boon** was removed from the Level 3 `SelectPassives(PactBoon)` select
 ---
 
 *For the full Warlock class breakdown, see [[Warlock]].*
-*For Patron-specific features, see [[Archfey Patron]] · [[Celestial Patron]] · [[Fiend Patron]] · [[Great Old One Patron]] · [[Hexblade Patron]] · [[Undead Patron]].*
+*For Patron-specific features, see [[Archfey]] · [[Celestial]] · [[Fiend]] · [[Great Old One]] · [[Hexblade]] · [[Undead]].*
 
 ← [[Warlock]] · [[Archfey]] →
