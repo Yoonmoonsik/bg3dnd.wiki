@@ -18,7 +18,7 @@
 
 The Warlock is a **Charisma-based spellcaster** powered by a pact with an otherworldly entity — an archfey, a fiend, a great old one, or something stranger still. Unlike other spellcasters who draw on internal reserves or divine favor, the Warlock's power comes from **negotiation**. The patron grants magic. The Warlock uses it.
 
-Rebuilt for the 2024 PHB, the Warlock now gains **Eldritch Invocations from Level 1** — 20+ available options including all three Pact Boons. **Magical Cunning** at Level 2 lets you recover half your Pact Magic slots on a Short Rest. **Mystic Arcanum** at Level 11 adds a high-level spell slot usable once per Long Rest. And the subclass — your **Otherworldly Patron** — unlocks from Level 1, meaning your pact identity is present from the first moment of play.
+Rebuilt for the 2024 PHB, the Warlock now gains **Eldritch Invocations from Level 1** — 20+ available options including all three Pact Boons. **Magical Cunning** at Level 2 lets you recover half your Pact Magic slots on a Short Rest. **Mystic Arcanum** at Level 11 adds a high-level spell slot usable once per Long Rest. And the subclass — your **Otherworldly Patron** — unlocks from Level 3, meaning your pact identity is present from the first moment of play.
 
 The Warlock is also the only class in the mod with **Shadow Blade** added to its spell list — a Level 2 psychic weapon spell that creates a sword of solidified shadow.
 
@@ -33,7 +33,7 @@ The Warlock is also the only class in the mod with **Shadow Blade** added to its
 | **Spellcasting** | Pact Magic (Short Rest recovery) |
 | **Armor** | Light armor |
 | **Weapons** | Simple weapons |
-| **Subclass** | Unlocks at Level 1 (Otherworldly Patron) |
+| **Subclass** | Unlocks at Level 3 (Otherworldly Patron) |
 | **Spell Slots** | 1 slot (Lvl 1) → 2 slots (Lvl 2+), all at highest available level |
 
 ![Warlock Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/warlock-divider.svg)
@@ -46,9 +46,9 @@ The Warlock is also the only class in the mod with **Shadow Blade** added to its
 |---|---|
 | 1 | Otherworldly Patron · Pact Magic · Eldritch Invocations |
 | 2 | Magical Cunning |
+| 3 | Subclass |
 | 5 | Eldritch Invocations (expanded) |
 | 11 | Mystic Arcanum |
-
 ---
 
 ### 🌑 Pact Magic
@@ -131,7 +131,7 @@ Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or
 
 ## 👁️ Otherworldly Patrons
 
-Your Patron is chosen at **Level 1** and defines everything about your Warlock's identity — your expanded spell list, your unique features, and the nature of your pact.
+Your Patron is chosen at **Level 3** and defines everything about your Warlock's identity — your expanded spell list, your unique features, and the nature of your pact.
 
 | PATRON | IDENTITY | PAGE |
 |---|---|---|
