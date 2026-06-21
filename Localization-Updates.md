@@ -2,8 +2,6 @@
 
 > All Spanish (Castilian and Latin American) translation work — new translations, corrections, and terminology updates. Maintained by the community translation team.
 
-> **Total entries:** 113
-
 
 ---
 
