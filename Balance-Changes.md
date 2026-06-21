@@ -2,8 +2,6 @@
 
 > Revisions to existing gameplay content — class reworks, spell adjustments, creature stat updates, and mechanical rebalancing.
 
-> **Total entries:** 196
-
 
 ---
 
