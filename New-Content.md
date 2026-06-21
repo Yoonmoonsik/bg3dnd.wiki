@@ -16,7 +16,7 @@ Added the **Astral Flood** spell. Implements its area-of-effect targeting, force
 ## June 5, 2026
 
 **add Undead Patron Warlock**
-Added the **Undead Patron** as a new Warlock patron option. Implements its full 2024 feature set including Form of Dread, Grave Touched, Necrotic Husk, and Spirit Projection.
+Added the Undead Patron as a new Warlock subclass. Grants Form of Dread (immunity to Frightened, plus a chance to Frighten attack targets), an always-prepared spell list including Bane, Speak with Dead, and Danse Macabre, Grave Touched at level 6 (necrotic damage ignores resistance, minimum roll of 2 on necrotic dice, immunity to Sleep), and Necrotic Husk at level 10 (full immunity to necrotic damage).
 [`08b4e81`](https://github.com/Yoonmoonsik/dnd55e/commit/08b4e81aa783b35fff5a4574deaf691e0bf6701f) 路 *yoonmoonsik*
 
 **add spell Danse Macabre**
