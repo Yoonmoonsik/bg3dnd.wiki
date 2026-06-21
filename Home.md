@@ -37,7 +37,7 @@ Track every change made to the mod — organized by type for easy navigation.
 | 🔵 | [Localization Updates](https://github.com/Yoonmoonsik/dnd55e/wiki/Localization-Updates) | New translations, corrections, and terminology updates, UI |
 | 🟢 | [New Content](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Content) | New classes, subclasses, spells, races, feats, weapons, and mechanics |
 | 📜 | [Full Commit History](https://github.com/Yoonmoonsik/dnd55e/wiki/Full-Commit-History) | Complete history of every change since v3 |
-
+| ⚖️ | [[Balance Changes]]
 ---
 
 ## 📋 Core Rules Implemented
