@@ -29,15 +29,17 @@ This mod is a **complete overhaul** of Baldur's Gate 3's ruleset to match the **
 
 ## 📜 Changelog
 
+> Work in Progress.
+
 Track every change made to the mod — organized by type for easy navigation.
 
 | | Category | Description |
 |---|---|---|
-| 🔴 | [Bug Fixes](https://github.com/Yoonmoonsik/dnd55e/wiki/Bug-Fixes) | Corrections to broken mechanics, spells and passives |
-| 🔵 | [Localization Updates](https://github.com/Yoonmoonsik/dnd55e/wiki/Localization-Updates) | New translations, corrections, and terminology updates, UI |
-| 🟢 | [New Content](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Content) | New classes, subclasses, spells, races, feats, weapons, and mechanics |
+| 🔴 | [Bug Fixes](https://github.com/Yoonmoonsik/dnd55e/wiki/Bug-Fixes) | Corrections to Broken Mechanics, Spells and Passives |
+| 🔵 | [Localization Updates](https://github.com/Yoonmoonsik/dnd55e/wiki/Localization-Updates) | New translations, Corrections, and Terminology Updates, UI |
+| 🟢 | [New Content](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Content) | New classes, Subclasses, Spells, Races, Feats, Weapons, and Mechanics |
+| ⚖️ | [Balance Changes] (https://github.com/Yoonmoonsik/dnd55e/wiki/Balance-Changes) | Class Reworks, Spell Adjustments, Creature Stat Updates, and Mechanical Rebalancing.
 | 📜 | [Full Commit History](https://github.com/Yoonmoonsik/dnd55e/wiki/Full-Commit-History) | Complete history of every change since v3 |
-| ⚖️ | [[Balance Changes]]
 ---
 
 ## 📋 Core Rules Implemented
