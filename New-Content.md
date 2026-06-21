@@ -2,8 +2,6 @@
 
 > Brand new classes, subclasses, races, spells, feats, and items added to the mod. This is what's genuinely new to play with.
 
-> **Total entries:** 48
-
 
 ---
 
