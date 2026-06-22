@@ -2,8 +2,6 @@
 
 > Corrections to broken mechanics, spells, passives, and interactions. Sorted from newest to oldest.
 
-> **Total entries:** 209
-
 
 ---
 
