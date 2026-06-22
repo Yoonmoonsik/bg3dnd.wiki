@@ -2,9 +2,6 @@
 
 > Complete, unfiltered history of every commit made to the mod — including version bumps, merges, and internal maintenance. For developers and the technically curious.
 
-> **Total entries:** 769
-
-
 ---
 
 
