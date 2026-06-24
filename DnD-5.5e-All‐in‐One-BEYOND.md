@@ -28,7 +28,7 @@ If you've read the new PHB and wanted *that* game inside BG3, this is it.
 | ✨ Spells | 60+ new and revised spells across all levels |
 | 🗡️ Items | New weapons, armor, and unique loot with specific locations |
 | 🔧 Core Rules | 8 foundational mechanics rebuilt from scratch |
-| 🌍 Localization | English · Spanish · Korean (built-in) · Russian · Chinese (patches) |
+| 🌍 Localization (built-in) | English, Spanish, Korean, Japanese |
 
 ---
 
