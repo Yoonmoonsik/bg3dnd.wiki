@@ -78,22 +78,22 @@ Every base class has been **rebuilt from scratch** to match the 2024 PHB — not
 
 | CLASS | SUBCLASSES |
 |---|---|
-| **Barbarian** | Berserker · Wildheart · Wild Magic · Zealot · Giant · World Tree |
-| **Bard** | Lore · Valour · Swords · Glamour · Spirits · Eloquence |
-| **[[Cleric]]** | [[Life]] · [[Apocalypse]] · [[Astral]] · Death · [[Grave]] · [[Knowledge]] · [[Light]] · Nature · Tempest · [[Trickery]] · [[War]] |
-| **Druid** | Land · Moon · Spore · Stars · Sea |
-| **Fighter** | Battle Master · Eldritch Knight · Champion · Arcane Archer |
-| **[[Monk]]** | [[Way of the Open Hand]] · Way of the Shadow · [[Way of the Four Elements]] · [[Way of the Kensei]] · [[Way of Mercy]] |
-| **Paladin** | Devotion · Ancients · Oathbreaker · Glory · Vengeance |
-| **Ranger** | Hunter · Beast Master · Gloom Stalker · Swarmkeeper · Drakewarden |
-| **Rogue** | Thief · Arcane Trickster · Assassin · Soulknife |
-| **Sorcerer** | Wild Magic · Draconic · Storm · Shadow · Divine Soul |
-| **[[Warlock]]** | [[Archfey]] · [[Celestial]] · [[Fiend]] · [[Great Old One]] · [[Hexblade]] · [[Undead]] |
-| **Wizard** | Abjuration · Conjuration · Divination · Enchantment · Evocation · Illusion · Necromancy · Transmutation · Bladesinging |
-| **[[Gunslinger]]** *(NEW)* | High Roller · Spellslinger · White Hat |
-| **[[Illrigger]]** *(NEW)* | Hellspeaker · Painkiller · Sanguine Knight · Shadowmaster |
-| **Artificer** *(NEW)* | Alchemist · Armorer · Artillerist |
-| **Monster Hunter** *(NEW)*
+| **Barbarian** | Berserker, Wildheart, Wild Magic, Zealot, Giant, World Tree |
+| **Bard** | Lore, Valour, Swords, Glamour, Spirits, Eloquence |
+| **[[Cleric]]** | [[Life]], [[Apocalypse]], [[Astral]], Death, [[Grave]], [[Knowledge]], [[Light]], Nature, Tempest, [[Trickery]], [[War]] |
+| **Druid** | Land, Moon, Spore, Stars, Sea |
+| **Fighter** | Battle Master, Eldritch Knight, Champion, Arcane Archer |
+| **[[Monk]]** | [[Way of the Open Hand]], Way of the Shadow, [[Way of the Four Elements]], [[Way of the Kensei]], [[Way of Mercy]] |
+| **Paladin** | Devotion, Ancients, Oathbreaker, Glory, Vengeance |
+| **Ranger** | Hunter, Beast Master, Gloom Stalker, Swarmkeeper, Drakewarden |
+| **Rogue** | Thief, Arcane Trickster, Assassin, Soulknife |
+| **Sorcerer** | Wild Magic, Draconic, Storm, Shadow, Divine Soul |
+| **[[Warlock]]** | [[Archfey]], [[Celestial]], [[Fiend]], [[Great Old One]], [[Hexblade]], [[Undead]] |
+| **Wizard** | Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Necromancy, Transmutation, Bladesinging |
+| **[[Gunslinger]]** *(NEW)* | High Roller, Spellslinger, White Hat |
+| **[[Illrigger]]** *(NEW)* | Hellspeaker, Painkiller, Sanguine Knight, Shadowmaster |
+| **Artificer** *(NEW)* | Alchemist, Armorer, Artillerist |
+| **Monster Hunter** *(NEW)* | Carver Guild, Devourer Guild, Occultist Guild |
 
 ### [New Classes](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Classes)
 
