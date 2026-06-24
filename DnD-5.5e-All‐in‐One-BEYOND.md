@@ -20,7 +20,7 @@ If you've read the new PHB and wanted *that* game inside BG3, this is it.
 | CATEGORY | CONTENT |
 | :--- | :--- |
 | 🧙 Classes Rebuilt | 12 base classes fully redesigned for 2024 PHB |
-| ⚔️ New Classes | Artificer, Gunslinger, Illrigger |
+| ⚔️ New Classes | Artificer, Gunslinger, Illrigger, Monster Hunter |
 | 🏹 Weapon Mastery | New combat layer for all martial characters |
 | 🎭 Feats | 80+ feats from PHB, Xanathar's, Tasha's, Forgotten Realms, LOTR |
 | 🧬 Races | All base races reworked + 4 new races via Human passive |
