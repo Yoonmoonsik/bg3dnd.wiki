@@ -6,6 +6,8 @@ Three entirely new classes have been added to Baldur's Gate 3 — not reworks of
 
 ## ![05_gunslinger](banners/05_gunslinger.svg)
 
+> Full Class See: [[Gunslinger]]
+
 *Risk is in a Gunslinger's blood. Bold renegades who forge their own path with dangerous firearms — surviving by wits, split-second timing, and a considerable amount of luck.*
 
 Gunslingers are a full martial class built around **firearms**, the **Risk** resource, and high-reward gambles in combat. They gain Weapon Mastery at Level 1 and access to custom firearms unavailable to other classes.
