@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 ![Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/banner1.svg)
 
@@ -21,7 +21,7 @@
 
 This mod is a **complete overhaul** of Baldur's Gate 3's ruleset to match the **2024 Player's Handbook (One D&D / 5.5e)**. Every mechanic, class, and feat has been rebuilt from the ground up — not patched on top of the original, but **rewritten**.
 
-> *"The most complete 2024 ruleset overhaul for Baldur's Gate 3."*
+> *"The most complete 5.5e ruleset overhaul for Baldur's Gate 3."*
 
 → For the full breakdown, see **[The Overhaul](https://github.com/Yoonmoonsik/dnd55e/wiki/The-Overhaul)**
 
@@ -100,18 +100,18 @@ All backgrounds updated to the 2024 PHB format — each now grants its **Origin 
 
 ### [Creatures](https://github.com/Yoonmoonsik/dnd55e/wiki/Creatures)
 
-The monsters you face play by the same rules you do — rebuilt for 2024.
+The monsters you face play by the same rules you do — rebuilt for 5.5e.
 
 - **Bugbear** — Extra Attack implemented; all variants updated
 - **Dire Wolf** — Action resources corrected across all variants
 - **Wolf** — Action resources corrected across all variants (companion, wildshape, enemy)
 - **Worg** — Action resources corrected across all variants
 
-*This section expands with every update as more creatures are brought to 2024 standards.*
+*This section expands with every update as more creatures are brought to 5.5e standards.*
 
 ### [Feats](https://github.com/Yoonmoonsik/dnd55e/wiki/Feats)
 
-**80+ feats** spanning five sourcebooks, all revised for the 2024 design philosophy.
+**80+ feats** spanning five sourcebooks, all revised for the 5.5e design philosophy.
 
 - PHB 2024 feats (Origin, General, Fighting Style, Epic Boon)
 - Tasha's Cauldron of Everything feats
@@ -127,7 +127,7 @@ All races revised to the 2024 PHB lineage system. New races added:
 
 ### [Spells](https://github.com/Yoonmoonsik/dnd55e/wiki/Spells-and-Items)
 
-Hundreds of spells revised to their 2024 versions. Key changes include:
+Hundreds of spells revised to their 5.5e versions. Key changes include:
 
 - Concentration removed from several spells (Barkskin, Wrathful Smite, Searing Smite, Spiritual Weapon, Magic Weapon, Stoneskin, Thunderous Smite)
 - **Sleep**, **True Strike**, **Vicious Mockery**, **Witch Bolt** fully redesigned
@@ -150,7 +150,7 @@ Magic items updated and new items added:
 
 ### Weapon Mastery
 
-The complete **2024 Weapon Mastery** system — all properties implemented:
+The complete **5.5e Weapon Mastery** system — all properties implemented:
 
 `Cleave` · `Graze` · `Nick` · `Push` · `Sap` · `Slow` · `Topple` · `Vex`
 

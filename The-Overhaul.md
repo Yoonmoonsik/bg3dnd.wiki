@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 ![01_header](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/01_header.svg)
 
@@ -26,7 +26,7 @@ Before a single class was touched, the foundation got rebuilt. These changes aff
 
 **Equipping Weapons** — Draw or stow as part of your Attack action. No more wasting a turn to switch weapons mid-fight.
 
-**Hiding Rework** — Stealth updated to 2024 standards. Consistent, fair, and no longer exploitable in the ways you're thinking of.
+**Hiding Rework** — Stealth updated to 5.5e standards. Consistent, fair, and no longer exploitable in the ways you're thinking of.
 
 **Extra Attack + War Magic** — Certain classes can now mix spells and attacks inside Extra Attack sequences. The battlefield just got a lot more interesting.
 

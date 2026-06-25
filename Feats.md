@@ -1,4 +1,4 @@
-#
+﻿#
 ![09_feats](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/09_feats.svg)
 
 Over **80 feats** are available, drawn from multiple official sourcebooks and organized by origin. Every Background now grants an **Origin Feat** at Level 1, making your backstory mechanically meaningful from character creation.
@@ -30,7 +30,7 @@ Over **80 feats** are available, drawn from multiple official sourcebooks and or
 Actor · Athlete · Charger · Crossbow Expert · Defensive Duelist · Dual Wielder · Dungeon Delver · Durable · Elemental Adept · Great Weapon Master · Heavily Armored · Heavy Armor Master · Lightly Armored · Mage Slayer · Martial Adept · Medium Armor Master · Polearm Master · Resilient · Ritual Caster · Sentinel · Sharpshooter · Shield Master · Speedy · Spell Sniper · War Caster · Weapon Master
 
 ### New General Feats
-*Added in 2024:*
+*Added in 5.5e:*
 
 | FEAT | DESCRIPTION |
 | :--- | :--- |

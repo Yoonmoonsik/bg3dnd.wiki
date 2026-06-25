@@ -1,6 +1,6 @@
-# DnD 5.5e All-in-One BEYOND — Wiki
+﻿# DnD 5.5e All-in-One BEYOND — Wiki
 
-> **The most complete 2024 ruleset overhaul for Baldur's Gate 3.**  
+> **The most complete 5.5e ruleset overhaul for Baldur's Gate 3.**  
 > Every class rebuilt. New classes added. New races, feats, spells, items, and foundational rules — all in a single, standalone mod.
 
 ---
@@ -36,8 +36,8 @@ If you've read the new PHB and wanted *that* game inside BG3, this is it.
 
 | PAGE | WHAT YOU'LL FIND |
 | :--- | :--- |
-| [[Core Rules]] | The 8 foundational mechanics rebuilt for 2024 |
-| [[Classes]] | All 12 base classes and their key 2024 changes |
+| [[Core Rules]] | The 8 foundational mechanics rebuilt for 5.5e |
+| [[Classes]] | All 12 base classes and their key 5.5e changes |
 | [[New Classes]] | Gunslinger, Illrigger, and Artificer in full detail |
 | [[Weapon Mastery]] | The new combat layer for all martial characters |
 | [[Feats]] | All 80+ feats organized by source |
