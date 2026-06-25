@@ -6,9 +6,7 @@
 
 Baldur's Gate 3 shipped with D&D 5e (2014). Good game. Outdated ruleset.
 
-This mod fixes that. Every mechanic you know has been looked at, questioned, and either rebuilt from scratch or replaced entirely with the 2024 Player's Handbook standard. Not patched. Not tweaked. **Rebuilt.**
-
-This is what BG3 plays like when someone refuses to leave well enough alone.
+This mod updates BG3's ruleset to the 2024 Player's Handbook standard.
 
 ---
 
@@ -36,7 +34,7 @@ Before a single class was touched, the foundation got rebuilt. These changes aff
 
 ## 🧙 Twelve Classes. All of Them Rebuilt.
 
-Not updated. Not adjusted. **Rebuilt.** Every subclass now unlocks at Level 3 for unified progression across the board.
+Every subclass now unlocks at Level 3 for unified progression across the board.
 
 **Barbarian** gets Brutal Strike at Level 9 — forgo Reckless Attack's Advantage to apply devastating combat effects instead. Instinctive Pounce lets you move when you rage.
 
@@ -110,7 +108,6 @@ Each weapon type carries a Mastery property. You choose which ones to activate.
 
 **Flex** changes your damage die depending on whether you go one-handed or two.
 
-Combat has layers now. Every weapon choice is a decision.
 
 ---
 
@@ -148,7 +145,6 @@ All base races rebuilt with updated traits and level-based spell progression. An
 
 **18 from Forgotten Realms: Heroes of Faerûn** — Dragon Cultist, Harper, Zhentarim Mercenary, Spellfire Initiate, Purple Dragon Squire and more. Each tied to a faction. Each with its own exclusive Origin Feat that you can't get any other way.
 
-Character creation is a statement now, not a formality.
 
 ---
 
@@ -176,7 +172,3 @@ New items with real locations: **Moon Sickle** at the Idol of Silvanus. **Holy A
 
 ---
 
-> *This is not a balance patch. This is not a quality-of-life mod.*
-> *This is Baldur's Gate 3 rebuilt on the ruleset it was always meant to run on.*
->
-> *— [DnD 5.5e All-in-One BEYOND](https://github.com/Yoonmoonsik/dnd55e/wiki/DnD-5.5e-All%E2%80%90in%E2%80%90One-BEYOND)*

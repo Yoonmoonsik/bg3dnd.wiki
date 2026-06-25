@@ -1,7 +1,6 @@
 ﻿# DnD 5.5e All-in-One BEYOND — Wiki
 
-> **The most complete 5.5e ruleset overhaul for Baldur's Gate 3.**  
-> Every class rebuilt. New classes added. New races, feats, spells, items, and foundational rules — all in a single, standalone mod.
+Every class updated. New classes, races, feats, spells, items, and foundational rules — all in a single, standalone mod.
 
 ---
 
@@ -9,9 +8,7 @@
 
 ## 📖 What is this mod?
 
-Baldur's Gate 3 was built on D&D 5e (2014). This mod upgrades your entire campaign to the **2024 Player's Handbook (5.5e)** standards — not just a patch, but a full mechanical reconstruction of how the game plays.
-
-If you've read the new PHB and wanted *that* game inside BG3, this is it.
+Baldur's Gate 3 was built on D&D 5e (2014). This mod updates the ruleset to the **2024 Player's Handbook (5.5e)**.
 
 ---
 
@@ -27,7 +24,7 @@ If you've read the new PHB and wanted *that* game inside BG3, this is it.
 | 📜 Backgrounds | 37 backgrounds (19 PHB + 18 Forgotten Realms) with Origin Feats |
 | ✨ Spells | 60+ new and revised spells across all levels |
 | 🗡️ Items | New weapons, armor, and unique loot with specific locations |
-| 🔧 Core Rules | 8 foundational mechanics rebuilt from scratch |
+| 🔧 Core Rules | 8 foundational mechanics updated for 5.5e |
 | 🌍 Localization (built-in) | English, Spanish, Korean, Japanese |
 
 ---
