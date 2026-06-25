@@ -54,7 +54,7 @@ Track every change made to the mod — organized by type for easy navigation.
 | One Spell Slot Spell per Turn | ✅ | Check |
 | Prone | ✅ | Check |
 | Weapon Mastery | ✅ | Check |
-| Spell Scroll Restrictions | ✅ | [Check](https://github.com/Yoonmoonsik/dnd55e/wiki/Spell-Scroll-Restrictions) |
+| Spell Scroll Restrictions | ✅ | [See Here!](https://github.com/Yoonmoonsik/dnd55e/wiki/Spell-Scroll-Restrictions) |
 
 ## 🎲 Common Actions Implemented
 
