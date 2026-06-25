@@ -53,7 +53,7 @@ Track every change made to the mod — organized by type for easy navigation.
 - Hiding
 - One Spell Slot per Turn
 - Prone
-- Spell Scroll Usage Restrictions
+- Spell Scroll Restrictions
 - Weapon Mastery
 
 ## 🎲 Common Actions Implemented
