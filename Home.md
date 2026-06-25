@@ -44,28 +44,26 @@ Track every change made to the mod — organized by type for easy navigation.
 
 ## 📋 [[Core Rules]]
 
-- Hit Point Dice
-- Bloodied Condition
-- Equipping Weapons
-- Extra Attack (War Magic Integration)
-- Heavy Armor Strength Requirement
-- Heavy Weapon Ability Requirement
-- Hiding
-- One Spell Slot per Turn
-- Prone
-- Spell Scroll Restrictions
-- Weapon Mastery
+| Rule | Status |
+|------|--------|
+| Hit Point Dice | ✅ |
+| Bloodied Condition | ✅ |
+| Equipping Weapons | ✅ |
+| Extra Attack (War Magic Integration) | ✅ |
+| Heavy Armor Strength Requirement | ✅ |
+| Heavy Weapon Ability Requirement | ✅ |
+| Hiding | ✅ |
+| One Spell Slot Spell per Turn | ✅ |
+| Prone | ✅ |
+| Weapon Mastery | ✅ |
+| Spell Scroll Usage Limitation | ✅ |
 
 ## 🎲 Common Actions Implemented
 
-- Distract
-- Dodge
-- Hide
-- Jump
-- Shove
-- Topple
+`Distract` · `Dodge` · `Hide` · `Jump` · `Shove` · `Topple`
 
 ---
+
 
 ## 🧙 Content Overview
 
