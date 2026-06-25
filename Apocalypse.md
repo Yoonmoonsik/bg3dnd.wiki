@@ -1,8 +1,8 @@
-![Apocalypse Domain Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/apocalypse-domain-banner.svg)
+﻿![Apocalypse Domain Banner](banners/apocalypse-domain-banner.svg)
 
 <div align="center">
 
-![Apocalypse Domain Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/apocalypse-domain-badge.svg)
+![Apocalypse Domain Badge](banners/apocalypse-domain-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ This is the most **offensive Cleric subclass in the mod**. Your spell list is a 
 
 This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 9, and one of the most aggressive expanded spell lists in the entire class roster.
 
-![Apocalypse Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/apocalypse-domain-divider.svg)
+![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
 
 ## Class Features
 
@@ -36,7 +36,7 @@ This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 
 | 7 | Apocalypse Domain Spells (expanded) |
 | 9 | Apocalypse Domain Spells (expanded) |
 
-![Apocalypse Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/apocalypse-domain-divider.svg)
+![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -75,7 +75,7 @@ Your **Channel Divinity** option at Level 3. Doom Song projects the apocalyptic 
 
 > *Most Channel Divinity options are support tools. Doom Song is a lockdown. In the right encounter, it ends a fight before it starts.*
 
-![Apocalypse Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/apocalypse-domain-divider.svg)
+![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -94,7 +94,7 @@ When a creature **dies within range**, `AllWillBeDust` triggers automatically:
 
 This passive is **always active** — no charges, no action cost, no decisions. It simply fires every time something near you dies.
 
-![Apocalypse Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/apocalypse-domain-divider.svg)
+![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -116,7 +116,7 @@ SubClasses: 4d7bc9f4-526f-4902-b9a2-b31577203d02 (ApocalypseDomain)
 ```
 The Apocalypse Domain UUID was inserted at the **front** of the SubClasses list — meaning it appears first in the subclass selection screen at character creation.
 
-![Apocalypse Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/apocalypse-domain-divider.svg)
+![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
 
 ## 🎯 Playstyle Summary
 

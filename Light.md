@@ -1,8 +1,8 @@
-﻿![Light Domain Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/light-domain-banner.svg)
+﻿![Light Domain Banner](banners/light-domain-banner.svg)
 
 <div align="center">
 
-![Light Domain Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/light-domain-badge.svg)
+![Light Domain Badge](banners/light-domain-badge.svg)
 
 </div>
 
@@ -20,7 +20,7 @@ The Light Domain is a **Cleric subclass** built around radiant power, sacred fir
 
 The 5.5e rework gives the Light Domain a fixed Warding Flare scaling system that rewards Wisdom investment, a Channel Divinity that pushes undead and damages them simultaneously, and a progression that turns the Cleric into a legitimate damage dealer without sacrificing the class's identity.
 
-![Light Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/light-domain-divider.svg)
+![Light Domain Divider](banners/light-domain-divider.svg)
 
 ## Class Features
 
@@ -34,7 +34,7 @@ The 5.5e rework gives the Light Domain a fixed Warding Flare scaling system that
 | 7 | Light Domain Spells (expanded) |
 | 9 | Light Domain Spells (expanded) |
 
-![Light Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/light-domain-divider.svg)
+![Light Domain Divider](banners/light-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -89,7 +89,7 @@ Your Channel Divinity option at Level 3. Radiance of the Dawn is both a **Turn U
 
 > *Unlike base Turn Undead, Radiance of the Dawn always deals damage — even if the undead pass their save. You never waste the action.*
 
-![Light Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/light-domain-divider.svg)
+![Light Domain Divider](banners/light-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -106,7 +106,7 @@ At Level 6, Warding Flare upgrades to `WardingFlare_Improved` — the same react
 
 The interrupt system unlocks both `Interrupt_WardingFlare` and `Interrupt_WardingFlare_Improved` simultaneously at Level 6 — you choose which version fires based on your current charges and the situation.
 
-![Light Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/light-domain-divider.svg)
+![Light Domain Divider](banners/light-domain-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -133,7 +133,7 @@ IF(AbilityGreaterThan('Wisdom',23)):ActionResource(WardingFlare,1,0);
 
 Each `IF` block adds 1 charge when Wisdom exceeds that threshold — they stack cumulatively, giving a minimum of 1 charge and a maximum of 7 at Wisdom 24+.
 
-![Light Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/light-domain-divider.svg)
+![Light Domain Divider](banners/light-domain-divider.svg)
 
 ## 🎯 Playstyle Summary
 

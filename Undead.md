@@ -1,8 +1,8 @@
-![Undead Patron Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/undead-patron-banner.svg)
+﻿![Undead Patron Banner](banners/undead-patron-banner.svg)
 
 <div align="center">
 
-![Undead Patron Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/undead-patron-badge.svg)
+![Undead Patron Badge](banners/undead-patron-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ Where other Warlocks project raw magical force, the Undead Patron Warlock **beco
 
 This is a **full progression subclass** with features at Levels 3, 6, and 10, and an expanding spell list across all odd levels through Level 9.
 
-![Undead Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/undead-patron-divider.svg)
+![Undead Patron Divider](banners/undead-patron-divider.svg)
 
 ## Class Features
 
@@ -37,7 +37,7 @@ This is a **full progression subclass** with features at Levels 3, 6, and 10, an
 | 9 | Undead Spells (expanded) |
 | 10 | Necrotic Husk |
 
-![Undead Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/undead-patron-divider.svg)
+![Undead Patron Divider](banners/undead-patron-divider.svg)
 
 ## Level 3 Features
 
@@ -69,7 +69,7 @@ Your pact grants you a permanently expanded spell list that grows as you level. 
 
 > **10 spells total** added to your list across the full progression — a toolkit built for fear, death, and control.
 
-![Undead Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/undead-patron-divider.svg)
+![Undead Patron Divider](banners/undead-patron-divider.svg)
 
 ## Level 6 Features
 
@@ -87,7 +87,7 @@ Grave Touched is a three-part passive that fundamentally changes how your necrot
 
 > *At Level 6, your necrotic damage stops being ignorable. Resistance means nothing. Your minimum rolls get better. And you stop being vulnerable to one of the most common crowd-control vectors in the game.*
 
-![Undead Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/undead-patron-divider.svg)
+![Undead Patron Divider](banners/undead-patron-divider.svg)
 
 ## Level 10 Features
 
@@ -104,7 +104,7 @@ This is the natural endpoint of the progression:
 
 > *You are no longer simply a conduit for death. You have become something adjacent to it.*
 
-![Undead Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/undead-patron-divider.svg)
+![Undead Patron Divider](banners/undead-patron-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -124,7 +124,7 @@ Boosts: StatusImmunity(SG_Sleeping);
 ```
 The `MinimumRollResult(Damage,2)` ensures no damage die for necrotic spells can land on 1 — every die has a floor of 2. This applies only when the main damage type is Necrotic, so it doesn't bleed into hybrid damage spells unexpectedly.
 
-![Undead Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/undead-patron-divider.svg)
+![Undead Patron Divider](banners/undead-patron-divider.svg)
 
 ## 🎯 Playstyle Summary
 

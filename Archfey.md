@@ -1,8 +1,8 @@
-![Archfey Patron Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/archfey-patron-banner.svg)
+﻿![Archfey Patron Banner](banners/archfey-patron-banner.svg)
 
 <div align="center">
 
-![Archfey Patron Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/archfey-patron-badge.svg)
+![Archfey Patron Badge](banners/archfey-patron-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ Where other Warlocks project raw magical force or cursed energy, the Archfey Pat
 
 The Archfey is the most **mobile** Warlock subclass and the most **fey** in identity — every feature involves teleportation, glamour, or the unsettling beauty of fey magic.
 
-![Archfey Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/archfey-patron-divider.svg)
+![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
 ## Class Features
 
@@ -34,7 +34,7 @@ The Archfey is the most **mobile** Warlock subclass and the most **fey** in iden
 | 6 | Misty Escape |
 | 10 | Beguiling Defenses |
 
-![Archfey Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/archfey-patron-divider.svg)
+![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
 ## Level 3 Features
 
@@ -128,7 +128,7 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 
 > *Disappearing Step is your escape hatch. Teleport to safety and vanish for 2 turns. Enemies lose track of you immediately. Use it when you need to reset a bad position or buy time for a critical spell.*
 
-![Archfey Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/archfey-patron-divider.svg)
+![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
 ## Level 6 Features
 
@@ -144,7 +144,7 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 
 > *Misty Escape turns incoming damage into a repositioning opportunity. The moment you're hit, you can be somewhere else — before the rest of the attack sequence resolves. Combined with Disappearing Step's Invisibility, an Archfey Warlock who is threatened can teleport away and vanish in the same round.*
 
-![Archfey Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/archfey-patron-divider.svg)
+![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
 ## Level 10 Features
 
@@ -166,7 +166,7 @@ IsHidden: True
 
 > *Beguiling Defenses gives you complete immunity to the condition your patron is most associated with — and once per rest, turns a failed charm attempt into a weapon. An enemy Enchantment Wizard who tries to charm you just accidentally gave you control of them for the rest of the encounter.*
 
-![Archfey Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/archfey-patron-divider.svg)
+![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -191,7 +191,7 @@ RefreshingStep (Target) → DisappearingStep (extends, removes AoE, adds Invisib
 ```
 This means only two full spell implementations are needed — the other two extend them with minimal overrides. Clean and maintainable.
 
-![Archfey Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/archfey-patron-divider.svg)
+![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
 ## 🎯 Playstyle Summary
 

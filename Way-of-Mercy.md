@@ -1,8 +1,8 @@
-![Mercy Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/mercy-banner.svg)
+﻿![Mercy Banner](banners/mercy-banner.svg)
 
 <div align="center">
 
-![Mercy Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/mercy-badge.svg)
+![Mercy Badge](banners/mercy-badge.svg)
 
 </div>
 
@@ -21,7 +21,7 @@ The Way of Mercy is a **Monk subclass** built around duality — the same Ki tha
 
 This is the only Monk subclass in the mod that **actively supports allies** without sacrificing martial capability. The cost is Ki — always Ki — but the return on that Ki is uniquely flexible.
 
-![Mercy Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/mercy-divider.svg)
+![Mercy Divider](banners/mercy-divider.svg)
 
 ## Class Features
 
@@ -33,7 +33,7 @@ This is the only Monk subclass in the mod that **actively supports allies** with
 | 6 | Physician's Touch |
 | 11 | Flurry of Healing and Harm |
 
-![Mercy Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/mercy-divider.svg)
+![Mercy Divider](banners/mercy-divider.svg)
 
 ## Level 3 Features
 
@@ -67,7 +67,7 @@ Gain proficiency in **Insight** and **Medicine** skills. Additionally gain profi
 
 > *Implements of Mercy makes you the party's medical authority. Medicine checks to stabilize downed allies, Insight to read enemies and NPCs, and Herbalism Kit for crafting healing items. The Mercy Monk is valuable outside of combat.*
 
-![Mercy Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/mercy-divider.svg)
+![Mercy Divider](banners/mercy-divider.svg)
 
 ## Level 6 Features
 
@@ -87,7 +87,7 @@ Physician's Touch expands both Hand of Harm and Hand of Healing:
 
 > *At Level 6, every Hand of Harm Poisons on hit — no critical required. And every Hand of Healing becomes a condition cleanse alongside the HP restore. The Mercy Monk becomes a full triage unit: remove conditions, restore HP, and deal necrotic damage all in the same combat sequence.*
 
-![Mercy Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/mercy-divider.svg)
+![Mercy Divider](banners/mercy-divider.svg)
 
 ## Level 11 Features
 
@@ -107,7 +107,7 @@ Once per **Long Rest**, as a Bonus Action, you can use one of two options:
 >
 > *The once-per-Long-Rest limitation makes it a meaningful choice rather than a passive bonus. When you use it, it matters.*
 
-![Mercy Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/mercy-divider.svg)
+![Mercy Divider](banners/mercy-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -128,7 +128,7 @@ Heal(MartialArts+WisdomModifier)                   // Healing
 
 The `FlurryOfHealingAndHarm` resource is flagged `LimitedUse:1` with Long Rest replenishment — strictly once per Long Rest regardless of Ki pool size.
 
-![Mercy Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/mercy-divider.svg)
+![Mercy Divider](banners/mercy-divider.svg)
 
 ## 🎯 Playstyle Summary
 

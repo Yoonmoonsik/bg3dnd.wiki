@@ -1,8 +1,8 @@
-![Great Old One Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/great-old-one-banner.svg)
+﻿![Great Old One Banner](banners/great-old-one-banner.svg)
 
 <div align="center">
 
-![Great Old One Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/great-old-one-badge.svg)
+![Great Old One Badge](banners/great-old-one-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ Where other Warlocks fight with fire, shadow, or radiant light, the Great Old On
 
 This is the most **mind-focused, debilitation-oriented** Warlock subclass in the mod.
 
-![Great Old One Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/great-old-one-divider.svg)
+![Great Old One Divider](banners/great-old-one-divider.svg)
 
 ## Class Features
 
@@ -34,7 +34,7 @@ This is the most **mind-focused, debilitation-oriented** Warlock subclass in the
 | 6 | Entropic Ward |
 | 10 | Thought Shield · Eldritch Hex · Hex (always prepared) |
 
-![Great Old One Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/great-old-one-divider.svg)
+![Great Old One Divider](banners/great-old-one-divider.svg)
 
 ## Level 3 Features
 
@@ -62,7 +62,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 > *Fiendish Resilience is adaptive armor — you choose what to resist based on what you expect to face. Fire for the dragon encounter. Psychic for the mindflayer. Cold for the undead dungeon. It rewards planning and pays off when the encounter matches your prediction.*
 
-![Great Old One Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/great-old-one-divider.svg)
+![Great Old One Divider](banners/great-old-one-divider.svg)
 
 ## Level 6 Features
 
@@ -97,7 +97,7 @@ Boosts: UnlockInterrupt(Interrupt_EntropicWard);
         ActionResource(Interrupt_EntropicWard_Charge,1,0)
 ```
 
-![Great Old One Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/great-old-one-divider.svg)
+![Great Old One Divider](banners/great-old-one-divider.svg)
 
 ## Level 10 Features
 
@@ -145,7 +145,7 @@ Additionally at Level 10, **Hex** is added to your always-prepared spell list vi
 >
 > *Choose based on the enemy. Every fight has a right answer.*
 
-![Great Old One Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/great-old-one-divider.svg)
+![Great Old One Divider](banners/great-old-one-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -169,7 +169,7 @@ ELDRITCH_HEX_CONSTITUTION:
 ```
 Each variant applies **two separate Disadvantage boosts** — one for ability checks, one for saving throws. This means the debilitation is complete: no roll using that ability score is exempt.
 
-![Great Old One Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/great-old-one-divider.svg)
+![Great Old One Divider](banners/great-old-one-divider.svg)
 
 ## 🎯 Playstyle Summary
 

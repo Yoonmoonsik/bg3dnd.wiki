@@ -1,6 +1,6 @@
-<div align="center">
+﻿<div align="center">
 
-![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
+![Gunslinger Banner](banners/gunslinger-banner.svg)
 
 </div>
 
@@ -95,7 +95,7 @@ When you reduce a creature to 0 hit points with a firearm attack, the excess dam
 
 <div align="center">
 
-![Subclasses](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-subclass.svg)
+![Subclasses](banners/gunslinger-subclass.svg)
 
 </div>
 
@@ -145,7 +145,7 @@ The White Hat is the law incarnate — a relentless, principled Gunslinger who h
 
 <div align="center">
 
-![Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
+![Divider](banners/gunslinger-divider.svg)
 
 *Part of the [DnD 5.5e All-in-One BEYOND](https://github.com/Yoonmoonsik/dnd55e) mod.*
 *For the full changelog and documentation, visit the [Wiki](https://github.com/Yoonmoonsik/dnd55e/wiki).*

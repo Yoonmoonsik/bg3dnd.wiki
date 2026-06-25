@@ -1,8 +1,8 @@
-![Kensei Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/kensei-banner.svg)
+﻿![Kensei Banner](banners/kensei-banner.svg)
 
 <div align="center">
 
-![Kensei Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/kensei-badge.svg)
+![Kensei Badge](banners/kensei-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ This rework implements the Kensei fully: **Kensei Weapons** at Level 3 with Agil
 
 The Kensei is the Monk subclass for players who want to fight with a blade and still feel like a Monk.
 
-![Kensei Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/kensei-divider.svg)
+![Kensei Divider](banners/kensei-divider.svg)
 
 ## Class Features
 
@@ -34,7 +34,7 @@ The Kensei is the Monk subclass for players who want to fight with a blade and s
 | 6 | Magic Kensei Weapons · Deft Strike |
 | 11 | Sharpen the Blade |
 
-![Kensei Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/kensei-divider.svg)
+![Kensei Divider](banners/kensei-divider.svg)
 
 ## Level 3 Features
 
@@ -78,7 +78,7 @@ ApplyStatus: KENSEIS_SHOT
 
 > *Kensei's Shot bridges the gap between melee and ranged combat. A Kensei carrying a bow as a secondary weapon can use a Bonus Action to enhance their next arrow before switching to melee — or open with a boosted ranged attack before closing distance.*
 
-![Kensei Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/kensei-divider.svg)
+![Kensei Divider](banners/kensei-divider.svg)
 
 ## Level 6 Features
 
@@ -106,7 +106,7 @@ Spend **1 Ki Point** when you hit to deal **additional damage equal to your Mart
 
 > *Deft Strike is a Ki sink that rewards hit confirmation — you only spend the Ki when the attack lands. At Monk Level 6-10 (d8 Martial Arts), this adds 1d8 of your weapon's damage type on a confirmed hit. Efficient and precise — exactly what the Kensei should be.*
 
-![Kensei Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/kensei-divider.svg)
+![Kensei Divider](banners/kensei-divider.svg)
 
 ## Level 11 Features
 
@@ -132,7 +132,7 @@ The number of Ki Points spent determines the bonus:
 >
 > *10 turns covers most combat encounters entirely. Use it at the start of a boss fight and forget about it until it expires.*
 
-![Kensei Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/kensei-divider.svg)
+![Kensei Divider](banners/kensei-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -154,7 +154,7 @@ Conditions: (HasWeaponInMainHand('Dagger') or HasWeaponInMainHand('Longsword')
 ```
 Sharpen the Blade explicitly checks for valid weapon types in main hand — you cannot use it with improvised weapons or non-Kensei weapon types, enforcing the subclass's thematic identity.
 
-![Kensei Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/kensei-divider.svg)
+![Kensei Divider](banners/kensei-divider.svg)
 
 ## 🎯 Playstyle Summary
 

@@ -1,8 +1,8 @@
-![Grave Domain Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/grave-domain-banner.svg)
+﻿![Grave Domain Banner](banners/grave-domain-banner.svg)
 
 <div align="center">
 
-![Grave Domain Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/grave-domain-badge.svg)
+![Grave Domain Badge](banners/grave-domain-badge.svg)
 
 </div>
 
@@ -20,7 +20,7 @@ The Grave Domain is a **Cleric subclass** built around the idea that death is no
 
 This is a **support and control hybrid** with a unique mechanic: **Path to the Grave** marks an enemy for doubled damage, and **Sentinel at Death's Door** protects allies from critical hits. At every level, the Grave Domain rewards positioning, timing, and reading the battlefield.
 
-![Grave Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/grave-domain-divider.svg)
+![Grave Domain Divider](banners/grave-domain-divider.svg)
 
 ## Class Features
 
@@ -34,7 +34,7 @@ This is a **support and control hybrid** with a unique mechanic: **Path to the G
 | 7 | Grave Domain Spells (expanded) |
 | 9 | Grave Domain Spells (expanded) |
 
-![Grave Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/grave-domain-divider.svg)
+![Grave Domain Divider](banners/grave-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -94,7 +94,7 @@ A passive that scales with level:
 
 When you hit a creature with a weapon attack or spell, you can trigger Pull of Death to deal additional necrotic damage. This represents the Grave Domain's constant pressure — every attack drains a little more life from those already close to death.
 
-![Grave Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/grave-domain-divider.svg)
+![Grave Domain Divider](banners/grave-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -113,7 +113,7 @@ A new **action resource**: `SentinelAtDeathsDoor` — replenishes on rest, scali
 
 The number of charges scales with your **Wisdom modifier**, rewarding investment in your primary stat.
 
-![Grave Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/grave-domain-divider.svg)
+![Grave Domain Divider](banners/grave-domain-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -135,7 +135,7 @@ IF(HasStatus('DYING',context.Target)):MaximizeHealing()
 ```
 The maximize effect only triggers when the target has the `DYING` status — meaning exactly 0 HP. It does not apply to healing targets above 0, keeping the feature precisely scoped to its intended use case.
 
-![Grave Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/grave-domain-divider.svg)
+![Grave Domain Divider](banners/grave-domain-divider.svg)
 
 ## 🎯 Playstyle Summary
 

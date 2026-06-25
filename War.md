@@ -1,8 +1,8 @@
-![War Domain Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/war-domain-banner.svg)
+﻿![War Domain Banner](banners/war-domain-banner.svg)
 
 <div align="center">
 
-![War Domain Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/war-domain-badge.svg)
+![War Domain Badge](banners/war-domain-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ This rework gives the War Domain a completely new resource — **War Priest Acti
 
 The War Domain Cleric is the answer to "what if the Cleric just hit things?" It turns out the answer is: very effectively.
 
-![War Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/war-domain-divider.svg)
+![War Domain Divider](banners/war-domain-divider.svg)
 
 ## Class Features
 
@@ -37,7 +37,7 @@ The War Domain Cleric is the answer to "what if the Cleric just hit things?" It 
 | 8 | Divine Strike |
 | 9 | War Domain Spells (expanded) |
 
-![War Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/war-domain-divider.svg)
+![War Domain Divider](banners/war-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -100,7 +100,7 @@ Your Channel Divinity option at Level 3. When you make an attack roll, you can u
 
 > *Guided Strike is one of the most reliable Channel Divinity options in the game. +10 to an attack roll is the difference between hitting and missing on almost any result. Use it on your highest-damage attack, or when a critical miss would waste a major resource.*
 
-![War Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/war-domain-divider.svg)
+![War Domain Divider](banners/war-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -114,7 +114,7 @@ When an ally within range makes an attack roll, you can use your **Reaction** to
 
 > *War God's Blessing doubles the value of your Channel Divinity. You're no longer just boosting your own attacks — you're the party's guaranteed hit insurance. A Rogue's Sneak Attack. A Paladin's Divine Smite setup. A Fighter's Action Surge. Any of these can be turned into a guaranteed hit with your reaction.*
 
-![War Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/war-domain-divider.svg)
+![War Domain Divider](banners/war-domain-divider.svg)
 
 ## Level 8 Features
 
@@ -126,7 +126,7 @@ At Level 8, your weapon attacks deal an extra **1d8 damage** of your deity's dam
 
 > *Divine Strike at Level 8 means your weapon attacks permanently deal bonus damage. Combined with War Priest Bonus Action attacks and Spirit Guardians, the War Domain Cleric puts out consistent damage every round.*
 
-![War Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/war-domain-divider.svg)
+![War Domain Divider](banners/war-domain-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -149,7 +149,7 @@ SpellProperties: IF(not HasPassive('ExtraAttack')
 ```
 The triple Extra Attack check ensures War Priest deactivates at any level of Extra Attack progression — Fighter 5, Fighter 11, Fighter 20. Clean multiclass behavior without edge cases.
 
-![War Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/war-domain-divider.svg)
+![War Domain Divider](banners/war-domain-divider.svg)
 
 ## 🎯 Playstyle Summary
 

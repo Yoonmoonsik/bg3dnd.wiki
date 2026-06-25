@@ -1,8 +1,8 @@
-![Cleric Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/cleric-banner.svg)
+﻿![Cleric Banner](banners/cleric-banner.svg)
 
 <div align="center">
 
-![Cleric Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/cleric-badge.svg)
+![Cleric Badge](banners/cleric-badge.svg)
 
 </div>
 
@@ -20,7 +20,7 @@ The Cleric is a **full spellcaster** that channels divine power granted by a dei
 
 This is not a class that waits to become useful. From Level 1, you have heavy armor, spellcasting, and a mechanical identity. From Level 3, your Domain makes you something specific — a healer, a destroyer, an infiltrator, a scholar, or something the enemy has never seen before.
 
-![Cleric Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/cleric-divider.svg)
+![Cleric Divider](banners/cleric-divider.svg)
 
 ## Core Traits
 
@@ -34,7 +34,7 @@ This is not a class that waits to become useful. From Level 1, you have heavy ar
 | **Skill Proficiencies** | Choose 2 from: History · Insight · Medicine · Persuasion · Religion |
 | **Subclass** | Unlocks at Level 3 (Divine Domain) |
 
-![Cleric Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/cleric-divider.svg)
+![Cleric Divider](banners/cleric-divider.svg)
 
 ## Class Features
 
@@ -93,7 +93,7 @@ Choose one option that enhances your attacks with divine power:
 
 > *Blessed Strikes is a passive power boost that rewards your primary stat investment. Wisdom is never wasted on a Cleric.*
 
-![Cleric Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/cleric-divider.svg)
+![Cleric Divider](banners/cleric-divider.svg)
 
 ## 🏛️ Divine Domains
 
@@ -113,7 +113,7 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 | **Trickery Domain** | Deception · Stealth · Illusion | [[Trickery]] |
 | **War Domain** | Combat · Strength · Victory | [[War]] |
 
-![Cleric Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/cleric-divider.svg)
+![Cleric Divider](banners/cleric-divider.svg)
 
 ## 🎯 Playstyle Notes
 

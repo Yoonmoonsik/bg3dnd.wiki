@@ -1,8 +1,8 @@
-![Knowledge Domain Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/knowledge-domain-banner.svg)
+﻿![Knowledge Domain Banner](banners/knowledge-domain-banner.svg)
 
 <div align="center">
 
-![Knowledge Domain Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/knowledge-domain-badge.svg)
+![Knowledge Domain Badge](banners/knowledge-domain-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ This is the most **versatile and intellectually powerful** Cleric subclass in th
 
 This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 9, and a spell list that includes two spells — **Mind Spike** and **Synaptic Static** — that no other Cleric Domain can access.
 
-![Knowledge Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/knowledge-domain-divider.svg)
+![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
 
 ## Class Features
 
@@ -37,7 +37,7 @@ This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 
 | 7 | Knowledge Domain Spells (expanded) |
 | 9 | Knowledge Domain Spells (expanded) |
 
-![Knowledge Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/knowledge-domain-divider.svg)
+![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
 
 ## Level 1 Features
 
@@ -51,7 +51,7 @@ More importantly, you gain **Expertise** in those same two skills — doubling y
 
 > *From Level 1, you are the party's authority on arcane, historical, natural, and religious knowledge. Not just competent — expert. Before combat even starts, you've already provided value.*
 
-![Knowledge Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/knowledge-domain-divider.svg)
+![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -86,7 +86,7 @@ At Level 3, in addition to the skills from Blessings of Knowledge, you choose **
 
 > *By Level 3, a Knowledge Domain Cleric can have Expertise in 4 skills. That is more skill mastery than most dedicated skill classes achieve at this level.*
 
-![Knowledge Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/knowledge-domain-divider.svg)
+![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -105,7 +105,7 @@ Unfettered Mind enhances your Channel Divinity and psychic spells with a persist
 
 > *Unfettered Mind turns information gathering into battlefield control. A Charmed creature doesn't attack you. It answers your questions. In the right encounter, this feature ends a fight without a single spell slot spent.*
 
-![Knowledge Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/knowledge-domain-divider.svg)
+![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -126,7 +126,7 @@ Bard SLevel 5 List → added Target_SynapticStatic
 ```
 This commit also added Synaptic Static to the **Bard's Level 5 spell list** — meaning the Knowledge Domain Cleric and the Bard are now the two classes with this spell as an always-available option.
 
-![Knowledge Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/knowledge-domain-divider.svg)
+![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
 
 ## 🎯 Playstyle Summary
 

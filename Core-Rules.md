@@ -1,6 +1,6 @@
-<div align="center">
+﻿<div align="center">
 
-![02_core_rules](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/02_core_rules.svg)
+![02_core_rules](banners/02_core_rules.svg)
 
 </div>
 

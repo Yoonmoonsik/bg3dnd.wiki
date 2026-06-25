@@ -1,6 +1,6 @@
-<div align="center">
+﻿<div align="center">
 
-![Illrigger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/illrigger-banner.svg)
+![Illrigger Banner](banners/illrigger-banner.svg)
 
 </div>
 
@@ -97,7 +97,7 @@ Your Interdict now deals additional psychic damage whenever the target fails a s
 
 <div align="center">
 
-![Subclasses](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/illrigger-subclass.svg)
+![Subclasses](banners/illrigger-subclass.svg)
 
 </div>
 
@@ -165,7 +165,7 @@ The Shadowmaster does not announce their presence. They do not issue warnings. T
 
 <div align="center">
 
-![Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/illrigger-divider.svg)
+![Divider](banners/illrigger-divider.svg)
 
 *Part of the [DnD 5.5e All-in-One BEYOND](https://github.com/Yoonmoonsik/dnd55e) mod.*
 *For the full changelog and documentation, visit the [Wiki](https://github.com/Yoonmoonsik/dnd55e/wiki).*

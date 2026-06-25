@@ -1,8 +1,8 @@
-![Four Elements Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/four-elements-banner.svg)
+﻿![Four Elements Banner](banners/four-elements-banner.svg)
 
 <div align="center">
 
-![Four Elements Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/four-elements-badge.svg)
+![Four Elements Badge](banners/four-elements-badge.svg)
 
 </div>
 
@@ -20,7 +20,7 @@ The Way of the Four Elements is a **Monk subclass** built around elemental attun
 
 This is the most **visually dramatic** Monk subclass in the mod, and one of the most unique mechanically — your attunement choice at Level 3 defines your elemental identity for the rest of the subclass's progression.
 
-![Four Elements Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/four-elements-divider.svg)
+![Four Elements Divider](banners/four-elements-divider.svg)
 
 ## Class Features
 
@@ -32,7 +32,7 @@ This is the most **visually dramatic** Monk subclass in the mod, and one of the 
 | 6 | Elemental Burst |
 | 11 | Elemental Disciplines (expanded) |
 
-![Four Elements Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/four-elements-divider.svg)
+![Four Elements Divider](banners/four-elements-divider.svg)
 
 ## Level 3 Features
 
@@ -56,7 +56,7 @@ Each attunement has been given completely new visual effects in the VFX update c
 
 Each attunement adds the corresponding damage type to your unarmed strikes — synergizing with **Ki-Empowered Strikes** (which ignores Bludgeoning resistance) to create a character that bypasses multiple resistance categories simultaneously.
 
-![Four Elements Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/four-elements-divider.svg)
+![Four Elements Divider](banners/four-elements-divider.svg)
 
 ## Level 6 Features
 
@@ -73,7 +73,7 @@ Spend **2 Ki Points** as an Action to release a burst of your attuned element in
 
 > *Elemental Burst is a radius AoE that uses your own position as the center. It rewards fighting in melee where the Four Elements Monk naturally operates. Surround yourself with enemies and detonate.*
 
-![Four Elements Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/four-elements-divider.svg)
+![Four Elements Divider](banners/four-elements-divider.svg)
 
 ## Level 11 Features
 
@@ -83,7 +83,7 @@ At Level 11, your elemental mastery expands with new disciplines that apply your
 
 > *The specific disciplines available depend on your chosen attunement. Each element gains unique Level 11 options that no other attunement shares.*
 
-![Four Elements Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/four-elements-divider.svg)
+![Four Elements Divider](banners/four-elements-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -100,7 +100,7 @@ The VFX update (commit `5ec9dd2`) was specifically focused on visual polish for 
 
 The underlying mechanical implementation uses a single `ElementalAttunement` passive that checks which attunement is active and routes damage type accordingly — clean, scalable architecture that allows new elements to be added without restructuring the entire system.
 
-![Four Elements Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/four-elements-divider.svg)
+![Four Elements Divider](banners/four-elements-divider.svg)
 
 ## 🎯 Playstyle Summary
 

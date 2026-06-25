@@ -1,8 +1,8 @@
-![Eldritch Invocations Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/eldritch-invocations-banner.svg)
+﻿![Eldritch Invocations Banner](banners/eldritch-invocations-banner.svg)
 
 <div align="center">
 
-![Eldritch Invocations Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/eldritch-invocations-badge.svg)
+![Eldritch Invocations Badge](banners/eldritch-invocations-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ In the 2024 PHB rework, **Pact Boons** (Blade, Chain, Tome) are now part of the 
 
 Every Warlock selects **1 Invocation at Level 1**, then gains additional choices at Levels 2, 5, 7, 9, and 12. The pool grows with each level — higher-level Invocations require minimum Warlock levels to access.
 
-![Eldritch Invocations Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/eldritch-invocations-divider.svg)
+![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ## Invocation Unlock Schedule
 
@@ -37,7 +37,7 @@ Every Warlock selects **1 Invocation at Level 1**, then gains additional choices
 
 > *The key change from the base game: at Level 1, you already choose a Pact Boon AND an Invocation. By Level 2, you have three choices active. The Warlock's full identity is present from the very first session.*
 
-![Eldritch Invocations Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/eldritch-invocations-divider.svg)
+![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ## 🔮 Level 1 Invocations
 
@@ -70,7 +70,7 @@ Gain proficiency in **Deception** and **Persuasion**. Your patron's influence ma
 **Eldritch Mind** (`EldritchMind`)
 Gain **Advantage on Concentration saving throws**. Essential for any Warlock who relies on concentration spells in melee range.
 
-![Eldritch Invocations Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/eldritch-invocations-divider.svg)
+![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ## ⚡ Level 2 Invocations
 
@@ -99,7 +99,7 @@ When Eldritch Blast hits, push the target **10 feet** away from you. With multip
 **Thief of Five Fates** (`ThiefOfFiveFates`)
 Cast *Bane* once per rest without expending a spell slot. Three targets roll saving throws with a -1d4 penalty on all future rolls for 1 minute.
 
-![Eldritch Invocations Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/eldritch-invocations-divider.svg)
+![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ## 🌑 Level 5 Invocations
 
@@ -131,7 +131,7 @@ When in **dim light or darkness**, become **Invisible** as an Action. The invisi
 **Sign of Ill Omen** (`SignOfIllOmen`)
 Cast *Bestow Curse* once per rest using a Warlock spell slot. A powerful debuff that imposes Disadvantage or deals extra necrotic damage for up to 1 minute.
 
-![Eldritch Invocations Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/eldritch-invocations-divider.svg)
+![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ## 👁️ Level 7 Invocations
 
@@ -146,7 +146,7 @@ Cast *Polymorph* once per rest using a spell slot. Transform a creature into a h
 **Whispers of the Grave** (`WhispersOfTheGrave`)
 Cast *Speak with Dead* at will — no spell slot required. Unlimited conversations with corpses for information gathering.
 
-![Eldritch Invocations Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/eldritch-invocations-divider.svg)
+![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ## 💀 Level 9 Invocations
 
@@ -161,7 +161,7 @@ When an ally drops to 0 HP, they instead drop to **1 HP** — once per rest. Pas
 **Minions of Chaos** (`MinionsOfChaos`)
 Cast *Conjure Elemental* once per rest using a spell slot. Summon a powerful elemental to fight alongside you for 1 hour.
 
-![Eldritch Invocations Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/eldritch-invocations-divider.svg)
+![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ## ⚔️ Level 12 Invocations
 
@@ -170,7 +170,7 @@ Cast *Conjure Elemental* once per rest using a spell slot. Summon a powerful ele
 **Devouring Blade** (`DevouringBlade`)
 The pinnacle Blade Warlock Invocation. Enhances your Pact weapon attacks with additional effects — the weapon literally consumes what it strikes, dealing enhanced damage and applying debilitating conditions.
 
-![Eldritch Invocations Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/eldritch-invocations-divider.svg)
+![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -193,7 +193,7 @@ Additionally, **Magical Cunning** (`Shout_MagicalCunning`) was added as a spell 
 
 The **Pact Boon** was removed from the Level 3 `SelectPassives(PactBoon)` selector and moved into the Level 1 Invocation pool — meaning Pact Boon is now selected at Level 1 as part of your first Invocation choice.
 
-![Eldritch Invocations Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/eldritch-invocations-divider.svg)
+![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ## 🎯 Build Recommendations
 

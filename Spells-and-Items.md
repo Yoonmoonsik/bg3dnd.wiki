@@ -1,4 +1,4 @@
-# ![12_spells_items](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/12_spells_items.svg)
+﻿# ![12_spells_items](banners/12_spells_items.svg)
 
 Over **60 new and revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 

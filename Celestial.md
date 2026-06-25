@@ -1,8 +1,8 @@
-![Celestial Patron Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/celestial-patron-banner.svg)
+﻿![Celestial Patron Banner](banners/celestial-patron-banner.svg)
 
 <div align="center">
 
-![Celestial Patron Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/celestial-patron-badge.svg)
+![Celestial Patron Badge](banners/celestial-patron-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ This is the only Warlock subclass in the mod with a dedicated healing resource: 
 
 The Celestial Patron is the answer to "can a Warlock support a party?" The answer is yes — without sacrificing the class's identity.
 
-![Celestial Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/celestial-patron-divider.svg)
+![Celestial Patron Divider](banners/celestial-patron-divider.svg)
 
 ## Class Features
 
@@ -41,7 +41,7 @@ The Celestial Patron is the answer to "can a Warlock support a party?" The answe
 | 11 | +1 Healing Light charge |
 | 12 | +1 Healing Light charge |
 
-![Celestial Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/celestial-patron-divider.svg)
+![Celestial Patron Divider](banners/celestial-patron-divider.svg)
 
 ## Level 3 Features
 
@@ -81,7 +81,7 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 >
 > *The resource panel shows your current charges, making triage decisions visible and explicit.*
 
-![Celestial Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/celestial-patron-divider.svg)
+![Celestial Patron Divider](banners/celestial-patron-divider.svg)
 
 ## Level 6 Features
 
@@ -96,7 +96,7 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 
 > *Radiant Soul stacks Charisma into every radiant spell you cast. Sacred Flame, Guiding Bolt, Wall of Fire — all gain your Charisma modifier as bonus damage. Since Charisma is already your spellcasting ability and primary stat, this is pure additive value with no extra investment required.*
 
-![Celestial Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/celestial-patron-divider.svg)
+![Celestial Patron Divider](banners/celestial-patron-divider.svg)
 
 ## Level 10 Features
 
@@ -115,7 +115,7 @@ SpellProperties: ApplyStatus(CELESTIAL_RESILIENCE,100,-1)
 
 > *Celestial Resilience is a protective AoE buff that covers your entire nearby party in one action. The status persists until removed — it is not a time-limited effect. Short Rest replenishment means you can use it once between encounters, making it reliable pre-combat preparation for every fight.*
 
-![Celestial Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/celestial-patron-divider.svg)
+![Celestial Patron Divider](banners/celestial-patron-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -140,7 +140,7 @@ Level 5:  ActionResource(HealingLight,1,0)
 ```
 Each level adds exactly 1 charge via a separate `Boosts` entry — clean and explicit scaling that makes the resource predictable at every level.
 
-![Celestial Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/celestial-patron-divider.svg)
+![Celestial Patron Divider](banners/celestial-patron-divider.svg)
 
 ## 🎯 Playstyle Summary
 

@@ -1,8 +1,8 @@
-<div align="center">
+﻿<div align="center">
 
-![Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/banner1.svg)
+![Banner](banners/banner1.svg)
 
-![Badges](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/badges.svg)
+![Badges](banners/badges.svg)
 
 </div>
 

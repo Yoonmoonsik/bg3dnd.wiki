@@ -1,4 +1,4 @@
-﻿![03_class_overhaul](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/03_class_overhaul.svg)
+﻿![03_class_overhaul](banners/03_class_overhaul.svg)
 
 🧙 All 12 base classes have been fully redesigned to match the **2024 Player's Handbook** standards. Every subclass now unlocks at **Level 3** for unified progression across all classes.
 

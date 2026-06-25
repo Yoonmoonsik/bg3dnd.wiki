@@ -1,8 +1,8 @@
-![Life Domain Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/life-domain-banner.svg)
+﻿![Life Domain Banner](banners/life-domain-banner.svg)
 
 <div align="center">
 
-![Life Domain Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/life-domain-badge.svg)
+![Life Domain Badge](banners/life-domain-badge.svg)
 
 </div>
 
@@ -20,7 +20,7 @@ The Life Domain is the **definitive healing Cleric subclass** — rebuilt for th
 
 This rework gives the Life Domain two new passives — **Disciple of Life** and **Blessed Healer** — and a completely new **Preserve Life** Channel Divinity with six scaling variants that distribute healing intelligently across multiple targets. This is not the passive "add 2+spell level to healing" you might remember. This is a system.
 
-![Life Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/life-domain-divider.svg)
+![Life Domain Divider](banners/life-domain-divider.svg)
 
 ## Class Features
 
@@ -35,7 +35,7 @@ This rework gives the Life Domain two new passives — **Disciple of Life** and 
 | 7 | Life Domain Spells (expanded) |
 | 9 | Life Domain Spells (expanded) |
 
-![Life Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/life-domain-divider.svg)
+![Life Domain Divider](banners/life-domain-divider.svg)
 
 ## Level 1 Features
 
@@ -48,7 +48,7 @@ The Life Domain is unique among Domains in that it grants Domain spells **from L
 
 > *Most Domains give you spells at Level 3. The Life Domain gives you two of the most useful spells in the game from character creation. Before you even have a Channel Divinity, you have more healing available than any other Cleric.*
 
-![Life Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/life-domain-divider.svg)
+![Life Domain Divider](banners/life-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -104,7 +104,7 @@ When you cast a healing spell, Disciple of Life adds bonus healing on top of the
 
 The action costs **1 ActionPoint + 1 ChannelDivinity charge** — meaning it competes with your attack, but not with your spells.
 
-![Life Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/life-domain-divider.svg)
+![Life Domain Divider](banners/life-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -118,7 +118,7 @@ When you cast a healing spell that restores HP to another creature, you also **r
 
 > *Blessed Healer changes the math of playing a healer. You no longer drain yourself to keep others alive. The act of healing others sustains you. At higher levels, in long fights, this can be the difference between staying in the battle and going down.*
 
-![Life Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/life-domain-divider.svg)
+![Life Domain Divider](banners/life-domain-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -139,7 +139,7 @@ TargetConditions: Character() and not Dead() and Blooded()
 ```
 The `Blooded()` condition check means Preserve Life is **exclusively a triage tool** — it cannot be used on full-health allies. This is intentional design: the Life Domain rewards reading who needs help, not pre-healing.
 
-![Life Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/life-domain-divider.svg)
+![Life Domain Divider](banners/life-domain-divider.svg)
 
 ## 🎯 Playstyle Summary
 

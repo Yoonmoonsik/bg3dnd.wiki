@@ -1,8 +1,8 @@
-![Open Hand Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/open-hand-banner.svg)
+﻿![Open Hand Banner](banners/open-hand-banner.svg)
 
 <div align="center">
 
-![Open Hand Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/open-hand-badge.svg)
+![Open Hand Badge](banners/open-hand-badge.svg)
 
 </div>
 
@@ -20,7 +20,7 @@ The Way of the Open Hand is the **definitive control Monk subclass**. Where othe
 
 This rework gives the Open Hand three distinct Flurry variants at Level 3, a Wisdom-scaling heal at Level 6, and at Level 11 a passive that makes Step of the Wind completely free. It is the subclass that rewards knowing exactly where every enemy should be standing.
 
-![Open Hand Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/open-hand-divider.svg)
+![Open Hand Divider](banners/open-hand-divider.svg)
 
 ## Class Features
 
@@ -32,7 +32,7 @@ This rework gives the Open Hand three distinct Flurry variants at Level 3, a Wis
 | 6 | Wholeness of Body |
 | 11 | Fleet Step |
 
-![Open Hand Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/open-hand-divider.svg)
+![Open Hand Divider](banners/open-hand-divider.svg)
 
 ## Level 3 Features
 
@@ -57,7 +57,7 @@ The target is inflicted with `OPEN_HAND_NO_REACTIONS` — they **cannot use reac
 
 > *No Reactions removes opportunity attacks, Counterspell, Shield, and any other reaction the enemy was planning to use. In the right moment — before a critical spell or a flanking repositioning — this is worth more than the damage.*
 
-![Open Hand Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/open-hand-divider.svg)
+![Open Hand Divider](banners/open-hand-divider.svg)
 
 ## Level 6 Features
 
@@ -79,7 +79,7 @@ The heal scales with Wisdom — the same scaling pattern as Warding Flare charge
 
 > *Wholeness of Body is not a combat-changing heal. It is sustainability — the difference between entering the next fight at 40% HP and entering it at 70%. It refreshes on Short Rest, meaning you can use it every encounter.*
 
-![Open Hand Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/open-hand-divider.svg)
+![Open Hand Divider](banners/open-hand-divider.svg)
 
 ## Level 11 Features
 
@@ -91,7 +91,7 @@ At Level 11, **Step of the Wind no longer costs a Bonus Action**. You can Diseng
 
 > *Fleet Step fundamentally changes your action economy at Level 11. You used to choose between movement and Flurry. Now you have both. Every turn.*
 
-![Open Hand Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/open-hand-divider.svg)
+![Open Hand Divider](banners/open-hand-divider.svg)
 
 ## 🎯 Playstyle Summary
 

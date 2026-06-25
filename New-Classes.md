@@ -1,10 +1,10 @@
-![04_new_classes](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/04_new_classes.svg)
+﻿![04_new_classes](banners/04_new_classes.svg)
 
 Three entirely new classes have been added to Baldur's Gate 3 — not reworks of existing ones, but full original classes with their own mechanics, subclasses, and progression.
 
 ---
 
-## ![05_gunslinger](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/05_gunslinger.svg)
+## ![05_gunslinger](banners/05_gunslinger.svg)
 
 *Risk is in a Gunslinger's blood. Bold renegades who forge their own path with dangerous firearms — surviving by wits, split-second timing, and a considerable amount of luck.*
 
@@ -30,7 +30,7 @@ Gunslingers are a full martial class built around **firearms**, the **Risk** res
 
 ---
 
-## ![06_illrigger](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/06_illrigger.svg)
+## ![06_illrigger](banners/06_illrigger.svg)
 
 *Knights, assassins, and terror-commandos of Hell. Illriggers carry out their archdevil's infernal will — commanding the battlefield through a unique Seal system.*
 
@@ -57,7 +57,7 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 
 ---
 
-## ![07_artificer](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/07_artificer.svg)
+## ![07_artificer](banners/07_artificer.svg)
 
 *Masters of magical invention. Artificers use their genius to create wonders — and to turn those wonders into weapons.*
 
@@ -82,7 +82,7 @@ The Artificer is a half-caster class that combines spellcasting with magical ite
 | **Artillerist** | Eldritch Cannon, Arcane Firearm, Explosive Cannon. |
 
 ---
-## ![13_coming_soon](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/13_coming_soon.svg)
+## ![13_coming_soon](banners/13_coming_soon.svg)
 
 | CLASS | STATUS |
 | :--- | :--- |

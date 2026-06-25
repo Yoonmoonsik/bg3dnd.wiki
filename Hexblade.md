@@ -1,8 +1,8 @@
-![Hexblade Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/hexblade-banner.svg)
+﻿![Hexblade Banner](banners/hexblade-banner.svg)
 
 <div align="center">
 
-![Hexblade Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/hexblade-badge.svg)
+![Hexblade Badge](banners/hexblade-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ This rework gives the Hexblade a complete mechanical identity centered on a new 
 
 This is no longer a subclass that frontloads one good feature. It has a full progression from Level 3 to Level 10 with meaningful choices at every step.
 
-![Hexblade Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/hexblade-divider.svg)
+![Hexblade Divider](banners/hexblade-divider.svg)
 
 ## Class Features
 
@@ -34,7 +34,7 @@ This is no longer a subclass that frontloads one good feature. It has a full pro
 | 6 | Life Stealer · Hungering Hex |
 | 10 | Armor of Hexes |
 
-![Hexblade Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/hexblade-divider.svg)
+![Hexblade Divider](banners/hexblade-divider.svg)
 
 ## Level 3 Features
 
@@ -94,7 +94,7 @@ When you hit a Hexed target, apply `STYMYING_MARK` — a status that impairs the
 
 *More control-focused than the other two. Use this when battlefield control matters more than raw punishment.*
 
-![Hexblade Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/hexblade-divider.svg)
+![Hexblade Divider](banners/hexblade-divider.svg)
 
 ## Level 6 Features
 
@@ -120,7 +120,7 @@ When you miss an attack against a **Hexed target**, the miss is not wasted — y
 
 This passive is hidden — it works automatically in the background without cluttering your hotbar. It rewards focusing your Hex on priority targets and finishing them yourself.
 
-![Hexblade Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/hexblade-divider.svg)
+![Hexblade Divider](banners/hexblade-divider.svg)
 
 ## Level 10 Features
 
@@ -149,7 +149,7 @@ The number of `ArmorOfHexes` charges scales identically to Hexblade Manifest:
 
 > *At high Charisma, Armor of Hexes can absorb enormous amounts of damage over the course of a long fight. This is a melee subclass that can now survive being in melee.*
 
-![Hexblade Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/hexblade-divider.svg)
+![Hexblade Divider](banners/hexblade-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -165,7 +165,7 @@ This rework introduced **16 new files** and **447 lines** of implementation acro
 
 > The toggle system (`ToggleGroup: Hexblade_3_DrainingSlash`) ensures only one Mark Effect is active at a time — this is enforced at the engine level, not through UI tricks.
 
-![Hexblade Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/hexblade-divider.svg)
+![Hexblade Divider](banners/hexblade-divider.svg)
 
 ## 🎯 Playstyle Summary
 

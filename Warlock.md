@@ -1,8 +1,8 @@
-![Warlock Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/warlock-banner.svg)
+﻿![Warlock Banner](banners/warlock-banner.svg)
 
 <div align="center">
 
-![Warlock Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/warlock-badge.svg)
+![Warlock Badge](banners/warlock-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ Rebuilt for the 2024 PHB, the Warlock now gains **Eldritch Invocations from Leve
 
 The Warlock is also the only class in the mod with **Shadow Blade** added to its spell list — a Level 2 psychic weapon spell that creates a sword of solidified shadow.
 
-![Warlock Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/warlock-divider.svg)
+![Warlock Divider](banners/warlock-divider.svg)
 
 ## Core Traits
 
@@ -36,7 +36,7 @@ The Warlock is also the only class in the mod with **Shadow Blade** added to its
 | **Subclass** | Unlocks at Level 3 (Otherworldly Patron) |
 | **Spell Slots** | 1 slot (Lvl 1) → 2 slots (Lvl 2+), all at highest available level |
 
-![Warlock Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/warlock-divider.svg)
+![Warlock Divider](banners/warlock-divider.svg)
 
 ## Class Features
 
@@ -127,7 +127,7 @@ Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or
 
 > *Shadow Blade gives Pact of the Blade Warlocks a powerful alternative weapon that synergizes with the class's darkness-adjacent identity.*
 
-![Warlock Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/warlock-divider.svg)
+![Warlock Divider](banners/warlock-divider.svg)
 
 ## 👁️ Otherworldly Patrons
 
@@ -142,7 +142,7 @@ Your Patron is chosen at **Level 3** and defines everything about your Warlock's
 | **Hexblade Patron** | Shadow pact · Cursed blade · Void Manifest | [[Hexblade]] |
 | **Undead Patron** | Form of Dread · Grave Touched · Necrotic Husk | [[Undead]] |
 
-![Warlock Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/warlock-divider.svg)
+![Warlock Divider](banners/warlock-divider.svg)
 
 ## 🎯 Playstyle Notes
 

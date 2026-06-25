@@ -1,8 +1,8 @@
-![Trickery Domain Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/trickery-domain-banner.svg)
+﻿![Trickery Domain Banner](banners/trickery-domain-banner.svg)
 
 <div align="center">
 
-![Trickery Domain Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/trickery-domain-badge.svg)
+![Trickery Domain Badge](banners/trickery-domain-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ This rework gives the Trickery Domain a fully implemented **Invoke Duplicity** C
 
 The Trickery Domain is the only Cleric subclass that rewards **moving around the battlefield** rather than holding a position.
 
-![Trickery Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/trickery-domain-divider.svg)
+![Trickery Domain Divider](banners/trickery-domain-divider.svg)
 
 ## Class Features
 
@@ -36,7 +36,7 @@ The Trickery Domain is the only Cleric subclass that rewards **moving around the
 | 7 | Trickery Domain Spells (expanded) |
 | 9 | Trickery Domain Spells (expanded) |
 
-![Trickery Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/trickery-domain-divider.svg)
+![Trickery Domain Divider](banners/trickery-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -90,7 +90,7 @@ The duplicate:
 
 The `MinorIllusion` character definition removes all damage resistances from the duplicate — it has **no resistances inherited from you**. A creature that destroys the duplicate does so cleanly, without benefiting from your defensive traits.
 
-![Trickery Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/trickery-domain-divider.svg)
+![Trickery Domain Divider](banners/trickery-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -126,7 +126,7 @@ Gained at Level 6 via a dedicated spell list entry. Cloak of Shadows lets you ca
 
 > *Cloak of Shadows is your get-out-of-danger tool. When things go wrong, when you're targeted, when the battlefield position is untenable — disappear. The Trickery Domain always has an exit.*
 
-![Trickery Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/trickery-domain-divider.svg)
+![Trickery Domain Divider](banners/trickery-domain-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -148,7 +148,7 @@ TargetConditions: Tagged('ACT1_HAG_ILLUSION')
 ```
 The duplicate is tagged with `ACT1_HAG_ILLUSION` — the same tag used by hag illusions in Act 1. This is a clever reuse of existing engine infrastructure to identify illusory duplicates without creating a new tag system.
 
-![Trickery Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/trickery-domain-divider.svg)
+![Trickery Domain Divider](banners/trickery-domain-divider.svg)
 
 ## 🎯 Playstyle Summary
 

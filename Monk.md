@@ -1,8 +1,8 @@
-![Monk Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/monk-banner.svg)
+﻿![Monk Banner](banners/monk-banner.svg)
 
 <div align="center">
 
-![Monk Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/monk-badge.svg)
+![Monk Badge](banners/monk-badge.svg)
 
 </div>
 
@@ -20,7 +20,7 @@ The Monk is a **full martial class** that channels Ki — pure physical and spir
 
 Rebuilt for the 2024 PHB, the Monk now operates on a fundamentally revised action economy. **Ki Points** remain the core resource, but every feature has been recalibrated — Flurry of Blows scales in hit count, Deflect Missiles gains a return attack, Uncanny Metabolism can restore all Ki at once, and Unarmored Movement scales through three tiers. The Monk is no longer a class that front-loads its best features at Level 5 and then plateaus. It builds continuously through Level 12.
 
-![Monk Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/monk-divider.svg)
+![Monk Divider](banners/monk-divider.svg)
 
 ## Core Traits
 
@@ -34,7 +34,7 @@ Rebuilt for the 2024 PHB, the Monk now operates on a fundamentally revised actio
 | **Unarmored Defense** | 10 + Dex modifier + Wis modifier |
 | **Subclass** | Unlocks at Level 3 (Monastic Tradition) |
 
-![Monk Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/monk-divider.svg)
+![Monk Divider](banners/monk-divider.svg)
 
 ## Class Features
 
@@ -125,7 +125,7 @@ Your speed increases progressively as you level:
 
 Gained at Level 6. Your unarmed strikes count as magical for the purpose of overcoming resistance. Specifically: your barehanded, unarmored strikes **ignore Bludgeoning resistance**.
 
-![Monk Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/monk-divider.svg)
+![Monk Divider](banners/monk-divider.svg)
 
 ## 🧘 Monastic Traditions
 
@@ -138,7 +138,7 @@ Your Tradition is chosen at **Level 3** and defines your Monk's combat identity 
 | **Way of the Four Elements** | Elemental Attunement · Aura Combat | [[Way of the Four Elements]] |
 | **Way of the Kensei** | Weapon Mastery · Precision · Sword Saint | [[Way of the Kensei]] |
 
-![Monk Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/monk-divider.svg)
+![Monk Divider](banners/monk-divider.svg)
 
 ## 🎯 Playstyle Notes
 

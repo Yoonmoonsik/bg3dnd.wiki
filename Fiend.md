@@ -1,8 +1,8 @@
-![Fiend Patron Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/fiend-patron-banner.svg)
+﻿![Fiend Patron Banner](banners/fiend-patron-banner.svg)
 
 <div align="center">
 
-![Fiend Patron Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/fiend-patron-badge.svg)
+![Fiend Patron Badge](banners/fiend-patron-badge.svg)
 
 </div>
 
@@ -20,7 +20,7 @@ The Fiend Patron is a **Warlock subclass** built around a pact with a being from
 
 This subclass centers on **Dark One's Blessing** — a passive that grants Temporary HP whenever an enemy dies near you — alongside **Dark One's Own Luck** (a guaranteed bonus to a critical roll once per rest) and **Fiendish Resilience** (adaptive damage resistance). Together, these features make the Fiend Patron one of the most **survivable** Warlock subclasses, sustained directly by combat itself.
 
-![Fiend Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/fiend-patron-divider.svg)
+![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
 ## Class Features
 
@@ -32,7 +32,7 @@ This subclass centers on **Dark One's Blessing** — a passive that grants Tempo
 | 6 | Dark One's Own Luck |
 | 10 | Fiendish Resilience |
 
-![Fiend Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/fiend-patron-divider.svg)
+![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
 ## Level 3 Features
 
@@ -60,7 +60,7 @@ Temporary HP: Charisma modifier + Warlock level
 
 > *Dark One's Blessing means every enemy that dies within 10 feet of you makes you tankier. In a fight against multiple weak enemies, this can stack significant Temporary HP before the encounter even reaches its midpoint. The closer you fight, the more you benefit — this is a Fiend Patron that wants to be near the action, not behind it.*
 
-![Fiend Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/fiend-patron-divider.svg)
+![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
 ## Level 6 Features
 
@@ -72,7 +72,7 @@ Once per rest, when you make an ability check or saving throw, you can add **1d1
 
 > *Dark One's Own Luck is a guaranteed safety net — declared after the dice lands, so you only use it when you know it's needed. A failed Concentration save becomes a success. A narrow miss on a Death saving throw becomes a stabilization. One use per rest means it has to count.*
 
-![Fiend Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/fiend-patron-divider.svg)
+![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
 ## Level 10 Features
 
@@ -84,7 +84,7 @@ Choose one damage type after completing a rest. You gain **Resistance to that da
 
 > *Fiendish Resilience is adaptive armor based on prediction. Walking into a dragon's lair? Choose its breath damage type. Heading into an undead crypt? Choose Necrotic. The Fiend Patron rewards scouting and planning — choose correctly and an entire encounter becomes half as dangerous.*
 
-![Fiend Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/fiend-patron-divider.svg)
+![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -104,7 +104,7 @@ OnDeath trigger → ApplyStatus(OBSERVER_OBSERVER, DARK_ONES_BLESSING, 100, -1)
 
 This fix (along with whitespace corrections to two related `OnApplyFunctors` blocks) was bundled into the same commit that also added the **Eldritch Hex** system to the Great Old One Patron — both changes touched the same `Status_BOOST.stats` file.
 
-![Fiend Patron Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/fiend-patron-divider.svg)
+![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
 ## 🎯 Playstyle Summary
 

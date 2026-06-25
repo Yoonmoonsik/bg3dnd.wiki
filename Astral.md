@@ -1,8 +1,8 @@
-![Astral Domain Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/astral-domain-banner.svg)
+﻿![Astral Domain Banner](banners/astral-domain-banner.svg)
 
 <div align="center">
 
-![Astral Domain Badge](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/astral-domain-badge.svg)
+![Astral Domain Badge](banners/astral-domain-badge.svg)
 
 </div>
 
@@ -22,7 +22,7 @@ At Level 3 you gain **Create Void** — a Channel Divinity that deals force dama
 
 This is the most **tactically unique** Cleric subclass in the mod, and one of the few features in the game built entirely around repositioning rather than damage or healing.
 
-![Astral Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/astral-domain-divider.svg)
+![Astral Domain Divider](banners/astral-domain-divider.svg)
 
 ## Class Features
 
@@ -36,7 +36,7 @@ This is the most **tactically unique** Cleric subclass in the mod, and one of th
 | 7 | Astral Domain Spells (expanded) |
 | 9 | Astral Domain Spells (expanded) |
 
-![Astral Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/astral-domain-divider.svg)
+![Astral Domain Divider](banners/astral-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -92,7 +92,7 @@ Planar Reach charges appear on your action resource panel, giving you visible fe
 
 > *Planar Reach is the engine behind the Astral Domain. Every spatial feature costs it. Managing your charges — when to use Create Void, when to hold Planar Reach for Spatial Exchange — is the core decision space of this subclass.*
 
-![Astral Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/astral-domain-divider.svg)
+![Astral Domain Divider](banners/astral-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -119,7 +119,7 @@ Key differences from `Trickster's Transposition` (the Trickery Domain's version)
 >
 > *The applications are limited only by your imagination and the number of ChannelDivinity charges you have.*
 
-![Astral Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/astral-domain-divider.svg)
+![Astral Domain Divider](banners/astral-domain-divider.svg)
 
 ## 🔧 Technical Notes
 
@@ -142,7 +142,7 @@ SpellFail: DealDamage((1d8+ClassLevel(Cleric)/2),Force);
 ```
 The `Force(-4, TargetToEntity, Neutral)` call applies directional push toward the void's center point — negative value means pull/push inward rather than outward. `false, true` parameters control whether the push ignores terrain and whether it's applied in world space.
 
-![Astral Domain Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/astral-domain-divider.svg)
+![Astral Domain Divider](banners/astral-domain-divider.svg)
 
 ## 🎯 Playstyle Summary
 
