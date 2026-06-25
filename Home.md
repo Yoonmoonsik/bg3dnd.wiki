@@ -33,9 +33,7 @@ Track every change made to the mod — organized by type for easy navigation.
 
 | | Category | Description |
 |---|---|---|
-| 🔴 | [Bug Fixes](https://github.com/Yoonmoonsik/dnd55e/wiki/Bug-Fixes) | Corrections to Broken Mechanics, Spells and Passives |
 | 🟢 | [New Content](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Content) | New classes, Subclasses, Spells, Races, Feats, Weapons, and Mechanics |
-| ⚖️ | [Balance Changes](https://github.com/Yoonmoonsik/dnd55e/wiki/Balance-Changes) | Class Reworks, Spell Adjustments, Creature Stat Updates, and Mechanical Rebalancing.
 ---
 
 ## 📋 [[Core Rules]]
