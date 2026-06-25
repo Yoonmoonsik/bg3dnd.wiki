@@ -19,9 +19,7 @@
 
 ## ⚔️ What This Mod Does
 
-This mod is a **complete overhaul** of Baldur's Gate 3's ruleset to match the **2024 Player's Handbook (One D&D / 5.5e)**. Every mechanic, class, and feat has been rebuilt from the ground up — not patched on top of the original, but **rewritten**.
-
-> *"The most complete 5.5e ruleset overhaul for Baldur's Gate 3."*
+This mod updates Baldur's Gate 3's ruleset to match the **2024 Player's Handbook (5.5e)**.
 
 → For the full breakdown, see **[The Overhaul](https://github.com/Yoonmoonsik/dnd55e/wiki/The-Overhaul)**
 
@@ -57,7 +55,7 @@ This mod is a **complete overhaul** of Baldur's Gate 3's ruleset to match the **
 
 ### [Classes](https://github.com/Yoonmoonsik/dnd55e/wiki/Classes)
 
-Every base class has been **rebuilt from scratch** to match the 2024 PHB — not patched, rebuilt. Three brand new classes have also been added.
+All 12 PHB base classes updated to the 2024 PHB. Four new classes added.
 
 - All 12 PHB classes fully updated · **4 new classes:** Gunslinger · Illrigger · Artificer · Monster Hunter.
 - Subclasses revised and expanded · Full Extra Attack and multiclassing support
@@ -86,7 +84,7 @@ Every base class has been **rebuilt from scratch** to match the 2024 PHB — not
 
 ### [New Classes](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Classes)
 
-Three entirely original classes built from the ground up — new mechanics, new subclasses, new identity.
+Three new classes not in the PHB:
 
 [[Gunslinger]] · [[Illrigger]] · `Artificer`
 
@@ -111,7 +109,7 @@ The monsters you face play by the same rules you do — rebuilt for 5.5e.
 
 ### [Feats](https://github.com/Yoonmoonsik/dnd55e/wiki/Feats)
 
-**80+ feats** spanning five sourcebooks, all revised for the 5.5e design philosophy.
+**80+ feats** spanning five sourcebooks.
 
 - Player's Handbook 2024
 - Xanathar's Guide to Everything
