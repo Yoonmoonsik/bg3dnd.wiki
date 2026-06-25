@@ -44,7 +44,7 @@ Track every change made to the mod — organized by type for easy navigation.
 
 ## 📋 [[Core Rules]]
 
-| Rule | Status |
+| Rule | Status | Mecanic |
 |------|--------|--------|
 | Hit Point Dice | ✅ | [Check] |
 | Bloodied Condition | ✅ | [Check] |
