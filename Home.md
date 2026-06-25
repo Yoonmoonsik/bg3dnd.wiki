@@ -42,18 +42,18 @@ Track every change made to the mod — organized by type for easy navigation.
 
 ## 📋 [[Core Rules]]
 
-| Rule | Status | Mecanic |
+| Rule | Status | See Mecanic |
 |------|--------|--------|
-| Hit Point Dice | ✅ | Check |
-| Bloodied Condition | ✅ | Check |
-| Equipping Weapons | ✅ | Check |
-| Extra Attack (War Magic Integration) | ✅ | Check |
-| Heavy Armor Strength Requirement | ✅ | Check |
-| Heavy Weapon Ability Requirement | ✅ | Check |
+| Hit Point Dice | ✅ | In Progress |
+| Bloodied Condition | ✅ | In Progress |
+| Equipping Weapons | ✅ | In Progress |
+| Extra Attack (War Magic Integration) | ✅ | In Progress |
+| Heavy Armor Strength Requirement | ✅ | In Progress |
+| Heavy Weapon Ability Requirement | ✅ | In Progress |
 | Hiding | ✅ | Check |
-| One Spell Slot Spell per Turn | ✅ | Check |
-| Prone | ✅ | Check |
-| Weapon Mastery | ✅ | Check |
+| One Spell Slot Spell per Turn | ✅ | In Progress |
+| Prone | ✅ | In Progress |
+| Weapon Mastery | ✅ | In Progress |
 | Spell Scroll Restrictions | ✅ | [See Here!](https://github.com/Yoonmoonsik/dnd55e/wiki/Spell-Scroll-Restrictions) |
 
 ## 🎲 Common Actions Implemented
