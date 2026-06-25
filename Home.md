@@ -42,26 +42,28 @@ Track every change made to the mod — organized by type for easy navigation.
 
 ## 📋 [[Core Rules]]
 
-| Rule | Status | See Mecanic |
-|------|--------|--------|
-| Hit Point Dice | ✅ | In Progress |
-| Bloodied Condition | ✅ | In Progress |
-| Equipping Weapons | ✅ | In Progress |
-| Extra Attack (War Magic Integration) | ✅ | In Progress |
-| Heavy Armor Strength Requirement | ✅ | In Progress |
-| Heavy Weapon Ability Requirement | ✅ | In Progress |
-| Hiding | ✅ | In Progress |
-| One Spell Slot Spell per Turn | ✅ | In Progress |
-| Prone | ✅ | In Progress |
-| Weapon Mastery | ✅ | In Progress |
-| Spell Scroll Restrictions | ✅ | [See Here!](https://github.com/Yoonmoonsik/dnd55e/wiki/Spell-Scroll-Restrictions) |
+- Hit Point Dice
+- Bloodied Condition
+- Equipping Weapons
+- Extra Attack (War Magic Integration)
+- Heavy Armor Strength Requirement
+- Heavy Weapon Ability Requirement
+- Hiding
+- One Spell Slot per Turn
+- Prone
+- Spell Scroll Restrictions
+- Weapon Mastery
 
 ## 🎲 Common Actions Implemented
 
-`Distract` · `Dodge` · `Hide` · `Jump` · `Shove` · `Topple`
+- Distract
+- Dodge
+- Hide
+- Jump
+- Shove
+- Topple
 
 ---
-
 
 ## 🧙 Content Overview
 
