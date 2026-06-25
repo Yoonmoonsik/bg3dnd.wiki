@@ -1,5 +1,5 @@
 ﻿#
-![09_feats](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/09_feats.svg)
+![09_feats](banners/09_feats.svg)
 
 Over 80 feats are available, spanning multiple sourcebooks.
 
