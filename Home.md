@@ -27,14 +27,6 @@ This mod is a **complete overhaul** of Baldur's Gate 3's ruleset to match the **
 
 ---
 
-## 📜 Changelog
-
-Track every change made to the mod — organized by type for easy navigation.
-
-| | Category | Description |
-|---|---|---|
-| 🟢 | [New Content](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Content) | New classes, Subclasses, Spells, Races, Feats, Weapons, and Mechanics |
----
 
 ## 📋 [[Core Rules]]
 
