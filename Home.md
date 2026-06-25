@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 ![Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/banner1.svg)
 
@@ -8,196 +8,68 @@
 
 ---
 
-<div align="center">
+This mod updates Baldur's Gate 3's ruleset to match the 2024 Player's Handbook (5.5e).
 
-**BG3 was built on D&D 2014 rules.**
-**BG3 WITH THIS MOD runs on the official 2024 Player's Handbook.**
-
-</div>
+→ For the full breakdown, see **[[The Overhaul]]**
 
 ---
 
-## ⚔️ What This Mod Does
+## Wiki Pages
 
-This mod updates Baldur's Gate 3's ruleset to match the **2024 Player's Handbook (5.5e)**.
-
-→ For the full breakdown, see **[The Overhaul](https://github.com/Yoonmoonsik/dnd55e/wiki/The-Overhaul)**
-
----
-
-
-## 📋 [[Core Rules]]
-
-- Hit Point Dice
-- Bloodied Condition
-- Equipping Weapons
-- Extra Attack (War Magic Integration)
-- Heavy Armor Strength Requirement
-- Heavy Weapon Ability Requirement
-- Hiding
-- One Spell Slot per Turn
-- Prone
-- Spell Scroll Restrictions
-- Weapon Mastery
-
-## 🎲 Common Actions Implemented
-
-- Distract
-- Dodge
-- Hide
-- Jump
-- Shove
-- Topple
+| PAGE | WHAT YOU'LL FIND |
+| :--- | :--- |
+| [[The Overhaul]] | Full breakdown of every change — classes, feats, races, and more |
+| [[Core Rules]] | The foundational mechanics rebuilt for 5.5e |
+| [[Classes]] | All 12 base classes and their key 5.5e changes |
+| [[New Classes]] | Gunslinger, Illrigger, Artificer, and Monster Hunter |
+| [[Weapon Mastery]] | The new combat layer for all martial characters |
+| [[Feats]] | All 80+ feats organized by sourcebook |
+| [[Races]] | All reworked races and the 4 new ones |
+| [[Backgrounds]] | All 37 backgrounds with their Origin Feats |
+| [[Spells and Items]] | New spells, firearms, armor, and unique loot |
+| [[Localization and Compatibility]] | Languages, installation, and compatibility notes |
 
 ---
 
-## 🧙 Content Overview
-
-### [Classes](https://github.com/Yoonmoonsik/dnd55e/wiki/Classes)
-
-All 12 PHB base classes updated to the 2024 PHB. Four new classes added.
-
-- All 12 PHB classes fully updated · **4 new classes:** Gunslinger · Illrigger · Artificer · Monster Hunter.
-- Subclasses revised and expanded · Full Extra Attack and multiclassing support
-
-
-## 📋 View all subclasses by class</summary>
-
-| CLASS | SUBCLASSES |
-|---|---|
-| **Barbarian** | Berserker, Wildheart, Wild Magic, Zealot, Giant, World Tree |
-| **Bard** | Lore, Valour, Swords, Glamour, Moon |
-| **[[Cleric]]** | [[Life]], [[Apocalypse]], [[Astral]], Death, [[Grave]], [[Knowledge]], [[Light]], Nature, Tempest, [[Trickery]], [[War]] |
-| **Druid** | Land, Moon, Spore, Stars, Sea |
-| **Fighter** | Battle Master, Eldritch Knight, Champion, Arcane Archer |
-| **[[Monk]]** | [[Way of the Open Hand]], Way of the Shadow, [[Way of the Four Elements]], [[Way of the Kensei]], [[Way of Mercy]] |
-| **Paladin** | Devotion, Ancients, Oathbreaker, Glory, Vengeance |
-| **Ranger** | Hunter, Beast Master, Gloom Stalker, Swarmkeeper, Drakewarden |
-| **Rogue** | Thief, Arcane Trickster, Assassin, Soulknife |
-| **Sorcerer** | Wild Magic, Draconic, Storm, Shadow, Divine Soul |
-| **[[Warlock]]** | [[Archfey]], [[Celestial]], [[Fiend]], [[Great Old One]], [[Hexblade]], [[Undead]] |
-| **Wizard** | Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Necromancy, Transmutation, Bladesinging |
-| **[[Gunslinger]]** *(NEW)* | High Roller, Spellslinger, White Hat |
-| **[[Illrigger]]** *(NEW)* | Hellspeaker, Painkiller, Sanguine Knight, Shadowmaster |
-| **Artificer** *(NEW)* | Alchemist, Armorer, Artillerist |
-| **Monster Hunter** *(NEW)* | Carver Guild, Devourer Guild, Occultist Guild |
-
-### [New Classes](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Classes)
-
-Three new classes not in the PHB:
-
-[[Gunslinger]] · [[Illrigger]] · `Artificer`
-
-### [Character Backgrounds](https://github.com/Yoonmoonsik/dnd55e/wiki/Backgrounds)
-
-All backgrounds updated to the 2024 PHB format — each now grants its **Origin Feat**, two skill proficiencies, and a starting equipment package.
-
-- 19 PHB 2024 backgrounds
-- 18 Forgotten Realms: Heroes of Faerûn backgrounds
-- Every background grants a unique Origin Feat at Level 1
-
-### [Creatures](https://github.com/Yoonmoonsik/dnd55e/wiki/Creatures)
-
-The monsters you face play by the same rules you do — rebuilt for 5.5e.
-
-- **Bugbear** — Extra Attack implemented; all variants updated
-- **Dire Wolf** — Action resources corrected across all variants
-- **Wolf** — Action resources corrected across all variants (companion, wildshape, enemy)
-- **Worg** — Action resources corrected across all variants
-
-*This section expands with every update as more creatures are brought to 5.5e standards.*
-
-### [Feats](https://github.com/Yoonmoonsik/dnd55e/wiki/Feats)
-
-**80+ feats** spanning five sourcebooks.
-
-- Player's Handbook 2024
-- Xanathar's Guide to Everything
-- Tasha's Cauldron of Everything
-- Forgotten Realms: Heroes of Faerûn
-- The Lord of the Rings Roleplaying
-
-### [Races](https://github.com/Yoonmoonsik/dnd55e/wiki/Races)
-
-All races revised to the 2024 PHB lineage system. New races added:
-
-`Dhampir` · `Kalashtar` · and more — with full trait and passive implementations.
-
-### [Spells](https://github.com/Yoonmoonsik/dnd55e/wiki/Spells-and-Items)
-
-Hundreds of spells revised to their 5.5e versions. Key changes include:
-
-- Concentration removed from several spells (Barkskin, Wrathful Smite, Searing Smite, Spiritual Weapon, Magic Weapon, Stoneskin, Thunderous Smite)
-- **Sleep**, **True Strike**, **Vicious Mockery**, **Witch Bolt** fully redesigned
-- Summoning spells overhauled (Summon Beast, Summon Fey)
-- New spells added: Steel Wind Strike, Mind Sliver, and more
-
-### [Spell Scroll Usage Restrictions](https://github.com/Yoonmoonsik/dnd55e/wiki/Spell-Scroll-Restrictions)
-
-Spell scrolls now enforce **class restrictions** matching the 2024 PHB. Each scroll can only be used by classes that have the spell on their list.
-
-- 50+ spells with specific class restrictions implemented
-- **Wizard-list proxies** — Arcane Trickster, Eldritch Knight, Gunslinger (Spellslinger), Illrigger (Architect of Ruin), and Monster Hunter gain access to Wizard-list scrolls at Level 3+
-- Unlisted spells remain freely usable by any character
-
-### [Items](https://github.com/Yoonmoonsik/dnd55e/wiki/Spells-and-Items)
-
-Magic items updated and new items added:
-
-`Holy Avenger` · `Moon Sickle` · `Gloves of Heroism` · `Helmet of Smiting` · `Blazer of Benevolence` · `Cap of Curing` · `Chain of Liberation` · `Dragon's Grasp` · `Hellrider's Pride` · `Rupturing Blade` · `Spellthief` · and more.
-
-### Weapon Mastery
-
-The complete **5.5e Weapon Mastery** system — all properties implemented:
-
-`Cleave` · `Graze` · `Nick` · `Push` · `Sap` · `Slow` · `Topple` · `Vex`
-
----
-
-## 🌐 Localization
+## Localization
 
 | Language | Status |
-|----------|--------|
+| :--- | :--- |
 | 🇬🇧 English | ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/English/english.xml) |
 | 🇪🇸 Spanish (Castilian) | ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/Spanish/spanish.xml) |
 | 🇲🇽 Spanish (Latin American) | ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/LatinSpanish/latinSpanish.xml) |
 | 🇰🇷 Korean | ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/Korean/korean.xml) |
-| 🇯🇵 Japanese| ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/Japanese/japanese.xml) |
-| 🇧🇷 BrazilianPortuguese | ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/BrazilianPortuguese/DnD55eAllInOneBEYONDPTBR.xml)|
-| 🇷🇺 Russian | 📦 [External Patch](https://mod.io/g/baldursgate3/m/dnd-55e-all-in-one-beyond-russian-localization) ← |
-| 🇨🇳 Chinese (Simplified) | 📦 [External Patch](https://mod.io/g/baldursgate3/m/dnd-phb-2024-all-in-one-chs) ← |
+| 🇯🇵 Japanese | ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/Japanese/japanese.xml) |
+| 🇧🇷 Brazilian Portuguese | ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/BrazilianPortuguese/DnD55eAllInOneBEYONDPTBR.xml) |
+| 🇷🇺 Russian | 📦 [External Patch](https://mod.io/g/baldursgate3/m/dnd-55e-all-in-one-beyond-russian-localization) |
+| 🇨🇳 Chinese (Simplified) | 📦 [External Patch](https://mod.io/g/baldursgate3/m/dnd-phb-2024-all-in-one-chs) |
 
 ---
 
-## ⚙️ Installation & Compatibility
+## Installation & Compatibility
 
 - **Install via:** BG3 Mod Manager (in-game)
 - **Standalone:** No other mods required
-- ⚠️ **Not compatible** with saves from before a major version update
-- ⚠️ **May conflict** with other class or feat overhaul mods
+- ⚠️ Not compatible with saves from before a major version update
+- ⚠️ May conflict with other class or feat overhaul mods
 
 ---
 
-## 🔮 Coming Soon
+## Coming Soon
 
 - **PSION** — Full psionic class currently in development
 - Additional subclasses and feat sources planned
 
 ---
 
-## 👥 Credits
+## Credits
 
 | Role | Contributor |
-|------|-------------|
+| :--- | :--- |
 | Original Mod | [Yoonmoonsik](https://github.com/Yoonmoonsik) |
 | Spanish Localization | [HermexVar](https://github.com/incolhermex-droid) |
 
 ---
 
-<div align="center">
-
-![Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/divider.svg)
-
-*All rights reserved. See repository for full permissions and license details.*
-
-</div>
+- **mod.io:** https://mod.io/g/baldursgate3/m/dnd55e
+- **GitHub:** https://github.com/Yoonmoonsik/dnd55e
