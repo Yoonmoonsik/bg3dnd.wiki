@@ -3,6 +3,7 @@
 ![02_core_rules](https://raw.githubusercontent.com/incolhermex-droid/Assets/c9dbfbff0ed8f4aaaaa389676acae0f50aae8305/banners/02_core_rules.svg)
 
 </div>
+
 ---
 
 Before touching classes or feats, this mod rebuilds the foundational mechanics that affect **every character** in the game — regardless of class, race, or build.
