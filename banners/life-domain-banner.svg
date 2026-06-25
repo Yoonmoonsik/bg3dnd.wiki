@@ -103,21 +103,18 @@
 
   <!-- Stats row -->
   <g font-family="'Palatino Linotype', Palatino, Georgia, serif" fill="#012010">
-    <text x="180" y="226" text-anchor="middle" font-size="11" letter-spacing="1">HIT DIE</text>
-    <text x="180" y="246" text-anchor="middle" font-size="20" font-weight="bold" fill="#18a855" filter="url(#glow-soft)">d8</text>
 
 
-    <line x1="271" y1="213" x2="271" y2="253" stroke="#0a6030" stroke-width="0.6" opacity="0.4"/>
 
-    <text x="362" y="223" text-anchor="middle" font-size="11" letter-spacing="1">PRIMARY</text>
-    <text x="362" y="243" text-anchor="middle" font-size="13" font-weight="bold" fill="#18a855">WIS</text>
+    <text x="180" y="223" text-anchor="middle" font-size="11" letter-spacing="1">PRIMARY</text>
+    <text x="180" y="243" text-anchor="middle" font-size="13" font-weight="bold" fill="#18a855">WIS</text>
 
-    <line x1="452" y1="213" x2="452" y2="253" stroke="#0a6030" stroke-width="0.6" opacity="0.4"/>
+    <line x1="317" y1="213" x2="317" y2="253" stroke="#0a6030" stroke-width="0.6" opacity="0.4"/>
 
-    <text x="543" y="226" text-anchor="middle" font-size="11" letter-spacing="1">CHANNEL DIV.</text>
-    <text x="543" y="246" text-anchor="middle" font-size="11" font-weight="bold" fill="#18a855">PRESERVE LIFE</text>
+    <text x="453" y="226" text-anchor="middle" font-size="11" letter-spacing="1">CHANNEL DIV.</text>
+    <text x="453" y="246" text-anchor="middle" font-size="11" font-weight="bold" fill="#18a855">PRESERVE LIFE</text>
 
-    <line x1="634" y1="213" x2="634" y2="253" stroke="#0a6030" stroke-width="0.6" opacity="0.4"/>
+    <line x1="589" y1="213" x2="589" y2="253" stroke="#0a6030" stroke-width="0.6" opacity="0.4"/>
 
     <text x="725" y="226" text-anchor="middle" font-size="11" letter-spacing="1">SPELLS ADDED</text>
     <text x="725" y="246" text-anchor="middle" font-size="20" font-weight="bold" fill="#18a855" filter="url(#glow-soft)">9</text>

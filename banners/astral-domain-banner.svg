@@ -116,21 +116,18 @@
 
   <!-- Stats row -->
   <g font-family="'Palatino Linotype', Palatino, Georgia, serif" fill="#001525">
-    <text x="180" y="223" text-anchor="middle" font-size="11" letter-spacing="1">HIT DIE</text>
-    <text x="180" y="243" text-anchor="middle" font-size="20" font-weight="bold" fill="#00c8d8" filter="url(#glow-soft)">d8</text>
 
 
-    <line x1="271" y1="210" x2="271" y2="252" stroke="#006888" stroke-width="0.6" opacity="0.4"/>
 
-    <text x="362" y="220" text-anchor="middle" font-size="11" letter-spacing="1">PRIMARY</text>
-    <text x="362" y="240" text-anchor="middle" font-size="13" font-weight="bold" fill="#00c8d8">WIS</text>
+    <text x="180" y="220" text-anchor="middle" font-size="11" letter-spacing="1">PRIMARY</text>
+    <text x="180" y="240" text-anchor="middle" font-size="13" font-weight="bold" fill="#00c8d8">WIS</text>
 
-    <line x1="452" y1="210" x2="452" y2="252" stroke="#006888" stroke-width="0.6" opacity="0.4"/>
+    <line x1="317" y1="210" x2="317" y2="252" stroke="#006888" stroke-width="0.6" opacity="0.4"/>
 
-    <text x="543" y="223" text-anchor="middle" font-size="11" letter-spacing="1">RESOURCE</text>
-    <text x="543" y="243" text-anchor="middle" font-size="11" font-weight="bold" fill="#00c8d8">PLANAR REACH</text>
+    <text x="453" y="223" text-anchor="middle" font-size="11" letter-spacing="1">RESOURCE</text>
+    <text x="453" y="243" text-anchor="middle" font-size="11" font-weight="bold" fill="#00c8d8">PLANAR REACH</text>
 
-    <line x1="634" y1="210" x2="634" y2="252" stroke="#006888" stroke-width="0.6" opacity="0.4"/>
+    <line x1="589" y1="210" x2="589" y2="252" stroke="#006888" stroke-width="0.6" opacity="0.4"/>
 
     <text x="725" y="223" text-anchor="middle" font-size="11" letter-spacing="1">SPELLS ADDED</text>
     <text x="725" y="243" text-anchor="middle" font-size="20" font-weight="bold" fill="#00c8d8" filter="url(#glow-soft)">9</text>
