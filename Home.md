@@ -174,7 +174,7 @@ The complete **2024 Weapon Mastery** system — all properties implemented:
 |----------|--------|
 | 🇬🇧 English | ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/English/english.xml) |
 | 🇪🇸 Spanish (Castilian) | ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/Spanish/spanish.xml) |
-| 🇲🇽 Spanish (Latin American) | ✅[Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/LatinSpanish/latinSpanish.xml) |
+| 🇲🇽 Spanish (Latin American) | ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/LatinSpanish/latinSpanish.xml) |
 | 🇰🇷 Korean | ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/Korean/korean.xml) |
 | 🇯🇵 Japanese| ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/Japanese/japanese.xml) |
 | 🇧🇷 BrazilianPortuguese | ✅ [Built-in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/BrazilianPortuguese/DnD55eAllInOneBEYONDPTBR.xml)|
