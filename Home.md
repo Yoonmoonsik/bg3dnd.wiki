@@ -29,8 +29,6 @@ This mod is a **complete overhaul** of Baldur's Gate 3's ruleset to match the **
 
 ## 📜 Changelog
 
-> Work in Progress.
-
 Track every change made to the mod — organized by type for easy navigation.
 
 | | Category | Description |
