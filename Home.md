@@ -56,7 +56,7 @@ Track every change made to the mod — organized by type for easy navigation.
 | One Spell Slot Spell per Turn | ✅ |
 | Prone | ✅ |
 | Weapon Mastery | ✅ |
-| [[Spell Scroll Restrictions]] | ✅ |
+| Spell Scroll Restrictions | ✅ | [[Check]] |
 
 ## 🎲 Common Actions Implemented
 
