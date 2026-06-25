@@ -50,7 +50,7 @@ Track every change made to the mod — organized by type for easy navigation.
 | Extra Attack (War Magic Integration) | ✅ | In Progress |
 | Heavy Armor Strength Requirement | ✅ | In Progress |
 | Heavy Weapon Ability Requirement | ✅ | In Progress |
-| Hiding | ✅ | Check |
+| Hiding | ✅ | In Progress |
 | One Spell Slot Spell per Turn | ✅ | In Progress |
 | Prone | ✅ | In Progress |
 | Weapon Mastery | ✅ | In Progress |
