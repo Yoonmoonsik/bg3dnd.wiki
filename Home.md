@@ -113,11 +113,11 @@ The monsters you face play by the same rules you do — rebuilt for 5.5e.
 
 **80+ feats** spanning five sourcebooks, all revised for the 5.5e design philosophy.
 
-- PHB 2024 feats (Origin, General, Fighting Style, Epic Boon)
-- Tasha's Cauldron of Everything feats
-- Xanathar's Guide to Everything feats
-- The Crooked Moon backgrounds and feats
-- Custom supplemental feats
+- Player's Handbook 2024
+- Xanathar's Guide to Everything
+- Tasha's Cauldron of Everything
+- Forgotten Realms: Heroes of Faerûn
+- The Lord of the Rings Roleplaying
 
 ### [Races](https://github.com/Yoonmoonsik/dnd55e/wiki/Races)
 
