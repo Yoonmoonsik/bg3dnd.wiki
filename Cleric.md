@@ -32,7 +32,6 @@ This is not a class that waits to become useful. From Level 1, you have heavy ar
 | **Armor Training** | Light · Medium · Heavy · Shields |
 | **Weapon Proficiencies** | Simple weapons |
 | **Skill Proficiencies** | Choose 2 from: History · Insight · Medicine · Persuasion · Religion |
-| **Subclass** | Unlocks at Level 3 (Divine Domain) |
 
 ![Cleric Divider](banners/cleric-divider.svg)
 

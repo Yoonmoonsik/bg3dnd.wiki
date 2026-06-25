@@ -32,7 +32,6 @@ Rebuilt for the 2024 PHB, the Monk now operates on a fundamentally revised actio
 | **Armor** | None — Unarmored Defense applies |
 | **Weapons** | Simple weapons · Shortswords |
 | **Unarmored Defense** | 10 + Dex modifier + Wis modifier |
-| **Subclass** | Unlocks at Level 3 (Monastic Tradition) |
 
 ![Monk Divider](banners/monk-divider.svg)
 
@@ -44,7 +43,7 @@ Rebuilt for the 2024 PHB, the Monk now operates on a fundamentally revised actio
 |---|---|
 | 1 | Martial Arts · Unarmored Defense · Unarmored Movement I |
 | 2 | Ki · Flurry of Blows · Patient Defense · Step of the Wind |
-| 3 | Deflect Missiles · Subclass |
+| 3 | Deflect Missiles |
 | 4 | Slow Fall |
 | 5 | Stunning Strike · Extra Attack · Ki-Empowered Strikes |
 | 7 | Evasion · Stillness of Mind |

@@ -33,7 +33,6 @@ The Warlock is also the only class in the mod with **Shadow Blade** added to its
 | **Spellcasting** | Pact Magic (Short Rest recovery) |
 | **Armor** | Light armor |
 | **Weapons** | Simple weapons |
-| **Subclass** | Unlocks at Level 3 (Otherworldly Patron) |
 | **Spell Slots** | 1 slot (Lvl 1) → 2 slots (Lvl 2+), all at highest available level |
 
 ![Warlock Divider](banners/warlock-divider.svg)
@@ -46,7 +45,6 @@ The Warlock is also the only class in the mod with **Shadow Blade** added to its
 |---|---|
 | 1 | Otherworldly Patron · Pact Magic · Eldritch Invocations |
 | 2 | Magical Cunning |
-| 3 | Subclass |
 | 5 | Eldritch Invocations (expanded) |
 | 11 | Mystic Arcanum |
 ---
