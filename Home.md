@@ -42,7 +42,7 @@ Track every change made to the mod — organized by type for easy navigation.
 | 📜 | [Full Commit History](https://github.com/Yoonmoonsik/dnd55e/wiki/Full-Commit-History) | Complete history of every change since v3 |
 ---
 
-## 📋 Core Rules Implemented
+## 📋 [[Core Rules]]
 
 - Hit Point Dice
 - Bloodied Condition
