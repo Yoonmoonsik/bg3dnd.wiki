@@ -37,7 +37,6 @@ Track every change made to the mod — organized by type for easy navigation.
 | 🔵 | [Localization Updates](https://github.com/Yoonmoonsik/dnd55e/wiki/Localization-Updates) | New translations, Corrections, and Terminology Updates, UI |
 | 🟢 | [New Content](https://github.com/Yoonmoonsik/dnd55e/wiki/New-Content) | New classes, Subclasses, Spells, Races, Feats, Weapons, and Mechanics |
 | ⚖️ | [Balance Changes](https://github.com/Yoonmoonsik/dnd55e/wiki/Balance-Changes) | Class Reworks, Spell Adjustments, Creature Stat Updates, and Mechanical Rebalancing.
-| 📜 | [Full Commit History](https://github.com/Yoonmoonsik/dnd55e/wiki/Full-Commit-History) | Complete history of every change since v3 |
 ---
 
 ## 📋 [[Core Rules]]
