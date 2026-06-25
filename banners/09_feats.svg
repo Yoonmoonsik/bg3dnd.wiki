@@ -16,6 +16,5 @@
   <circle cx="640" cy="70" r="2.5" fill="#27AE60" opacity="0.45"/>
   <line x1="600" y1="20" x2="640" y2="20" stroke="#1E4A28" stroke-width="0.5" opacity="0.5"/>
   <line x1="600" y1="70" x2="640" y2="70" stroke="#1E4A28" stroke-width="0.5" opacity="0.5"/>
-  <text x="340" y="43" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#58D68D" letter-spacing="4" font-weight="bold">FEATS &amp; ORIGINS</text>
-  <text x="340" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#1E5E34" letter-spacing="2" opacity="0.9">80+ OPTIONS  ·  PHB  ·  XANATHAR'S  ·  TASHA'S  ·  FORGOTTEN REALMS  ·  LORD OF THE RINGS</text>
+  <text x="340" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#58D68D" letter-spacing="4" font-weight="bold">FEATS</text>
 </svg>
