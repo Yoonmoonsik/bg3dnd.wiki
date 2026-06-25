@@ -30,7 +30,6 @@ Over **80 feats** are available, drawn from multiple official sourcebooks and or
 Actor · Athlete · Charger · Crossbow Expert · Defensive Duelist · Dual Wielder · Dungeon Delver · Durable · Elemental Adept · Great Weapon Master · Heavily Armored · Heavy Armor Master · Lightly Armored · Mage Slayer · Martial Adept · Medium Armor Master · Polearm Master · Resilient · Ritual Caster · Sentinel · Sharpshooter · Shield Master · Speedy · Spell Sniper · War Caster · Weapon Master
 
 ### New General Feats
-*Added in 5.5e:*
 
 | FEAT | DESCRIPTION |
 | :--- | :--- |
