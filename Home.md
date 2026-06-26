@@ -67,7 +67,7 @@ This mod updates Baldur's Gate 3's ruleset to match the 2024 Player's Handbook (
 | :--- | :--- |
 | Original Mod | [Yoonmoonsik](https://github.com/Yoonmoonsik) |
 | Spanish Localization | [HermexVar](https://github.com/incolhermex-droid) |
-| Korean / Japanese Localization | Eolaloe
+| Korean / Japanese Localization | [Eolaloe](https://www.nexusmods.com/profile/Eolaloe)
 
 ---
 
