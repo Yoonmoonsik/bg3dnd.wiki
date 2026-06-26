@@ -366,13 +366,15 @@ Gunslingers are a full martial class built around **firearms**, the **Risk** res
 
 ### Subclasses
 
-- **High Roller** — Push your luck — Poker Face, Liar's Dice, Risky Business. Live big or die trying.
-- **Spellslinger** — Combine magic and gunfire. Bang, You're Dead! + Spellshot + Counter-Mage.
-- **White Hat** — The lawful gunslinger. Lay Down the Law, Steely-Eyed, Long Arm of the Law.
+- **[[High Roller]]** — Push your luck — Poker Face, Liar's Dice, Risky Business. Live big or die trying.
+- **[[Spellslinger]]** — Combine magic and gunfire. Bang, You're Dead! + Spellshot + Counter-Mage.
+- **[[White Hat]]** — The lawful gunslinger. Lay Down the Law, Steely-Eyed, Long Arm of the Law.
 
 ---
 
 ## Illrigger
+
+> Full Class See: [[Illrigger]]
 
 *Knights, assassins, and terror-commandos of Hell. Illriggers carry out their archdevil's infernal will — commanding the battlefield through a unique Seal system.*
 
@@ -388,10 +390,10 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 
 ### Subclasses
 
-- **Hellspeaker** *(Moloch)* — Manipulation and charm. Honey-Sweet Blades, Charm Enemy, Expertise in Persuasion & Deception.
-- **Painkiller** *(Dispater)* — Grand Strategist and pure destruction. *"You Die on My Command!"*
-- **Sanguine Knight** *(Sutekh)* — Blood magic and healing. Exsanguinate, Embolden Allies, Blood for Blood.
-- **Shadowmaster** — Assassination and stealth. Marked for Death, Strike from the Dark, Umbral Killer.
+- **[[Hellspeaker]]** *(Moloch)* — Manipulation and charm. Honey-Sweet Blades, Charm Enemy, Expertise in Persuasion & Deception.
+- **[[Painkiller]]** *(Dispater)* — Grand Strategist and pure destruction. *"You Die on My Command!"*
+- **[[Sanguine Knight]]** *(Sutekh)* — Blood magic and healing. Exsanguinate, Embolden Allies, Blood for Blood.
+- **[[Shadowmaster]]** — Assassination and stealth. Marked for Death, Strike from the Dark, Umbral Killer.
 
 ---
 
