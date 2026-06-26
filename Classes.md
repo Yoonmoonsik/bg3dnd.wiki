@@ -99,12 +99,6 @@
 
 ---
 
-![04_new_classes](banners/04_new_classes.svg)
-
-Three entirely new classes have been added to Baldur's Gate 3 — not reworks of existing ones, but full original classes with their own mechanics, subclasses, and progression.
-
----
-
 ## Gunslinger
 
 > Full Class See: [[Gunslinger]]
