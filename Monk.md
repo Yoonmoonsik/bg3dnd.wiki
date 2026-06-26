@@ -1,4 +1,4 @@
-﻿![Monk Banner](banners/monk-banner.svg)
+![Monk Banner](banners/monk-banner.svg)
 
 <div align="center">
 
@@ -15,8 +15,6 @@ Your Tradition is chosen at **Level 3** and defines your Monk's combat identity 
 - [[Way of the Four Elements]] — Elemental Attunement, Aura Combat
 - [[Way of the Kensei]] — Weapon Mastery, Precision, Sword Saint
 
-![Monk Divider](banners/monk-divider.svg)
-
 ## Core Monk Traits
 
 | TRAIT | DETAIL |
@@ -27,8 +25,6 @@ Your Tradition is chosen at **Level 3** and defines your Monk's combat identity 
 | **Skill Proficiencies** | *Choose 2:* Acrobatics, Athletics, History, Insight, Religion, or Stealth |
 | **Weapon Proficiencies** | Simple weapons, Shortswords, and Scimitars |
 | **Armor Training** | None |
-
-![Monk Divider](banners/monk-divider.svg)
 
 ## Class Features
 
@@ -105,8 +101,6 @@ Your speed increases progressively as you level:
 
 Gained at Level 5. Your unarmed strikes count as magical for the purpose of overcoming resistance. Specifically: your barehanded, unarmored strikes **ignore Bludgeoning resistance**.
 
-![Monk Divider](banners/monk-divider.svg)
-
 ##  Playstyle Notes
 
 The Monk's engine is **Ki decisions per turn**. Flurry of Blows (1 Ki → 2 strikes, later 3) is the default output. Stunning Strike (1 Ki per hit) is the high-priority exception — forcing a Constitution save on a hit and removing the target from the fight for a full round on failure. Landing a Stun ends encounters; a failed Stun is dead Ki, so read the target's Constitution before committing.
@@ -118,6 +112,5 @@ Subclass defines the combat identity:
 - **Mercy** — healing and Poisoned application; Ki as medicine and poison simultaneously
 - **Four Elements** — elemental attacks convert Ki into spell-like ranged and area damage
 - **Kensei** — weapon-based Monk with attack and damage bonuses on chosen weapons
-
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
