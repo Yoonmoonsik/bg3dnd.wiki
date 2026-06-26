@@ -4,6 +4,17 @@
 
 </div>
 
+##  Infernal Covenants
+
+Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.
+
+- [[Hellspeaker]] — Words, Charm, Moloch's Authority
+- [[Painkiller]] — Precision, Devastation, Dispater's Strategy
+- [[Sanguine Knight]] — Blood, Sacrifice, Sutekh's Power
+- [[Shadowmaster]] — Stealth, Assassination, Shadow Mark
+
+---
+
 ## Core Illrigger Traits
 
 | TRAIT | DETAIL |
@@ -67,17 +78,6 @@ You can strengthen your defenses at the cost of your vitality. Whenever you fail
 Your attacks are empowered with devastating might. When you hit with a weapon attack, you deal an extra 1d8 damage of the chosen type.
 
 Choose one damage type: Cold, Fire, Necrotic, or Poison.
-
----
-
-##  Infernal Covenants
-
-Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.
-
-- [[Hellspeaker]] — Words, Charm, Moloch's Authority
-- [[Painkiller]] — Precision, Devastation, Dispater's Strategy
-- [[Sanguine Knight]] — Blood, Sacrifice, Sutekh's Power
-- [[Shadowmaster]] — Stealth, Assassination, Shadow Mark
 
 ---
 
