@@ -85,7 +85,7 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 
 ### Subclasses
 
-| [[CLASS]] | SUBCLASSES |
+| CLASS | SUBCLASSES |
 | :--- | :--- |
 | **Barbarian** | Berserker, Wildheart, Wild Magic, Zealot, Giant, World Tree |
 | **Bard** | Lore, Valour, Swords, Glamour, Moon |
@@ -106,7 +106,7 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 
 ---
 
-##  [[New Classes]]
+##  New Classes
 
 ###  [[Gunslinger]]
 
