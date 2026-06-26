@@ -130,12 +130,10 @@ Gained at Level 6. Your unarmed strikes count as magical for the purpose of over
 
 Your Tradition is chosen at **Level 3** and defines your Monk's combat identity — how you use Ki, what additional features you gain, and what role you fill in a party.
 
-| TRADITION | IDENTITY | PAGE |
-|---|---|---|
-| **Way of the Open Hand** | Control · Battlefield Dominance · Wholeness | [[Way of the Open Hand]] |
-| **Way of Mercy** | Harm and Heal · Ki as Medicine and Poison | [[Way of Mercy]] |
-| **Way of the Four Elements** | Elemental Attunement · Aura Combat | [[Way of the Four Elements]] |
-| **Way of the Kensei** | Weapon Mastery · Precision · Sword Saint | [[Way of the Kensei]] |
+- [[Way of the Open Hand]] — Control · Battlefield Dominance · Wholeness
+- [[Way of Mercy]] — Harm and Heal · Ki as Medicine and Poison
+- [[Way of the Four Elements]] — Elemental Attunement · Aura Combat
+- [[Way of the Kensei]] — Weapon Mastery · Precision · Sword Saint
 
 ![Monk Divider](banners/monk-divider.svg)
 
