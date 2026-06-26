@@ -131,12 +131,12 @@ Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or
 
 Your Patron is chosen at **Level 3** and defines everything about your Warlock's identity — your expanded spell list, your unique features, and the nature of your pact.
 
-- [[Archfey-Patron]] — Fey magic · Charm · Fear · Twinkling Steps
-- [[Celestial-Patron]] — Sacred flame · Healing light · Radiant power
-- [[Fiend-Patron]] — Dark One's Blessing · Hellish power · Fire and darkness
-- [[Great-Old-One-Patron]] — Eldritch Hex · Entropic Ward · Thought Shield
-- [[Hexblade-Patron]] — Shadow pact · Cursed blade · Void Manifest
-- [[Undead-Patron]] — Form of Dread · Grave Touched · Necrotic Husk
+- [[Archfey Patron]] — Fey magic · Charm · Fear · Twinkling Steps
+- [[Celestial Patron]] — Sacred flame · Healing light · Radiant power
+- [[Fiend Patron]] — Dark One's Blessing · Hellish power · Fire and darkness
+- [[Great Old One Patron]] — Eldritch Hex · Entropic Ward · Thought Shield
+- [[Hexblade Patron]] — Shadow pact · Cursed blade · Void Manifest
+- [[Undead Patron]] — Form of Dread · Grave Touched · Necrotic Husk
 
 ![Warlock Divider](banners/warlock-divider.svg)
 

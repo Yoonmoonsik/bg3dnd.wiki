@@ -98,17 +98,17 @@ Choose one option that enhances your attacks with divine power:
 
 Your Domain is chosen at **Level 3** and defines everything about your Cleric's identity — your expanded spell list, your Channel Divinity options, and your higher-level features.
 
-- [[Apocalypse-Domain]] — Destruction · Doom · Annihilation
-- [[Astral-Domain]] — Planes · Void · Spatial Magic
+- [[Apocalypse Domain]] — Destruction · Doom · Annihilation
+- [[Astral Domain]] — Planes · Void · Spatial Magic
 - Death Domain — Necromancy · Undeath · Dark Power
-- [[Grave-Domain]] — Balance · Death's Edge · Protection
-- [[Knowledge-Domain]] — Lore · Mind Magic · Insight
-- [[Life-Domain]] — Healing · Restoration · Preservation
-- [[Light-Domain]] — Radiance · Dawn · Sacred Fire
+- [[Grave Domain]] — Balance · Death's Edge · Protection
+- [[Knowledge Domain]] — Lore · Mind Magic · Insight
+- [[Life Domain]] — Healing · Restoration · Preservation
+- [[Light Domain]] — Radiance · Dawn · Sacred Fire
 - Nature Domain — Wilderness · Beasts · Natural Order
 - Tempest Domain — Storm · Thunder · Lightning
-- [[Trickery-Domain]] — Deception · Stealth · Illusion
-- [[War-Domain]] — Combat · Strength · Victory
+- [[Trickery Domain]] — Deception · Stealth · Illusion
+- [[War Domain]] — Combat · Strength · Victory
 
 ![Cleric Divider](banners/cleric-divider.svg)
 
