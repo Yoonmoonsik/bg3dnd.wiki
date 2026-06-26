@@ -153,7 +153,4 @@ The Grave Domain rewards players who **read the battlefield** — who to mark, w
 
 ---
 
-*For other Cleric Domains, see [[Cleric]].*
-*For the full class list, see [[Classes]].*
-
-← [[Cleric]] · [[Knowledge Domain]] →
+**[[Cleric]]** · [[Apocalypse Domain]] · [[Astral Domain]] · Death Domain · [[Grave Domain]] · [[Knowledge Domain]] · [[Life Domain]] · [[Light Domain]] · Nature Domain · Tempest Domain · [[Trickery Domain]] · [[War Domain]]

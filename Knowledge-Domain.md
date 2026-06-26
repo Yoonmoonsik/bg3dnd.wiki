@@ -145,7 +145,4 @@ The Knowledge Domain is a **psychic controller and skill powerhouse** that rewar
 
 ---
 
-*For other Cleric Domains, see [[Cleric]].*
-*For the full class list, see [[Classes]].*
-
-← [[Grave Domain]] · [[Cleric]] →
+**[[Cleric]]** · [[Apocalypse Domain]] · [[Astral Domain]] · Death Domain · [[Grave Domain]] · [[Knowledge Domain]] · [[Life Domain]] · [[Light Domain]] · Nature Domain · Tempest Domain · [[Trickery Domain]] · [[War Domain]]

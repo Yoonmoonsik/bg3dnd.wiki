@@ -153,7 +153,4 @@ The Light Domain is a **radiant damage dealer with a reaction-based defensive sy
 
 ---
 
-*For other Cleric Domains, see [[Cleric]].*
-*For the full class list, see [[Classes]].*
-
-← [[Life Domain]] · [[Cleric]] →
+**[[Cleric]]** · [[Apocalypse Domain]] · [[Astral Domain]] · Death Domain · [[Grave Domain]] · [[Knowledge Domain]] · [[Life Domain]] · [[Light Domain]] · Nature Domain · Tempest Domain · [[Trickery Domain]] · [[War Domain]]

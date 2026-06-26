@@ -170,7 +170,4 @@ The War Domain is a **frontline martial Cleric** that fights alongside its party
 
 ---
 
-*For other Cleric Domains, see [[Cleric]].*
-*For the full class list, see [[Classes]].*
-
-← [[Cleric]] · [[Trickery Domain]] →
+**[[Cleric]]** · [[Apocalypse Domain]] · [[Astral Domain]] · Death Domain · [[Grave Domain]] · [[Knowledge Domain]] · [[Life Domain]] · [[Light Domain]] · Nature Domain · Tempest Domain · [[Trickery Domain]] · [[War Domain]]
