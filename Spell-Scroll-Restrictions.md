@@ -106,10 +106,10 @@ These subclasses access the Wizard scroll list at **Level 3+**, representing the
 | Confusion | [[Bard]] · [[Druid]] · [[Sorcerer]] · [[Wizard]] |
 | Fear | [[Bard]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]] |
 | Flesh to Stone | [[Druid]] · [[Sorcerer]] · [[Wizard]] |
-| Feign Death | [[Bard]] · Cleric · [[Druid]] · [[Wizard]] |
+| Feign Death | [[Bard]] · [[Cleric]] · [[Druid]] · [[Wizard]] |
 | Frenzy (Hold Monster) | [[Bard]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]] |
 | Ice Storm | [[Druid]] · [[Sorcerer]] · [[Wizard]] |
-| Planar Binding | [[Bard]] · Cleric · [[Druid]] · [[Warlock]] · [[Wizard]] |
+| Planar Binding | [[Bard]] · [[Cleric]] · [[Druid]] · [[Warlock]] · [[Wizard]] |
 | Polymorph | [[Bard]] · [[Druid]] · [[Sorcerer]] · [[Wizard]] |
 | Sleet Storm | [[Druid]] · [[Sorcerer]] · [[Wizard]] |
 | Sunbeam | [[Cleric]] · [[Druid]] · [[Sorcerer]] · [[Wizard]] |
