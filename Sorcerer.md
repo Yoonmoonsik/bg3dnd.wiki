@@ -8,21 +8,6 @@
 
 ---
 
-> *You didn't study it. You didn't earn it.*
-> *It's yours because it was always yours.*
-
----
-
-## What Is the Sorcerer?
-
-The Sorcerer is a **full spellcaster** built around Charisma and Sorcery Points — a meta-resource that powers Metamagic and other class abilities. Unlike the Wizard (who prepares spells from a wide list) or the Warlock (who has limited but recoverable slots), the Sorcerer converts spell slots into Sorcery Points and back, creating a flexible economy that rewards understanding when to hold slots and when to compress them.
-
-Innate Sorcery at Level 1 is a 1-minute Bonus Action that raises your spell save DC and gives Concentration Advantage. Sorcery Incarnate at Level 7 allows Metamagic casting even when Innate Sorcery uses are depleted — by spending 2 Sorcery Points instead.
-
-Sorcerers choose a **Sorcerous Origin** at Level 3.
-
-![Sorcerer Divider](banners/sorcerer-divider.svg)
-
 ## Core Traits
 
 | TRAIT | DETAIL |

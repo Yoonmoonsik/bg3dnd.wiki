@@ -8,21 +8,6 @@
 
 ---
 
-> *You studied it. You understand it.*
-> *And that is, ultimately, enough.*
-
----
-
-## What Is the Wizard?
-
-The Wizard is a **full spellcaster** built around Intelligence and the broadest spell list in the game. Where other casters know a fixed set of spells, the Wizard maintains a Spellbook — any Wizard spell can be scribed into it, and each day you prepare from that list. Arcane Recovery at Level 1 restores spell slots on a Short Rest. Ritual Adept at Level 2 adds ritual spells automatically at key levels, always prepared. Scholar gives Expertise in an academic skill.
-
-The Wizard's design centers on **preparation flexibility**: you can adapt your prepared spells for each situation, swapping in counterspells, utility spells, or damage options depending on the expected challenge.
-
-Wizards choose an **Arcane Tradition** at Level 3.
-
-![Wizard Divider](banners/wizard-divider.svg)
-
 ## Core Traits
 
 | TRAIT | DETAIL |

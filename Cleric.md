@@ -8,20 +8,6 @@
 
 ---
 
-> *The gods speak. You are the word made flesh.*
-> *Every spell you cast is a prayer answered. Every enemy that falls is a testament.*
-> *You don't fight in the name of your god. You are proof that your god exists.*
-
----
-
-## What Is the Cleric?
-
-The Cleric is a **full spellcaster** that channels divine power granted by a deity or sacred cause. Rebuilt for the 2024 PHB, the Cleric now defines its identity at **Level 1** through **Divine Order** — a choice that shapes whether you stand in the front line or the back, long before you pick a Domain at Level 3.
-
-This is not a class that waits to become useful. From Level 1, you have heavy armor, spellcasting, and a mechanical identity. From Level 3, your Domain makes you something specific — a healer, a destroyer, an infiltrator, a scholar, or something the enemy has never seen before.
-
-![Cleric Divider](banners/cleric-divider.svg)
-
 ## Core Traits
 
 | TRAIT | DETAIL |

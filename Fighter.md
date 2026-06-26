@@ -8,21 +8,6 @@
 
 ---
 
-> *You don't need magic to hit harder than anyone in the room.*
-> *You just need to have done it more times than them.*
-
----
-
-## What Is the Fighter?
-
-The Fighter is a **full martial class** built around physical combat, resource management, and tactical flexibility. It has the widest armor and weapon proficiency range of any class, the most attack actions per turn at high levels, and Second Wind — a self-sustaining healing resource that refreshes on Short Rest. The Fighter's unique design is **tactical stamina**: where most classes deplete resources across a day, the Fighter recovers meaningfully on Short Rest and remains dangerous in every fight.
-
-Action Surge at Level 2 doubles the Fighter's action economy once per Short Rest — taking the Attack action twice in one turn is the single most efficient use of a combat turn in the game. Indomitable at Level 9 provides a once-per-Long-Rest save auto-success, and Tactical Master converts every weapon attack into a potential Push, Sap, or Slow effect.
-
-Fighters choose a **Martial Archetype** at Level 3.
-
-![Fighter Divider](banners/fighter-divider.svg)
-
 ## Core Traits
 
 | TRAIT | DETAIL |

@@ -8,19 +8,6 @@
 
 ---
 
-> *You speak, and people listen. You play, and people feel.*
-> *That's the power — the rest is just notes.*
-
----
-
-## What Is the Bard?
-
-The Bard is a **full spellcaster** built around **Charisma** and **Bardic Inspiration** — a die that scales from d6 to d10 across levels and can be given to allies to add to attack rolls, saves, ability checks, and more depending on the subclass. Bards are defined by versatility: Expertise doubles proficiency bonus in chosen skills, Jack of All Trades adds half proficiency to every check, and Magical Secrets at Level 10 opens the Bard's spell list to Cleric, Druid, and Wizard spells.
-
-Bards choose a **College** at Level 3. The College defines how Bardic Inspiration is spent and what secondary identity the Bard takes on — martial, support, controller, or something in between.
-
-![Bard Divider](banners/bard-divider.svg)
-
 ## Core Traits
 
 | TRAIT | DETAIL |

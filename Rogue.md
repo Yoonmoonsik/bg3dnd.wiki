@@ -8,21 +8,6 @@
 
 ---
 
-> *You see the angle before they see you.*
-> *That's all you've ever needed.*
-
----
-
-## What Is the Rogue?
-
-The Rogue is a **precision martial class** built around Sneak Attack, Cunning Action, and skill mastery. Sneak Attack at Level 1 deals bonus damage once per turn when attacking with Advantage or an ally is adjacent to the target — scaling from 1d6 at Level 1 to 6d6 at Level 11. Cunning Action at Level 2 uses a Bonus Action to Dash, Disengage, or Hide, giving the Rogue unmatched repositioning every turn.
-
-Cunning Strike at Level 5 redesigns Sneak Attack: instead of just raw bonus damage, you can sacrifice Sneak Attack dice to apply conditions — Poison, Trip, or Withdraw. Improved Cunning Strike at Level 11 allows two Cunning Strike effects on the same hit.
-
-Rogues choose a **Roguish Archetype** at Level 3.
-
-![Rogue Divider](banners/rogue-divider.svg)
-
 ## Core Traits
 
 | TRAIT | DETAIL |

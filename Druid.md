@@ -8,21 +8,6 @@
 
 ---
 
-> *The land remembers. The beast remembers. You are both at once.*
-> *That is power enough.*
-
----
-
-## What Is the Druid?
-
-The Druid is a **full spellcaster** built around **Wisdom**, **Wild Shape**, and the living natural world. It combines a full spell progression with the ability to physically transform into beasts — making it one of the most versatile classes in the game, capable of serving as a healer, controller, blaster, or frontline combatant depending on how it is built.
-
-Wild Shape at Level 2 replaces the caster's fragile body with a beast form that has its own HP pool, grants Temporary Hit Points on entry, and keeps Concentration spells active across the transformation. This creates a unique defensive option: transform to absorb damage, then return to the caster form with spells intact.
-
-Druids choose a **Circle** at Level 3 — a subclass that defines what the Druid draws from and how they use Wild Shape.
-
-![Druid Divider](banners/druid-divider.svg)
-
 ## Core Traits
 
 | TRAIT | DETAIL |

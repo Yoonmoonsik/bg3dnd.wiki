@@ -8,22 +8,6 @@
 
 ---
 
-> *You made an Oath. Everything else followed from that.*
-
----
-
-## What Is the Paladin?
-
-The Paladin is a **half-caster** built around **Charisma** and divine oaths. It combines a full martial attack sequence with Charisma-based spellcasting, a self-sustaining healing resource in Lay on Hands, and one of the most impactful passive auras in the game — Aura of Protection at Level 6 adds Charisma modifier to all saving throws for every ally within 10 feet.
-
-The 2024 redesign removes the old on-hit Smite (which caused nova burst gameplay) and replaces it with **Paladin's Smite** — a prepared spell that Paladins always have access to, with one free cast per Long Rest. This creates a more consistent smite loop without the spell-slot dump incentive.
-
-Channel Oath at Level 3 provides Short-Rest-recovering uses of subclass features. Faithful Steed at Level 5 provides permanent Find Steed access.
-
-Paladins swear a **Sacred Oath** at Level 3 — a subclass defining the source and style of their divine power.
-
-![Paladin Divider](banners/paladin-divider.svg)
-
 ## Core Traits
 
 | TRAIT | DETAIL |

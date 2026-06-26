@@ -8,21 +8,6 @@
 
 ---
 
-> *You know the terrain. You know the beast. You know the threat before it knows you.*
-> *That's the only advantage you need.*
-
----
-
-## What Is the Ranger?
-
-The Ranger is a **half-caster martial class** built around Wisdom, Hunter's Mark, and environmental mastery. Favored Enemy at Level 1 redesigns Hunter's Mark as a core class resource — it's always prepared and can be cast twice per Long Rest without spending a spell slot. This makes the Ranger one of the most resource-efficient single-target damage dealers in the early game.
-
-Spellcasting unlocks at Level 2 with a Wisdom-based half-caster progression, supplemented by subclass spell lists. Extra Attack at Level 5 doubles attack output, compounding Hunter's Mark extra damage. Tireless at Level 10 adds a short-duration defensive layer through Temporary Hit Points scaled to Wisdom modifier.
-
-Rangers choose a **Ranger Conclave** at Level 3.
-
-![Ranger Divider](banners/ranger-divider.svg)
-
 ## Core Traits
 
 | TRAIT | DETAIL |

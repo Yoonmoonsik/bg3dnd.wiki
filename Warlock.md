@@ -8,22 +8,6 @@
 
 ---
 
-> *You didn't earn this power. You made a deal for it.*
-> *Know the difference — because your patron does.*
-> *The contract is binding. What you do with it is up to you.*
-
----
-
-## What Is the Warlock?
-
-The Warlock is a **Charisma-based spellcaster** powered by a pact with an otherworldly entity — an archfey, a fiend, a great old one, or something stranger still. Unlike other spellcasters who draw on internal reserves or divine favor, the Warlock's power comes from **negotiation**. The patron grants magic. The Warlock uses it.
-
-Rebuilt for the 2024 PHB, the Warlock now gains **Eldritch Invocations from Level 1** — 20+ available options including all three Pact Boons. **Magical Cunning** at Level 2 lets you recover half your Pact Magic slots on a Short Rest. **Mystic Arcanum** at Level 11 adds a high-level spell slot usable once per Long Rest. And the subclass — your **Otherworldly Patron** — unlocks from Level 3, meaning your pact identity is present from the first moment of play.
-
-The Warlock is also the only class in the mod with **Shadow Blade** added to its spell list — a Level 2 psychic weapon spell that creates a sword of solidified shadow.
-
-![Warlock Divider](banners/warlock-divider.svg)
-
 ## Core Traits
 
 | TRAIT | DETAIL |

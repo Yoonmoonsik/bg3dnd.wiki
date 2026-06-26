@@ -6,22 +6,6 @@
 
 </div>
 
----
-
-> *You have a vitality and a power that most people can't fathom.*
-> *That is enough.*
-
----
-
-## What Is the Barbarian?
-
-The Barbarian is a **full martial class** built around **Rage** — a combat state that grants bonus damage, resistance to physical damage, and unique abilities depending on your subclass. The Barbarian uses **Strength** as a primary combat stat and **Constitution** for both saves and their Unarmored Defense AC formula.
-
-Where other martials rely on armor and tactics, the Barbarian is at their best when hit hard and surrounded. Reckless Attack provides reliable Advantage on offense. Danger Sense responds with Advantage on Dexterity saves. Brutal Strike at Level 9 converts that Reckless advantage into bonus damage and powerful debuffs.
-
-Barbarians choose a **Primal Path** at Level 3 — a subclass that defines what their Rage draws from.
-
-![Barbarian Divider](banners/barbarian-divider.svg)
 
 ## Core Traits
 
