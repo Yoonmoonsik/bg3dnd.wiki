@@ -6,6 +6,16 @@
 
 </div>
 
+## Hunter's Guilds
+
+Your Guild is chosen at **Level 3** and defines your Monster Hunter's professional specialization.
+
+- [[Carver Guild]] — Heavy Armor, Close Quarters, Frightened immunity, Terrorize the Terrors
+- [[Devourer Guild]] — Monster consumption, Transmuting Metabolism, Synchronized Response, Gnawing Hunger
+- [[Occultist Guild]] — Arcane knowledge, Spellcasting, Arcane Interference, Mage Hunter
+
+![Monster Hunter Divider](banners/monster-hunter-divider.svg)
+
 ## Core Monster Hunter Traits
 
 | TRAIT | DETAIL |
@@ -70,16 +80,6 @@ Whenever a creature forces you to make a saving throw, you can add your Intellig
 
 **Extra Attack**
 You can attack twice, instead of once, whenever you take the Attack action on your turn.
-
-![Monster Hunter Divider](banners/monster-hunter-divider.svg)
-
-## Hunter's Guilds
-
-Your Guild is chosen at **Level 3** and defines your Monster Hunter's professional specialization.
-
-- [[Carver Guild]] — Heavy Armor, Close Quarters, Frightened immunity, Terrorize the Terrors
-- [[Devourer Guild]] — Monster consumption, Transmuting Metabolism, Synchronized Response, Gnawing Hunger
-- [[Occultist Guild]] — Arcane knowledge, Spellcasting, Arcane Interference, Mage Hunter
 
 ![Monster Hunter Divider](banners/monster-hunter-divider.svg)
 
