@@ -113,11 +113,9 @@ When you reduce a creature to 0 hit points with a firearm attack, the excess dam
 
 Your archetype is chosen at **Level 3** and defines your Gunslinger's identity beyond raw marksmanship.
 
-| ARCHETYPE | IDENTITY | PAGE |
-|---|---|---|
-| **High Roller** | Fortune · Bluff · Calculated Chaos | [[High Roller]] |
-| **Spellslinger** | Arcane Fusion · Spell & Shot · Counter-Mage | [[Spellslinger]] |
-| **White Hat** | The Law · No Fear · Long Arm of Justice | [[White Hat]] |
+- [[High Roller]] — Fortune · Bluff · Calculated Chaos
+- [[Spellslinger]] — Arcane Fusion · Spell & Shot · Counter-Mage
+- [[White Hat]] — The Law · No Fear · Long Arm of Justice
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
