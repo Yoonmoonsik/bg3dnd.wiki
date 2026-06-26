@@ -6,6 +6,21 @@
 
 </div>
 
+## Sorcerous Origins
+
+Your Origin is chosen at **Level 3** and defines the magical heritage that shaped your power.
+
+- [[Aberrant Sorcery]] — Psionic Spells, Psionic Sorcery, Psychic Defenses
+- [[Clockwork Sorcery]] — Clockwork Spells, Restore Balance, Bastion of Law
+- [[Draconic Sorcery]] — Draconic Resilience, Elemental Affinity, Dragon Wings
+- [[Frost Sorcery]] — Create Ice, Frozen Body, Cold-Hearted
+- [[Shadow Magic]] — Shadow Spells, Power of Shadow, Beasts of Ill Omen
+- [[Spellfire Sorcery]] — Spellfire Burst, Spellfire Spells, Absorb Spells
+- [[Storm Sorcery]] — Tempestuous Magic, Heart of the Storm, Storm's Fury
+- [[Wild Magic Sorcery]] — Wild Magic Surge, Tides of Chaos, Bend Luck, Controlled Chaos
+
+![Sorcerer Divider](banners/sorcerer-divider.svg)
+
 ## Core Sorcerer Traits
 
 | TRAIT | DETAIL |
@@ -76,21 +91,6 @@ When you finish a Short Rest, you regain a number of expended Sorcery Points equ
 
 **Sorcery Incarnate**
 If you have no uses of Innate Sorcery left, you can use it if you spend 2 Sorcery Points when you take the Bonus Action to activate it.
-
-![Sorcerer Divider](banners/sorcerer-divider.svg)
-
-## Sorcerous Origins
-
-Your Origin is chosen at **Level 3** and defines the magical heritage that shaped your power.
-
-- [[Aberrant Sorcery]] — Psionic Spells, Psionic Sorcery, Psychic Defenses
-- [[Clockwork Sorcery]] — Clockwork Spells, Restore Balance, Bastion of Law
-- [[Draconic Sorcery]] — Draconic Resilience, Elemental Affinity, Dragon Wings
-- [[Frost Sorcery]] — Create Ice, Frozen Body, Cold-Hearted
-- [[Shadow Magic]] — Shadow Spells, Power of Shadow, Beasts of Ill Omen
-- [[Spellfire Sorcery]] — Spellfire Burst, Spellfire Spells, Absorb Spells
-- [[Storm Sorcery]] — Tempestuous Magic, Heart of the Storm, Storm's Fury
-- [[Wild Magic Sorcery]] — Wild Magic Surge, Tides of Chaos, Bend Luck, Controlled Chaos
 
 ![Sorcerer Divider](banners/sorcerer-divider.svg)
 
