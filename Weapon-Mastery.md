@@ -26,16 +26,16 @@ Fighters, Barbarians, Paladins, Rangers, Rogues, Monks, Monster Hunters, and all
 
 | CLASS | LEVEL GAINED |
 | :--- | :--- |
-| **Barbarian** | Level 1 |
-| **Fighter** | Level 1 |
-| **Monk** | Level 1 |
-| **Paladin** | Level 1 |
-| **Ranger** | Level 1 |
-| **Rogue** | Level 1 |
-| **Gunslinger** *(new)* | Level 1 |
-| **Illrigger** *(new)* | Level 1 |
-| **Artificer** *(new)* | Level 1 |
-| **Monster Hunter** *(new)* | Level 1 |
+| **[[Barbarian]]** | Level 1 |
+| **[[Fighter]]** | Level 1 |
+| **[[Monk]]** | Level 1 |
+| **[[Paladin]]** | Level 1 |
+| **[[Ranger]]** | Level 1 |
+| **[[Rogue]]** | Level 1 |
+| **[[Gunslinger]]** *(new)* | Level 1 |
+| **[[Illrigger]]** *(new)* | Level 1 |
+| **[[Artificer]]** *(new)* | Level 1 |
+| **[[Monster Hunter]]** *(new)* | Level 1 |
 
 ---
 
