@@ -1,4 +1,4 @@
-﻿![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
+![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
 
 ##  Gunslinger Archetypes
 
@@ -37,8 +37,6 @@ Your archetype is chosen at **Level 3** and defines your Gunslinger's identity b
 | 6 | **Reach for the Skies** | When you score a Critical Hit, the target must succeed on a Wisdom saving throw (Maneuver save DC) or become Frightened for 1 minute. The target can repeat the save at the end of each of its turns. |
 | 10 | **Long Arm of the Law** | Once per turn when you hit a creature with a ranged weapon attack, force a Strength saving throw. On a failed save, the target has the Restrained condition for 2 turns. |
 
-![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
-
 ## Core Gunslinger Traits
 
 | TRAIT | DETAIL |
@@ -49,8 +47,6 @@ Your archetype is chosen at **Level 3** and defines your Gunslinger's identity b
 | **Skill Proficiencies** | *Choose 3:* Acrobatics, Athletics, Insight, Intimidation, Perception, Sleight of Hand, or Stealth |
 | **Weapon Proficiencies** | Simple and Martial weapons, and Firearms |
 | **Armor Training** | Light and Medium armor |
-
-![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
 ## Class Features
 
@@ -138,8 +134,6 @@ Your attack rolls with Ranged weapons now score a Critical Hit on a roll of **18
 **Overkill**
 When you deal damage with a Ranged weapon that doesn't add your ability modifier to the roll, you add your ability modifier nonetheless. If you already add your modifier to the damage roll, the target takes an extra **1d8** damage of the weapon's type.
 
-![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
-
 ##  Playstyle Notes
 
 The Gunslinger's defining resource is **Risk** — a Short Rest dice pool that fuels maneuvers across multiple encounters per Long Rest cycle. Bite the Bullet (TempHP), Dodge Roll (repositioning), and Grazing Shot (interrupt on hit) distribute value across combats rather than concentrating it in a single high-impact turn.
@@ -150,7 +144,5 @@ Subclass defines the secondary identity:
 - **High Roller** — variance amplifier; Liar's Dice doubles damage on a d20 roll of 10+, Risky Business regenerates Risk Dice from Disadvantage attacks
 - **Spellslinger** — INT-based Wizard spell access layered on the martial chassis; Spellshot swaps one attack per turn for a cantrip
 - **White Hat** — party protector; Lay Down the Law fires a ranged Reaction attack when an ally is hit, granting TempHP equal to the Risk Die roll
-
----
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
