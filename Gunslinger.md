@@ -53,16 +53,16 @@ No spellcaster in this mod can counterspell a bullet. That's the entire pitch �
 
 > *The first bullet you fire will tell enemies everything they need to know. Make it count.*
 
-** Firearm Expert**
+**Firearm Expert**
 You've spent your life with a gun in your hand. You ignore the Loading property of firearms, you don't have disadvantage on attack rolls while within 5 feet of a hostile creature, and being prone doesn't impose disadvantage on your ranged attacks.
 
-** Quick Draw**
+**Quick Draw**
 When combat begins, you're already ready. You can draw or stow a firearm as a free object interaction, and add your proficiency bonus to Initiative rolls.
 
-** Fighting Style**
+**Fighting Style**
 Choose one fighting style to define your approach to combat. Your style reflects the gunfighter you are — not just how you shoot, but how you *think*.
 
-** Weapon Mastery**
+**Weapon Mastery**
 Your training with firearms goes beyond mechanics — it's instinct. Choose two firearms whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest.
 
 ---
@@ -71,10 +71,10 @@ Your training with firearms goes beyond mechanics — it's instinct. Choose two 
 
 > *Knowing when to pull the trigger is half the battle. Knowing when not to is the other half.*
 
-** Critical Shot**
+**Critical Shot**
 When you score a Critical Hit with a firearm, the target must make a Constitution saving throw or suffer an additional effect — a Gut Wound, a Shattered Limb, or worse. The battlefield is yours to control.
 
-** Risk**
+**Risk**
 Once per turn, before you make an attack roll, you can push your luck. Roll a d6 — on a 4 or higher, you add the result to your attack roll and damage. On a 1-3, you subtract it. Fortune favors the bold... sometimes.
 
 > *Risk is the Gunslinger's defining resource. There's no charge cost, no rest requirement — just a die roll and a decision. It rewards players willing to gamble on big swings instead of consistent, safe damage.*
@@ -85,24 +85,24 @@ Once per turn, before you make an attack roll, you can push your luck. Roll a d6
 
 > *Two shots. Two dead. One problem solved.*
 
-** Extra Attack**
+**Extra Attack**
 You can attack twice, instead of once, whenever you take the Attack action on your turn.
 
-** Gut Shot**
+**Gut Shot**
 When you hit a creature with a firearm attack, you can choose to forgo some of your damage to Gut Shot the target — reducing their speed and potentially causing them to retch, losing their next action.
 
 ---
 
 ### Level 7 — The Ghost
 
-** Evasion**
+**Evasion**
 When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage on a success and only half damage on a failure. You can't use this feature while Incapacitated.
 
 ---
 
 ### Level 11 — The Legend
 
-** Overkill**
+**Overkill**
 When you reduce a creature to 0 hit points with a firearm attack, the excess damage carries over to another creature of your choice within range. The battlefield has no safe corners when you're shooting.
 
 > *Overkill turns clean kills into chain reactions. Against clustered weak enemies, a single well-placed shot can clear multiple targets in one attack.*
