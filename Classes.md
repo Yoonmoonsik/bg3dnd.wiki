@@ -4,7 +4,7 @@
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
@@ -106,9 +106,31 @@ The Druid is a full spellcaster built around Wisdom, Wild Shape, and the living 
 
 ##  Fighter
 
-**Tactical Mind** — Gained at Level 2. Spend a Second Wind use to add a d10 to a failed ability check.  
-**Tactical Shift** — Gained at Level 5. Move up to half your speed when using Second Wind without provoking Opportunity Attacks.  
-**Tactical Master** — Gained at Level 9. Use a weapon with the Push, Sap, or Slow mastery when you score a hit with any weapon.
+> Full Class See: [[Fighter]]
+
+*You don't need magic to hit harder than anyone in the room. You just need to have done it more times than them.*
+
+The Fighter is the broadest martial class — full armor and weapon proficiency, a self-sustaining Short-Rest heal in Second Wind, and Action Surge for an additional full action once per Short Rest. The 2024 rework adds Tactical Mind (spend Second Wind on ability checks), Tactical Shift (free movement with Second Wind), and Tactical Master (Push/Sap/Slow on any hit at Level 9).
+
+### Core Features
+
+- **Lvl 1** — Fighting Style · Second Wind · Weapon Mastery
+- **Lvl 2** — Action Surge · Tactical Mind
+- **Lvl 5** — Extra Attack · Tactical Shift
+- **Lvl 9** — Indomitable · Tactical Master
+- **Lvl 11** — Two Extra Attacks
+
+### Subclasses
+
+- **[[Arcane Archer]]** — Arcane Shot · Magic Arrow · Ever-Ready Shot
+- **[[Banneret]]** — Knightly Envoy · Group Recovery · Team Tactics · Rallying Surge
+- **[[Battle Master]]** — Combat Superiority · Maneuvers · Improved Combat Superiority
+- **[[Cavalier]]** — Born to the Saddle · Unwavering Mark · Warding Maneuver · Hold the Line
+- **[[Champion]]** — Improved Critical · Remarkable Athlete · Additional Fighting Style · Heroic Warrior
+- **[[Eldritch Knight]]** — Spellcasting · War Bond · War Magic · Eldritch Strike
+- **[[Psi Warrior]]** — Psionic Power · Telekinetic Adept · Guarded Mind
+- **[[Rune Knight]]** — Rune Carver · Giant's Might · Runic Shield · Great Stature
+- **[[Viking]]** — Seaborne · Viking Weapon Mastery · Savage Charge · Call of the Northlands
 
 ---
 
@@ -271,7 +293,7 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
