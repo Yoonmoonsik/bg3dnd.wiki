@@ -115,21 +115,17 @@ Gunslingers are a full martial class built around **firearms**, the **Risk** res
 
 ### Core Features
 
-| LEVEL | FEATURE |
-| :--- | :--- |
-| 1 | Firearm Expert, Quick Draw, Weapon Mastery |
-| 2 | Critical Shot, Risk |
-| 5 | Gut Shot, Extra Attack |
-| 7 | Evasion |
-| 11 | Overkill |
+- **Lvl 1** — Firearm Expert · Quick Draw · Weapon Mastery
+- **Lvl 2** — Critical Shot · Risk
+- **Lvl 5** — Gut Shot · Extra Attack
+- **Lvl 7** — Evasion
+- **Lvl 11** — Overkill
 
 ### Subclasses
 
-| SUBCLASS | FANTASY |
-| :--- | :--- |
-| **High Roller** | Push your luck — Poker Face, Liar's Dice, Risky Business. Live big or die trying. |
-| **Spellslinger** | Combine magic and gunfire. Bang, You're Dead! + Spellshot + Counter-Mage. |
-| **White Hat** | The lawful gunslinger. Lay Down the Law, Steely-Eyed, Long Arm of the Law. |
+- **High Roller** — Push your luck — Poker Face, Liar's Dice, Risky Business. Live big or die trying.
+- **Spellslinger** — Combine magic and gunfire. Bang, You're Dead! + Spellshot + Counter-Mage.
+- **White Hat** — The lawful gunslinger. Lay Down the Law, Steely-Eyed, Long Arm of the Law.
 
 ---
 
@@ -141,22 +137,18 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 
 ### Core Features
 
-| LEVEL | FEATURE |
-| :--- | :--- |
-| 1 | Baleful Interdict |
-| 2 | Combat Mastery, Interdiction |
-| 6 | Infernal Conduit |
-| 10 | Blood Price |
-| 11 | Terrorizing Force |
+- **Lvl 1** — Baleful Interdict
+- **Lvl 2** — Combat Mastery · Interdiction
+- **Lvl 6** — Infernal Conduit
+- **Lvl 10** — Blood Price
+- **Lvl 11** — Terrorizing Force
 
 ### Subclasses
 
-| SUBCLASS | PATRON | FANTASY |
-| :--- | :--- | :--- |
-| **Hellspeaker** | Moloch | Manipulation and charm. Honey-Sweet Blades, Charm Enemy, Expertise in Persuasion & Deception. |
-| **Painkiller** | Dispater | Grand Strategist and pure destruction. *"You Die on My Command!"* |
-| **Sanguine Knight** | Sutekh | Blood magic and healing. Exsanguinate, Embolden Allies, Blood for Blood. |
-| **Shadowmaster** | — | Assassination and stealth. Marked for Death, Strike from the Dark, Umbral Killer. |
+- **Hellspeaker** *(Moloch)* — Manipulation and charm. Honey-Sweet Blades, Charm Enemy, Expertise in Persuasion & Deception.
+- **Painkiller** *(Dispater)* — Grand Strategist and pure destruction. *"You Die on My Command!"*
+- **Sanguine Knight** *(Sutekh)* — Blood magic and healing. Exsanguinate, Embolden Allies, Blood for Blood.
+- **Shadowmaster** — Assassination and stealth. Marked for Death, Strike from the Dark, Umbral Killer.
 
 ---
 
@@ -168,29 +160,23 @@ The Artificer is a half-caster class that combines spellcasting with magical ite
 
 ### Core Features
 
-| LEVEL | FEATURE |
-| :--- | :--- |
-| 2 | Replicate Magic Item, Spellcasting |
-| 6 | Magic Item Tinker |
-| 7 | Flash of Genius |
-| 10 | Magic Item Adept |
-| 11 | Spell-Storing Item |
+- **Lvl 2** — Replicate Magic Item · Spellcasting
+- **Lvl 6** — Magic Item Tinker
+- **Lvl 7** — Flash of Genius
+- **Lvl 10** — Magic Item Adept
+- **Lvl 11** — Spell-Storing Item
 
 ### Subclasses
 
-| SUBCLASS | FANTASY |
-| :--- | :--- |
-| **Alchemist** | Experimental Elixirs, Alchemical Savant, Restorative Reagents. |
-| **Armorer** | Arcane Armor, Armor Model, Extra Attack (Lvl 5), Improved Armorer. |
-| **Artillerist** | Eldritch Cannon, Arcane Firearm, Explosive Cannon. |
+- **Alchemist** — Experimental Elixirs, Alchemical Savant, Restorative Reagents.
+- **Armorer** — Arcane Armor, Armor Model, Extra Attack (Lvl 5), Improved Armorer.
+- **Artillerist** — Eldritch Cannon, Arcane Firearm, Explosive Cannon.
 
 ---
 
 ## Coming Soon
 
-| CLASS | STATUS |
-| :--- | :--- |
-| **Psion** | Currently in development — a full psionic class. |
+- **Psion** — Currently in development — a full psionic class.
 
 ---
 
