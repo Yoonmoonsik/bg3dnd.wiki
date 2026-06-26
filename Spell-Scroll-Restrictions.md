@@ -61,7 +61,7 @@ These subclasses access the Wizard scroll list at **Level 3+**, representing the
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Blink | [[Sorcerer]] · [[Wizard]] · Artificer |
+| Blink | [[Sorcerer]] · [[Wizard]] · [[Artificer]] |
 | Dimension Door | [[Bard]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]] |
 | Fly | [[Sorcerer]] · [[Warlock]] · [[Wizard]] · [[Artificer]] |
 | Gaseous Form | [[Sorcerer]] · [[Warlock]] · [[Wizard]] |
