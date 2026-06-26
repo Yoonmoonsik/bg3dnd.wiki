@@ -1,4 +1,4 @@
-﻿![Sorcerer Banner](banners/sorcerer-banner.svg)
+![Sorcerer Banner](banners/sorcerer-banner.svg)
 
 <div align="center">
 
@@ -19,8 +19,6 @@ Your Origin is chosen at **Level 3** and defines the magical heritage that shape
 - [[Storm Sorcery]] — Tempestuous Magic, Heart of the Storm, Storm's Fury
 - [[Wild Magic Sorcery]] — Wild Magic Surge, Tides of Chaos, Bend Luck, Controlled Chaos
 
-![Sorcerer Divider](banners/sorcerer-divider.svg)
-
 ## Core Sorcerer Traits
 
 | TRAIT | DETAIL |
@@ -31,8 +29,6 @@ Your Origin is chosen at **Level 3** and defines the magical heritage that shape
 | **Skill Proficiencies** | *Choose 2:* Arcana, Deception, Insight, Intimidation, Persuasion, or Religion |
 | **Weapon Proficiencies** | Simple weapons |
 | **Armor Training** | None |
-
-![Sorcerer Divider](banners/sorcerer-divider.svg)
 
 ## Class Features
 
@@ -92,8 +88,6 @@ When you finish a Short Rest, you regain a number of expended Sorcery Points equ
 **Sorcery Incarnate**
 If you have no uses of Innate Sorcery left, you can use it if you spend 2 Sorcery Points when you take the Bonus Action to activate it.
 
-![Sorcerer Divider](banners/sorcerer-divider.svg)
-
 ## Playstyle Notes
 
 The Sorcerer's defining advantage is **Metamagic** — Quickened (Bonus Action cast), Twinned (second target), Heightened (Disadvantage on saves), Empowered (reroll damage dice) — each reshaping a spell's output at Sorcery Point cost. Innate Sorcery's +1 DC and attack Advantage run for a full minute per activation; the key window is Heightened save-or-suck spells like Hold Person or Banishment, where DC+1 plus Disadvantage compounds into near-guaranteed control.
@@ -109,6 +103,5 @@ Subclass defines the secondary identity:
 - **Spellfire** — Metamagic-triggered damage bonus; regain Sorcery Points from Counterspell
 - **Frost** — Cold-identity subclass; Cold damage bonus + Resistance + icy terrain control
 - **Storm** — Lightning/Thunder identity with mobility and reactive damage
-
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
