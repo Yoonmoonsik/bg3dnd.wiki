@@ -40,9 +40,14 @@ This is no longer a subclass that frontloads one good feature. It has a full pro
 
 ###  Hexblade Spells
 
-Your pact grants you expanded spell access from Level 3. These spells are always prepared and do not count against your Prepared Spells limit.
+Your pact grants you a permanently expanding spell list. These spells are always prepared and do not count against your Prepared Spells limit:
 
-At Level 3, your expanded list includes: `Hex` · `Shield` · `Arcane Vigor` · `Wrathful Smite`
+| WARLOCK LEVEL | SPELLS ADDED |
+|---|---|
+| 3 | Hex · Shield · Arcane Vigor · Wrathful Smite |
+| 5 | Bestow Curse · Conjure Barrage |
+| 7 | Freedom of Movement · Staggering Smite |
+| 9 | Steel Wind Strike |
 
 > **Key change:** Hex can now be cast by consuming a **Hexblade Manifest** charge instead of a spell slot. If you have a Manifest charge available, Hex costs nothing from your Pact Magic.
 
