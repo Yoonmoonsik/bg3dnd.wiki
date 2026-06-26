@@ -29,8 +29,10 @@ Rebuilt for the 2024 PHB, the Monk now operates on a fundamentally revised actio
 | **Hit Die** | d8 |
 | **Primary Abilities** | Dexterity · Wisdom |
 | **Spellcasting** | None (Ki replaces spells) |
-| **Armor** | None — Unarmored Defense applies |
-| **Weapons** | Simple weapons · Shortswords |
+| **Armor Training** | None — Unarmored Defense applies |
+| **Weapon Proficiencies** | Simple Weapons · Shortswords · Scimitars |
+| **Saving Throws** | Strength · Dexterity |
+| **Skill Proficiencies** | Choose 2 from: Acrobatics · Athletics · History · Insight · Religion · Stealth |
 | **Unarmored Defense** | 10 + Dex modifier + Wis modifier |
 
 ![Monk Divider](banners/monk-divider.svg)

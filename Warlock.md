@@ -31,8 +31,10 @@ The Warlock is also the only class in the mod with **Shadow Blade** added to its
 | **Hit Die** | d8 |
 | **Primary Ability** | Charisma |
 | **Spellcasting** | Pact Magic (Short Rest recovery) |
-| **Armor** | Light armor |
-| **Weapons** | Simple weapons |
+| **Armor Training** | Light Armor |
+| **Weapon Proficiencies** | Simple Weapons |
+| **Saving Throws** | Wisdom · Charisma |
+| **Skill Proficiencies** | Choose 2 from: Arcana · Deception · History · Intimidation · Investigation · Nature · Religion |
 | **Spell Slots** | 1 slot (Lvl 1) → 2 slots (Lvl 2+), all at highest available level |
 
 ![Warlock Divider](banners/warlock-divider.svg)

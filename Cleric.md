@@ -29,8 +29,9 @@ This is not a class that waits to become useful. From Level 1, you have heavy ar
 | **Hit Die** | d8 |
 | **Primary Ability** | Wisdom |
 | **Spellcasting Ability** | Wisdom |
-| **Armor Training** | Light · Medium · Heavy · Shields |
-| **Weapon Proficiencies** | Simple weapons |
+| **Armor Training** | Light · Medium · Shields *(Heavy via Divine Order: Protector)* |
+| **Weapon Proficiencies** | Simple Weapons |
+| **Saving Throws** | Wisdom · Charisma |
 | **Skill Proficiencies** | Choose 2 from: History · Insight · Medicine · Persuasion · Religion |
 
 ![Cleric Divider](banners/cleric-divider.svg)
