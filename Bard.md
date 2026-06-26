@@ -6,6 +6,19 @@
 
 </div>
 
+## Bard Colleges
+
+Your College is chosen at **Level 3** and defines how your Bardic Inspiration works and what secondary role you fill.
+
+- [[College of Dance]] — Dazzling Footwork, Extra Attack, Inspiring Movement, Tandem Footwork
+- [[College of Glamour]] — Beguiling Magic, Mantle of Inspiration, Mantle of Majesty
+- [[College of Lore]] — Cutting Words, Bonus Proficiencies, Magical Discoveries
+- [[College of Moon]] — Moon's Inspiration, Primal Lore, Blessings of Moonlight
+- [[College of Swords]] — Blade Flourish, Fighting Style, Extra Attack
+- [[College of Valor]] — Combat Inspiration, Martial Training, Extra Attack, War Magic
+
+![Bard Divider](banners/bard-divider.svg)
+
 ## Core Bard Traits
 
 | TRAIT | DETAIL |
@@ -85,19 +98,6 @@ You've learned secrets from various magical traditions. Whenever you reach a Bar
 
 **Bardic Inspiration (d10)**
 Your Bardic Inspiration die increases to a d10.
-
-![Bard Divider](banners/bard-divider.svg)
-
-## Bard Colleges
-
-Your College is chosen at **Level 3** and defines how your Bardic Inspiration works and what secondary role you fill.
-
-- [[College of Dance]] — Dazzling Footwork, Extra Attack, Inspiring Movement, Tandem Footwork
-- [[College of Glamour]] — Beguiling Magic, Mantle of Inspiration, Mantle of Majesty
-- [[College of Lore]] — Cutting Words, Bonus Proficiencies, Magical Discoveries
-- [[College of Moon]] — Moon's Inspiration, Primal Lore, Blessings of Moonlight
-- [[College of Swords]] — Blade Flourish, Fighting Style, Extra Attack
-- [[College of Valor]] — Combat Inspiration, Martial Training, Extra Attack, War Magic
 
 ![Bard Divider](banners/bard-divider.svg)
 
