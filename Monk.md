@@ -6,6 +6,17 @@
 
 </div>
 
+##  Monastic Traditions
+
+Your Tradition is chosen at **Level 3** and defines your Monk's combat identity — how you use Ki, what additional features you gain, and what role you fill in a party.
+
+- [[Way of the Open Hand]] — Control, Battlefield Dominance, Wholeness
+- [[Way of Mercy]] — Harm and Heal, Ki as Medicine and Poison
+- [[Way of the Four Elements]] — Elemental Attunement, Aura Combat
+- [[Way of the Kensei]] — Weapon Mastery, Precision, Sword Saint
+
+![Monk Divider](banners/monk-divider.svg)
+
 ## Core Monk Traits
 
 | TRAIT | DETAIL |
@@ -93,17 +104,6 @@ Your speed increases progressively as you level:
 ###  Ki-Empowered Strikes
 
 Gained at Level 5. Your unarmed strikes count as magical for the purpose of overcoming resistance. Specifically: your barehanded, unarmored strikes **ignore Bludgeoning resistance**.
-
-![Monk Divider](banners/monk-divider.svg)
-
-##  Monastic Traditions
-
-Your Tradition is chosen at **Level 3** and defines your Monk's combat identity — how you use Ki, what additional features you gain, and what role you fill in a party.
-
-- [[Way of the Open Hand]] — Control, Battlefield Dominance, Wholeness
-- [[Way of Mercy]] — Harm and Heal, Ki as Medicine and Poison
-- [[Way of the Four Elements]] — Elemental Attunement, Aura Combat
-- [[Way of the Kensei]] — Weapon Mastery, Precision, Sword Saint
 
 ![Monk Divider](banners/monk-divider.svg)
 
