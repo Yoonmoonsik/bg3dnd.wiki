@@ -1,4 +1,4 @@
-﻿![Fighter Banner](banners/fighter-banner.svg)
+![Fighter Banner](banners/fighter-banner.svg)
 
 <div align="center">
 
@@ -20,8 +20,6 @@ Your Archetype is chosen at **Level 3** and defines what approach to combat you'
 - [[Rune Knight]] — Rune Carver, Giant's Might, Runic Shield, Great Stature
 - [[Viking]] — Seaborne, Viking Weapon Mastery, Savage Charge, Call of the Northlands
 
-![Fighter Divider](banners/fighter-divider.svg)
-
 ## Core Fighter Traits
 
 | TRAIT | DETAIL |
@@ -32,8 +30,6 @@ Your Archetype is chosen at **Level 3** and defines what approach to combat you'
 | **Skill Proficiencies** | *Choose 2:* Acrobatics, Animal Handling, Athletics, History, Insight, Intimidation, Perception, or Survival |
 | **Weapon Proficiencies** | Simple and Martial weapons |
 | **Armor Training** | Light, Medium, and Heavy armor and Shields |
-
-![Fighter Divider](banners/fighter-divider.svg)
 
 ## Class Features
 
@@ -95,8 +91,6 @@ When you make a weapon attack, you can additionally apply one of the Push, Sap, 
 **Two Extra Attacks**
 You can attack three times, instead of once, whenever you take the Attack action on your turn.
 
-![Fighter Divider](banners/fighter-divider.svg)
-
 ## Playstyle Notes
 
 The Fighter's defining resource is **Second Wind** — which, unlike most class features, recovers on Short Rest. Tactical Mind adds +1d10 to ability checks for the same cost, and Tactical Shift provides free movement when it's used in combat. These layered uses of a single resource make Second Wind much more than just a heal.
@@ -115,6 +109,5 @@ Subclass defines the secondary identity:
 - **Rune Knight** — rune magic buffs and Large size transformation
 - **Viking** — harsh-land survivability and bonus damage with mastery weapons
 - **Arcane Archer** — magical arrow effects attached to physical ranged attacks
-
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
