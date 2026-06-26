@@ -1,4 +1,4 @@
-﻿![Eldritch Invocations Banner](banners/eldritch-invocations-banner.svg)
+![Eldritch Invocations Banner](banners/eldritch-invocations-banner.svg)
 
 <div align="center">
 
@@ -39,7 +39,7 @@ Every Warlock selects **1 Invocation at Level 1**, then gains additional choices
 
 ![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
-## 🔮 Level 1 Invocations
+##  Level 1 Invocations
 
 *Available from character creation. The foundation of your Warlock.*
 
@@ -72,7 +72,7 @@ Gain **Advantage on Concentration saving throws**. Essential for any Warlock who
 
 ![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
-## ⚡ Level 2 Invocations
+##  Level 2 Invocations
 
 *Available from Level 2. These define your combat style.*
 
@@ -101,7 +101,7 @@ Cast *Bane* once per rest without expending a spell slot. Three targets roll sav
 
 ![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
-## 🌑 Level 5 Invocations
+##  Level 5 Invocations
 
 *Requires Warlock Level 5. These are the power-defining picks.*
 
@@ -133,7 +133,7 @@ Cast *Bestow Curse* once per rest using a Warlock spell slot. A powerful debuff 
 
 ![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
-## 👁️ Level 7 Invocations
+##  Level 7 Invocations
 
 *Requires Warlock Level 7.*
 
@@ -148,7 +148,7 @@ Cast *Speak with Dead* at will — no spell slot required. Unlimited conversatio
 
 ![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
-## 💀 Level 9 Invocations
+##  Level 9 Invocations
 
 *Requires Warlock Level 9.*
 
@@ -163,7 +163,7 @@ Cast *Conjure Elemental* once per rest using a spell slot. Summon a powerful ele
 
 ![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
-## ⚔️ Level 12 Invocations
+##  Level 12 Invocations
 
 *Requires Warlock Level 12. The final tier.*
 
@@ -172,7 +172,7 @@ The pinnacle Blade Warlock Invocation. Enhances your Pact weapon attacks with ad
 
 ![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 The Invocation system was completely restructured in commit `0f63458` — a **unified PassiveList pool** replaces the old level-gated separate lists:
 
@@ -195,7 +195,7 @@ The **Pact Boon** was removed from the Level 3 `SelectPassives(PactBoon)` select
 
 ![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
-## 🎯 Build Recommendations
+##  Build Recommendations
 
 **Eldritch Blast Builds:**
 - `Agonizing Blast` + `Repelling Blast` — the classic combination. Every beam pushes and deals Charisma-scaled bonus damage.

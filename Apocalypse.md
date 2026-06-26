@@ -1,4 +1,4 @@
-﻿![Apocalypse Domain Banner](banners/apocalypse-domain-banner.svg)
+![Apocalypse Domain Banner](banners/apocalypse-domain-banner.svg)
 
 <div align="center">
 
@@ -40,7 +40,7 @@ This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 
 
 ## Level 3 Features
 
-### 📜 Apocalypse Domain Spells
+###  Apocalypse Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit. Every spell on this list is a weapon:
 
@@ -55,7 +55,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ---
 
-### 👁️ Visions of Annihilation
+###  Visions of Annihilation
 
 *The apocalypse isn't coming. You're showing them what it looks like.*
 
@@ -63,7 +63,7 @@ A new action resource — `VisionsOfAnnihilation` — that replenishes on rest. 
 
 ---
 
-### 🎵 Doom Song
+###  Doom Song
 
 *You open your mouth and what comes out isn't words. It's the sound of everything ending.*
 
@@ -79,7 +79,7 @@ Your **Channel Divinity** option at Level 3. Doom Song projects the apocalyptic 
 
 ## Level 6 Features
 
-### 💀 All Will Be Dust
+###  All Will Be Dust
 
 *Every death feeds the next one. That's not a threat. That's cosmology.*
 
@@ -96,7 +96,7 @@ This passive is **always active** — no charges, no action cost, no decisions. 
 
 ![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This commit introduced **18 files** and **709 lines** of implementation:
 
@@ -118,7 +118,7 @@ The Apocalypse Domain UUID was inserted at the **front** of the SubClasses list 
 
 ![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Apocalypse Domain is a **pure offense Cleric** with a chain-reaction passive that rewards aggressive positioning and kill sequencing.
 

@@ -1,4 +1,4 @@
-﻿![Mercy Banner](banners/mercy-banner.svg)
+![Mercy Banner](banners/mercy-banner.svg)
 
 <div align="center">
 
@@ -37,7 +37,7 @@ This is the only Monk subclass in the mod that **actively supports allies** with
 
 ## Level 3 Features
 
-### ☠️ Hand of Harm
+###  Hand of Harm
 
 *You know exactly where it hurts. You use that knowledge.*
 
@@ -49,7 +49,7 @@ Additionally, on a **critical hit**, Hand of Harm automatically applies the **PO
 
 ---
 
-### 💚 Hand of Healing
+###  Hand of Healing
 
 *The body wants to heal. You just remind it how.*
 
@@ -59,7 +59,7 @@ When you use the **Help action** or touch a willing creature, you can spend **1 
 
 ---
 
-### 🎭 Implements of Mercy
+###  Implements of Mercy
 
 *You know what you're doing. You look like you know what you're doing.*
 
@@ -71,7 +71,7 @@ Gain proficiency in **Insight** and **Medicine** skills. Additionally gain profi
 
 ## Level 6 Features
 
-### 🩺 Physician's Touch
+###  Physician's Touch
 
 *You've graduated from basic anatomy.*
 
@@ -91,7 +91,7 @@ Physician's Touch expands both Hand of Harm and Hand of Healing:
 
 ## Level 11 Features
 
-### ⚡ Flurry of Healing and Harm
+###  Flurry of Healing and Harm
 
 *Both. At the same time. This is what training looks like.*
 
@@ -109,7 +109,7 @@ Once per **Long Rest**, as a Bonus Action, you can use one of two options:
 
 ![Mercy Divider](banners/mercy-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 The Mercy Monk implementation uses a Wisdom-scaling pattern identical to Warding Flare and Wholeness of Body:
 
@@ -130,7 +130,7 @@ The `FlurryOfHealingAndHarm` resource is flagged `LimitedUse:1` with Long Rest r
 
 ![Mercy Divider](banners/mercy-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Way of Mercy is a **Ki-economy hybrid** that gives you genuine flexibility every combat turn.
 

@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 ![Illrigger Banner](banners/illrigger-banner.svg)
 
@@ -16,7 +16,7 @@
 
 ---
 
-## ⛓ Core Traits
+##  Core Traits
 
 | Trait | Details |
 |-------|---------|
@@ -31,18 +31,18 @@
 
 ---
 
-## 📜 Class Features
+##  Class Features
 
 ### Level 1 — The Infernal Pact
 
 > *Every Illrigger bears a Mark. Not a brand of shame — a seal of authority. Hell's warrant for what comes next.*
 
-**☠ Baleful Interdict**
+** Baleful Interdict**
 You can place a supernatural curse — an Interdict — upon a target you can see. The Interdict brands them as your quarry, marking them for infernal judgment. While Interdicted, the target suffers additional effects based on your subclass, and you can exploit their marked state to fuel your most devastating abilities.
 
 The Interdict is not merely a debuff. It is a declaration: *this creature belongs to Hell, and I am Hell's collector.*
 
-**⚔ Weapon Mastery**
+** Weapon Mastery**
 Your infernal training goes beyond mortal technique. Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest.
 
 ---
@@ -51,10 +51,10 @@ Your infernal training goes beyond mortal technique. Choose two weapons whose Ma
 
 > *A mortal soldier masters their blade. An Illrigger masters the battlefield itself.*
 
-**🔱 Combat Mastery**
+** Combat Mastery**
 Your infernal conditioning grants you a supernatural edge in combat. You gain a pool of Combat Mastery dice — d8s — that fuel tactical abilities and reactions. These replenish on a Short or Long Rest, because Hell never lets its enforcers run dry.
 
-**🩸 Interdiction**
+** Interdiction**
 Your Baleful Interdict evolves. You can now apply its effects more broadly, and creatures who attempt to remove or resist your Interdict find the curse only tightens. An Illrigger's mark does not wash off.
 
 ---
@@ -63,14 +63,14 @@ Your Baleful Interdict evolves. You can now apply its effects more broadly, and 
 
 > *One strike was never enough. Hell's enforcers don't negotiate — they enforce.*
 
-**💀 Extra Attack**
+** Extra Attack**
 You can attack twice, instead of once, whenever you take the Attack action on your turn. The Interdict on your target makes each blow land with compounding dread.
 
 ---
 
 ### Level 6 — Infernal Conduit
 
-**🔥 Infernal Conduit**
+** Infernal Conduit**
 You become a living channel between the mortal plane and the infernal hierarchy. Once per turn, when you deal damage to an Interdicted creature, you can siphon a fragment of their life force — restoring hit points to yourself or an ally, or fueling one of your infernal abilities without expending a resource.
 
 The damned exist to serve Hell. You are simply the instrument of collection.
@@ -79,7 +79,7 @@ The damned exist to serve Hell. You are simply the instrument of collection.
 
 ### Level 10 — The Price
 
-**💰 Blood Price**
+** Blood Price**
 Hell's power does not come free — but you've learned to make *others* pay the cost. When a creature under your Interdict is reduced to 0 hit points, you can immediately transfer the Interdict to a new target within 30 feet as a free action. The hunt continues without pause.
 
 Additionally, once per Long Rest, you can invoke the Blood Price directly: force a creature to make a Charisma saving throw or be Frightened of you until the end of combat. Their terror is your armor.
@@ -88,7 +88,7 @@ Additionally, once per Long Rest, you can invoke the Blood Price directly: force
 
 ### Level 11 — Terrorizing Force
 
-**👁 Terrorizing Force**
+** Terrorizing Force**
 At this level, your presence alone is a weapon. When you enter combat, every creature that can see you must make a Wisdom saving throw or be Rattled — unable to benefit from advantage on attack rolls until the end of their next turn.
 
 Your Interdict now deals additional psychic damage whenever the target fails a saving throw against any of your abilities. Hell doesn't just punish the body. It punishes the *mind*.
@@ -103,7 +103,7 @@ Your Interdict now deals additional psychic damage whenever the target fails a s
 
 ---
 
-## 🗣 Hellspeaker
+##  Hellspeaker
 *"I don't need to hurt you. I just need you to believe I will."*
 
 The Hellspeaker wields something more dangerous than any blade: **words**. Backed by Moloch's authority — Lord of the Nine Hells' infernal bureaucracy — the Hellspeaker can charm, compel, and unmake an enemy's will before the first blow is ever struck. By the time they raise a weapon, the fight is already over.
@@ -118,7 +118,7 @@ The Hellspeaker wields something more dangerous than any blade: **words**. Backe
 
 ---
 
-## ⚔ Painkiller
+##  Painkiller
 *"Grand Strategist. Devastator. The difference is which end of the blade you're holding."*
 
 Dispater — the Iron Duke of Hell, master of strategy and paranoia — blesses the Painkiller with something more insidious than raw power: **precision**. The Painkiller does not fight with rage. They fight with math, positioning, and the cold certainty that pain, applied correctly, is the most efficient tool in existence.
@@ -133,7 +133,7 @@ Dispater — the Iron Duke of Hell, master of strategy and paranoia — blesses 
 
 ---
 
-## 🩸 Sanguine Knight
+##  Sanguine Knight
 *"Every drop you bleed makes me stronger. Keep fighting."*
 
 Where other Illriggers draw power from curses, fear, or authority, the Sanguine Knight draws power from the most primal currency of all: **blood**. Under Sutekh's blessing — the forgotten god of blood and sacrifice — every wound dealt and received becomes fuel. The Sanguine Knight gets stronger as battles escalate, transforming a war of attrition into a feast.
@@ -148,7 +148,7 @@ Where other Illriggers draw power from curses, fear, or authority, the Sanguine 
 
 ---
 
-## 🌑 Shadowmaster
+##  Shadowmaster
 *"They didn't see me. That was the last mistake they ever made."*
 
 The Shadowmaster does not announce their presence. They do not issue warnings. They are already behind you, already done, already gone — and you won't understand what happened until it's far too late. Where other Illriggers confront their enemies, the Shadowmaster **erases** them. Marked for death means exactly that.

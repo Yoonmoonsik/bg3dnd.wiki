@@ -1,4 +1,4 @@
-﻿![Cleric Banner](banners/cleric-banner.svg)
+![Cleric Banner](banners/cleric-banner.svg)
 
 <div align="center">
 
@@ -48,7 +48,7 @@ This is not a class that waits to become useful. From Level 1, you have heavy ar
 
 ---
 
-### ✨ Level 1 — Spellcasting
+###  Level 1 — Spellcasting
 
 The Cleric is a **full spellcaster** — you prepare spells from the entire Cleric list each Long Rest. Every spell you know is available to prepare. Your spell slots scale normally through Level 20, and your Domain adds spells that are **always prepared** and don't count against your limit.
 
@@ -56,7 +56,7 @@ The Cleric is a **full spellcaster** — you prepare spells from the entire Cler
 
 ---
 
-### ⚜️ Level 1 — Divine Order
+###  Level 1 — Divine Order
 
 Before you choose a Domain, you define what kind of Cleric you are. Choose one:
 
@@ -68,13 +68,13 @@ Before you choose a Domain, you define what kind of Cleric you are. Choose one:
 
 ---
 
-### ⚡ Level 2 — Channel Divinity
+###  Level 2 — Channel Divinity
 
 Once per Short Rest (scaling with level), you channel raw divine energy to fuel powerful effects. Every Domain adds its own Channel Divinity option at Level 3, giving you unique actions that no other class has access to.
 
 ---
 
-### 🔥 Level 5 — Sear Undead
+###  Level 5 — Sear Undead
 
 When you use Channel Divinity to Turn Undead, you can simultaneously deal **Radiant damage** to every undead creature you affect. The damage scales with your Wisdom modifier.
 
@@ -82,7 +82,7 @@ When you use Channel Divinity to Turn Undead, you can simultaneously deal **Radi
 
 ---
 
-### 💛 Level 7 — Blessed Strikes
+###  Level 7 — Blessed Strikes
 
 Choose one option that enhances your attacks with divine power:
 
@@ -94,7 +94,7 @@ Choose one option that enhances your attacks with divine power:
 
 ![Cleric Divider](banners/cleric-divider.svg)
 
-## 🏛️ Divine Domains
+##  Divine Domains
 
 Your Domain is chosen at **Level 3** and defines everything about your Cleric's identity — your expanded spell list, your Channel Divinity options, and your higher-level features.
 
@@ -114,7 +114,7 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 
 ![Cleric Divider](banners/cleric-divider.svg)
 
-## 🎯 Playstyle Notes
+##  Playstyle Notes
 
 The Cleric is the most **versatile class in the mod**. No two Clerics play the same way because no two Domains give you the same tools.
 

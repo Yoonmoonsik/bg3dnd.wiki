@@ -1,4 +1,4 @@
-﻿![Light Domain Banner](banners/light-domain-banner.svg)
+![Light Domain Banner](banners/light-domain-banner.svg)
 
 <div align="center">
 
@@ -38,7 +38,7 @@ The 5.5e rework gives the Light Domain a fixed Warding Flare scaling system that
 
 ## Level 3 Features
 
-### 📜 Light Domain Spells
+###  Light Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit:
 
@@ -53,7 +53,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ---
 
-### 🌟 Warding Flare
+###  Warding Flare
 
 *They swing. You blind them. That's the whole plan.*
 
@@ -77,7 +77,7 @@ A **reaction interrupt** that fires when a creature you can see within 30 feet a
 
 ---
 
-### ☀️ Radiance of the Dawn — Channel Divinity
+###  Radiance of the Dawn — Channel Divinity
 
 *The sun rises. Everything undead wishes it hadn't.*
 
@@ -93,7 +93,7 @@ Your Channel Divinity option at Level 3. Radiance of the Dawn is both a **Turn U
 
 ## Level 6 Features
 
-### ✨ Improved Warding Flare
+###  Improved Warding Flare
 
 *The flash wasn't enough? Let's try again.*
 
@@ -108,7 +108,7 @@ The interrupt system unlocks both `Interrupt_WardingFlare` and `Interrupt_Wardin
 
 ![Light Domain Divider](banners/light-domain-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This implementation spans two commits:
 
@@ -135,7 +135,7 @@ Each `IF` block adds 1 charge when Wisdom exceeds that threshold — they stack 
 
 ![Light Domain Divider](banners/light-domain-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Light Domain is a **radiant damage dealer with a reaction-based defensive system** that rewards Wisdom investment at every level.
 

@@ -1,4 +1,4 @@
-﻿![Life Domain Banner](banners/life-domain-banner.svg)
+![Life Domain Banner](banners/life-domain-banner.svg)
 
 <div align="center">
 
@@ -39,7 +39,7 @@ This rework gives the Life Domain two new passives — **Disciple of Life** and 
 
 ## Level 1 Features
 
-### 📜 Life Domain Spells (Level 1)
+###  Life Domain Spells (Level 1)
 
 The Life Domain is unique among Domains in that it grants Domain spells **from Level 1**, not Level 3:
 
@@ -52,7 +52,7 @@ The Life Domain is unique among Domains in that it grants Domain spells **from L
 
 ## Level 3 Features
 
-### 📜 Life Domain Spells (Expanded)
+###  Life Domain Spells (Expanded)
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
@@ -66,7 +66,7 @@ The Life Domain is unique among Domains in that it grants Domain spells **from L
 
 ---
 
-### 💚 Disciple of Life
+###  Disciple of Life
 
 *Every spell you cast to heal costs the same. Now it returns more.*
 
@@ -83,7 +83,7 @@ When you cast a healing spell, Disciple of Life adds bonus healing on top of the
 
 ---
 
-### 🛡️ Preserve Life — Channel Divinity
+###  Preserve Life — Channel Divinity
 
 *One action. Multiple allies. All at once.*
 
@@ -108,7 +108,7 @@ The action costs **1 ActionPoint + 1 ChannelDivinity charge** — meaning it com
 
 ## Level 6 Features
 
-### 💛 Blessed Healer
+###  Blessed Healer
 
 *The god of life doesn't let its own servant wither.*
 
@@ -120,7 +120,7 @@ When you cast a healing spell that restores HP to another creature, you also **r
 
 ![Life Domain Divider](banners/life-domain-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This commit introduced **8 files** and **282 lines** of implementation:
 
@@ -141,7 +141,7 @@ The `Blooded()` condition check means Preserve Life is **exclusively a triage to
 
 ![Life Domain Divider](banners/life-domain-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Life Domain is a **dedicated healer** that makes every healing action return more value than any other Cleric subclass. Your core loop:
 

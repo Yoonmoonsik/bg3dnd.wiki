@@ -1,4 +1,4 @@
-﻿![Undead Patron Banner](banners/undead-patron-banner.svg)
+![Undead Patron Banner](banners/undead-patron-banner.svg)
 
 <div align="center">
 
@@ -41,7 +41,7 @@ This is a **full progression subclass** with features at Levels 3, 6, and 10, an
 
 ## Level 3 Features
 
-### 💀 Form of Dread
+###  Form of Dread
 
 *The presence of your patron manifests through you — and it terrifies.*
 
@@ -56,7 +56,7 @@ Form of Dread grants two distinct benefits that work together:
 
 ---
 
-### 📜 Undead Spells
+###  Undead Spells
 
 Your pact grants you a permanently expanded spell list that grows as you level. These spells are always prepared and do not count against your Prepared Spells limit.
 
@@ -73,7 +73,7 @@ Your pact grants you a permanently expanded spell list that grows as you level. 
 
 ## Level 6 Features
 
-### ☠️ Grave Touched
+###  Grave Touched
 
 *Your patron's powers have a profound effect on your body and magic.*
 
@@ -91,7 +91,7 @@ Grave Touched is a three-part passive that fundamentally changes how your necrot
 
 ## Level 10 Features
 
-### 🦴 Necrotic Husk
+###  Necrotic Husk
 
 *Your connection to undeath saturates your body.*
 
@@ -106,7 +106,7 @@ This is the natural endpoint of the progression:
 
 ![Undead Patron Divider](banners/undead-patron-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This commit introduced **9 files** and **291 lines** of new implementation:
 
@@ -126,7 +126,7 @@ The `MinimumRollResult(Damage,2)` ensures no damage die for necrotic spells can 
 
 ![Undead Patron Divider](banners/undead-patron-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Undead Patron is a **Charisma-based control and necrotic striker** that becomes increasingly resilient to its own damage type while making enemies more vulnerable to it.
 

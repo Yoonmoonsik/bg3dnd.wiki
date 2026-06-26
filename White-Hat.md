@@ -29,7 +29,7 @@ This archetype trades risk and trickery for **reliability and control** — fear
 
 ## Level 3 Features
 
-### ⚖️ Lay Down the Law
+###  Lay Down the Law
 
 *Your reputation precedes you.*
 
@@ -39,7 +39,7 @@ You have **Advantage** on Charisma (Intimidation) checks against creatures who h
 
 ---
 
-### 😐 Steely-Eyed
+###  Steely-Eyed
 
 *Fear doesn't reach you. Charm doesn't either, not for long.*
 
@@ -51,7 +51,7 @@ You **cannot be Frightened**. Additionally, when a creature attempts to **Charm*
 
 ## Level 6 Features
 
-### ✋ Reach for the Skies
+###  Reach for the Skies
 
 *A lawful warning. Compliance is optional. The consequences aren't.*
 
@@ -63,7 +63,7 @@ As a **Bonus Action**, you issue a lawful warning to a creature within 30 feet. 
 
 ## Level 10 Features
 
-### 🎯 Long Arm of the Law
+###  Long Arm of the Law
 
 *There is no hiding from justice.*
 
@@ -73,7 +73,7 @@ Your firearm attacks **ignore Half Cover and Three-Quarters Cover**. Additionall
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The White Hat is a **control-oriented enforcer** that trades the High Roller's variance and the Spellslinger's magic for unshakable consistency and battlefield denial.
 

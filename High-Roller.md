@@ -29,7 +29,7 @@ This archetype takes the base class's **Risk** mechanic and pushes it further �
 
 ## Level 3 Features
 
-### 🎭 Poker Face
+###  Poker Face
 
 *You've learned to read people the way others read books.*
 
@@ -39,7 +39,7 @@ Gain proficiency in **Insight** and **Deception**. When you make a Charisma (Dec
 
 ---
 
-### 🎲 Liar's Dice
+###  Liar's Dice
 
 *Confidence is a weapon. You've sharpened yours.*
 
@@ -51,7 +51,7 @@ Once per **Short Rest**, you can force a creature that can see you to make a **W
 
 ## Level 6 Features
 
-### 🃏 Risky Business
+###  Risky Business
 
 *The rules of the house just changed. You wrote the new ones.*
 
@@ -63,7 +63,7 @@ Your **Risk** feature now adds a **d8 instead of a d6**, and on a result of 1, y
 
 ## Level 10 Features
 
-### 💰 Risk Taker
+###  Risk Taker
 
 *The moment the odds flip in your favor — that's the moment you live for.*
 
@@ -73,7 +73,7 @@ When you use **Risk** and roll a **4 or higher**, you can make **one additional 
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The High Roller is a **variance-embracing striker** that turns the base Gunslinger's gamble mechanic into the centerpiece of every turn.
 

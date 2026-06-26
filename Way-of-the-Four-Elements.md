@@ -1,4 +1,4 @@
-﻿![Four Elements Banner](banners/four-elements-banner.svg)
+![Four Elements Banner](banners/four-elements-banner.svg)
 
 <div align="center">
 
@@ -36,7 +36,7 @@ This is the most **visually dramatic** Monk subclass in the mod, and one of the 
 
 ## Level 3 Features
 
-### 🔥 Elemental Attunement
+###  Elemental Attunement
 
 *Pick your element. Become it.*
 
@@ -60,7 +60,7 @@ Each attunement adds the corresponding damage type to your unarmed strikes — s
 
 ## Level 6 Features
 
-### 💥 Elemental Burst
+###  Elemental Burst
 
 *You've been holding it in. Time to let it out.*
 
@@ -77,7 +77,7 @@ Spend **2 Ki Points** as an Action to release a burst of your attuned element in
 
 ## Level 11 Features
 
-### ✨ Elemental Disciplines (Expanded)
+###  Elemental Disciplines (Expanded)
 
 At Level 11, your elemental mastery expands with new disciplines that apply your element in broader ways — area effects, sustained auras, and interactions with the environment.
 
@@ -85,7 +85,7 @@ At Level 11, your elemental mastery expands with new disciplines that apply your
 
 ![Four Elements Divider](banners/four-elements-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 The VFX update (commit `5ec9dd2`) was specifically focused on visual polish for this subclass:
 
@@ -102,7 +102,7 @@ The underlying mechanical implementation uses a single `ElementalAttunement` pas
 
 ![Four Elements Divider](banners/four-elements-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Way of the Four Elements is an **elemental striker** that fights in melee while projecting elemental energy outward.
 
@@ -119,7 +119,7 @@ The Way of the Four Elements is an **elemental striker** that fights in melee wh
 
 ---
 
-> ⚠️ **Element choice is permanent.** Choose carefully at character creation — your entire subclass scales around your attunement.
+>  **Element choice is permanent.** Choose carefully at character creation — your entire subclass scales around your attunement.
 
 ---
 

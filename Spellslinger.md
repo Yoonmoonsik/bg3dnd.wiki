@@ -29,7 +29,7 @@ This is the only Gunslinger archetype with real **spellcasting**, and the only W
 
 ## Level 3 Features
 
-### 📖 Spellcasting
+###  Spellcasting
 
 *Your firearm doesn't replace your spellbook. It is your spellbook.*
 
@@ -39,7 +39,7 @@ You gain the ability to cast spells, using **Intelligence** as your spellcasting
 
 ---
 
-### 🔫 Bang, You're Dead!
+###  Bang, You're Dead!
 
 *The spell and the bullet arrive at the same time. That's the whole point.*
 
@@ -51,7 +51,7 @@ When you cast a spell that requires a **spell attack roll**, you can make it thr
 
 ## Level 6 Features
 
-### ✨ Spellshot
+###  Spellshot
 
 *The magic and the metal are one.*
 
@@ -63,7 +63,7 @@ Once per turn, when you hit a creature with a firearm attack, you can expend a *
 
 ## Level 10 Features
 
-### 🛡️ Counter-Mage
+###  Counter-Mage
 
 *You don't counterspell. You just shoot the caster before the spell finishes forming.*
 
@@ -73,7 +73,7 @@ When a creature you can see **casts a spell**, you can use your **Reaction** to 
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Spellslinger is a **hybrid caster-marksman** that makes every offensive option — spell or shot — feed into the other.
 

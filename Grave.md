@@ -1,4 +1,4 @@
-﻿![Grave Domain Banner](banners/grave-domain-banner.svg)
+![Grave Domain Banner](banners/grave-domain-banner.svg)
 
 <div align="center">
 
@@ -38,7 +38,7 @@ This is a **support and control hybrid** with a unique mechanic: **Path to the G
 
 ## Level 3 Features
 
-### 📜 Grave Domain Spells
+###  Grave Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit. Spells are added at Cleric levels 3, 5, 7, and 9:
 
@@ -53,7 +53,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ---
 
-### ⭕ Circle of Mortality
+###  Circle of Mortality
 
 *Life doesn't need to be generous. It just needs to be present.*
 
@@ -67,7 +67,7 @@ When you cast a healing spell to restore HP to a creature at **0 hit points**, y
 
 ---
 
-### 💀 Path to the Grave
+###  Path to the Grave
 
 *The grave is patient. You are not.*
 
@@ -81,7 +81,7 @@ Channel Divinity option. As an action, you curse a creature you can see within 3
 
 ---
 
-### 🩸 Pull of Death
+###  Pull of Death
 
 *Death pulls at the wounded. You simply give it a hand.*
 
@@ -98,7 +98,7 @@ When you hit a creature with a weapon attack or spell, you can trigger Pull of D
 
 ## Level 6 Features
 
-### 🛡️ Sentinel at Death's Door
+###  Sentinel at Death's Door
 
 *The line holds. Not one step further.*
 
@@ -115,7 +115,7 @@ The number of charges scales with your **Wisdom modifier**, rewarding investment
 
 ![Grave Domain Divider](banners/grave-domain-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This implementation introduced **21 files** and **710 lines** across:
 
@@ -137,7 +137,7 @@ The maximize effect only triggers when the target has the `DYING` status — mea
 
 ![Grave Domain Divider](banners/grave-domain-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Grave Domain is a **battlefield controller disguised as a support Cleric**. Your core loop:
 

@@ -1,10 +1,10 @@
-﻿![03_class_overhaul](banners/03_class_overhaul.svg)
+![03_class_overhaul](banners/03_class_overhaul.svg)
 
-🧙 All 12 base classes have been fully redesigned to match the **2024 Player's Handbook** standards. Every subclass now unlocks at **Level 3** for unified progression across all classes.
+ All 12 base classes have been fully redesigned to match the **2024 Player's Handbook** standards. Every subclass now unlocks at **Level 3** for unified progression across all classes.
 
 ---
 
-## 📋 Overview of Changes
+##  Overview of Changes
 
 | CLASS | KEY 5.5e CHANGES |
 | :--- | :--- |
@@ -23,7 +23,7 @@
 
 ---
 
-## 🪓 Barbarian
+##  Barbarian
 
 **Primal Knowledge** — Gained at Level 3. Expands the Barbarian's skill options beyond pure combat.  
 **Brutal Strike** — Gained at Level 9. When you forgo Reckless Attack's Advantage, you can apply powerful Brutal Strike effects instead.  
@@ -31,14 +31,14 @@
 
 ---
 
-## 🎶 Bard
+##  Bard
 
 **Font of Inspiration** — Gained at Level 5. Recover Bardic Inspiration uses on a Short Rest instead of only Long Rest.  
 **Magical Secrets** — Reworked at Level 10. More flexible spell selection from any class list.
 
 ---
 
-## ✝️ Cleric
+##  Cleric
 
 **Divine Order** — Chosen at Level 1. Either *Protector* (armor & martial weapons) or *Thaumaturge* (extra cantrip & Religion expertise).  
 **Sear Undead** — Gained at Level 5. Channel Divinity can deal radiant damage to undead when using Turn Undead.  
@@ -46,7 +46,7 @@
 
 ---
 
-## 🌿 Druid
+##  Druid
 
 **Primal Order** — Chosen at Level 1. Either *Magician* (extra cantrip & arcana) or *Warden* (armor & martial weapons).  
 **Wild Resurgence** — Gained at Level 5. Spend a spell slot to regain Wild Shape uses, or spend Wild Shape to regain a spell slot.  
@@ -54,7 +54,7 @@
 
 ---
 
-## ⚔️ Fighter
+##  Fighter
 
 **Tactical Mind** — Gained at Level 2. Spend a Second Wind use to add a d10 to a failed ability check.  
 **Tactical Shift** — Gained at Level 5. Move up to half your speed when using Second Wind without provoking Opportunity Attacks.  
@@ -62,7 +62,7 @@
 
 ---
 
-## 👊 Monk
+##  Monk
 
 **Monk's Focus** — Replaces the Ki point system with a revised action economy resource.  
 **Uncanny Metabolism** — Gained at Level 2. Regain Focus points and heal when you roll Initiative.  
@@ -70,14 +70,14 @@
 
 ---
 
-## ⚜️ Paladin
+##  Paladin
 
 **Divine Smite** — Completely redesigned as a **prepared spell** rather than a passive resource dump. More strategic, less nova-burst.  
 **Faithful Steed** — Gained at Level 5. Summon a spirit steed as a bonus action.
 
 ---
 
-## 🏹 Ranger
+##  Ranger
 
 **Favored Enemy** — Reworked at Level 1. Now grants the *Hunter's Mark* spell and always-prepared access without concentration in certain situations.  
 **Deft Explorer** — Gained at Level 2. Expertise in one skill and a bonus language.  
@@ -85,21 +85,21 @@
 
 ---
 
-## 🗡️ Rogue
+##  Rogue
 
 **Cunning Strike** — Gained at Level 5. Spend Sneak Attack dice to apply debilitating effects: Poison, Trip, Withdraw, Daze, or Knock Out.  
 **Improved Cunning Strike** — Gained at Level 11. Apply two Cunning Strike effects on the same attack.
 
 ---
 
-## 🔥 Sorcerer
+##  Sorcerer
 
 **Innate Sorcery** — Gained at Level 1. Bonus action to enter a heightened state that improves your spell save DC and gives Advantage on concentration.  
 **Sorcery Incarnate** — Gained at Level 7. Use Metamagic while Innate Sorcery is active for reduced Sorcery Point costs.
 
 ---
 
-## 👁️ Warlock
+##  Warlock
 
 **Eldritch Invocations from Level 1** — Warlocks now gain their first Invocation at Level 1, with **20+ Invocations** available including:
 - Pact of the Blade
@@ -111,7 +111,7 @@
 
 ---
 
-## 📚 Wizard
+##  Wizard
 
 **Ritual Adept** — Gained at Level 2. Cast any ritual spell you know without preparing it, as long as you have your spellbook.  
 **Scholar** — Gained at Level 2. Expertise in Arcana, History, Investigation, Medicine, Nature, or Religion.

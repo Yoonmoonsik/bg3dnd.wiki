@@ -1,18 +1,18 @@
-# 🌍 Localization & Compatibility
+#  Localization & Compatibility
 
 ---
 
-## 🗺️ Available Languages
+##  Available Languages
 
 | LANGUAGE | STATUS | TYPE |
 | :--- | :--- | :--- |
-| 🇺🇸 **English** | ✅ Available | Built-in |
-| 🇪🇸 **Spanish** (ES + LatAm) | ✅ Available | Built-in |
-| 🇰🇷 **Korean** | ✅ Available | Built-in |
-| 🇷🇺 **Russian** | 📦 External patch | [mod.io patch](https://mod.io/g/baldursgate3/m/dnd-55e-all-in-one-beyond-russian-localization) |
-| 🇨🇳 **Chinese** (Simplified) | 📦 External patch | [mod.io patch](https://mod.io/g/baldursgate3/m/dnd-phb-2024-all-in-one-chs) |
+|  **English** |  Available | Built-in |
+|  **Spanish** (ES + LatAm) |  Available | Built-in |
+|  **Korean** |  Available | Built-in |
+|  **Russian** |  External patch | [mod.io patch](https://mod.io/g/baldursgate3/m/dnd-55e-all-in-one-beyond-russian-localization) |
+|  **Chinese** (Simplified) |  External patch | [mod.io patch](https://mod.io/g/baldursgate3/m/dnd-phb-2024-all-in-one-chs) |
 
-### 🇪🇸 Spanish Localization
+###  Spanish Localization
 The Spanish localization covers both **Castilian Spanish** and **Latin American Spanish** and is maintained separately from the main mod.
 
 - **Maintainer:** @HermexVar / [incolhermex-droid](https://github.com/incolhermex-droid)
@@ -21,7 +21,7 @@ The Spanish localization covers both **Castilian Spanish** and **Latin American 
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Recommended Method — In-Game Mod Manager
 1. Launch **Baldur's Gate 3**
@@ -38,10 +38,10 @@ The Spanish localization covers both **Castilian Spanish** and **Latin American 
 
 ---
 
-## ⚠️ Important Notes
+##  Important Notes
 
 ### Save File Compatibility
-> ❗ **This mod is not compatible with previous save files after major version updates.**  
+>  **This mod is not compatible with previous save files after major version updates.**  
 > Always start a **new campaign** after a major update to avoid broken saves or missing features.
 
 ### Mod Conflicts
@@ -55,7 +55,7 @@ The Spanish localization covers both **Castilian Spanish** and **Latin American 
 
 ---
 
-## 🔗 Links
+##  Links
 
 - **mod.io:** https://mod.io/g/baldursgate3/m/dnd55e
 - **GitHub Repository:** https://github.com/Yoonmoonsik/dnd55e

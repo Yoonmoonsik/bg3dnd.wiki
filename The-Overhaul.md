@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 ![01_header](banners/01_header.svg)
 
@@ -24,7 +24,7 @@ Baldur's Gate 3 shipped with D&D 5e (2014). This mod updates the ruleset to the 
 
 ---
 
-## ⚡ Core Rules
+##  Core Rules
 
 These changes affect **every character** regardless of class or build.
 
@@ -55,7 +55,7 @@ These changes affect **every character** regardless of class or build.
 
 ---
 
-## 🧙 Classes
+##  Classes
 
 Every subclass now unlocks at Level 3 for unified progression across the board.
 
@@ -106,33 +106,33 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 
 ---
 
-## ⚔️ New Classes
+##  New Classes
 
-### 🔫 Gunslinger
+###  Gunslinger
 
 A full martial class built around firearms, the **Risk** resource, and high-reward combat decisions. Gains Weapon Mastery at Level 1 with access to firearms.
 
 Subclasses: **High Roller**, **Spellslinger**, **White Hat**
 
-### 😈 Illrigger
+###  Illrigger
 
 Place **Seals** on enemies and detonate them for infernal effects. Each subclass serves a different archdevil patron with a distinct combat identity.
 
 Subclasses: **Hellspeaker**, **Painkiller**, **Sanguine Knight**, **Shadowmaster**
 
-### 🔧 Artificer
+###  Artificer
 
 A half-caster built around magical invention and item replication.
 
 Subclasses: **Alchemist**, **Armorer**, **Artillerist**
 
-### 🔮 Coming Soon
+###  Coming Soon
 
 **Psion** — A full psionic class. In development.
 
 ---
 
-## 🏹 Weapon Mastery
+##  Weapon Mastery
 
 Every martial character — Barbarian, Fighter, Paladin, Ranger, Rogue, Monk, and all new classes — gains **Weapon Mastery** at Level 1. Each weapon type carries a Mastery property.
 
@@ -148,7 +148,7 @@ Every martial character — Barbarian, Fighter, Paladin, Ranger, Rogue, Monk, an
 
 ---
 
-## 🎭 Feats
+##  Feats
 
 **PHB 2024** — All Origin Feats revised. New additions: Healer, Crusher, Fey Touched, Shadow Touched, Inspiring Leader, Poisoner, Skulker, Slasher, Skill Expert, Mounted Combatant, Piercer.
 
@@ -162,7 +162,7 @@ Every martial character — Barbarian, Fighter, Paladin, Ranger, Rogue, Monk, an
 
 ---
 
-## 🧬 Races
+##  Races
 
 All base races rebuilt with updated traits and level-based spell progression. Picking **Human** unlocks a Level 1 Passive to play as one of four additional races:
 
@@ -176,7 +176,7 @@ All base races rebuilt with updated traits and level-based spell progression. Pi
 
 ---
 
-## 📜 Backgrounds
+##  Backgrounds
 
 **19 from the PHB** — Acolyte to Wayfarer. Each grants an Origin Feat at character creation.
 
@@ -184,7 +184,7 @@ All base races rebuilt with updated traits and level-based spell progression. Pi
 
 ---
 
-## ✨ Spells & Items
+##  Spells & Items
 
 New cantrips: **Green-Flame Blade**, **Mind Sliver**, **Sorcerous Burst**, **Starry Wisp**, **Sword Burst**, **Thunderclap**, **Word of Radiance**, **True Strike** (redesigned).
 

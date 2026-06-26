@@ -1,4 +1,4 @@
-﻿![Warlock Banner](banners/warlock-banner.svg)
+![Warlock Banner](banners/warlock-banner.svg)
 
 <div align="center">
 
@@ -49,7 +49,7 @@ The Warlock is also the only class in the mod with **Shadow Blade** added to its
 | 11 | Mystic Arcanum |
 ---
 
-### 🌑 Pact Magic
+###  Pact Magic
 
 The Warlock's spellcasting works differently from every other caster. You have **very few spell slots** — but they are always at your **highest available spell level**, and they recover on a **Short Rest**.
 
@@ -66,7 +66,7 @@ The Warlock's spellcasting works differently from every other caster. You have *
 
 ---
 
-### ✨ Eldritch Invocations — From Level 1
+###  Eldritch Invocations — From Level 1
 
 The Warlock gains **Eldritch Invocations** starting at **Level 1** — permanent magical abilities that shape how your Pact Magic and Eldritch Blast work. 20+ Invocations are available.
 
@@ -97,7 +97,7 @@ The Warlock gains **Eldritch Invocations** starting at **Level 1** — permanent
 
 ---
 
-### ⚡ Magical Cunning
+###  Magical Cunning
 
 Gained at Level 2. Once per Long Rest, as an Action, you can recover **half your expended Pact Magic slots** (rounded up).
 
@@ -105,7 +105,7 @@ Gained at Level 2. Once per Long Rest, as an Action, you can recover **half your
 
 ---
 
-### 🌟 Mystic Arcanum
+###  Mystic Arcanum
 
 Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or higher** without expending a spell slot.
 
@@ -113,7 +113,7 @@ Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or
 
 ---
 
-### 🗡️ Shadow Blade (New Addition)
+###  Shadow Blade (New Addition)
 
 **Shadow Blade** has been added to the Warlock spell list at **Level 2**:
 
@@ -127,7 +127,7 @@ Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or
 
 ![Warlock Divider](banners/warlock-divider.svg)
 
-## 👁️ Otherworldly Patrons
+##  Otherworldly Patrons
 
 Your Patron is chosen at **Level 3** and defines everything about your Warlock's identity — your expanded spell list, your unique features, and the nature of your pact.
 
@@ -142,7 +142,7 @@ Your Patron is chosen at **Level 3** and defines everything about your Warlock's
 
 ![Warlock Divider](banners/warlock-divider.svg)
 
-## 🎯 Playstyle Notes
+##  Playstyle Notes
 
 The Warlock rewards players who **plan around Short Rests** and invest in Invocations that match their combat role.
 

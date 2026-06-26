@@ -1,4 +1,4 @@
-﻿![Celestial Patron Banner](banners/celestial-patron-banner.svg)
+![Celestial Patron Banner](banners/celestial-patron-banner.svg)
 
 <div align="center">
 
@@ -45,7 +45,7 @@ The Celestial Patron is the answer to "can a Warlock support a party?" The answe
 
 ## Level 3 Features
 
-### 📜 Celestial Spells
+###  Celestial Spells
 
 Your Patron grants an expanding spell list that is **always prepared** and doesn't count against your Pact Magic limit:
 
@@ -60,7 +60,7 @@ Your Patron grants an expanding spell list that is **always prepared** and doesn
 
 ---
 
-### 💛 Healing Light
+###  Healing Light
 
 *Your patron's radiance flows through you. Spend it wisely.*
 
@@ -85,7 +85,7 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 
 ## Level 6 Features
 
-### ☀️ Radiant Soul
+###  Radiant Soul
 
 *You've spent enough time in your patron's light that some of it stuck.*
 
@@ -100,7 +100,7 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 
 ## Level 10 Features
 
-### 🌟 Celestial Resilience
+###  Celestial Resilience
 
 *Your patron wraps your allies in starlight. It doesn't ask permission.*
 
@@ -117,7 +117,7 @@ SpellProperties: ApplyStatus(CELESTIAL_RESILIENCE,100,-1)
 
 ![Celestial Patron Divider](banners/celestial-patron-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This commit introduced **14 files** and **439 lines** of implementation:
 
@@ -142,7 +142,7 @@ Each level adds exactly 1 charge via a separate `Boosts` entry — clean and exp
 
 ![Celestial Patron Divider](banners/celestial-patron-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Celestial Patron is a **radiant support Warlock** that brings healing and protective utility without abandoning offensive capability.
 

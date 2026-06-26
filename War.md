@@ -1,4 +1,4 @@
-﻿![War Domain Banner](banners/war-domain-banner.svg)
+![War Domain Banner](banners/war-domain-banner.svg)
 
 <div align="center">
 
@@ -41,7 +41,7 @@ The War Domain Cleric is the answer to "what if the Cleric just hit things?" It 
 
 ## Level 3 Features
 
-### 📜 War Domain Spells
+###  War Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit:
 
@@ -56,7 +56,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ---
 
-### ⚔️ War Priest
+###  War Priest
 
 *Your god blesses your strikes. The enemy feels it.*
 
@@ -88,7 +88,7 @@ Conditions: not HasPassive('ExtraAttack')
 
 ---
 
-### 🎯 Guided Strike — Channel Divinity
+###  Guided Strike — Channel Divinity
 
 *Your god doesn't let you miss what matters.*
 
@@ -104,7 +104,7 @@ Your Channel Divinity option at Level 3. When you make an attack roll, you can u
 
 ## Level 6 Features
 
-### 🛡️ War God's Blessing
+###  War God's Blessing
 
 *Your god watches every swing. They approve.*
 
@@ -118,7 +118,7 @@ When an ally within range makes an attack roll, you can use your **Reaction** to
 
 ## Level 8 Features
 
-### ⚡ Divine Strike
+###  Divine Strike
 
 *Every hit carries divine weight.*
 
@@ -128,7 +128,7 @@ At Level 8, your weapon attacks deal an extra **1d8 damage** of your deity's dam
 
 ![War Domain Divider](banners/war-domain-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This commit introduced **12 files** and **398 lines** of implementation:
 
@@ -151,7 +151,7 @@ The triple Extra Attack check ensures War Priest deactivates at any level of Ext
 
 ![War Domain Divider](banners/war-domain-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The War Domain is a **frontline martial Cleric** that fights alongside its party rather than behind it.
 

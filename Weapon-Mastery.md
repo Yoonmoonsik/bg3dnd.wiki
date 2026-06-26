@@ -1,4 +1,4 @@
-﻿## ![08_weapon_mastery](banners/08_weapon_mastery.svg)
+## ![08_weapon_mastery](banners/08_weapon_mastery.svg)
 
 Every martial character now has access to **Weapon Mastery** — a set of special properties tied to specific weapon types that add a new layer of tactical decision-making to every encounter.
 
@@ -6,23 +6,23 @@ Fighters, Barbarians, Paladins, Rangers, Rogues, Monks, and all three new classe
 
 ---
 
-## ⚔️ Mastery Properties
+##  Mastery Properties
 
 | PROPERTY | EFFECT |
 | :--- | :--- |
-| 💥 **Cleave** | On a hit, make an additional attack against a second creature adjacent to the first. |
-| 🛡️ **Graze** | Even on a miss, deal damage equal to your ability modifier. |
-| 🔨 **Topple** | Force a Constitution save or knock the target Prone. |
-| 💨 **Nick** | The Light property allows an extra attack without consuming your Bonus Action. |
-| 🏹 **Vex** | On a hit, gain Advantage on your next attack against the same target. |
-| 🐢 **Slow** | On a hit, reduce the target's Speed by 10 feet until the start of your next turn. |
-| ↩️ **Push** | On a hit, push the target 10 feet away from you. |
-| 😵 **Sap** | On a hit, the target has Disadvantage on its next attack roll. |
-| 🌀 **Flex** | Use this weapon one-handed or two-handed for different damage dice. |
+|  **Cleave** | On a hit, make an additional attack against a second creature adjacent to the first. |
+|  **Graze** | Even on a miss, deal damage equal to your ability modifier. |
+|  **Topple** | Force a Constitution save or knock the target Prone. |
+|  **Nick** | The Light property allows an extra attack without consuming your Bonus Action. |
+|  **Vex** | On a hit, gain Advantage on your next attack against the same target. |
+|  **Slow** | On a hit, reduce the target's Speed by 10 feet until the start of your next turn. |
+| ↩ **Push** | On a hit, push the target 10 feet away from you. |
+|  **Sap** | On a hit, the target has Disadvantage on its next attack roll. |
+|  **Flex** | Use this weapon one-handed or two-handed for different damage dice. |
 
 ---
 
-## 📋 Which Classes Get Weapon Mastery
+##  Which Classes Get Weapon Mastery
 
 | CLASS | LEVEL GAINED |
 | :--- | :--- |
@@ -38,7 +38,7 @@ Fighters, Barbarians, Paladins, Rangers, Rogues, Monks, and all three new classe
 
 ---
 
-## 💡 How It Works
+##  How It Works
 
 Each weapon type in the game has one or more Mastery properties assigned to it. When your class grants Weapon Mastery, you choose which property to activate for each weapon you're proficient with.
 

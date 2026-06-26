@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 ![02_core_rules](banners/02_core_rules.svg)
 
@@ -10,31 +10,31 @@ Before touching classes or feats, this mod rebuilds the foundational mechanics t
 
 ---
 
-## 🩸 Bloodied
+##  Bloodied
 
 Creatures at or below **50% of their maximum HP** are now considered **Bloodied**. This is a new condition that many abilities, spells, and class features interact with throughout the mod.
 
 ---
 
-## 🛡️ Heavy Armor Strength Requirement
+##  Heavy Armor Strength Requirement
 
 Wearing Heavy Armor now requires **Strength 13** to move effectively. Characters who don't meet this requirement suffer movement penalties. Low-Strength casters can no longer freely equip plate armor without consequence.
 
 ---
 
-## ⚡ One Spell Slot per Turn
+##  One Spell Slot per Turn
 
 You can only expend **one spell slot per turn**. This eliminates the double-casting loop of using both your Action and Bonus Action to cast leveled spells in the same turn.
 
 ---
 
-## 🗡️ Equipping Weapons
+##  Equipping Weapons
 
 You can now **draw or stow a weapon as part of your Attack action**, removing the action tax that previously made switching weapons costly in combat.
 
 ---
 
-## 🤸 Prone Rework
+##  Prone Rework
 
 Standing up from Prone now costs **half your Speed** instead of a full action.
 
@@ -43,19 +43,19 @@ Standing up from Prone now costs **half your Speed** instead of a full action.
 
 ---
 
-## 👁️ Hiding Rework
+##  Hiding Rework
 
 Stealth and hiding rules have been updated to match **2024 PHB standards**, making the Hiding condition more consistent and predictable across encounters.
 
 ---
 
-## ✨ Extra Attack + War Magic
+##  Extra Attack + War Magic
 
 Certain classes can now **mix spells and attacks within Extra Attack sequences**, enabling new combat combinations that weren't possible before. Applies to specific classes and subclasses only.
 
 ---
 
-## 🏹 Heavy Weapon Ability Requirement
+##  Heavy Weapon Ability Requirement
 
 Heavy weapons now require appropriate **ability scores** to wield effectively. Characters who don't meet the requirement cannot use these weapons to their full potential.
 

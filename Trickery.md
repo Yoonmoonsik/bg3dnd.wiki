@@ -1,4 +1,4 @@
-﻿![Trickery Domain Banner](banners/trickery-domain-banner.svg)
+![Trickery Domain Banner](banners/trickery-domain-banner.svg)
 
 <div align="center">
 
@@ -40,7 +40,7 @@ The Trickery Domain is the only Cleric subclass that rewards **moving around the
 
 ## Level 3 Features
 
-### 📜 Trickery Domain Spells
+###  Trickery Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit:
 
@@ -55,7 +55,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ---
 
-### 🌑 Blessing of the Trickster
+###  Blessing of the Trickster
 
 *The shadows want you. Let them have you — for now.*
 
@@ -69,7 +69,7 @@ A buff spell that grants one willing ally **Advantage on Dexterity (Stealth) che
 
 ---
 
-### 🪞 Invoke Duplicity — Channel Divinity
+###  Invoke Duplicity — Channel Divinity
 
 *Two of you. One of them is fake. Neither of them is safe.*
 
@@ -94,7 +94,7 @@ The `MinorIllusion` character definition removes all damage resistances from the
 
 ## Level 6 Features
 
-### 🌀 Trickster's Transposition
+###  Trickster's Transposition
 
 *Here. Now there. The enemy blinks and you're somewhere else entirely.*
 
@@ -118,7 +118,7 @@ SpellFlags: Invisible;Temporary
 
 ---
 
-### 🌑 Cloak of Shadows
+###  Cloak of Shadows
 
 *Sometimes the best trick is simply not being there.*
 
@@ -128,7 +128,7 @@ Gained at Level 6 via a dedicated spell list entry. Cloak of Shadows lets you ca
 
 ![Trickery Domain Divider](banners/trickery-domain-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This commit introduced **10 files** and **371 lines** of implementation:
 
@@ -150,7 +150,7 @@ The duplicate is tagged with `ACT1_HAG_ILLUSION` — the same tag used by hag il
 
 ![Trickery Domain Divider](banners/trickery-domain-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Trickery Domain is a **mobile illusionist** that wins fights by controlling information — what the enemy sees, where you are, and what they think they can hit.
 

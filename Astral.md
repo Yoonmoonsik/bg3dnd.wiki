@@ -1,4 +1,4 @@
-﻿![Astral Domain Banner](banners/astral-domain-banner.svg)
+![Astral Domain Banner](banners/astral-domain-banner.svg)
 
 <div align="center">
 
@@ -40,7 +40,7 @@ This is the most **tactically unique** Cleric subclass in the mod, and one of th
 
 ## Level 3 Features
 
-### 📜 Astral Domain Spells
+###  Astral Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit:
 
@@ -55,7 +55,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ---
 
-### 🌀 Create Void — Channel Divinity
+###  Create Void — Channel Divinity
 
 *You open a hole in reality. Everything near it gets pulled in.*
 
@@ -82,7 +82,7 @@ The void uses `Spiritual Weapon` sound and animation assets — the effect is vi
 
 ---
 
-### 🔮 Planar Reach
+###  Planar Reach
 
 *The astral plane bends to your will. It takes practice.*
 
@@ -96,7 +96,7 @@ Planar Reach charges appear on your action resource panel, giving you visible fe
 
 ## Level 6 Features
 
-### ⚡ Spatial Exchange
+###  Spatial Exchange
 
 *Here. There. Instantly. The rules of space don't apply to you.*
 
@@ -121,7 +121,7 @@ Key differences from `Trickster's Transposition` (the Trickery Domain's version)
 
 ![Astral Domain Divider](banners/astral-domain-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This commit introduced **16 files** and **461 lines** of implementation (with 24 lines modified):
 
@@ -144,7 +144,7 @@ The `Force(-4, TargetToEntity, Neutral)` call applies directional push toward th
 
 ![Astral Domain Divider](banners/astral-domain-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Astral Domain is a **spatial controller** that treats the battlefield as a resource to be spent rather than a static environment to fight in.
 
@@ -161,7 +161,7 @@ The Astral Domain is a **spatial controller** that treats the battlefield as a r
 
 ---
 
-> ⚠️ **Note:** The Astral Domain is an **original creation** exclusive to this mod — it does not exist in any official D&D sourcebook. It was designed and implemented by Yoonmoonsik as a unique addition to the Cleric class.
+>  **Note:** The Astral Domain is an **original creation** exclusive to this mod — it does not exist in any official D&D sourcebook. It was designed and implemented by Yoonmoonsik as a unique addition to the Cleric class.
 
 ---
 

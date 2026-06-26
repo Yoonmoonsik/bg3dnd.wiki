@@ -1,10 +1,10 @@
-﻿# ![12_spells_items](banners/12_spells_items.svg)
+# ![12_spells_items](banners/12_spells_items.svg)
 
 Over **60 new and revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 ---
 
-## ✨ New & Revised Spells
+##  New & Revised Spells
 
 ### Cantrips
 
@@ -65,9 +65,9 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 
 ---
 
-## 🗡️ New Items & Equipment
+##  New Items & Equipment
 
-### 🔫 Firearms *(Gunslinger class weapons)*
+###  Firearms *(Gunslinger class weapons)*
 
 | ITEM | NOTES |
 | :--- | :--- |
@@ -82,7 +82,7 @@ Firearms are **exclusive to the Gunslinger class** and cannot be used effectivel
 
 ---
 
-### ⚔️ Class-Specific Equipment
+###  Class-Specific Equipment
 
 | ITEM | CLASS | LOCATION |
 | :--- | :--- | :--- |
@@ -92,7 +92,7 @@ Firearms are **exclusive to the Gunslinger class** and cannot be used effectivel
 
 ---
 
-### 🌟 Notable New Items
+###  Notable New Items
 
 | ITEM | NOTES |
 | :--- | :--- |

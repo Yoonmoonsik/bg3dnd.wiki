@@ -1,4 +1,4 @@
-﻿![Fiend Patron Banner](banners/fiend-patron-banner.svg)
+![Fiend Patron Banner](banners/fiend-patron-banner.svg)
 
 <div align="center">
 
@@ -36,13 +36,13 @@ This subclass centers on **Dark One's Blessing** — a passive that grants Tempo
 
 ## Level 3 Features
 
-### 📜 Fiend Spells
+###  Fiend Spells
 
 Your Patron grants an always-prepared spell list that doesn't count against your Pact Magic limit — themed around fire, darkness, and infernal destruction.
 
 ---
 
-### 🔥 Dark One's Blessing
+###  Dark One's Blessing
 
 *Something dies nearby. You feel stronger. Don't think about why too hard.*
 
@@ -64,7 +64,7 @@ Temporary HP: Charisma modifier + Warlock level
 
 ## Level 6 Features
 
-### 🎲 Dark One's Own Luck
+###  Dark One's Own Luck
 
 *The void tilts in your favor. Don't ask why.*
 
@@ -76,7 +76,7 @@ Once per rest, when you make an ability check or saving throw, you can add **1d1
 
 ## Level 10 Features
 
-### 🛡️ Fiendish Resilience
+###  Fiendish Resilience
 
 *Something from beyond is watching over you. The sensation is unsettling.*
 
@@ -86,7 +86,7 @@ Choose one damage type after completing a rest. You gain **Resistance to that da
 
 ![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 The Dark One's Blessing fix (commit `a490212`) is a clean example of targeting precision in status application:
 
@@ -106,7 +106,7 @@ This fix (along with whitespace corrections to two related `OnApplyFunctors` blo
 
 ![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Fiend Patron is a **sustain-through-combat Warlock** that grows tankier the longer a fight against multiple enemies continues.
 

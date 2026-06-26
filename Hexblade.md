@@ -1,4 +1,4 @@
-﻿![Hexblade Banner](banners/hexblade-banner.svg)
+![Hexblade Banner](banners/hexblade-banner.svg)
 
 <div align="center">
 
@@ -38,7 +38,7 @@ This is no longer a subclass that frontloads one good feature. It has a full pro
 
 ## Level 3 Features
 
-### ⚔️ Hexblade Spells
+###  Hexblade Spells
 
 Your pact grants you expanded spell access from Level 3. These spells are always prepared and do not count against your Prepared Spells limit.
 
@@ -48,7 +48,7 @@ At Level 3, your expanded list includes: `Hex` · `Shield` · `Arcane Vigor` · 
 
 ---
 
-### 🌑 Hexblade Manifest
+###  Hexblade Manifest
 
 *The shadow of your patron flows through you, sharpening your curse into something tangible.*
 
@@ -68,7 +68,7 @@ This makes **Charisma investment directly rewarding** — not just for spell DCs
 
 ---
 
-### 🗡️ Hexblade's Mark Effects — Choose Your Style
+###  Hexblade's Mark Effects — Choose Your Style
 
 At Level 3, you gain access to three **toggleable passive effects** that all trigger on attack against a **Hexed target**. Only one can be active at a time — this is a combat decision, not a passive bonus.
 
@@ -98,7 +98,7 @@ When you hit a Hexed target, apply `STYMYING_MARK` — a status that impairs the
 
 ## Level 6 Features
 
-### 🩸 Life Stealer
+###  Life Stealer
 
 *Your weapon doesn't just wound. It takes.*
 
@@ -111,7 +111,7 @@ When you miss an attack against a **Hexed target**, the miss is not wasted — y
 
 ---
 
-### 💀 Hungering Hex *(Hidden Passive)*
+###  Hungering Hex *(Hidden Passive)*
 
 *When a Hexed enemy falls, the shadow feeds you.*
 
@@ -124,7 +124,7 @@ This passive is hidden — it works automatically in the background without clut
 
 ## Level 10 Features
 
-### 🛡️ Armor of Hexes
+###  Armor of Hexes
 
 *The same shadow that curses your enemies now shields you.*
 
@@ -151,7 +151,7 @@ The number of `ArmorOfHexes` charges scales identically to Hexblade Manifest:
 
 ![Hexblade Divider](banners/hexblade-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This rework introduced **16 new files** and **447 lines** of implementation across:
 
@@ -167,7 +167,7 @@ This rework introduced **16 new files** and **447 lines** of implementation acro
 
 ![Hexblade Divider](banners/hexblade-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Hexblade is a **Charisma-first melee striker** with strong curse-based debuffs and surprising survivability at later levels.
 

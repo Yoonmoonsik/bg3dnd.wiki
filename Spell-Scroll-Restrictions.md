@@ -1,4 +1,4 @@
-﻿# 📜 Spell Scroll Restrictions
+#  Spell Scroll Restrictions
 
 > *In the 2024 Player's Handbook, a spell scroll can only be used by a class that has that spell on its list. This mod enforces that rule — completely.*
 
@@ -6,7 +6,7 @@ Before this system, any character could use any scroll. A Barbarian could pull a
 
 ---
 
-## ⚙️ How It Works
+##  How It Works
 
 The system operates on a simple but powerful logic:
 
@@ -18,7 +18,7 @@ The system operates on a simple but powerful logic:
 
 ---
 
-## 🧙 Wizard-List Proxies
+##  Wizard-List Proxies
 
 These subclasses access the Wizard scroll list at **Level 3+**, representing their arcane training:
 
@@ -32,7 +32,7 @@ These subclasses access the Wizard scroll list at **Level 3+**, representing the
 
 ---
 
-## 📖 Full Spell Restriction List
+##  Full Spell Restriction List
 
 ### Evocation & Projectiles
 
@@ -125,7 +125,7 @@ These subclasses access the Wizard scroll list at **Level 3+**, representing the
 
 ---
 
-## 🔬 Technical Implementation
+##  Technical Implementation
 
 This system was built entirely in script — no hardcoded item changes, no individual scroll edits. A single `SpellScroll.khn` file handles the entire restriction logic:
 
@@ -142,7 +142,7 @@ This means the system is **forward compatible** — new scrolls added in future 
 
 ---
 
-## 💡 Why This Matters
+##  Why This Matters
 
 This isn't just a rules-accuracy change — it's a fundamental shift in how loot works.
 

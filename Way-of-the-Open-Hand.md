@@ -1,4 +1,4 @@
-﻿![Open Hand Banner](banners/open-hand-banner.svg)
+![Open Hand Banner](banners/open-hand-banner.svg)
 
 <div align="center">
 
@@ -36,7 +36,7 @@ This rework gives the Open Hand three distinct Flurry variants at Level 3, a Wis
 
 ## Level 3 Features
 
-### 👊 Open Hand Technique
+###  Open Hand Technique
 
 *Every strike of your Flurry means something. You choose what.*
 
@@ -61,7 +61,7 @@ The target is inflicted with `OPEN_HAND_NO_REACTIONS` — they **cannot use reac
 
 ## Level 6 Features
 
-### 💚 Wholeness of Body
+###  Wholeness of Body
 
 *The body heals itself. You just had to learn how to ask.*
 
@@ -83,7 +83,7 @@ The heal scales with Wisdom — the same scaling pattern as Warding Flare charge
 
 ## Level 11 Features
 
-### 💨 Fleet Step
+###  Fleet Step
 
 *Step of the Wind is no longer a choice. It's a given.*
 
@@ -93,7 +93,7 @@ At Level 11, **Step of the Wind no longer costs a Bonus Action**. You can Diseng
 
 ![Open Hand Divider](banners/open-hand-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Way of the Open Hand is a **battlefield controller** that turns every Flurry of Blows into a positioning tool.
 

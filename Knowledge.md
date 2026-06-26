@@ -1,4 +1,4 @@
-﻿![Knowledge Domain Banner](banners/knowledge-domain-banner.svg)
+![Knowledge Domain Banner](banners/knowledge-domain-banner.svg)
 
 <div align="center">
 
@@ -41,7 +41,7 @@ This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 
 
 ## Level 1 Features
 
-### 📚 Blessings of Knowledge
+###  Blessings of Knowledge
 
 *Your god's first gift is understanding. Everything else follows from there.*
 
@@ -55,7 +55,7 @@ More importantly, you gain **Expertise** in those same two skills — doubling y
 
 ## Level 3 Features
 
-### 📜 Knowledge Domain Spells
+###  Knowledge Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit:
 
@@ -72,7 +72,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ---
 
-### 🧠 Mind Magic
+###  Mind Magic
 
 *The mind is a weapon. You just learned how to aim it.*
 
@@ -80,7 +80,7 @@ A passive gained at Level 3 that enhances your psychic and enchantment spells. M
 
 ---
 
-### 🎓 Skills Expertise
+###  Skills Expertise
 
 At Level 3, in addition to the skills from Blessings of Knowledge, you choose **2 additional skills** from any list and gain **Expertise** in them as well.
 
@@ -90,7 +90,7 @@ At Level 3, in addition to the skills from Blessings of Knowledge, you choose **
 
 ## Level 6 Features
 
-### 👁️ Unfettered Mind
+###  Unfettered Mind
 
 *You don't just read the battlefield. You read the people on it.*
 
@@ -107,7 +107,7 @@ Unfettered Mind enhances your Channel Divinity and psychic spells with a persist
 
 ![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This commit introduced **9 files** and **482 lines** of implementation:
 
@@ -128,7 +128,7 @@ This commit also added Synaptic Static to the **Bard's Level 5 spell list** — 
 
 ![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Knowledge Domain is a **psychic controller and skill powerhouse** that rewards preparation, positioning, and reading the encounter before it starts.
 

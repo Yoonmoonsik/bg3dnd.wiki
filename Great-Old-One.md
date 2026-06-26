@@ -1,4 +1,4 @@
-﻿![Great Old One Banner](banners/great-old-one-banner.svg)
+![Great Old One Banner](banners/great-old-one-banner.svg)
 
 <div align="center">
 
@@ -38,13 +38,13 @@ This is the most **mind-focused, debilitation-oriented** Warlock subclass in the
 
 ## Level 3 Features
 
-### 📜 Great Old One Spells
+###  Great Old One Spells
 
 Your Patron grants an always-prepared spell list that doesn't count against your Pact Magic limit. *(Spell list entries from mod implementation.)*
 
 ---
 
-### 🎲 Dark One's Own Luck
+###  Dark One's Own Luck
 
 *The void tilts in your favor. Don't ask why.*
 
@@ -54,7 +54,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 ---
 
-### 🛡️ Fiendish Resilience
+###  Fiendish Resilience
 
 *Something from beyond the stars is watching over you. The sensation is unsettling.*
 
@@ -66,7 +66,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 ## Level 6 Features
 
-### ⚡ Entropic Ward
+###  Entropic Ward
 
 *They aimed at you. The cosmos disagreed.*
 
@@ -101,7 +101,7 @@ Boosts: UnlockInterrupt(Interrupt_EntropicWard);
 
 ## Level 10 Features
 
-### 🧠 Thought Shield
+###  Thought Shield
 
 *They tried to reach your mind. They found something else in there.*
 
@@ -120,7 +120,7 @@ Boosts: Resistance(Psychic,Resistant);
 
 ---
 
-### 👁️ Eldritch Hex
+###  Eldritch Hex
 
 *You look into their mind and pick which part to break.*
 
@@ -147,7 +147,7 @@ Additionally at Level 10, **Hex** is added to your always-prepared spell list vi
 
 ![Great Old One Divider](banners/great-old-one-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This commit (b337c55) introduced **14 files** and **349 additions, 62 modifications**:
 
@@ -171,7 +171,7 @@ Each variant applies **two separate Disadvantage boosts** — one for ability ch
 
 ![Great Old One Divider](banners/great-old-one-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Great Old One Patron is a **psychic debilitator** that wins by making enemies less capable rather than by dealing direct damage.
 

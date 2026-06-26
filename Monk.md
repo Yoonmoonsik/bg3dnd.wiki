@@ -1,4 +1,4 @@
-﻿![Monk Banner](banners/monk-banner.svg)
+![Monk Banner](banners/monk-banner.svg)
 
 <div align="center">
 
@@ -52,7 +52,7 @@ Rebuilt for the 2024 PHB, the Monk now operates on a fundamentally revised actio
 
 ---
 
-### 🥊 Martial Arts
+###  Martial Arts
 
 Your unarmed strikes and monk weapons deal damage based on your Martial Arts die, which scales with level:
 
@@ -66,7 +66,7 @@ You can use Dexterity instead of Strength for attack and damage rolls with unarm
 
 ---
 
-### 🌀 Ki
+###  Ki
 
 At Level 2, you gain **Ki Points** equal to your Monk level. Ki powers your core combat abilities and replenishes on Short Rest.
 
@@ -80,7 +80,7 @@ At Level 2, you gain **Ki Points** equal to your Monk level. Ki powers your core
 
 ---
 
-### 🛡️ Deflect Missiles
+###  Deflect Missiles
 
 Gained at Level 3. When a ranged weapon attack hits you, use your **Reaction** to reduce the damage by `1d10 + Dexterity modifier + Monk level`.
 
@@ -90,7 +90,7 @@ If you reduce the damage to 0, you can spend 1 Ki to **catch the projectile and 
 
 ---
 
-### ⚡ Uncanny Metabolism
+###  Uncanny Metabolism
 
 Gained at Level 2. Once per Long Rest, when you roll Initiative, you can immediately:
 - Regain HP equal to `Martial Arts die + Monk level`
@@ -100,7 +100,7 @@ Gained at Level 2. Once per Long Rest, when you roll Initiative, you can immedia
 
 ---
 
-### 💨 Evasion
+###  Evasion
 
 Gained at Level 7. When you are subjected to an effect that allows a Dexterity saving throw to take half damage, you instead take:
 - **No damage** on a successful save
@@ -108,7 +108,7 @@ Gained at Level 7. When you are subjected to an effect that allows a Dexterity s
 
 ---
 
-### 🏃 Unarmored Movement
+###  Unarmored Movement
 
 Your speed increases progressively as you level:
 
@@ -120,13 +120,13 @@ Your speed increases progressively as you level:
 
 ---
 
-### ✨ Ki-Empowered Strikes
+###  Ki-Empowered Strikes
 
 Gained at Level 6. Your unarmed strikes count as magical for the purpose of overcoming resistance. Specifically: your barehanded, unarmored strikes **ignore Bludgeoning resistance**.
 
 ![Monk Divider](banners/monk-divider.svg)
 
-## 🧘 Monastic Traditions
+##  Monastic Traditions
 
 Your Tradition is chosen at **Level 3** and defines your Monk's combat identity — how you use Ki, what additional features you gain, and what role you fill in a party.
 
@@ -139,7 +139,7 @@ Your Tradition is chosen at **Level 3** and defines your Monk's combat identity 
 
 ![Monk Divider](banners/monk-divider.svg)
 
-## 🎯 Playstyle Notes
+##  Playstyle Notes
 
 The Monk rewards **aggressive positioning and Ki management**. Every Short Rest restores your Ki — meaning you can fight at full power multiple times between Long Rests, unlike most spellcasters.
 

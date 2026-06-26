@@ -1,4 +1,4 @@
-﻿![Archfey Patron Banner](banners/archfey-patron-banner.svg)
+![Archfey Patron Banner](banners/archfey-patron-banner.svg)
 
 <div align="center">
 
@@ -38,13 +38,13 @@ The Archfey is the most **mobile** Warlock subclass and the most **fey** in iden
 
 ## Level 3 Features
 
-### 📜 Archfey Spells
+###  Archfey Spells
 
 Your Patron grants an always-prepared spell list that doesn't count against your Pact Magic limit. *(Spell list entries referenced from the mod's spell list implementation.)*
 
 ---
 
-### 🌿 Steps of the Fey
+###  Steps of the Fey
 
 *Where you were. Where you are now. The space between is none of your concern.*
 
@@ -64,7 +64,7 @@ Your defining Level 3 feature. You gain charges of the `MistyStep` action resour
 
 ---
 
-#### 🗡️ Taunting Step
+####  Taunting Step
 *You arrive somewhere new and make your presence immediately known.*
 
 ```
@@ -82,7 +82,7 @@ SpellFlags: HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold
 
 ---
 
-#### 💀 Dreadful Step
+####  Dreadful Step
 *You arrive. Something behind you arrives worse.*
 
 ```
@@ -97,7 +97,7 @@ OriginSpellProperties: GROUND:CreateExplosion(Projectile_DreadfulStep)
 
 ---
 
-#### 🌱 Refreshing Step
+####  Refreshing Step
 *You arrive somewhere new. Your allies feel better about it.*
 
 ```
@@ -114,7 +114,7 @@ AoEConditions: Ally()
 
 ---
 
-#### 👻 Disappearing Step
+####  Disappearing Step
 *You arrive. Then you don't.*
 
 ```
@@ -132,7 +132,7 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 
 ## Level 6 Features
 
-### 🌀 Misty Escape
+###  Misty Escape
 
 *They hit you. You're somewhere else now. The timeline is confused.*
 
@@ -148,7 +148,7 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 
 ## Level 10 Features
 
-### 🛡️ Beguiling Defenses
+###  Beguiling Defenses
 
 *They tried to charm you. Quaint.*
 
@@ -168,7 +168,7 @@ IsHidden: True
 
 ![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 This commit (21f51d5) introduced **16 files and 434 lines**:
 
@@ -193,7 +193,7 @@ This means only two full spell implementations are needed — the other two exte
 
 ![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Archfey Patron is a **mobile controller** that fights through positioning, charm immunity, and the constant threat of disappearing.
 

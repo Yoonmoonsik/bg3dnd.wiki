@@ -1,4 +1,4 @@
-﻿![Kensei Banner](banners/kensei-banner.svg)
+![Kensei Banner](banners/kensei-banner.svg)
 
 <div align="center">
 
@@ -38,7 +38,7 @@ The Kensei is the Monk subclass for players who want to fight with a blade and s
 
 ## Level 3 Features
 
-### ⚔️ Kensei Weapons
+###  Kensei Weapons
 
 *These weapons are not separate from your training. They are your training.*
 
@@ -54,7 +54,7 @@ Compatible weapon types for Kensei designation:
 
 ---
 
-### 🛡️ Agile Parry
+###  Agile Parry
 
 *The weapon is also a shield. You just had to learn to use it that way.*
 
@@ -64,7 +64,7 @@ When you make an **unarmed strike** as part of the Attack action while holding a
 
 ---
 
-### 🏹 Kensei's Shot
+###  Kensei's Shot
 
 *Distance is not an obstacle. It's just a longer reach.*
 
@@ -82,7 +82,7 @@ ApplyStatus: KENSEIS_SHOT
 
 ## Level 6 Features
 
-### ✨ Magic Kensei Weapons
+###  Magic Kensei Weapons
 
 Your Kensei weapons are now treated as **magical** for the purpose of overcoming resistance and immunity to non-magical damage. This is the Kensei equivalent of Ki-Empowered Strikes — applied specifically to your designated weapons.
 
@@ -90,7 +90,7 @@ Your Kensei weapons are now treated as **magical** for the purpose of overcoming
 
 ---
 
-### 🗡️ Deft Strike
+###  Deft Strike
 
 *The weapon does more than you let it show.*
 
@@ -110,7 +110,7 @@ Spend **1 Ki Point** when you hit to deal **additional damage equal to your Mart
 
 ## Level 11 Features
 
-### 🌟 Sharpen the Blade
+###  Sharpen the Blade
 
 *The blade remembers every cut. You remind it.*
 
@@ -134,7 +134,7 @@ The number of Ki Points spent determines the bonus:
 
 ![Kensei Divider](banners/kensei-divider.svg)
 
-## 🔧 Technical Notes
+##  Technical Notes
 
 The Kensei implementation (commit `2ddc2d6`) introduced **22 files** and **678 lines**:
 
@@ -156,7 +156,7 @@ Sharpen the Blade explicitly checks for valid weapon types in main hand — you 
 
 ![Kensei Divider](banners/kensei-divider.svg)
 
-## 🎯 Playstyle Summary
+##  Playstyle Summary
 
 The Way of the Kensei is a **precision weapon striker** that combines the Monk's action economy with weapon-enhanced accuracy and damage.
 

@@ -1,4 +1,4 @@
-## 📚 DnD 5.5e BEYOND
+##  DnD 5.5e BEYOND
 
 - [[The Overhaul]]
 - [[Core Rules]]
