@@ -12,7 +12,7 @@ Baldur's Gate 3 shipped with D&D 5e (2014). This mod updates the ruleset to the 
 
 | CATEGORY | CONTENT |
 | :--- | :--- |
-| Classes | 12 base classes updated for 2024 PHB |
+| [[Classes]] | 12 base classes updated for 2024 PHB |
 | New Classes | [[Artificer]] • [[Gunslinger]] • [[Illrigger]] • [[Monster Hunter]] |
 | Weapon Mastery | New combat layer for all martial characters |
 | [[Feats]] | 80+ feats from PHB, Xanathar's, Tasha's, Forgotten Realms, LOTR |
@@ -98,7 +98,7 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 | **[[Rogue]]** | [[Arcane Trickster]] · [[Assassin]] · [[Highway Rider]] · [[Scion of the Three]] · [[Soulknife]] · [[Swashbuckler]] · [[Thief]] |
 | **[[Sorcerer]]** | [[Aberrant Sorcery]] · [[Clockwork Sorcery]] · [[Draconic Sorcery]] · [[Frost Sorcery]] · [[Shadow Magic]] · [[Spellfire Sorcery]] · [[Storm Sorcery]] · [[Wild Magic Sorcery]] |
 | **[[Warlock]]** | [[Archfey Patron]] · [[Celestial Patron]] · [[Fiend Patron]] · [[Great Old One Patron]] · [[Hexblade Patron]] · [[Undead Patron]] |
-| **[[Wizard]]** | [[Abjurer]] · [[Bladesinger]] · [[Conjurer]] · [[Diviner]] · [[Enchanter]] · [[Evoker]] · Illusionist · Necromancer · [[Transmuter]] |
+| **[[Wizard]]** | [[Abjurer]] · [[Bladesinger]] · [[Conjurer]] · [[Diviner]] · [[Enchanter]] · [[Evoker]] · [[Illusionist]] · [[Necromancer]] · [[Transmuter]] |
 | **[[Gunslinger]]** *(NEW)* | [[High Roller]] · [[Spellslinger]] · [[White Hat]] |
 | **[[Illrigger]]** *(NEW)* | [[Hellspeaker]] · [[Painkiller]] · [[Sanguine Knight]] · [[Shadowmaster]] |
 | **[[Artificer]]** *(NEW)* | [[Alchemist]] · [[Armorer]] · [[Artillerist]] · [[Battle Smith]] |
