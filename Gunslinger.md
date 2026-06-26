@@ -51,9 +51,7 @@ No spellcaster in this mod can counterspell a bullet. That's the entire pitch �
 
 ---
 
-### Level 1 — The Foundation
-
-> *The first bullet you fire will tell enemies everything they need to know. Make it count.*
+### Level 1
 
 **Firearm Expert**
 You are a firearm expert. You can add your ability modifier to the damage rolls of weapon attacks made with firearms.
@@ -71,9 +69,7 @@ Your training with firearms goes beyond mechanics — it's instinct. Choose two 
 
 ---
 
-### Level 2 — The Edge
-
-> *Knowing when to pull the trigger is half the battle. Knowing when not to is the other half.*
+### Level 2
 
 **Critical Shot**
 Your attack rolls with Ranged weapons can score a Critical Hit on a roll of 19 or 20 on the d20.
@@ -103,17 +99,13 @@ Risk unlocks a set of maneuvers you can spend dice on:
 
 ---
 
-### Level 3 — The Identity
-
-> *Every gunslinger has a story. Level 3 is where yours begins.*
+### Level 3
 
 You choose a **Gunslinger Archetype** that defines your style beyond raw marksmanship. See [Gunslinger Archetypes](#gunslinger-archetypes) below.
 
 ---
 
-### Level 5 — The Sharpshooter
-
-> *Two shots. Two dead. One problem solved.*
+### Level 5
 
 **Extra Attack**
 You can attack twice, instead of once, whenever you take the Attack action on your turn.
@@ -123,21 +115,21 @@ Whenever you score a Critical Hit against a Large or smaller creature with a ran
 
 ---
 
-### Level 7 — The Ghost
+### Level 7
 
 **Evasion**
 When you're subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail.
 
 ---
 
-### Level 9 — The Precision
+### Level 9
 
 **Critical Shot (Upgrade)**
 Your attack rolls with Ranged weapons now score a Critical Hit on a roll of **18, 19, or 20** on the d20.
 
 ---
 
-### Level 11 — The Legend
+### Level 11
 
 **Overkill**
 When you deal damage with a Ranged weapon that doesn't add your ability modifier to the roll, you add your ability modifier nonetheless. If you already add your modifier to the damage roll, the target takes an extra **1d8** damage of the weapon's type.
