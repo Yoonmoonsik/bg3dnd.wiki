@@ -4,25 +4,6 @@
 
 ---
 
-##  Overview of Changes
-
-| CLASS | KEY 5.5e CHANGES |
-| :--- | :--- |
-| **Barbarian** | Primal Knowledge (Lvl 3), Brutal Strike (Lvl 9), Instinctive Pounce |
-| **Bard** | Font of Inspiration (Lvl 5), Magical Secrets reworked (Lvl 10) |
-| **[[Cleric]]** | Divine Order (Lvl 1), Sear Undead (Lvl 5), Blessed Strikes (Lvl 7) |
-| **Druid** | Primal Order (Lvl 1), Wild Resurgence (Lvl 5), Elemental Fury (Lvl 7) |
-| **Fighter** | Tactical Mind (Lvl 2), Tactical Shift (Lvl 5), Tactical Master (Lvl 9) |
-| **[[Monk]]** | Monk's Focus replaces Ki, Uncanny Metabolism (Lvl 2), Deflect Attacks (Lvl 3) |
-| **Paladin** | Divine Smite redesigned as a prepared spell, Faithful Steed (Lvl 5) |
-| **Ranger** | Favored Enemy reworked (Lvl 1), Deft Explorer (Lvl 2), Roving (Lvl 6) |
-| **Rogue** | Cunning Strike (Lvl 5), Improved Cunning Strike (Lvl 11) |
-| **Sorcerer** | Innate Sorcery (Lvl 1), Sorcery Incarnate (Lvl 7) |
-| **[[Warlock]]** | Invocations from Lvl 1, Magical Cunning (Lvl 2), Mystic Arcanum (Lvl 11) |
-| **Wizard** | Ritual Adept (Lvl 2), Scholar (Lvl 2) |
-
----
-
 ##  Barbarian
 
 **Primal Knowledge** — Gained at Level 3. Expands the Barbarian's skill options beyond pure combat.  
