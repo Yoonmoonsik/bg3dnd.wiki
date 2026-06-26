@@ -1,4 +1,4 @@
-﻿![Rogue Banner](banners/rogue-banner.svg)
+![Rogue Banner](banners/rogue-banner.svg)
 
 <div align="center">
 
@@ -18,8 +18,6 @@ Your Archetype is chosen at **Level 3** and defines your criminal specialty.
 - [[Swashbuckler]] — Fancy Footwork, Rakish Audacity, Panache
 - [[Thief]] — Fast Hands, Second-Story Work, Supreme Sneak
 
-![Rogue Divider](banners/rogue-divider.svg)
-
 ## Core Rogue Traits
 
 | TRAIT | DETAIL |
@@ -30,8 +28,6 @@ Your Archetype is chosen at **Level 3** and defines your criminal specialty.
 | **Skill Proficiencies** | *Choose 4:* Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Performance, Persuasion, Sleight of Hand, or Stealth |
 | **Weapon Proficiencies** | Simple weapons, Hand Crossbows, Rapiers, Scimitars, and Shortswords |
 | **Armor Training** | Light armor |
-
-![Rogue Divider](banners/rogue-divider.svg)
 
 ## Class Features
 
@@ -96,8 +92,6 @@ By Level 7, your skill expertise has become reliable. Whenever you make an abili
 **Improved Sneak Attack**
 Your Sneak Attack's damage dice increase by an additional 2d6. You can also apply two Cunning Strike effects on the same attack.
 
-![Rogue Divider](banners/rogue-divider.svg)
-
 ## Playstyle Notes
 
 The Rogue's damage concentrates into a single hit per turn — Sneak Attack — making every positioning and action economy decision serve that one roll. Cunning Strike at Level 5 adds a second variable: spend 1d6 on a control effect (Trip for next-turn melee Advantage, Poison for sustained debuff, Withdraw for repositioning) or keep the full dice for burst damage. That trade-off applies every turn.
@@ -112,6 +106,5 @@ Subclass defines the secondary identity:
 - **Swashbuckler** — Charisma-based solo combatant; Sneak Attack without Advantage or ally adjacency
 - **Scion of the Three** — Intelligence-based death god affiliation; Frightened synergy
 - **Highway Rider** — Firearms + mounted combat; Intelligence-based steed and ranged dominance
-
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
