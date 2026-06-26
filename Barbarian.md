@@ -7,6 +7,17 @@
 </div>
 
 
+## Primal Paths
+
+Your Path is chosen at **Level 3** and defines what your Rage draws from.
+
+- [[Berserker]] — Frenzy, Mindless Rage, Retaliation
+- [[Shadow Gnawer]] — Shadow Smoke, Creeping Fog, Consume Darkness
+- [[World Tree]] — Vitality of the Tree, Branches of the Tree, Battering Roots
+- [[Zealot]] — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
+
+![Barbarian Divider](banners/barbarian-divider.svg)
+
 ## Core Barbarian Traits
 
 | TRAIT | DETAIL |
@@ -102,17 +113,6 @@ If you use Reckless Attack, the target takes an extra 1d10 damage of the same ty
 
 **Relentless Rage**
 Once per Short Rest, when you would drop to 0 hit points while Enraged, you instead regain hit points equal to twice your Barbarian level and avoid being Downed.
-
-![Barbarian Divider](banners/barbarian-divider.svg)
-
-## Primal Paths
-
-Your Path is chosen at **Level 3** and defines what your Rage draws from.
-
-- [[Berserker]] — Frenzy, Mindless Rage, Retaliation
-- [[Shadow Gnawer]] — Shadow Smoke, Creeping Fog, Consume Darkness
-- [[World Tree]] — Vitality of the Tree, Branches of the Tree, Battering Roots
-- [[Zealot]] — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
 
 ![Barbarian Divider](banners/barbarian-divider.svg)
 
