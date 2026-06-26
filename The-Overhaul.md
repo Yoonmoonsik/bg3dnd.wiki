@@ -101,7 +101,7 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 | **[[Wizard]]** | Abjurer · Bladesinger · Conjurer · Diviner · Enchanter · Evoker · Illusionist · Necromancer · Transmuter |
 | **[[Gunslinger]]** *(NEW)* | [[High Roller]] · [[Spellslinger]] · [[White Hat]] |
 | **[[Illrigger]]** *(NEW)* | [[Hellspeaker]] · [[Painkiller]] · [[Sanguine Knight]] · [[Shadowmaster]] |
-| **[[Artificer]]** *(NEW)* | [[Alchemist]] · []Armorer]] · [[Artillerist]] · [[Battle Smith]] |
+| **[[Artificer]]** *(NEW)* | [[Alchemist]] · [[Armorer]] · [[Artillerist]] · [[Battle Smith]] |
 | **[[Monster Hunter]]** *(NEW)* | [[Carver Guild]] · [[Devourer Guild]] · [[Occultist Guild]] |
 
 ---
