@@ -1,11 +1,10 @@
-﻿![Barbarian Banner](banners/barbarian-banner.svg)
+![Barbarian Banner](banners/barbarian-banner.svg)
 
 <div align="center">
 
 ![Barbarian Badge](banners/barbarian-badge.svg)
 
 </div>
-
 
 ## Primal Paths
 
@@ -15,8 +14,6 @@ Your Path is chosen at **Level 3** and defines what your Rage draws from.
 - [[Shadow Gnawer]] — Shadow Smoke, Creeping Fog, Consume Darkness
 - [[World Tree]] — Vitality of the Tree, Branches of the Tree, Battering Roots
 - [[Zealot]] — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
-
-![Barbarian Divider](banners/barbarian-divider.svg)
 
 ## Core Barbarian Traits
 
@@ -28,8 +25,6 @@ Your Path is chosen at **Level 3** and defines what your Rage draws from.
 | **Skill Proficiencies** | *Choose 2:* Animal Handling, Athletics, Intimidation, Nature, Perception, or Survival |
 | **Weapon Proficiencies** | Simple and Martial weapons |
 | **Armor Training** | Light and Medium armor and Shields |
-
-![Barbarian Divider](banners/barbarian-divider.svg)
 
 ## Class Features
 
@@ -46,8 +41,6 @@ Your Path is chosen at **Level 3** and defines what your Rage draws from.
 | 9 | Brutal Strike |
 | 10 | Ability Score Improvement, Weapon Mastery |
 | 11 | Relentless Rage |
-
----
 
 ### Level 1
 
@@ -114,8 +107,6 @@ If you use Reckless Attack, the target takes an extra 1d10 damage of the same ty
 **Relentless Rage**
 Once per Short Rest, when you would drop to 0 hit points while Enraged, you instead regain hit points equal to twice your Barbarian level and avoid being Downed.
 
-![Barbarian Divider](banners/barbarian-divider.svg)
-
 ## Playstyle Notes
 
 Feral Instinct (Initiative Advantage) into Reckless Attack into Brutal Strike is the Barbarian's core damage sequence — acting first sets up Reckless Advantage, which Brutal Strike converts into bonus damage plus forced movement or speed reduction on the same hit.
@@ -125,7 +116,5 @@ Subclass choice defines the secondary identity:
 - **World Tree** — party sustain engine; Vitality of the Tree distributes Temp HP to allies each turn while Raging
 - **Zealot** — divine energy on every Rage hit; Warrior of the Gods provides a healing pool that makes death nearly impossible while Enraged
 - **Shadow Gnawer** — mobility and darkness control; Creeping Fog teleports 30 ft as an action, Consume Darkness heals in dim light or darkness
-
----
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
