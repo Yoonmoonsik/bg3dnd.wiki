@@ -1,5 +1,3 @@
-# Grave Domain
-
 ![Grave Domain Banner](banners/grave-domain-banner.svg)
 
 <div align="center">

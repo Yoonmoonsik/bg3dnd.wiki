@@ -1,5 +1,3 @@
-# Life Domain
-
 ![Life Domain Banner](banners/life-domain-banner.svg)
 
 <div align="center">

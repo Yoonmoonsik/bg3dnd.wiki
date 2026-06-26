@@ -1,5 +1,3 @@
-# Astral Domain
-
 ![Astral Domain Banner](banners/astral-domain-banner.svg)
 
 <div align="center">

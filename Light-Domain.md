@@ -1,5 +1,3 @@
-# Light Domain
-
 ![Light Domain Banner](banners/light-domain-banner.svg)
 
 <div align="center">

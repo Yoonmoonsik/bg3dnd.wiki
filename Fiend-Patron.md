@@ -1,5 +1,3 @@
-# Fiend Patron
-
 ![Fiend Patron Banner](banners/fiend-patron-banner.svg)
 
 <div align="center">

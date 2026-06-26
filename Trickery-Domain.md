@@ -1,5 +1,3 @@
-# Trickery Domain
-
 ![Trickery Domain Banner](banners/trickery-domain-banner.svg)
 
 <div align="center">

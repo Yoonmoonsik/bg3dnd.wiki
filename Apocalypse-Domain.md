@@ -1,5 +1,3 @@
-# Apocalypse Domain
-
 ![Apocalypse Domain Banner](banners/apocalypse-domain-banner.svg)
 
 <div align="center">

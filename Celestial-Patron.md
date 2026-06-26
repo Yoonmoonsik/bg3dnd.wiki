@@ -1,5 +1,3 @@
-# Celestial Patron
-
 ![Celestial Patron Banner](banners/celestial-patron-banner.svg)
 
 <div align="center">

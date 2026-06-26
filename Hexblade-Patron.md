@@ -1,5 +1,3 @@
-# Hexblade Patron
-
 ![Hexblade Banner](banners/hexblade-banner.svg)
 
 <div align="center">

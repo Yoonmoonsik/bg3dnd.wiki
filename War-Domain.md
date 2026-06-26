@@ -1,5 +1,3 @@
-# War Domain
-
 ![War Domain Banner](banners/war-domain-banner.svg)
 
 <div align="center">

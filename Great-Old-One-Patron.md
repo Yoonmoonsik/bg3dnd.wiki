@@ -1,5 +1,3 @@
-# Great Old One Patron
-
 ![Great Old One Banner](banners/great-old-one-banner.svg)
 
 <div align="center">

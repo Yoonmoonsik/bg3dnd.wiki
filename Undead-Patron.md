@@ -1,5 +1,3 @@
-# Undead Patron
-
 ![Undead Patron Banner](banners/undead-patron-banner.svg)
 
 <div align="center">

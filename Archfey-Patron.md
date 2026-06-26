@@ -1,5 +1,3 @@
-# Archfey Patron
-
 ![Archfey Patron Banner](banners/archfey-patron-banner.svg)
 
 <div align="center">

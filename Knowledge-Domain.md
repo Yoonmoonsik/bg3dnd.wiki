@@ -1,5 +1,3 @@
-# Knowledge Domain
-
 ![Knowledge Domain Banner](banners/knowledge-domain-banner.svg)
 
 <div align="center">
