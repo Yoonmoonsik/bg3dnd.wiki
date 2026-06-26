@@ -6,6 +6,22 @@
 
 </div>
 
+## Martial Archetypes
+
+Your Archetype is chosen at **Level 3** and defines what approach to combat you've mastered.
+
+- [[Arcane Archer]] — Arcane Shot, Magic Arrow, Ever-Ready Shot
+- [[Banneret]] — Knightly Envoy, Group Recovery, Team Tactics, Rallying Surge
+- [[Battle Master]] — Combat Superiority, Maneuvers, Improved Combat Superiority
+- [[Cavalier]] — Born to the Saddle, Unwavering Mark, Warding Maneuver, Hold the Line
+- [[Champion]] — Improved Critical, Remarkable Athlete, Additional Fighting Style, Heroic Warrior
+- [[Eldritch Knight]] — Spellcasting, War Bond, War Magic, Eldritch Strike
+- [[Psi Warrior]] — Psionic Power, Psi-Powered Leap, Telekinetic Thrust, Guarded Mind
+- [[Rune Knight]] — Rune Carver, Giant's Might, Runic Shield, Great Stature
+- [[Viking]] — Seaborne, Viking Weapon Mastery, Savage Charge, Call of the Northlands
+
+![Fighter Divider](banners/fighter-divider.svg)
+
 ## Core Fighter Traits
 
 | TRAIT | DETAIL |
@@ -78,22 +94,6 @@ When you make a weapon attack, you can additionally apply one of the Push, Sap, 
 
 **Two Extra Attacks**
 You can attack three times, instead of once, whenever you take the Attack action on your turn.
-
-![Fighter Divider](banners/fighter-divider.svg)
-
-## Martial Archetypes
-
-Your Archetype is chosen at **Level 3** and defines what approach to combat you've mastered.
-
-- [[Arcane Archer]] — Arcane Shot, Magic Arrow, Ever-Ready Shot
-- [[Banneret]] — Knightly Envoy, Group Recovery, Team Tactics, Rallying Surge
-- [[Battle Master]] — Combat Superiority, Maneuvers, Improved Combat Superiority
-- [[Cavalier]] — Born to the Saddle, Unwavering Mark, Warding Maneuver, Hold the Line
-- [[Champion]] — Improved Critical, Remarkable Athlete, Additional Fighting Style, Heroic Warrior
-- [[Eldritch Knight]] — Spellcasting, War Bond, War Magic, Eldritch Strike
-- [[Psi Warrior]] — Psionic Power, Psi-Powered Leap, Telekinetic Thrust, Guarded Mind
-- [[Rune Knight]] — Rune Carver, Giant's Might, Runic Shield, Great Stature
-- [[Viking]] — Seaborne, Viking Weapon Mastery, Savage Charge, Call of the Northlands
 
 ![Fighter Divider](banners/fighter-divider.svg)
 
