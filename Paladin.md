@@ -162,4 +162,4 @@ Channel Oath at Level 3 (Short Rest recovery) and the subclass oath features def
 
 ---
 
-**[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · Rogue · Sorcerer · [[Warlock]] · Wizard
+**[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · Sorcerer · [[Warlock]] · Wizard

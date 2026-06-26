@@ -4,7 +4,7 @@
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
@@ -204,8 +204,30 @@ The Ranger is a half-caster martial class built around Wisdom, Hunter's Mark, an
 
 ##  Rogue
 
-**Cunning Strike** — Gained at Level 5. Spend Sneak Attack dice to apply debilitating effects: Poison, Trip, Withdraw, Daze, or Knock Out.  
-**Improved Cunning Strike** — Gained at Level 11. Apply two Cunning Strike effects on the same attack.
+> Full Class See: [[Rogue]]
+
+*You see the angle before they see you. That's all you've ever needed.*
+
+The Rogue is a precision martial class built around Sneak Attack, Cunning Action, and skill mastery. Cunning Strike at Level 5 redesigns Sneak Attack: sacrifice dice to apply Poison, Trip, or Withdraw conditions. Improved Cunning Strike at Level 11 allows two effects on one hit. Four skills at Level 1 plus double Expertise make the Rogue the most skilled character in the party.
+
+### Core Features
+
+- **Lvl 1** — Expertise · Sneak Attack · Weapon Mastery
+- **Lvl 2** — Cunning Action
+- **Lvl 3** — Steady Aim
+- **Lvl 5** — Cunning Strike · Uncanny Dodge
+- **Lvl 7** — Evasion · Reliable Talent
+- **Lvl 11** — Improved Sneak Attack
+
+### Subclasses
+
+- **[[Arcane Trickster]]** — Mage Hand Legerdemain · Magical Ambush
+- **[[Assassin]]** — Assassinate · Assassin's Tools · Roving Aim
+- **[[Highway Rider]]** — Hair Trigger · Trusty Mount · Ride Them Down · Horse Lord
+- **[[Scion of the Three]]** — Bloodthirst · Dread Allegiance · Strike Fear
+- **[[Soulknife]]** — Psionic Power · Psychic Blades · Soul Blades
+- **[[Swashbuckler]]** — Fancy Footwork · Rakish Audacity · Panache
+- **[[Thief]]** — Fast Hands · Second-Story Work · Supreme Sneak
 
 ---
 
@@ -338,7 +360,7 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
