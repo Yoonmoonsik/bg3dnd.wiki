@@ -6,6 +6,25 @@
 
 </div>
 
+##  Divine Domains
+
+Your Domain is chosen at **Level 3** and defines everything about your Cleric's identity — your expanded spell list, your Channel Divinity options, and your higher-level features.
+
+- [[Apocalypse Domain]] — Destruction, Doom, Annihilation
+- [[Astral Domain]] — Planes, Void, Spatial Magic
+- [[Death Domain]] — Necromancy, Undeath, Dark Power
+- [[Grave Domain]] — Balance, Death's Edge, Protection
+- [[Knowledge Domain]] — Lore, Mind Magic, Insight
+- [[Life Domain]] — Healing, Restoration, Preservation
+- [[Light Domain]] — Radiance, Dawn, Sacred Fire
+- [[Mind Domain]] — Psionic Power, Mental Dominance, Psychic Force
+- [[Nature Domain]] — Wilderness, Beasts, Natural Order
+- [[Tempest Domain]] — Storm, Thunder, Lightning
+- [[Trickery Domain]] — Deception, Stealth, Illusion
+- [[War Domain]] — Combat, Strength, Victory
+
+![Cleric Divider](banners/cleric-divider.svg)
+
 ## Core Cleric Traits
 
 | TRAIT | DETAIL |
@@ -65,25 +84,6 @@ Choose one option that enhances your attacks with divine power:
 **Potent Spellcasting** — Add your **Wisdom modifier** to the damage of your Cleric cantrips.
 
 > *Blessed Strikes is a passive power boost that rewards your primary stat investment. Wisdom is never wasted on a Cleric.*
-
-![Cleric Divider](banners/cleric-divider.svg)
-
-##  Divine Domains
-
-Your Domain is chosen at **Level 3** and defines everything about your Cleric's identity — your expanded spell list, your Channel Divinity options, and your higher-level features.
-
-- [[Apocalypse Domain]] — Destruction, Doom, Annihilation
-- [[Astral Domain]] — Planes, Void, Spatial Magic
-- [[Death Domain]] — Necromancy, Undeath, Dark Power
-- [[Grave Domain]] — Balance, Death's Edge, Protection
-- [[Knowledge Domain]] — Lore, Mind Magic, Insight
-- [[Life Domain]] — Healing, Restoration, Preservation
-- [[Light Domain]] — Radiance, Dawn, Sacred Fire
-- [[Mind Domain]] — Psionic Power, Mental Dominance, Psychic Force
-- [[Nature Domain]] — Wilderness, Beasts, Natural Order
-- [[Tempest Domain]] — Storm, Thunder, Lightning
-- [[Trickery Domain]] — Deception, Stealth, Illusion
-- [[War Domain]] — Combat, Strength, Victory
 
 ![Cleric Divider](banners/cleric-divider.svg)
 
