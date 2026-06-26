@@ -6,6 +6,17 @@
 
 </div>
 
+## Artificer Specialists
+
+Your Specialist is chosen at **Level 3** and defines your Artificer's approach to magical invention.
+
+- [[Alchemist]] — Experimental Elixir, Alchemical Savant, Restorative Reagents
+- [[Armorer]] — Arcane Armor, Armor Model, Extra Attack (Level 5), Improved Armorer
+- [[Artillerist]] — Eldritch Cannon, Arcane Firearm, Explosive Cannon
+- [[Battle Smith]] — Battle Ready, Steel Defender, Extra Attack (Level 5), Arcane Jolt
+
+![Artificer Divider](banners/artificer-divider.svg)
+
 ## Core Artificer Traits
 
 | TRAIT | DETAIL |
@@ -78,17 +89,6 @@ Your Replicate Magic Item now allows you to create up to four magic items per Lo
 
 **Spell-Storing Item**
 Your growing mastery over infusions and arcane craftsmanship deepens your well of magical power. You gain one additional spell slot of 1st, 2nd, and 3rd level each. These extra spell slots reflect the increased efficiency and stability with which you channel magic through your creations.
-
-![Artificer Divider](banners/artificer-divider.svg)
-
-## Artificer Specialists
-
-Your Specialist is chosen at **Level 3** and defines your Artificer's approach to magical invention.
-
-- [[Alchemist]] — Experimental Elixir, Alchemical Savant, Restorative Reagents
-- [[Armorer]] — Arcane Armor, Armor Model, Extra Attack (Level 5), Improved Armorer
-- [[Artillerist]] — Eldritch Cannon, Arcane Firearm, Explosive Cannon
-- [[Battle Smith]] — Battle Ready, Steel Defender, Extra Attack (Level 5), Arcane Jolt
 
 ![Artificer Divider](banners/artificer-divider.svg)
 
