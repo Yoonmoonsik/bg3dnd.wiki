@@ -1,8 +1,5 @@
 ![Aberrant Sorcery Banner](banners/aberrant-sorcery-banner.svg)
 
-> *Your power didn't come from a dragon or a storm.*
-> *Something else left its mark on you. Something with too many angles.*
-
 ## What Is the Aberrant Sorcery?
 
 The Aberrant Sorcery is a **Sorcerer subclass** born from exposure to Far Realm influences or psionic aberrations. Psionic Spells at Level 3 provides an always-prepared list of mind-affecting spells. Psionic Sorcery at Level 6 allows you to cast Psionic Spells by spending Sorcery Points instead of spell slots — and those casts have no Verbal or Somatic components, making them invisible to observers. Psychic Defenses grants Resistance to Psychic damage and immunity to Charmed and Frightened conditions.

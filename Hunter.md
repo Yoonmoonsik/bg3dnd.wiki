@@ -1,8 +1,5 @@
 ![Hunter Banner](banners/hunter-banner.svg)
 
-> *Pick your target. Learn its patterns. End it cleanly.*
-> *That's the whole job.*
-
 ## What Is the Hunter?
 
 The Hunter is the **baseline Ranger subclass** — no transformation, no summoned companions, no exotic magic. It offers a clean choice system at Levels 3, 7, and 11: pick one feature from a list each time, tailoring your combat approach to single targets, groups, or survival. Superior Hunter's Prey at Level 11 chains Hunter's Mark extra damage to a second nearby creature.

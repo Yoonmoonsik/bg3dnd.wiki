@@ -1,8 +1,5 @@
 ![Banneret Banner](banners/banneret-banner.svg)
 
-> *You don't just fight for them. You fight with them.*
-> *Your Second Wind is their second wind.*
-
 ## What Is the Banneret?
 
 The Banneret is a **Fighter subclass** built around leadership and shared recovery. Knightly Envoy at Level 3 grants Expertise in Insight, Intimidation, Persuasion, and Performance. Group Recovery lets you extend your Second Wind heal to nearby allies. Team Tactics at Level 7 adds Advantage on all D20 Tests to each ally healed by Group Recovery until the start of your next turn. Rallying Surge at Level 10 shares Action Surge with nearby allies.

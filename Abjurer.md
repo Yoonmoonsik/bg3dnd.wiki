@@ -1,8 +1,5 @@
 ![Abjurer Banner](banners/abjurer-banner.svg)
 
-> *You don't stop them from hurting you.*
-> *You make it so it doesn't matter.*
-
 ## What Is the Abjurer?
 
 The Abjurer is a **Wizard subclass** specialized in protection magic. Arcane Ward at Level 3 creates a persistent Hit Point shield that rebuilds whenever you cast an Abjuration spell with a spell slot. While the ward has HP, damage hits the ward instead of you — and your own resistances apply first. While the ward has HP, you also ignore concentration checks from damage. Projected Ward at Level 6 lets you redirect the ward's absorption to any creature within 30 feet as a Reaction. Improved Abjuration at Level 10 restores the full ward on every Short Rest.

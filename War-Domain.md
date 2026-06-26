@@ -6,10 +6,6 @@
 
 </div>
 
-> *Other Clerics stay in the back.*
-> *You are the front line. The shield. The sword. The answer.*
-> *Your god doesn't want prayers. They want results.*
-
 ## What Is the War Domain?
 
 The War Domain is a **Cleric subclass** built for one purpose: fighting. It is the most **martially capable** of all Cleric Domains — granting an extra Bonus Action attack resource, proficiency with martial weapons and heavy armor from the start, and a Level 6 passive that rewards staying in combat and landing hits.

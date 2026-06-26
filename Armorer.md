@@ -1,7 +1,5 @@
 ![Armorer Banner](banners/armorer-banner.svg)
 
-> *The best armor is the armor that moves like skin and hits like a tank. You built both.*
-
 ## What Is the Armorer?
 
 The Armorer is an **Artificer Specialist** that integrates arcane power into heavy armor, transforming it into a weapons platform. You gain Heavy Armor proficiency at Level 3, remove its Strength requirement through Arcane Armor, and choose a specialized Armor Model that defines your combat role. With Extra Attack at Level 5, the Armorer is the most front-line capable of all four Artificer Specialists.

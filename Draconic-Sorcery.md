@@ -1,8 +1,5 @@
 ![Draconic Sorcery Banner](banners/draconic-sorcery-banner.svg)
 
-> *A dragon's blood runs through you.*
-> *It's been waiting for you to use it.*
-
 ## What Is the Draconic Sorcery?
 
 The Draconic Sorcery is a **Sorcerer subclass** descended from a draconic bloodline. Draconic Resilience at Level 3 provides natural armor: base AC = 10 + Dexterity + Charisma, removing the need for Mage Armor. Elemental Affinity at Level 6 adds Charisma modifier to damage rolls of spells matching your dragon ancestor's damage type, and lets you spend 1 Sorcery Point to gain Resistance to that type. Dragon Wings at Level 11 grants a Bonus Action fly equal to your Speed, usable once per Long Rest.

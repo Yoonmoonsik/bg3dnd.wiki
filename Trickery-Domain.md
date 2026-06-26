@@ -6,10 +6,6 @@
 
 </div>
 
-> *Your god is a liar. A cheat. A divine trickster who finds rules amusing and breaking them amusing.*
-> *They chose you for exactly that reason.*
-> *Which one is real? That's the point. They can't know either.*
-
 ## What Is the Trickery Domain?
 
 The Trickery Domain is a **Cleric subclass** built around deception, illusion, and positional control. It is the most **mobile and elusive** of all Cleric Domains — creating illusions that enemies can't ignore, buffing allies to disappear into shadows, and at Level 6, teleporting between itself and its duplicate in a single Bonus Action.

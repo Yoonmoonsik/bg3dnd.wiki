@@ -6,10 +6,6 @@
 
 </div>
 
-> *You've made a pact with a creature that defies the cycle of life and death.*
-> *A powerful lich. A vampire. An entity that has walked past death and come back.*
-> *They know the routes past the doors of death. You're about to learn them too.*
-
 ## What Is the Undead Patron?
 
 The Undead Patron is a **Warlock subclass** built around a pact with an ancient undead entity — a lich, a vampire, or another being that has transcended mortality. These patrons share their profane knowledge of death, fear, and necrotic power with those who serve their will among the living.

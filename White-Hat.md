@@ -1,8 +1,5 @@
 ![White Hat Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/white-hat-banner.svg)
 
-> *There are rules. You broke them. I'm here to collect.*
-> *Where others see a battlefield, the White Hat sees a crime scene. Justice isn't just their motivation — it's their weapon.*
-
 ## What Is the White Hat?
 
 The White Hat is a **Gunslinger archetype** that embodies the law itself — a relentless, principled gunfighter who has appointed themselves enforcer of order in a chaotic world. Where the High Roller bluffs and the Spellslinger fuses magic with bullets, the White Hat brings something neither offers: unshakable resolve and zero tolerance.

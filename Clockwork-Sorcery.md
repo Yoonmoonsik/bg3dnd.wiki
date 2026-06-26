@@ -1,8 +1,5 @@
 ![Clockwork Sorcery Banner](banners/clockwork-sorcery-banner.svg)
 
-> *Chaos is a failure of understanding.*
-> *You understand.*
-
 ## What Is the Clockwork Sorcery?
 
 The Clockwork Sorcery is a **Sorcerer subclass** attuned to Mechanus — the plane of absolute order. Clockwork Spells at Level 3 provides an always-prepared list of protective and restorative spells. Restore Balance lets you use a Reaction to cancel Advantage or Disadvantage on any d20 roll within 60 feet. Bastion of Law at Level 6 lets you spend Sorcery Points to create a damage-absorbing ward on any creature — a layered shield measured in d8s.

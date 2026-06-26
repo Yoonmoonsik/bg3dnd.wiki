@@ -1,8 +1,5 @@
 ![Circle of the Land Banner](banners/circle-of-the-land-banner.svg)
 
-> *Every land has a voice. You learned to listen.*
-> *Now it speaks through you.*
-
 ## What Is the Circle of the Land?
 
 The Circle of the Land is a **Druid subclass** built around an expanded, terrain-specific spell list that changes every Long Rest. At Level 3, you choose Arid, Polar, Temperate, or Tropical — each granting access to a distinct set of spells that would not normally be available to a Druid. Natural Recovery restores spell slots on Short Rest. Nature's Ward at Level 10 grants poison and disease immunity plus elemental resistance tied to your current land type.

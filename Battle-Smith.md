@@ -1,7 +1,5 @@
 ![Battle Smith Banner](banners/battle-smith-banner.svg)
 
-> *You didn't just build a sword. You built a sword that knows when to use itself.*
-
 ## What Is the Battle Smith?
 
 The Battle Smith is an **Artificer Specialist** that combines frontline combat with a mechanical companion — the Steel Defender. You gain Martial Weapon proficiency and use your Intelligence modifier for magic weapon attacks through **Battle Ready**, turning the Artificer's primary stat into a combat stat. With Extra Attack at Level 5 and Arcane Jolt at Level 9, the Battle Smith is a self-sufficient attacker that also sustains allies through damage.

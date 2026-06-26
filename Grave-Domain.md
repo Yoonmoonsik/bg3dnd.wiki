@@ -6,10 +6,6 @@
 
 </div>
 
-> *You don't serve death. You serve the line between life and death.*
-> *That line exists for a reason. You are the reason it holds.*
-> *You don't choose who lives or dies. You make sure it happens on your terms.*
-
 ## What Is the Grave Domain?
 
 The Grave Domain is a **Cleric subclass** built around the idea that death is not evil — it is inevitable, sacred, and necessary. Grave Clerics don't raise undead or revel in destruction. They ensure that life ends when it should, that the dying find peace, and that those who cling to life beyond their time are **pulled back into balance**.

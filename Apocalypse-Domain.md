@@ -6,10 +6,6 @@
 
 </div>
 
-> *Other Clerics pray for peace. For healing. For guidance.*
-> *You received a vision of the end — and you said yes.*
-> *They didn't ask for salvation. They asked for an ending. You deliver.*
-
 ## What Is the Apocalypse Domain?
 
 The Apocalypse Domain is a **Cleric subclass** built around one idea: total annihilation. Where other Domains give Clerics tools to support, control, or protect, the Apocalypse Domain gives you a countdown — and everything in its path gets erased.

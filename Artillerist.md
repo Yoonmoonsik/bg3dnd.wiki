@@ -1,7 +1,5 @@
 ![Artillerist Banner](banners/artillerist-banner.svg)
 
-> *Why cast one spell when you can build something that casts it for you — and then set it on fire?*
-
 ## What Is the Artillerist?
 
 The Artillerist is an **Artificer Specialist** that deploys magical artillery — creating an Eldritch Cannon that acts as an autonomous weapon or support turret. The Artillerist also gains crossbow proficiencies and the Firearm Expert passive, making it the ranged-combat specialist of the four Artificer subclasses. At Level 5, Arcane Firearm amplifies every spell cast through a designated weapon with a free d8 damage bonus.

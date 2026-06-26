@@ -6,10 +6,6 @@
 
 </div>
 
-> *The open hand does not strike blindly. It chooses exactly what it takes.*
-> *Prone. Pushed. Unable to react. You don't deal the most damage in the room.*
-> *You decide who does — and who can't stop them.*
-
 ## What Is the Way of the Open Hand?
 
 The Way of the Open Hand is the **definitive control Monk subclass**. Where other traditions add elements, weapons, or healing, the Open Hand adds **consequences** to every unarmed strike. Your Flurry of Blows becomes a toolkit — knock prone, push away, or strip reactions — and everything else in the subclass builds on that foundation.

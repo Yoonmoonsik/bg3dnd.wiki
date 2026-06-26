@@ -6,10 +6,6 @@
 
 </div>
 
-> *The Hexblade is not a spellcaster who learned to fight.*
-> *It is a weapon that learned to think.*
-> *The sword chose you. Now make your enemies regret it.*
-
 ## What Is the Hexblade?
 
 The Hexblade is a **Warlock subclass** built around a pact with a powerful entity from the Shadowfell — a sentient weapon of immense power. Where other Warlocks blast enemies from range, the Hexblade steps into melee, applies **Hex**, and turns every attack into a layered curse that dismantles whatever stands in front of it.

@@ -1,8 +1,5 @@
 ![Thief Banner](banners/thief-banner.svg)
 
-> *You didn't take anything they were using.*
-> *Not really.*
-
 ## What Is the Thief?
 
 The Thief is the **simplest and most action-efficient Rogue subclass** — it multiplies Bonus Action options. Fast Hands at Level 3 adds Throw as a Bonus Action and enables using items, picking locks, and searching as Bonus Actions (in addition to the normal Cunning Action options). Second-Story Work grants a Climb Speed equal to your Speed. Supreme Sneak at Level 9 provides Advantage on Stealth checks when you Dash and allows using the Stealth action as a Bonus Action.

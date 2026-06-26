@@ -6,10 +6,6 @@
 
 </div>
 
-> *The fey don't lie. They just make the truth look like something else entirely.*
-> *Your patron is ancient, powerful, and utterly unconcerned with your survival.*
-> *What it gave you was not a gift. It was a loan. The interest is interesting.*
-
 ## What Is the Archfey Patron?
 
 The Archfey Patron is a **Warlock subclass** built around a pact with a powerful being from the Feywild — a Summer Queen, an Archdruid of the Green, or another ancient fey entity that bends reality through charm, fear, and the beauty of terrible things.

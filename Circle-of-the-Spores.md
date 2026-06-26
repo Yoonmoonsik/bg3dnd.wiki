@@ -1,8 +1,5 @@
 ![Circle of the Spores Banner](banners/circle-of-the-spores-banner.svg)
 
-> *Decay is not an ending. It is a transformation.*
-> *You understand this better than anyone.*
-
 ## What Is the Circle of the Spores?
 
 The Circle of the Spores is a **Druid subclass** that embraces the necromantic side of nature — the cycle of decay, fungus, and rebirth. At Level 3, Symbiotic Entity lets you expend Wild Shape to supercharge your spore abilities, gaining Temporary Hit Points and adding necrotic damage to melee attacks. Fungal Infestation at Level 6 animates slain humanoids and beasts as fungal zombies that fight for you. Spreading Spores at Level 10 extends your spore cloud into a persistent zone.

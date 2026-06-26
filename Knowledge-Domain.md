@@ -6,10 +6,6 @@
 
 </div>
 
-> *Every mind is a library. Every secret is a door.*
-> *Your god didn't give you a sword. They gave you a key.*
-> *They think because you wear armor you don't understand the mind. They're wrong.*
-
 ## What Is the Knowledge Domain?
 
 The Knowledge Domain is a **Cleric subclass** built around the divine gift of understanding — the ability to read minds, unravel secrets, and turn information into power. Where other Domains give Clerics weapons of destruction or shields of protection, the Knowledge Domain gives you something more dangerous: **clarity**.

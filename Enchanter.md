@@ -1,8 +1,5 @@
 ![Enchanter Banner](banners/enchanter-banner.svg)
 
-> *You don't need to hurt them. You just need them to stop.*
-> *Or start. Depending on what you want.*
-
 ## What Is the Enchanter?
 
 The Enchanter is a **Wizard subclass** specialized in mind-affecting magic. Hypnotic Gaze at Level 3 lets you Incapacitate a creature adjacent to you with a look — no spell slot, Bonus Action, and it can repeat each turn. Instinctive Charm at Level 6 redirects attacks against you to other creatures as a Reaction. Split Enchantment at Level 10 doubles single-target Enchantment spells to hit two targets for the cost of one.

@@ -1,8 +1,5 @@
 ![Shadow Magic Banner](banners/shadow-magic-banner.svg)
 
-> *The Shadowfell touched you.*
-> *You learned to touch back.*
-
 ## What Is the Shadow Magic?
 
 The Shadow Magic Sorcerer is a **Sorcerer subclass** whose powers were born in the Shadowfell. Shadow Spells at Level 3 provides a dark-themed spell list including Bane, Darkness, and Hunger of Hadar. Power of Shadow grants Eyes of the Dark (120ft Darkvision + Darkness spell) and Strength of the Grave (survive lethal hits with a Charisma save). Beasts of Ill Omen at Level 6 summons a Hound of Ill Omen that imposes Disadvantage on saving throws against your spells.

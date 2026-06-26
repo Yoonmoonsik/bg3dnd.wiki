@@ -6,10 +6,6 @@
 
 </div>
 
-> *Other Clerics pray in the dark.*
-> *You are the light that makes the dark impossible.*
-> *In the dark, you are not hidden. You are a target. A very bright one.*
-
 ## What Is the Light Domain?
 
 The Light Domain is a **Cleric subclass** built around radiant power, sacred fire, and the divine light that burns away darkness — and everything standing in it. This is the most **offensively capable** of the core Cleric Domains, with a spell list that includes Fireball, Wall of Fire, Flame Strike, and Destructive Wave alongside its unique Channel Divinity and a reaction system — **Warding Flare** — that scales directly with your Wisdom modifier.

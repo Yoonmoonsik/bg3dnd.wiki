@@ -6,10 +6,6 @@
 
 </div>
 
-> *Your god doesn't want martyrs. They want survivors.*
-> *Every ally standing at the end of the fight is a prayer answered.*
-> *They fall. You decide if that's permanent.*
-
 ## What Is the Life Domain?
 
 The Life Domain is the **definitive healing Cleric subclass** — rebuilt for the 2024 PHB with a complete mechanical identity from Level 1. It is the subclass that makes healing worth investing in, that makes every spell slot spent on restoration feel like it actually did something, and that makes the Cleric the most reliable life insurance policy any party can have.

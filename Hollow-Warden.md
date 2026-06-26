@@ -1,7 +1,5 @@
 ![Hollow Warden Banner](banners/hollow-warden-banner.svg)
 
-> *You didn't break the land's rules. You found the ones that break everything else.*
-
 ## What Is the Hollow Warden?
 
 The Hollow Warden is a **Ranger subclass** that draws power from ancient eldritch horrors of the wild. Wrath of the Wild at Level 3 allows you to expend a Favored Enemy use to transform into a ghastly form — sprouting unnatural growths like bloody antlers or putrid fangs — for 1 minute. Hungering Might at Level 7 adds Wisdom modifier to Constitution saves and triggers a Hungering Might status when you take damage while Blooded in Wrath form. Rot and Violence at Level 11 adds Wisdom modifier damage to weapon attacks against Frightened targets and spreads a Menacing Aura on applying Frightened.

@@ -1,8 +1,5 @@
 ![Oath of the Crown Banner](banners/oath-of-the-crown-banner.svg)
 
-> *You swore to the realm, not to yourself.*
-> *The difference shows.*
-
 ## What Is the Oath of the Crown?
 
 The Oath of the Crown is a **Paladin subclass** dedicated to civilization, law, and protecting society. Champion Challenge at Level 3 uses Channel Oath to force nearby enemies to make a Wisdom save or be forced to stay and fight you. Turn the Tide uses Channel Oath to heal severely injured creatures. The Crown Spell list provides utility and defensive options. Aura of Courage is strengthened by the Level 7 subclass feature.

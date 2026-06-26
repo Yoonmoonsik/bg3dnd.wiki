@@ -1,8 +1,5 @@
 ![Spellslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/spellslinger-banner.svg)
 
-> *Why choose between magic and bullets when you can have both?*
-> *No wizard dares admit it: arcane energy and gunpowder are the same force. You just channel it differently.*
-
 ## What Is the Spellslinger?
 
 The Spellslinger is a **Gunslinger archetype** that fuses arcane spellcasting with firearms. Not all Gunslingers walk the mundane path — the Spellslinger has unlocked a secret most arcane scholars refuse to acknowledge: a firearm can be a spellcasting focus, and a bullet can be a spell delivery system.

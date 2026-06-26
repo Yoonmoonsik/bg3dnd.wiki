@@ -1,8 +1,5 @@
 ![Oath of the Noble Genies Banner](banners/oath-of-the-noble-genies-banner.svg)
 
-> *Four elemental lords. Four smite effects.*
-> *You made pacts with all of them.*
-
 ## What Is the Oath of the Noble Genies?
 
 The Oath of the Noble Genies is a **Paladin subclass** built around genie magic and elemental power. Elemental Smite at Level 3 lets you spend a Channel Oath use to add one of four genie-themed effects after casting a Smite spell — each tied to a different genie type (Dao, Djinni, Efreeti, Marid). Genie Spells provide an elemental-themed spell list. Genie's Splendor grants Charisma-based unarmored AC. Aura of Elemental Shielding at Level 7 grants resistance to all five elemental damage types for you and nearby allies.

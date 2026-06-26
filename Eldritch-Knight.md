@@ -1,8 +1,5 @@
 ![Eldritch Knight Banner](banners/eldritch-knight-banner.svg)
 
-> *A sword and a spell. Pick one, they said.*
-> *You picked both.*
-
 ## What Is the Eldritch Knight?
 
 The Eldritch Knight is a **Fighter subclass** that combines martial combat with Intelligence-based spellcasting, focused primarily on Abjuration and Evocation spells. Spellcasting at Level 3 provides a limited but impactful spell list with a bonded weapon. War Bond lets you summon your bonded weapon to your hand as a Bonus Action. War Magic at Level 7 allows you to cast a cantrip as a Bonus Action when you take the Attack action. Eldritch Strike at Level 10 causes your weapon hits to impose Disadvantage on the target's next saving throw against one of your spells.

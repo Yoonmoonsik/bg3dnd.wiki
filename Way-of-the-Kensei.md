@@ -6,10 +6,6 @@
 
 </div>
 
-> *Most monks abandon weapons. You mastered them.*
-> *The sword is not a tool you use. It is an extension of what you already are.*
-> *The sword is not separate from the monk. It is the monk, extended.*
-
 ## What Is the Way of the Kensei?
 
 The Way of the Kensei is a **Monk subclass** built around weapon mastery — the philosophy that a chosen weapon, trained to perfection, is as much a part of the monk as any unarmed strike. Where other traditions abandon weapons entirely, the Kensei designates specific weapons as **Kensei weapons** and builds an entire combat identity around them.

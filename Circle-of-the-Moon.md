@@ -1,8 +1,5 @@
 ![Circle of the Moon Banner](banners/circle-of-the-moon-banner.svg)
 
-> *You don't just become the beast.*
-> *You become the moon's version of the beast.*
-
 ## What Is the Circle of the Moon?
 
 The Circle of the Moon is a **Druid subclass** built around maximizing Wild Shape survivability and mobility. Circle Forms at Level 3 triples the Temporary Hit Points you gain when entering Wild Shape — turning every transformation into a massive HP buffer. Improved Circle Forms at Level 6 adds your Wisdom modifier to Constitution saving throws while transformed. Moonlight Step at Level 10 grants Wisdom-modifier-per-Long-Rest teleportation as a Bonus Action.

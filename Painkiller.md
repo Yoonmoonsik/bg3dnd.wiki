@@ -1,7 +1,5 @@
 ![Painkiller Banner](banners/illrigger-subclass.svg)
 
-> *"Grand Strategist. Devastator. The difference is which end of the blade you're holding."*
-
 ## What Is the Painkiller?
 
 The Painkiller is an **Illrigger subclass** built around Dispater's influence — the Iron Duke of Hell, master of strategy and cold, calculated paranoia. The Painkiller does not fight with rage. They fight with math, positioning, and the cold certainty that pain, applied correctly, is the most efficient tool in existence.

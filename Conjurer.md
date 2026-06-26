@@ -1,8 +1,5 @@
 ![Conjurer Banner](banners/conjurer-banner.svg)
 
-> *You didn't bring one ally. You brought many.*
-> *All of them are yours.*
-
 ## What Is the Conjurer?
 
 The Conjurer is a **Wizard subclass** specializing in summoning and teleportation magic. Minor Conjuration at Level 3 lets you conjure small nonmagical objects. Benign Transposition at Level 6 provides a 30-foot teleport or ally swap as a Bonus Action (recharges on casting a Conjuration spell). Focused Conjuration at Level 10 prevents your Concentration from being broken by damage while maintaining Conjuration spells.

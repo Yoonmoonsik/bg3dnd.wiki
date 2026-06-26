@@ -6,10 +6,6 @@
 
 </div>
 
-> *Your deity does not dwell in temples or forests or seas.*
-> *They dwell between things — in the space that separates one place from another.*
-> *Space is not an obstacle. It's a resource. You just learned how to spend it.*
-
 ## What Is the Astral Domain?
 
 The Astral Domain is a **completely original Cleric subclass** — not found in any official D&D sourcebook. It was designed from scratch for this mod, built around one concept: **control of space itself**. Where other Domains give you fire, death, trickery, or war, the Astral Domain gives you the ability to reshape the battlefield through force, displacement, and planar manipulation.

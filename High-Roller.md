@@ -1,8 +1,5 @@
 ![High Roller Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/high-roller-banner.svg)
 
-> *The house always wins — because I'm the house.*
-> *Every fight is a table. Every shot is a bet. You haven't lost yet — you've just been building the pot.*
-
 ## What Is the High Roller?
 
 The High Roller is a **Gunslinger archetype** built around fortune, bluffing, and calculated chaos. A gambler, a risk-taker, a manipulator of luck itself — the High Roller doesn't just fight, they **play the odds**. Whether at the card table or the battlefield, they always have one more trick up their sleeve.

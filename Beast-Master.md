@@ -1,8 +1,5 @@
 ![Beast Master Banner](banners/beast-master-banner.svg)
 
-> *You don't command the beast. You understand it.*
-> *That's why it comes back.*
-
 ## What Is the Beast Master?
 
 The Beast Master is a **Ranger subclass** built around an animal companion. Primal Companion at Level 3 lets you conjure a Beast of the Land, Sea, or Sky that fights alongside you. The Beast acts on your turn using a Bonus Action command, freeing your action for attacks. Exceptional Training at Level 7 removes the need to command the Beast for non-attack actions and makes its attacks magical. Bestial Fury at Level 11 allows the Beast to attack twice.

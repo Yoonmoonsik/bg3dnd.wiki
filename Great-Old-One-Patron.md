@@ -6,10 +6,6 @@
 
 </div>
 
-> *Most patrons are powerful. Archfey. Fiends. Celestials.*
-> *Your patron is older than the concept of power.*
-> *It noticed you first. That's the part they never mention.*
-
 ## What Is the Great Old One Patron?
 
 The Great Old One Patron is a **Warlock subclass** built around a pact with an entity of incomprehensible age and alien intelligence — Cthulhu, an Elder Brain, an Aboleth of cosmic proportions, or something that doesn't have a name because nothing survived the encounter to give it one.
