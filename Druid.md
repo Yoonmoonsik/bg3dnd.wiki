@@ -6,6 +6,21 @@
 
 </div>
 
+## Druid Circles
+
+Your Circle is chosen at **Level 3** and defines what natural force you draw power from.
+
+- [[Circle of Dragons]] — Draconic Lore, Dragon Shape, Improved Dragon Shape, Draconic Magic
+- [[Circle of Dreams]] — Balm of the Summer Court, Hearth of Moonlight and Shadow, Hidden Paths
+- [[Circle of the Land]] — Circle of the Land Spells, Natural Recovery, Nature's Ward
+- [[Circle of the Moon]] — Circle Forms, Improved Circle Forms, Moonlight Step
+- [[Circle of the Sea]] — Circle of the Sea Spells, Wrath of the Sea, Aquatic Affinity, Stormborn
+- [[Circle of the Spores]] — Symbiotic Entity, Fungal Infestation, Spreading Spores
+- [[Circle of the Stars]] — Starry Form, Cosmic Omen, Twinkling Constellations
+- [[Circle of the Unbroken]] — Improved Shillelagh, Wild Recovery, Shillelagh Mastery, War Druid
+
+![Druid Divider](banners/druid-divider.svg)
+
 ## Core Druid Traits
 
 | TRAIT | DETAIL |
@@ -74,21 +89,6 @@ You channel elemental energy into your attacks. Choose one of the following opti
 **Potent Spellcasting.** Add your Wisdom modifier to the damage you deal with any Druid cantrip.
 
 **Primal Strike.** Once on each of your turns when you hit a creature with an attack roll using a weapon or a Beast form's attack in Wild Shape, you can cause the target to take an extra 1d8 elemental damage (Cold, Fire, Lightning, or Thunder — chosen when you select this feature).
-
-![Druid Divider](banners/druid-divider.svg)
-
-## Druid Circles
-
-Your Circle is chosen at **Level 3** and defines what natural force you draw power from.
-
-- [[Circle of Dragons]] — Draconic Lore, Dragon Shape, Improved Dragon Shape, Draconic Magic
-- [[Circle of Dreams]] — Balm of the Summer Court, Hearth of Moonlight and Shadow, Hidden Paths
-- [[Circle of the Land]] — Circle of the Land Spells, Natural Recovery, Nature's Ward
-- [[Circle of the Moon]] — Circle Forms, Improved Circle Forms, Moonlight Step
-- [[Circle of the Sea]] — Circle of the Sea Spells, Wrath of the Sea, Aquatic Affinity, Stormborn
-- [[Circle of the Spores]] — Symbiotic Entity, Fungal Infestation, Spreading Spores
-- [[Circle of the Stars]] — Starry Form, Cosmic Omen, Twinkling Constellations
-- [[Circle of the Unbroken]] — Improved Shillelagh, Wild Recovery, Shillelagh Mastery, War Druid
 
 ![Druid Divider](banners/druid-divider.svg)
 
