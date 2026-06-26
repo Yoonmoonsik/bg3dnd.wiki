@@ -4,7 +4,7 @@
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
@@ -175,9 +175,30 @@ The Paladin is a half-caster built around Charisma, divine oaths, and Aura of Pr
 
 ##  Ranger
 
-**Favored Enemy** — Reworked at Level 1. Now grants the *Hunter's Mark* spell and always-prepared access without concentration in certain situations.  
-**Deft Explorer** — Gained at Level 2. Expertise in one skill and a bonus language.  
-**Roving** — Gained at Level 6. +10 ft. speed and climbing/swimming speed equal to your walking speed.
+> Full Class See: [[Ranger]]
+
+*You know the terrain. You know the beast. You know the threat before it knows you. That's the only advantage you need.*
+
+The Ranger is a half-caster martial class built around Wisdom, Hunter's Mark, and environmental mastery. Favored Enemy at Level 1 redesigns Hunter's Mark as a core class resource — always prepared and free to cast 2–4 times per Long Rest. Spellcasting unlocks at Level 2. Extra Attack at Level 5 compounding with Hunter's Mark makes the Ranger one of the most efficient single-target damage dealers in the early to mid game.
+
+### Core Features
+
+- **Lvl 1** — Favored Enemy · Weapon Mastery
+- **Lvl 2** — Deft Explorer · Spellcasting
+- **Lvl 5** — Extra Attack
+- **Lvl 6** — Roving
+- **Lvl 9** — Expertise
+- **Lvl 10** — Tireless
+
+### Subclasses
+
+- **[[Beast Master]]** — Primal Companion · Exceptional Training · Bestial Fury
+- **[[Fey Wanderer]]** — Dreadful Strikes · Otherworldly Glamour · Beguiling Twist · Misty Wanderer
+- **[[Gloom Stalker]]** — Dread Ambusher · Umbral Sight · Iron Mind · Stalker's Flurry
+- **[[Hollow Warden]]** — Wrath of the Wild · Hungering Might · Rot and Violence
+- **[[Hunter]]** — Hunter's Prey · Defensive Tactics · Superior Hunter's Prey
+- **[[Swarm Keeper]]** — Gathered Swarm · Writhing Tide · Mighty Swarm
+- **[[Winter Walker]]** — Frigid Explorer · Hunter's Rime · Fortifying Soul · Chilling Retribution
 
 ---
 
@@ -317,7 +338,7 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 

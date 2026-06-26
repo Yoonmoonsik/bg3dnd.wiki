@@ -52,9 +52,9 @@ These subclasses access the Wizard scroll list at **Level 3+**, representing the
 | SPELL | ALLOWED CLASSES |
 |---|---|
 | Globe of Invulnerability | Sorcerer · Wizard |
-| Protection from Energy | Cleric · [[Druid]] · Ranger · Sorcerer · Wizard · Artificer |
+| Protection from Energy | Cleric · [[Druid]] · [[Ranger]] · Sorcerer · Wizard · Artificer |
 | Resilient Sphere | Wizard · Artificer |
-| Stoneskin | Druid · Ranger · Sorcerer · Wizard · Artificer |
+| Stoneskin | Druid · [[Ranger]] · Sorcerer · Wizard · Artificer |
 | Glyph of Warding | Bard · Cleric · Wizard · Artificer |
 
 ### Transmutation & Utility
