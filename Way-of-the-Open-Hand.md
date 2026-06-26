@@ -1,4 +1,4 @@
-![Open Hand Banner](banners/open-hand-banner.svg)
+﻿![Open Hand Banner](banners/open-hand-banner.svg)
 
 <div align="center">
 
@@ -108,7 +108,4 @@ The Way of the Open Hand is a **battlefield controller** that turns every Flurry
 
 ---
 
-*For the full Monk class breakdown, see [[Monk]].*
-*For other Monastic Traditions, see [[Way of Mercy]] · [[Way of the Four Elements]] · [[Way of the Kensei]].*
-
-← [[Monk]] · [[Way of Mercy]] →
+**[[Monk]]** · [[Way of Mercy]] · [[Way of the Four Elements]] · [[Way of the Kensei]] · [[Way of the Open Hand]]

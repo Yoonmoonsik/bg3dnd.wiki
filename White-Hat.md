@@ -1,4 +1,4 @@
-![White Hat Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/white-hat-banner.svg)
+﻿![White Hat Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/white-hat-banner.svg)
 
 ---
 
@@ -87,7 +87,4 @@ The White Hat is a **control-oriented enforcer** that trades the High Roller's v
 
 ---
 
-*For other Gunslinger archetypes, see [[Gunslinger]].*
-*For the full class list, see [[Classes]].*
-
-← [[Spellslinger]] · [[Gunslinger]] →
+**[[Gunslinger]]** · [[High Roller]] · [[Spellslinger]] · [[White Hat]]

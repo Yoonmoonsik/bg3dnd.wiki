@@ -212,7 +212,4 @@ The Archfey Patron is a **mobile controller** that fights through positioning, c
 
 ---
 
-*For other Warlock Patrons, see [[Warlock]].*
-*For the full class list, see [[Classes]].*
-
-← [[Celestial Patron]] · [[Warlock]] →
+**[[Warlock]]** · [[Archfey Patron]] · [[Celestial Patron]] · [[Fiend Patron]] · [[Great Old One Patron]] · [[Hexblade Patron]] · [[Undead Patron]]

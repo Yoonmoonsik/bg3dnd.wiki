@@ -1,4 +1,4 @@
-![Kensei Banner](banners/kensei-banner.svg)
+﻿![Kensei Banner](banners/kensei-banner.svg)
 
 <div align="center">
 
@@ -173,7 +173,4 @@ The Way of the Kensei is a **precision weapon striker** that combines the Monk's
 
 ---
 
-*For the full Monk class breakdown, see [[Monk]].*
-*For other Monastic Traditions, see [[Way of the Open Hand]] · [[Way of Mercy]] · [[Way of the Four Elements]].*
-
-← [[Way of the Four Elements]] · [[Monk]] →
+**[[Monk]]** · [[Way of Mercy]] · [[Way of the Four Elements]] · [[Way of the Kensei]] · [[Way of the Open Hand]]

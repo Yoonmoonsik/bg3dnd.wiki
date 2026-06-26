@@ -1,4 +1,4 @@
-![Warlock Banner](banners/warlock-banner.svg)
+﻿![Warlock Banner](banners/warlock-banner.svg)
 
 <div align="center">
 
@@ -156,8 +156,4 @@ What every Warlock shares:
 
 ---
 
-*For individual Patron breakdowns, click any Patron in the table above.*
-*For the full Invocation list, see [[Eldritch Invocations]].*
-*For the full class list, see [[Classes]].*
-
-← [[Classes]] · [[Weapon Mastery]] →
+**[[Classes]]** · Artificer · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard

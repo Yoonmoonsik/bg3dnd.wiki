@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 ![Illrigger Banner](banners/illrigger-banner.svg)
 
@@ -6,13 +6,7 @@
 
 ---
 
-<div align="center">
-
-*The Paladin swore an oath to the light.*
-*The Illrigger signed a contract with something older, hungrier, and far more honest.*
-**Hell doesn't ask for faith. It asks for results.**
-
-</div>
+**[[Classes]]** · Artificer · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
@@ -95,11 +89,7 @@ Your Interdict now deals additional psychic damage whenever the target fails a s
 
 ---
 
-<div align="center">
-
-![Subclasses](banners/illrigger-subclass.svg)
-
-</div>
+**[[Classes]]** · Artificer · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
@@ -163,11 +153,4 @@ The Shadowmaster does not announce their presence. They do not issue warnings. T
 
 ---
 
-<div align="center">
-
-![Divider](banners/illrigger-divider.svg)
-
-*Part of the [DnD 5.5e All-in-One BEYOND](https://github.com/Yoonmoonsik/dnd55e) mod.*
-*For the full changelog and documentation, visit the [Wiki](https://github.com/Yoonmoonsik/dnd55e/wiki).*
-
-</div>
+**[[Classes]]** · Artificer · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard

@@ -1,4 +1,4 @@
-![Monk Banner](banners/monk-banner.svg)
+﻿![Monk Banner](banners/monk-banner.svg)
 
 <div align="center">
 
@@ -154,7 +154,4 @@ What every Monk shares:
 
 ---
 
-*For individual Tradition breakdowns, click any Tradition in the table above.*
-*For the full class list, see [[Classes]].*
-
-← [[Classes]] · [[Weapon Mastery]] →
+**[[Classes]]** · Artificer · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard

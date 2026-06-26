@@ -1,4 +1,4 @@
-![Four Elements Banner](banners/four-elements-banner.svg)
+﻿![Four Elements Banner](banners/four-elements-banner.svg)
 
 <div align="center">
 
@@ -123,7 +123,4 @@ The Way of the Four Elements is an **elemental striker** that fights in melee wh
 
 ---
 
-*For the full Monk class breakdown, see [[Monk]].*
-*For other Monastic Traditions, see [[Way of the Open Hand]] · [[Way of Mercy]] · [[Way of the Kensei]].*
-
-← [[Way of Mercy]] · [[Way of the Kensei]] →
+**[[Monk]]** · [[Way of Mercy]] · [[Way of the Four Elements]] · [[Way of the Kensei]] · [[Way of the Open Hand]]

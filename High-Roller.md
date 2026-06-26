@@ -1,4 +1,4 @@
-![High Roller Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/high-roller-banner.svg)
+﻿![High Roller Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/high-roller-banner.svg)
 
 ---
 
@@ -87,7 +87,4 @@ The High Roller is a **variance-embracing striker** that turns the base Gunsling
 
 ---
 
-*For other Gunslinger archetypes, see [[Gunslinger]].*
-*For the full class list, see [[Classes]].*
-
-← [[Gunslinger]] · [[Spellslinger]] →
+**[[Gunslinger]]** · [[High Roller]] · [[Spellslinger]] · [[White Hat]]

@@ -1,4 +1,4 @@
-![Spellslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/spellslinger-banner.svg)
+﻿![Spellslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/spellslinger-banner.svg)
 
 ---
 
@@ -87,7 +87,4 @@ The Spellslinger is a **hybrid caster-marksman** that makes every offensive opti
 
 ---
 
-*For other Gunslinger archetypes, see [[Gunslinger]].*
-*For the full class list, see [[Classes]].*
-
-← [[High Roller]] · [[White Hat]] →
+**[[Gunslinger]]** · [[High Roller]] · [[Spellslinger]] · [[White Hat]]

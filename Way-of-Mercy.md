@@ -1,4 +1,4 @@
-![Mercy Banner](banners/mercy-banner.svg)
+﻿![Mercy Banner](banners/mercy-banner.svg)
 
 <div align="center">
 
@@ -145,7 +145,4 @@ The Way of Mercy is a **Ki-economy hybrid** that gives you genuine flexibility e
 
 ---
 
-*For the full Monk class breakdown, see [[Monk]].*
-*For other Monastic Traditions, see [[Way of the Open Hand]] · [[Way of the Four Elements]] · [[Way of the Kensei]].*
-
-← [[Way of the Open Hand]] · [[Way of the Four Elements]] →
+**[[Monk]]** · [[Way of Mercy]] · [[Way of the Four Elements]] · [[Way of the Kensei]] · [[Way of the Open Hand]]

@@ -189,7 +189,4 @@ The Great Old One Patron is a **psychic debilitator** that wins by making enemie
 
 ---
 
-*For other Warlock Patrons, see [[Warlock]].*
-*For the full class list, see [[Classes]].*
-
-← [[Warlock]] · [[Hexblade Patron]] →
+**[[Warlock]]** · [[Archfey Patron]] · [[Celestial Patron]] · [[Fiend Patron]] · [[Great Old One Patron]] · [[Hexblade Patron]] · [[Undead Patron]]

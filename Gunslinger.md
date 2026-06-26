@@ -1,4 +1,4 @@
-![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
+﻿![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
 
 ---
 
@@ -133,7 +133,4 @@ What every Gunslinger shares:
 
 ---
 
-*For individual Archetype breakdowns, click any Archetype in the table above.*
-*For the full class list, see [[Classes]].*
-
-← [[Classes]] · [[Weapon Mastery]] →
+**[[Classes]]** · Artificer · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard

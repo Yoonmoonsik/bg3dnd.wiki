@@ -160,7 +160,4 @@ The Celestial Patron is a **radiant support Warlock** that brings healing and pr
 
 ---
 
-*For other Warlock Patrons, see [[Warlock]].*
-*For the full class list, see [[Classes]].*
-
-← [[Warlock]] · [[Archfey Patron]] →
+**[[Warlock]]** · [[Archfey Patron]] · [[Celestial Patron]] · [[Fiend Patron]] · [[Great Old One Patron]] · [[Hexblade Patron]] · [[Undead Patron]]
