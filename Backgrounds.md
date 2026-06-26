@@ -1,8 +1,6 @@
-﻿# ![11_backgrounds](banners/11_backgrounds.svg)
+# ![11_backgrounds](banners/11_backgrounds.svg)
 
 37 Backgrounds are available — 19 from the Player's Handbook and 18 from the Forgotten Realms supplement. Each grants an Origin Feat at character creation.
-
----
 
 ## Player's Handbook (19)
 
@@ -26,8 +24,6 @@
 - **Urchin** — Lucky
 - **Wayfarer** — Lucky
 
----
-
 ## Forgotten Realms: Heroes of Faerûn (18)
 
 - **Chondathan Freebooter** — Skilled
@@ -49,17 +45,11 @@
 - **Spellfire Initiate** — Spellfire Spark
 - **Zhentarim Mercenary** — Zhentarim Ruffian
 
----
-
 ## How Origin Feats Work
 
 - Origin Feats are granted automatically when you select a Background at character creation
 - They are separate from the standard Feat progression — you don't lose a Feat slot to gain them
 
----
-
 *For the full list of Origin Feats and General Feats, see [[Feats]].*
-
----
 
 ← [[Races]], [[Spells and Items]] →

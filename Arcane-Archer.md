@@ -1,16 +1,10 @@
-﻿![Arcane Archer Banner](banners/arcane-archer-banner.svg)
-
----
+![Arcane Archer Banner](banners/arcane-archer-banner.svg)
 
 > *Every arrow is a choice. Yours just have more options.*
-
----
 
 ## What Is the Arcane Archer?
 
 The Arcane Archer is a **Fighter subclass** that infuses physical ranged attacks with arcane magic through **Arcane Shots** — a limited pool of magical arrow effects that layer debuffs, damage, and control on top of standard weapon attacks. Arcane Shot at Level 3 provides 2 uses per Short Rest and access to multiple different arrow types. Magic Arrow at Level 7 makes all ranged weapon attacks magical. Ever-Ready Shot at Level 10 ensures you always start combat with at least 1 Arcane Shot available.
-
-![Arcane Archer Divider](banners/arcane-archer-divider.svg)
 
 ## Class Features
 
@@ -21,8 +15,6 @@ The Arcane Archer is a **Fighter subclass** that infuses physical ranged attacks
 | 3 | Arcane Archer Lore, Arcane Shot |
 | 7 | Magic Arrow, Curving Shot |
 | 10 | Ever-Ready Shot |
-
----
 
 ### Level 3
 
@@ -43,8 +35,6 @@ Choose 2 Arcane Shot options when you gain this feature, and choose 2 more at Le
 - **Seeking Arrow** — The arrow curves around obstacles to seek a chosen creature within 1 mile, ignoring cover and long-range penalties.
 - **Shadow Arrow** — Force a Wisdom save or the target can't see beyond 5 feet until end of your next turn.
 
----
-
 ### Level 7
 
 **Magic Arrow**
@@ -53,14 +43,10 @@ You gain the ability to infuse arrows with magic. Whenever you fire a nonmagical
 **Curving Shot**
 You learn how to direct an errant arrow toward a new target. When you make an attack roll with a magic arrow and miss, you can use a Bonus Action to reroll the attack roll against a different target within 60 feet of the original target.
 
----
-
 ### Level 10
 
 **Ever-Ready Shot**
 Your magical archery is available whenever combat starts. If you roll Initiative and have no uses of Arcane Shot remaining, you regain 1 use of it.
-
-![Arcane Archer Divider](banners/arcane-archer-divider.svg)
 
 ## Playstyle Notes
 
@@ -71,7 +57,5 @@ The 2-use-per-Short-Rest limit makes Arcane Shot a precision resource. In a typi
 Curving Shot at Level 7 reduces wasted shots: miss on one target, redirect to another. Against enemies with high AC, this converts a miss from a lost Arcane Shot to a second chance.
 
 Magic Arrow ensures that at Level 7, every arrow bypasses nonmagical resistance — relevant for enemies immune to nonmagical attacks. Combined with Arcane Shots, this makes the Arcane Archer effective even against physically resistant enemies.
-
----
 
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

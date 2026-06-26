@@ -1,16 +1,10 @@
-﻿![Artillerist Banner](banners/artillerist-banner.svg)
-
----
+![Artillerist Banner](banners/artillerist-banner.svg)
 
 > *Why cast one spell when you can build something that casts it for you — and then set it on fire?*
-
----
 
 ## What Is the Artillerist?
 
 The Artillerist is an **Artificer Specialist** that deploys magical artillery — creating an Eldritch Cannon that acts as an autonomous weapon or support turret. The Artillerist also gains crossbow proficiencies and the Firearm Expert passive, making it the ranged-combat specialist of the four Artificer subclasses. At Level 5, Arcane Firearm amplifies every spell cast through a designated weapon with a free d8 damage bonus.
-
-![Artillerist Divider](banners/artillerist-divider.svg)
 
 ## Class Features
 
@@ -21,8 +15,6 @@ The Artillerist is an **Artificer Specialist** that deploys magical artillery �
 | 3 | Artillerist Spells, Eldritch Cannon |
 | 5 | Arcane Firearm |
 | 9 | Explosive Cannon |
-
----
 
 ### Level 3
 
@@ -40,21 +32,15 @@ You also gain proficiency with **Hand Crossbows**, **Heavy Crossbows**, and the 
 **Eldritch Cannon**
 You can create a Tiny Eldritch Cannon in your hand. You determine its appearance and whether you carry it, including its form, such as having legs or wheels.
 
----
-
 ### Level 5
 
 **Arcane Firearm**
 You can use your Arcane Firearm as a Spellcasting Focus for your Artificer spells. When you cast an Artificer spell through the firearm, roll 1d8, and you gain a bonus to one of the spell's damage rolls equal to the number rolled.
 
----
-
 ### Level 9
 
 **Explosive Cannon**
 The Eldritch Cannon you create is now more destructive, granting additional benefits.
-
-![Artillerist Divider](banners/artillerist-divider.svg)
 
 ## Playstyle Notes
 
@@ -65,7 +51,5 @@ What defines the Artillerist:
 - **Arcane Firearm** — free +1d8 to one damage roll per spell cast through the firearm
 - **Explosive Cannon** at Level 9 — escalates cannon output significantly
 - **Artillerist Spells** emphasize raw damage: Scorching Ray, Fireball, Conjure Barrage
-
----
 
 **[[Artificer]]**, [[Alchemist]], [[Armorer]], [[Artillerist]], [[Battle Smith]]

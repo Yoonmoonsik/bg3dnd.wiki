@@ -1,17 +1,11 @@
-﻿![Thief Banner](banners/thief-banner.svg)
-
----
+![Thief Banner](banners/thief-banner.svg)
 
 > *You didn't take anything they were using.*
 > *Not really.*
 
----
-
 ## What Is the Thief?
 
 The Thief is the **simplest and most action-efficient Rogue subclass** — it multiplies Bonus Action options. Fast Hands at Level 3 adds Throw as a Bonus Action and enables using items, picking locks, and searching as Bonus Actions (in addition to the normal Cunning Action options). Second-Story Work grants a Climb Speed equal to your Speed. Supreme Sneak at Level 9 provides Advantage on Stealth checks when you Dash and allows using the Stealth action as a Bonus Action.
-
-![Thief Divider](banners/thief-divider.svg)
 
 ## Class Features
 
@@ -22,8 +16,6 @@ The Thief is the **simplest and most action-efficient Rogue subclass** — it mu
 | 3 | Fast Hands, Second-Story Work |
 | 9 | Supreme Sneak |
 
----
-
 ### Level 3
 
 **Fast Hands**
@@ -32,14 +24,10 @@ You can use your Cunning Action to make a Dexterity (Sleight of Hand) check, use
 **Second-Story Work**
 You've developed a particular skill at climbing. You gain a Climb Speed equal to your Speed.
 
----
-
 ### Level 9
 
 **Supreme Sneak**
 You have Advantage on a Dexterity (Stealth) check if you move no more than half your Speed on the same turn. Additionally, you can take the Hide action as a Bonus Action.
-
-![Thief Divider](banners/thief-divider.svg)
 
 ## Playstyle Notes
 
@@ -52,7 +40,5 @@ Fast Hands' Use Object covers all throwable items, consumable items, and interac
 Second-Story Work gives full Climb Speed — no difficult terrain penalties when climbing, no Athletics checks, and effective vertical movement at walking speed. This is primarily a traversal advantage in BG3's multi-level dungeons.
 
 Supreme Sneak at Level 9 gives the Thief the best stealth re-entry: Hide as a Bonus Action after each attack (on turns where you use Cunning Action for Dash or Withdraw rather than Hide). Combined with Stealth Advantage on half-Speed movement, the Thief can maintain stealth positioning turn-to-turn more reliably than any other subclass.
-
----
 
 **[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

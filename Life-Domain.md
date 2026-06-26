@@ -1,4 +1,4 @@
-﻿![Life Domain Banner](banners/life-domain-banner.svg)
+![Life Domain Banner](banners/life-domain-banner.svg)
 
 <div align="center">
 
@@ -6,21 +6,15 @@
 
 </div>
 
----
-
 > *Your god doesn't want martyrs. They want survivors.*
 > *Every ally standing at the end of the fight is a prayer answered.*
 > *They fall. You decide if that's permanent.*
-
----
 
 ## What Is the Life Domain?
 
 The Life Domain is the **definitive healing Cleric subclass** — rebuilt for the 2024 PHB with a complete mechanical identity from Level 1. It is the subclass that makes healing worth investing in, that makes every spell slot spent on restoration feel like it actually did something, and that makes the Cleric the most reliable life insurance policy any party can have.
 
 This rework gives the Life Domain two new passives — **Disciple of Life** and **Blessed Healer** — and a completely new **Preserve Life** Channel Divinity with six scaling variants that distribute healing intelligently across multiple targets. This is not the passive "add 2+spell level to healing" you might remember. This is a system.
-
-![Life Domain Divider](banners/life-domain-divider.svg)
 
 ## Class Features
 
@@ -35,8 +29,6 @@ This rework gives the Life Domain two new passives — **Disciple of Life** and 
 | 7 | Life Domain Spells (expanded) |
 | 9 | Life Domain Spells (expanded) |
 
-![Life Domain Divider](banners/life-domain-divider.svg)
-
 ## Level 1 Features
 
 ###  Life Domain Spells (Level 1)
@@ -47,8 +39,6 @@ The Life Domain is unique among Domains in that it grants Domain spells **from L
 - **Cure Wounds** — Always prepared from the moment you choose this Domain
 
 > *Most Domains give you spells at Level 3. The Life Domain gives you two of the most useful spells in the game from character creation. Before you even have a Channel Divinity, you have more healing available than any other Cleric.*
-
-![Life Domain Divider](banners/life-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -64,8 +54,6 @@ The Life Domain is unique among Domains in that it grants Domain spells **from L
 
 **9 spells total** — the most healing-focused Domain spell list in the mod. At Level 9, **Greater Restoration** and **Mass Cure Wounds** are always prepared, meaning you can dedicate your prepared spell slots to damage and control without sacrificing your party's survivability.
 
----
-
 ###  Disciple of Life
 
 *Every spell you cast to heal costs the same. Now it returns more.*
@@ -80,8 +68,6 @@ Conditions: HealDoneGreaterThan(0) and (IsSpell() or IsCantrip())
 When you cast a healing spell, Disciple of Life adds bonus healing on top of the base amount. The bonus scales with spell level — higher slots return more.
 
 > *Disciple of Life doesn't just make your heals bigger. It makes every healing spell feel like it was worth the slot. A Cure Wounds that heals for 12 now heals for more. A Mass Cure Wounds at Level 9 becomes a full party restoration.*
-
----
 
 ###  Preserve Life — Channel Divinity
 
@@ -104,8 +90,6 @@ When you cast a healing spell, Disciple of Life adds bonus healing on top of the
 
 The action costs **1 ActionPoint + 1 ChannelDivinity charge** — meaning it competes with your attack, but not with your spells.
 
-![Life Domain Divider](banners/life-domain-divider.svg)
-
 ## Level 6 Features
 
 ###  Blessed Healer
@@ -117,8 +101,6 @@ When you cast a healing spell that restores HP to another creature, you also **r
 `BlessedHealer` is a passive that triggers automatically — no action cost, no decision required. Every time you heal an ally with a spell, you receive healing as well.
 
 > *Blessed Healer changes the math of playing a healer. You no longer drain yourself to keep others alive. The act of healing others sustains you. At higher levels, in long fights, this can be the difference between staying in the battle and going down.*
-
-![Life Domain Divider](banners/life-domain-divider.svg)
 
 ##  Playstyle Summary
 
@@ -134,7 +116,5 @@ The Life Domain is a **dedicated healer** that makes every healing action return
 > *The Life Domain doesn't make combat easier. It makes losing impossible to rush.*
 > *Every ally is harder to kill. Every fall is recoverable. Every fight goes longer because you're there.*
 > *That's not passive. That's the most aggressive thing a Cleric can do.*
-
----
 
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

@@ -1,4 +1,4 @@
-﻿![Open Hand Banner](banners/open-hand-banner.svg)
+![Open Hand Banner](banners/open-hand-banner.svg)
 
 <div align="center">
 
@@ -6,21 +6,15 @@
 
 </div>
 
----
-
 > *The open hand does not strike blindly. It chooses exactly what it takes.*
 > *Prone. Pushed. Unable to react. You don't deal the most damage in the room.*
 > *You decide who does — and who can't stop them.*
-
----
 
 ## What Is the Way of the Open Hand?
 
 The Way of the Open Hand is the **definitive control Monk subclass**. Where other traditions add elements, weapons, or healing, the Open Hand adds **consequences** to every unarmed strike. Your Flurry of Blows becomes a toolkit — knock prone, push away, or strip reactions — and everything else in the subclass builds on that foundation.
 
 This rework gives the Open Hand three distinct Flurry variants at Level 3, a Wisdom-scaling heal at Level 6, and at Level 11 a passive that makes Step of the Wind completely free. It is the subclass that rewards knowing exactly where every enemy should be standing.
-
-![Open Hand Divider](banners/open-hand-divider.svg)
 
 ## Class Features
 
@@ -31,8 +25,6 @@ This rework gives the Open Hand three distinct Flurry variants at Level 3, a Wis
 | 3 | Open Hand Technique |
 | 6 | Wholeness of Body |
 | 11 | Fleet Step |
-
-![Open Hand Divider](banners/open-hand-divider.svg)
 
 ## Level 3 Features
 
@@ -57,8 +49,6 @@ The target is inflicted with `OPEN_HAND_NO_REACTIONS` — they **cannot use reac
 
 > *No Reactions removes opportunity attacks, Counterspell, Shield, and any other reaction the enemy was planning to use. In the right moment — before a critical spell or a flanking repositioning — this is worth more than the damage.*
 
-![Open Hand Divider](banners/open-hand-divider.svg)
-
 ## Level 6 Features
 
 ###  Wholeness of Body
@@ -79,8 +69,6 @@ The heal scales with Wisdom — the same scaling pattern as Warding Flare charge
 
 > *Wholeness of Body is not a combat-changing heal. It is sustainability — the difference between entering the next fight at 40% HP and entering it at 70%. It refreshes on Short Rest, meaning you can use it every encounter.*
 
-![Open Hand Divider](banners/open-hand-divider.svg)
-
 ## Level 11 Features
 
 ###  Fleet Step
@@ -90,8 +78,6 @@ The heal scales with Wisdom — the same scaling pattern as Warding Flare charge
 At Level 11, **Step of the Wind no longer costs a Bonus Action**. You can Disengage or Dash as part of your movement without spending your Bonus Action — freeing it for Flurry of Blows, Patient Defense, or class features.
 
 > *Fleet Step fundamentally changes your action economy at Level 11. You used to choose between movement and Flurry. Now you have both. Every turn.*
-
-![Open Hand Divider](banners/open-hand-divider.svg)
 
 ##  Playstyle Summary
 
@@ -105,7 +91,5 @@ The Way of the Open Hand is a **battlefield controller** that turns every Flurry
 
 > *The Open Hand Monk doesn't ask: "How much damage did I deal?"*
 > *It asks: "How much damage did my positioning enable?"*
-
----
 
 **[[Monk]]**, [[Way of Mercy]], [[Way of the Four Elements]], [[Way of the Kensei]], [[Way of the Open Hand]]

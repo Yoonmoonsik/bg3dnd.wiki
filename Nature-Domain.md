@@ -1,16 +1,10 @@
-﻿![Nature Domain Banner](banners/nature-domain-banner.svg)
-
----
+![Nature Domain Banner](banners/nature-domain-banner.svg)
 
 > *The oak doesn't ask permission to grow. Neither do you.*
-
----
 
 ## What Is the Nature Domain?
 
 The Nature Domain is a **Cleric subclass** that draws divine power from the natural world — plants, animals, and storms. Acolyte of Nature at Level 3 expands the Cleric's toolkit with a Druid cantrip and a skill from the nature expertise list. Domain Spells cover nature's full range: animal friendship, growth, weather, and domination. Dampen Elements at Level 6 provides elemental protection for allies within 60 feet as a Reaction.
-
-![Nature Domain Divider](banners/nature-domain-divider.svg)
 
 ## Class Features
 
@@ -20,8 +14,6 @@ The Nature Domain is a **Cleric subclass** that draws divine power from the natu
 |---|---|
 | 3 | Nature Domain Spells, Acolyte of Nature |
 | 6 | Dampen Elements |
-
----
 
 ### Level 3
 
@@ -38,14 +30,10 @@ You learn one cantrip of your choice from the Druid spell list. It counts as a C
 
 Additionally, you gain proficiency in one of the following skills of your choice: Animal Handling, Nature, or Survival.
 
----
-
 ### Level 6
 
 **Dampen Elements**
 When you or a creature within 60 feet of you takes Acid, Cold, Fire, Lightning, or Thunder damage, you can take a Reaction to grant resistance to the creature against that instance of the damage.
-
-![Nature Domain Divider](banners/nature-domain-divider.svg)
 
 ## Playstyle Notes
 
@@ -54,7 +42,5 @@ The Nature Domain is the **elemental protection** Cleric with a nature spell lis
 Dampen Elements at Level 6 is the defining reactive feature: as a Reaction, grant resistance to elemental damage (Acid, Cold, Fire, Lightning, Thunder) to any creature within 60 feet. This covers the five most common damage types in the game. Against a fireball or a dragon's breath, this halves the damage on one creature with no preparation required. In fights with repeated elemental damage, this Reaction fires multiple times per encounter.
 
 The nature spell list gives access to control options outside the core Cleric list: *Plant Growth* (difficult terrain in a 100-foot radius), *Spike Growth* (8d4 per 5 ft of movement), and *Grasping Vine* (pull creatures toward a position) fill roles the standard Cleric spell list doesn't cover.
-
----
 
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

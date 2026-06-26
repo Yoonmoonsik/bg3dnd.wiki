@@ -1,12 +1,8 @@
-﻿![03_class_overhaul](banners/03_class_overhaul.svg)
+![03_class_overhaul](banners/03_class_overhaul.svg)
 
  All 12 base classes have been fully redesigned to match the **2024 Player's Handbook** standards. Every subclass now unlocks at **Level 3** for unified progression across all classes.
 
----
-
 **Classes**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
-
----
 
 ##  Barbarian
 
@@ -33,8 +29,6 @@ The Barbarian is a full martial class built around Rage — a combat state that 
 - **[[World Tree]]** — Vitality of the Tree, Branches of the Tree, Battering Roots
 - **[[Zealot]]** — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
 
----
-
 ##  Bard
 
 > Full Class See: [[Bard]]
@@ -59,8 +53,6 @@ The Bard is a full spellcaster built around Charisma and Bardic Inspiration — 
 - **[[College of Moon]]** — Moon's Inspiration, Primal Lore, Blessings of Moonlight
 - **[[College of Swords]]** — Blade Flourish, Fighting Style, Extra Attack
 - **[[College of Valor]]** — Combat Inspiration, Martial Training, Extra Attack, War Magic
-
----
 
 ##  Cleric
 
@@ -92,8 +84,6 @@ The Cleric is a full spellcaster that channels divine power through Wisdom. Divi
 - **[[Trickery Domain]]** — Blessing of the Trickster, Invoke Duplicity, Cloak of Shadows
 - **[[War Domain]]** — War Priest, Guided Strike, War God's Blessing
 
----
-
 ##  Druid
 
 > Full Class See: [[Druid]]
@@ -119,8 +109,6 @@ The Druid is a full spellcaster built around Wisdom, Wild Shape, and the living 
 - **[[Circle of the Spores]]** — Symbiotic Entity, Fungal Infestation, Spreading Spores
 - **[[Circle of the Stars]]** — Starry Form, Cosmic Omen, Twinkling Constellations
 - **[[Circle of the Unbroken]]** — Improved Shillelagh, Wild Recovery, Shillelagh Mastery, War Druid
-
----
 
 ##  Fighter
 
@@ -150,8 +138,6 @@ The Fighter is the broadest martial class — full armor and weapon proficiency,
 - **[[Rune Knight]]** — Rune Carver, Giant's Might, Runic Shield, Great Stature
 - **[[Viking]]** — Seaborne, Viking Weapon Mastery, Savage Charge, Call of the Northlands
 
----
-
 ##  Monk
 
 > Full Class See: [[Monk]]
@@ -175,8 +161,6 @@ The Monk is a full martial class built around Ki — pure physical and spiritual
 - **[[Way of Mercy]]** — Harm and Heal, Ki as Medicine and Poison
 - **[[Way of the Four Elements]]** — Elemental Attunement, Aura Combat
 - **[[Way of the Kensei]]** — Weapon Mastery, Precision, Sword Saint
-
----
 
 ##  Paladin
 
@@ -207,8 +191,6 @@ The Paladin is a half-caster built around Charisma, divine oaths, and Aura of Pr
 - **[[Oath of Vengeance]]** — Vow of Enmity, Relentless Avenger
 - **[[Oathbreaker]]** — Control Undead, Dreadful Aspect, Aura of Hate
 
----
-
 ##  Ranger
 
 > Full Class See: [[Ranger]]
@@ -235,8 +217,6 @@ The Ranger is a half-caster martial class built around Wisdom, Hunter's Mark, an
 - **[[Hunter]]** — Hunter's Prey, Defensive Tactics, Superior Hunter's Prey
 - **[[Swarm Keeper]]** — Gathered Swarm, Writhing Tide, Mighty Swarm
 - **[[Winter Walker]]** — Frigid Explorer, Hunter's Rime, Fortifying Soul, Chilling Retribution
-
----
 
 ##  Rogue
 
@@ -265,8 +245,6 @@ The Rogue is a precision martial class built around Sneak Attack, Cunning Action
 - **[[Swashbuckler]]** — Fancy Footwork, Rakish Audacity, Panache
 - **[[Thief]]** — Fast Hands, Second-Story Work, Supreme Sneak
 
----
-
 ##  Sorcerer
 
 > Full Class See: [[Sorcerer]]
@@ -293,8 +271,6 @@ The Sorcerer is a full spellcaster built around Charisma, Sorcery Points, and Me
 - **[[Storm Sorcery]]** — Tempestuous Magic, Heart of the Storm, Storm's Fury
 - **[[Wild Magic Sorcery]]** — Wild Magic Surge, Tides of Chaos, Bend Luck, Controlled Chaos
 
----
-
 ##  Warlock
 
 > Full Class See: [[Warlock]]
@@ -318,8 +294,6 @@ The Warlock is a Charisma-based spellcaster powered by a pact with an otherworld
 - **[[Great Old One Patron]]** — Eldritch Hex, Entropic Ward, Thought Shield
 - **[[Hexblade Patron]]** — Hexblade Manifest, Life Stealer, Armor of Hexes
 - **[[Undead Patron]]** — Form of Dread, Grave Touched, Necrotic Husk
-
----
 
 ##  Wizard
 
@@ -347,8 +321,6 @@ The Wizard is a full spellcaster built around Intelligence, the Spellbook, and t
 - **[[Necromancer]]** — Grim Harvest, Undead Thralls, Inured to Undeath
 - **[[Transmuter]]** — Minor Alchemy, Transmuter's Stone, Master Transmuter
 
----
-
 ## Gunslinger
 
 > Full Class See: [[Gunslinger]]
@@ -370,8 +342,6 @@ Gunslingers are a full martial class built around **firearms**, the **Risk** res
 - **[[High Roller]]** — Poker Face, Liar's Dice, Risky Business
 - **[[Spellslinger]]** — Bang, You're Dead!, Spellshot, Counter-Mage
 - **[[White Hat]]** — Lay Down the Law, Steely-Eyed, Long Arm of the Law
-
----
 
 ## Illrigger
 
@@ -396,8 +366,6 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 - **[[Sanguine Knight]]** *(Sutekh)* — Exsanguinate, Embolden Allies, Blood for Blood
 - **[[Shadowmaster]]** — Marked for Death, Strike from the Dark, Hell's Assassin
 
----
-
 ## Artificer
 
 > Full Class See: [[Artificer]]
@@ -420,8 +388,6 @@ The Artificer is a half-caster class that combines spellcasting with magical ite
 - **[[Armorer]]** — Arcane Armor, Armor Model, Extra Attack (Lvl 5), Improved Armorer.
 - **[[Artillerist]]** — Eldritch Cannon, Arcane Firearm, Explosive Cannon.
 - **[[Battle Smith]]** — Battle Ready, Steel Defender, Extra Attack (Lvl 5), Arcane Jolt.
-
----
 
 ## Monster Hunter
 
@@ -446,16 +412,10 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 - **[[Devourer Guild]]** — Transmuting Metabolism, Synchronized Response, Gnawing Hunger
 - **[[Occultist Guild]]** — Spellcasting, Arcane Interference, Mage Hunter, Occult Knowledge
 
----
-
 ## Coming Soon
 
 - **Psion** — A full psionic class. Planned once an official version is published.
 
----
-
 **Classes**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
-
----
 
 ← [Spell Scroll Usage Restrictions](https://github.com/Yoonmoonsik/dnd55e/wiki/Spell-Scroll-Restrictions), [[Weapon Mastery]] →

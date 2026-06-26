@@ -1,16 +1,10 @@
-﻿![Swashbuckler Banner](banners/swashbuckler-banner.svg)
-
----
+![Swashbuckler Banner](banners/swashbuckler-banner.svg)
 
 > *You don't need backup. You just need flair.*
-
----
 
 ## What Is the Swashbuckler?
 
 The Swashbuckler is a **Rogue subclass** built around Charisma, solo combat, and theatrical fighting style. Fancy Footwork at Level 3 prevents Opportunity Attacks from creatures you've attacked on the same turn. Rakish Audacity removes the Sneak Attack's ally adjacency requirement — you deal Sneak Attack whenever you're in one-on-one combat. Panache at Level 9 lets you use Charisma to charm or taunt enemies.
-
-![Swashbuckler Divider](banners/swashbuckler-divider.svg)
 
 ## Class Features
 
@@ -20,8 +14,6 @@ The Swashbuckler is a **Rogue subclass** built around Charisma, solo combat, and
 |---|---|
 | 3 | Fancy Footwork, Rakish Audacity |
 | 9 | Panache |
-
----
 
 ### Level 3
 
@@ -33,8 +25,6 @@ Your confidence propels you into battle. You can add your Charisma modifier to y
 
 In addition, you don't need Advantage on your attack roll to use Sneak Attack against a creature if you are within 5 feet of it, no other creatures are within 5 feet of you, and you don't have Disadvantage on the attack roll. All the other rules for Sneak Attack still apply to you.
 
----
-
 ### Level 9
 
 **Panache**
@@ -43,8 +33,6 @@ Your charm becomes extraordinarily beguiling. As an Action, you can make a Chari
 If you succeed on the check and the creature is hostile to you, it has Disadvantage on attack rolls against targets other than you, and it can't make Opportunity Attacks against targets other than you. This effect lasts for 1 minute, until one of your companions attacks the target or affects it with a spell, or until you and the target are more than 60 feet apart.
 
 If you succeed on the check and the creature isn't hostile to you, it is Charmed by you for 1 minute. While Charmed, it regards you as a friendly acquaintance.
-
-![Swashbuckler Divider](banners/swashbuckler-divider.svg)
 
 ## Playstyle Notes
 
@@ -55,7 +43,5 @@ Fancy Footwork allows you to strike and retreat without Opportunity Attack punis
 Rakish Audacity's Initiative bonus (Charisma modifier) stacks with Dexterity for Initiative. A Swashbuckler with 20 Dexterity and 18 Charisma rolls d20+9 for Initiative — consistently acting before most enemies.
 
 Panache at Level 9 converts Charisma into a battlefield control tool. Against a hostile target, a successful contested Persuasion check forces the enemy to focus on you (Disadvantage on attacks against anyone else) without spending any combat resources. Against non-hostile targets, it applies the Charmed condition — valuable for social encounters or redirecting neutral creatures.
-
----
 
 **[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

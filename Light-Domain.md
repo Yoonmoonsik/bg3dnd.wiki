@@ -1,4 +1,4 @@
-﻿![Light Domain Banner](banners/light-domain-banner.svg)
+![Light Domain Banner](banners/light-domain-banner.svg)
 
 <div align="center">
 
@@ -6,21 +6,15 @@
 
 </div>
 
----
-
 > *Other Clerics pray in the dark.*
 > *You are the light that makes the dark impossible.*
 > *In the dark, you are not hidden. You are a target. A very bright one.*
-
----
 
 ## What Is the Light Domain?
 
 The Light Domain is a **Cleric subclass** built around radiant power, sacred fire, and the divine light that burns away darkness — and everything standing in it. This is the most **offensively capable** of the core Cleric Domains, with a spell list that includes Fireball, Wall of Fire, Flame Strike, and Destructive Wave alongside its unique Channel Divinity and a reaction system — **Warding Flare** — that scales directly with your Wisdom modifier.
 
 The 5.5e rework gives the Light Domain a fixed Warding Flare scaling system that rewards Wisdom investment, a Channel Divinity that pushes undead and damages them simultaneously, and a progression that turns the Cleric into a legitimate damage dealer without sacrificing the class's identity.
-
-![Light Domain Divider](banners/light-domain-divider.svg)
 
 ## Class Features
 
@@ -33,8 +27,6 @@ The 5.5e rework gives the Light Domain a fixed Warding Flare scaling system that
 | 6 | Improved Warding Flare |
 | 7 | Light Domain Spells (expanded) |
 | 9 | Light Domain Spells (expanded) |
-
-![Light Domain Divider](banners/light-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -50,8 +42,6 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 | 9 | Flame Strike, Destructive Wave |
 
 > **10 spells total** — the most damage-focused Domain spell list in the mod. At Level 9, **Flame Strike** and **Destructive Wave** are always prepared. The Light Domain Cleric has more fire and radiant damage options than any other Cleric subclass.
-
----
 
 ###  Warding Flare
 
@@ -75,8 +65,6 @@ A **reaction interrupt** that fires when a creature you can see within 30 feet a
 
 **Bug fix note:** Prior to patch `5d588ca`, Warding Flare charges were not being correctly generated from the passive — the interrupt unlocked but the `ActionResource(WardingFlare)` entries were missing. This has been corrected and Wisdom scaling now works as intended.
 
----
-
 ###  Radiance of the Dawn — Channel Divinity
 
 *The sun rises. Everything undead wishes it hadn't.*
@@ -88,8 +76,6 @@ Your Channel Divinity option at Level 3. Radiance of the Dawn is both a **Turn U
 - Undead must make a Constitution saving throw or be turned
 
 > *Unlike base Turn Undead, Radiance of the Dawn always deals damage — even if the undead pass their save. You never waste the action.*
-
-![Light Domain Divider](banners/light-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -106,8 +92,6 @@ At Level 6, Warding Flare upgrades to `WardingFlare_Improved` — the same react
 
 The interrupt system unlocks both `Interrupt_WardingFlare` and `Interrupt_WardingFlare_Improved` simultaneously at Level 6 — you choose which version fires based on your current charges and the situation.
 
-![Light Domain Divider](banners/light-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The Light Domain is a **radiant damage dealer with a reaction-based defensive system** that rewards Wisdom investment at every level.
@@ -123,7 +107,5 @@ The Light Domain is a **radiant damage dealer with a reaction-based defensive sy
 > *The Light Domain plays offensively. Your reactions protect your party. Your spell list destroys everything else.*
 > *Wisdom isn't just your spellcasting stat. It's your Warding Flare budget, your Spell Save DC, and your damage output.*
 > *Every point of Wisdom you invest returns value on every turn of every fight.*
-
----
 
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

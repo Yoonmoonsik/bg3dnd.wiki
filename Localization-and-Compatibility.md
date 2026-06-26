@@ -1,6 +1,4 @@
-﻿#  Localization & Compatibility
-
----
+#  Localization & Compatibility
 
 ##  Available Languages
 
@@ -19,8 +17,6 @@ The Spanish localization covers both **Castilian Spanish** and **Latin American 
 - **Scope:** All class features, feats, spells, items, race traits, backgrounds, and UI strings
 - **Updates:** Kept in sync with every major mod release
 
----
-
 ##  Installation
 
 ### Recommended Method — In-Game Mod Manager
@@ -35,8 +31,6 @@ The Spanish localization covers both **Castilian Spanish** and **Latin American 
 2. Download the latest version
 3. Place the `.pak` file in your BG3 mods folder
 4. Enable via the in-game Mod Manager
-
----
 
 ##  Important Notes
 
@@ -53,8 +47,6 @@ The Spanish localization covers both **Castilian Spanish** and **Latin American 
 - If using other mods alongside this one, place **DnD 5.5e All-in-One BEYOND** near the **top of your load order**
 - Language patches (Russian, Chinese) should be placed **after** the main mod in the load order
 
----
-
 ##  Links
 
 - **mod.io:** https://mod.io/g/baldursgate3/m/dnd55e
@@ -62,10 +54,6 @@ The Spanish localization covers both **Castilian Spanish** and **Latin American 
 - **Russian Patch:** https://mod.io/g/baldursgate3/m/dnd-55e-all-in-one-beyond-russian-localization
 - **Chinese Patch:** https://mod.io/g/baldursgate3/m/dnd-phb-2024-all-in-one-chs
 
----
-
 *For questions, bug reports, or compatibility issues, use the Comments section on mod.io or open an Issue on GitHub.*
-
----
 
 ← [[Spells and Items]], ←←← [[Home]] →→→

@@ -1,17 +1,11 @@
-﻿![Rune Knight Banner](banners/rune-knight-banner.svg)
-
----
+![Rune Knight Banner](banners/rune-knight-banner.svg)
 
 > *The giants carved their power into stone.*
 > *You carved it into steel.*
 
----
-
 ## What Is the Rune Knight?
 
 The Rune Knight is a **Fighter subclass** that channels giant magic through carved runes. Rune Carver at Level 3 teaches four runes — Cloud, Fire, Frost, and Stone — each providing a passive bonus and an active spell. Giant's Might lets you grow Large as a Bonus Action for 1 minute, gaining Advantage on Strength checks and saves and dealing +1d6 damage. Runic Shield at Level 7 adds Hill and Storm runes, plus a Reaction to force attackers to reroll. Great Stature at Level 10 increases the bonus damage in Giant's Might from 1d6 to 1d8.
-
-![Rune Knight Divider](banners/rune-knight-divider.svg)
 
 ## Class Features
 
@@ -22,8 +16,6 @@ The Rune Knight is a **Fighter subclass** that channels giant magic through carv
 | 3 | Rune Carver, Giant's Might |
 | 7 | Runic Shield |
 | 10 | Great Stature |
-
----
 
 ### Level 3
 
@@ -40,21 +32,15 @@ You can use magic runes to enhance your gear. At Level 3, you learn the Cloud, F
 **Giant's Might**
 As a Bonus Action, you gain giant-like power for 1 minute. You become Large, have Advantage on Strength checks and Strength saving throws, and your weapon or unarmed attacks deal an extra 1d6 damage on a hit.
 
----
-
 ### Level 7
 
 **Runic Shield**
 You learn to invoke your rune magic to protect your allies. When another creature you can see within 60 feet of you is hit by an attack roll, you can use your Reaction to force the attacker to reroll the d20 and use the new roll.
 
----
-
 ### Level 10
 
 **Great Stature**
 The extra damage you deal with your Giant's Might feature increases to 1d8.
-
-![Rune Knight Divider](banners/rune-knight-divider.svg)
 
 ## Playstyle Notes
 
@@ -65,7 +51,5 @@ Rune Carver provides both passive and active bonuses — the passives are perman
 Runic Shield at Level 7 is a Reaction that forces an attacker to reroll their hit against any ally within 60 feet. It doesn't cost any rune uses, has no daily limit, and can convert what would be a critical hit into a miss. It's strictly better than the Fighting Style Protection in range (60 feet vs. 5 feet) and triggers on hits rather than just adjacent creatures.
 
 Great Stature at Level 10 bumps the Giant's Might bonus from 1d6 to 1d8. Combined with Hill Rune's Damage Resistance while armored, the Level 10 Rune Knight is both harder to kill and dealing consistent extra damage in every fight.
-
----
 
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

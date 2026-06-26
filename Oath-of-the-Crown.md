@@ -1,17 +1,11 @@
-﻿![Oath of the Crown Banner](banners/oath-of-the-crown-banner.svg)
-
----
+![Oath of the Crown Banner](banners/oath-of-the-crown-banner.svg)
 
 > *You swore to the realm, not to yourself.*
 > *The difference shows.*
 
----
-
 ## What Is the Oath of the Crown?
 
 The Oath of the Crown is a **Paladin subclass** dedicated to civilization, law, and protecting society. Champion Challenge at Level 3 uses Channel Oath to force nearby enemies to make a Wisdom save or be forced to stay and fight you. Turn the Tide uses Channel Oath to heal severely injured creatures. The Crown Spell list provides utility and defensive options. Aura of Courage is strengthened by the Level 7 subclass feature.
-
-![Oath of the Crown Divider](banners/oath-of-the-crown-divider.svg)
 
 ## Class Features
 
@@ -21,8 +15,6 @@ The Oath of the Crown is a **Paladin subclass** dedicated to civilization, law, 
 |---|---|
 | 3 | Oath of the Crown Spells, Champion Challenge, Turn the Tide |
 | 7 | Divine Allegiance |
-
----
 
 ### Level 3
 
@@ -40,14 +32,10 @@ As a Bonus Action, you can expend one use of your Channel Oath to force creature
 **Turn the Tide**
 As a Bonus Action, you can expend one use of your Channel Oath to bolster injured creatures with your divine power. Each creature of your choice that you can see within 30 feet of you regains Hit Points equal to 1d6 plus your Charisma modifier if the creature has fewer Hit Points than half its Hit Point Maximum.
 
----
-
 ### Level 7
 
 **Divine Allegiance**
 When a creature within 5 feet of you takes damage, you can use your Reaction to magically substitute your own health for theirs. That creature doesn't take the damage; instead, you take the damage. This damage can't be reduced or prevented in any way.
-
-![Oath of the Crown Divider](banners/oath-of-the-crown-divider.svg)
 
 ## Playstyle Notes
 
@@ -58,7 +46,5 @@ Turn the Tide is an emergency heal: Charisma modifier + 1d6 HP to each creature 
 Divine Allegiance at Level 7 is a high-risk defensive reaction: redirect any damage taken by a creature within 5 feet to yourself. With heavy armor, high HP, and Aura of Protection bonuses on your own saves, you're better equipped to take damage than most allies. However, the damage is unmitigated — this is a true sacrifice mechanic, not a damage reduction.
 
 *Compelled Duel* (always prepared) is the canonical Paladin control spell: force one creature to fight you or have Disadvantage on attacks against others, while preventing you from moving away. Pairs with Champion Challenge for complete zone lock.
-
----
 
 **[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

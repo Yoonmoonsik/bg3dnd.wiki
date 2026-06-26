@@ -1,4 +1,4 @@
-﻿![Mercy Banner](banners/mercy-banner.svg)
+![Mercy Banner](banners/mercy-banner.svg)
 
 <div align="center">
 
@@ -6,22 +6,16 @@
 
 </div>
 
----
-
 > *Mercy is not weakness. It is precision.*
 > *The same hands that end a life can save one.*
 > *The same knowledge of anatomy that kills can heal.*
 > *That's not contradiction. That's mastery.*
-
----
 
 ## What Is the Way of Mercy?
 
 The Way of Mercy is a **Monk subclass** built around duality — the same Ki that drives your strikes into enemies can be redirected to restore allies. The Mercy Monk is a **support-striker hybrid** that deals necrotic damage with every unarmed hit through Hand of Harm, heals with Hand of Healing at the same cost, and at Level 11 gains a full Flurry of Healing and Harm that turns a single Bonus Action into a triage + damage sequence.
 
 This is the only Monk subclass in the mod that **actively supports allies** without sacrificing martial capability. The cost is Ki — always Ki — but the return on that Ki is uniquely flexible.
-
-![Mercy Divider](banners/mercy-divider.svg)
 
 ## Class Features
 
@@ -32,8 +26,6 @@ This is the only Monk subclass in the mod that **actively supports allies** with
 | 3 | Hand of Harm, Hand of Healing, Implements of Mercy |
 | 6 | Physician's Touch |
 | 11 | Flurry of Healing and Harm |
-
-![Mercy Divider](banners/mercy-divider.svg)
 
 ## Level 3 Features
 
@@ -47,8 +39,6 @@ Additionally, on a **critical hit**, Hand of Harm automatically applies the **PO
 
 > *Hand of Harm turns every unarmed strike into a necrotic drain. The Wisdom scaling means that Wisdom investment — already valuable for Ki save DC and AC — also increases your damage output. At 20 Wisdom, every Hand of Harm adds +5 necrotic on top of the Martial Arts die.*
 
----
-
 ###  Hand of Healing
 
 *The body wants to heal. You just remind it how.*
@@ -57,8 +47,6 @@ When you use the **Help action** or touch a willing creature, you can spend **1 
 
 > *Hand of Healing costs the same as Hand of Harm — 1 Ki Point — and returns the same amount: Martial Arts die + Wisdom modifier. The Mercy Monk's core identity is that this cost is identical. You choose every Ki point: harm or heal.*
 
----
-
 ###  Implements of Mercy
 
 *You know what you're doing. You look like you know what you're doing.*
@@ -66,8 +54,6 @@ When you use the **Help action** or touch a willing creature, you can spend **1 
 Gain proficiency in **Insight** and **Medicine** skills. Additionally gain proficiency with the **Herbalism Kit**.
 
 > *Implements of Mercy makes you the party's medical authority. Medicine checks to stabilize downed allies, Insight to read enemies and NPCs, and Herbalism Kit for crafting healing items. The Mercy Monk is valuable outside of combat.*
-
-![Mercy Divider](banners/mercy-divider.svg)
 
 ## Level 6 Features
 
@@ -87,8 +73,6 @@ Physician's Touch expands both Hand of Harm and Hand of Healing:
 
 > *At Level 6, every Hand of Harm Poisons on hit — no critical required. And every Hand of Healing becomes a condition cleanse alongside the HP restore. The Mercy Monk becomes a full triage unit: remove conditions, restore HP, and deal necrotic damage all in the same combat sequence.*
 
-![Mercy Divider](banners/mercy-divider.svg)
-
 ## Level 11 Features
 
 ###  Flurry of Healing and Harm
@@ -107,8 +91,6 @@ Once per **Long Rest**, as a Bonus Action, you can use one of two options:
 >
 > *The once-per-Long-Rest limitation makes it a meaningful choice rather than a passive bonus. When you use it, it matters.*
 
-![Mercy Divider](banners/mercy-divider.svg)
-
 ##  Playstyle Summary
 
 The Way of Mercy is a **Ki-economy hybrid** that gives you genuine flexibility every combat turn.
@@ -121,7 +103,5 @@ The Way of Mercy is a **Ki-economy hybrid** that gives you genuine flexibility e
 5. **Flurry of Healing and Harm** — once per Long Rest, triage multiple allies or devastate clustered enemies
 
 > *The Mercy Monk never has a "wrong" Ki spend. Harm or heal — both are right. Which one is right depends on who needs it most.*
-
----
 
 **[[Monk]]**, [[Way of Mercy]], [[Way of the Four Elements]], [[Way of the Kensei]], [[Way of the Open Hand]]

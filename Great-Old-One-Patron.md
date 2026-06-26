@@ -1,4 +1,4 @@
-﻿![Great Old One Banner](banners/great-old-one-banner.svg)
+![Great Old One Banner](banners/great-old-one-banner.svg)
 
 <div align="center">
 
@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 > *Most patrons are powerful. Archfey. Fiends. Celestials.*
 > *Your patron is older than the concept of power.*
 > *It noticed you first. That's the part they never mention.*
-
----
 
 ## What Is the Great Old One Patron?
 
@@ -21,8 +17,6 @@ The Great Old One Patron is a **Warlock subclass** built around a pact with an e
 Where other Warlocks fight with fire, shadow, or radiant light, the Great Old One Patron Warlock **unravels the minds of enemies**. **Mortal Reminder** at Level 3 makes every kill a crowd-control event — witnesses must save or become Frightened. **Entropic Ward** at Level 6 gives you a reaction that burns a Pact slot to impose Disadvantage on an incoming attack. **Eldritch Hex** at Level 10 lets you choose which ability score to debilitate — imposing Disadvantage on all checks and saving throws for that stat. **Thought Shield** makes you resistant to psychic damage and reflects it back at attackers.
 
 This is the most **mind-focused, debilitation-oriented** Warlock subclass in the mod.
-
-![Great Old One Divider](banners/great-old-one-divider.svg)
 
 ## Class Features
 
@@ -33,8 +27,6 @@ This is the most **mind-focused, debilitation-oriented** Warlock subclass in the
 | 3 | Great Old One Spells, Mortal Reminder |
 | 6 | Entropic Ward |
 | 10 | Thought Shield, Eldritch Hex, Hex (always prepared) |
-
-![Great Old One Divider](banners/great-old-one-divider.svg)
 
 ## Level 3 Features
 
@@ -49,15 +41,11 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 | 7 | Confusion, Death Ward |
 | 9 | Telekinesis |
 
----
-
 ###  Mortal Reminder
 
 `ClarifiedMortality` — when you reduce an enemy to 0 HP, creatures within 30 feet that witnessed the kill must succeed on a **Wisdom saving throw** (DC = your spell save DC) or become **Frightened** of you until the end of your next turn.
 
 > *Mortal Reminder turns each kill into a crowd-control event. In fights against groups, landing a kill can cascade — enemies nearby fail their Wisdom saves and spend their next turn unable to approach you, granting your party time and space. The effect scales naturally with your spell save DC.*
-
-![Great Old One Divider](banners/great-old-one-divider.svg)
 
 ## Level 6 Features
 
@@ -90,8 +78,6 @@ Boosts: UnlockInterrupt(Interrupt_EntropicWard);
         ActionResource(Interrupt_EntropicWard_Charge,1,0)
 ```
 
-![Great Old One Divider](banners/great-old-one-divider.svg)
-
 ## Level 10 Features
 
 ###  Thought Shield
@@ -108,8 +94,6 @@ Boosts: Resistance(Psychic,Resistant);
 **Effect 2 — Psychic Reflection:** When you take Psychic damage, **1 point of that damage** is redirected back to the attacker.
 
 > *Thought Shield makes the Great Old One Patron Warlock the hardest target for psychic attacks in the game. Mindflayers, Intellect Devourers, psionic enemies — all deal halved damage and take reflected damage in return. The reflection is 1 point per hit, not per session — meaningful in fights with many psychic hits.*
-
----
 
 ###  Eldritch Hex
 
@@ -134,8 +118,6 @@ Additionally at Level 10, **Hex** is added to your always-prepared spell list vi
 >
 > *Choose based on the enemy. Every fight has a right answer.*
 
-![Great Old One Divider](banners/great-old-one-divider.svg)
-
 ##  Playstyle Notes
 
 The Great Old One Patron is a **psychic debilitator** that wins by making enemies less capable rather than by dealing direct damage.
@@ -150,7 +132,5 @@ The Great Old One Patron is a **psychic debilitator** that wins by making enemie
 > *The Great Old One Patron doesn't ask: "How much damage can I deal?"*
 > *It asks: "What can my enemy no longer do?"*
 > *By Level 10, the answer is: whatever stat you chose. Completely.*
-
----
 
 **[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

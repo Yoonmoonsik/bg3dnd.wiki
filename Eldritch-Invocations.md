@@ -1,4 +1,4 @@
-﻿![Eldritch Invocations Banner](banners/eldritch-invocations-banner.svg)
+![Eldritch Invocations Banner](banners/eldritch-invocations-banner.svg)
 
 <div align="center">
 
@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 > *The pact gives you power. The invocations decide what you do with it.*
 > *Every Warlock has Eldritch Blast. Not every Warlock has the same Eldritch Blast.*
 > *Choose carefully. These choices define what kind of Warlock you are.*
-
----
 
 ## What Are Eldritch Invocations?
 
@@ -21,8 +17,6 @@ Eldritch Invocations are **permanent magical abilities** that the Warlock gains 
 In the 2024 PHB rework, **Pact Boons** (Blade, Chain, Tome) are now part of the Invocation system — chosen at Level 1 alongside your first Invocation rather than as a separate Level 3 feature. This means the Warlock's identity is locked in from the first level of play.
 
 Every Warlock selects **1 Invocation at Level 1**, then gains additional choices at Levels 2, 5, 7, 9, and 12. The pool grows with each level — higher-level Invocations require minimum Warlock levels to access.
-
-![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ## Invocation Unlock Schedule
 
@@ -36,8 +30,6 @@ Every Warlock selects **1 Invocation at Level 1**, then gains additional choices
 | **12** | Level 12 pool — final tier |
 
 > *The key change from the base game: at Level 1, you already choose a Pact Boon AND an Invocation. By Level 2, you have three choices active. The Warlock's full identity is present from the very first session.*
-
-![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ##  Level 1 Invocations
 
@@ -54,8 +46,6 @@ Gain access to a powerful familiar beyond the standard Find Familiar options. Yo
 **Pact of the Tome** (`PactOfTheTome`)
 Gain a Book of Shadows granting **three additional cantrips** from any class list. These cantrips use Charisma as their spellcasting ability regardless of original class.
 
----
-
 ### General Invocations (Level 1)
 
 **Armor of Shadows** (`ArmorOfShadows`)
@@ -69,8 +59,6 @@ Gain proficiency in **Deception** and **Persuasion**. Your patron's influence ma
 
 **Eldritch Mind** (`EldritchMind`)
 Gain **Advantage on Concentration saving throws**. Essential for any Warlock who relies on concentration spells in melee range.
-
-![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ##  Level 2 Invocations
 
@@ -98,8 +86,6 @@ When Eldritch Blast hits, push the target **10 feet** away from you. With multip
 
 **Thief of Five Fates** (`ThiefOfFiveFates`)
 Cast *Bane* once per rest without expending a spell slot. Three targets roll saving throws with a -1d4 penalty on all future rolls for 1 minute.
-
-![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ##  Level 5 Invocations
 
@@ -131,8 +117,6 @@ When in **dim light or darkness**, become **Invisible** as an Action. The invisi
 **Sign of Ill Omen** (`SignOfIllOmen`)
 Cast *Bestow Curse* once per rest using a Warlock spell slot. A powerful debuff that imposes Disadvantage or deals extra necrotic damage for up to 1 minute.
 
-![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
-
 ##  Level 7 Invocations
 
 *Requires Warlock Level 7.*
@@ -145,8 +129,6 @@ Cast *Polymorph* once per rest using a spell slot. Transform a creature into a h
 
 **Whispers of the Grave** (`WhispersOfTheGrave`)
 Cast *Speak with Dead* at will — no spell slot required. Unlimited conversations with corpses for information gathering.
-
-![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ##  Level 9 Invocations
 
@@ -161,16 +143,12 @@ When an ally drops to 0 HP, they instead drop to **1 HP** — once per rest. Pas
 **Minions of Chaos** (`MinionsOfChaos`)
 Cast *Conjure Elemental* once per rest using a spell slot. Summon a powerful elemental to fight alongside you for 1 hour.
 
-![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
-
 ##  Level 12 Invocations
 
 *Requires Warlock Level 12. The final tier.*
 
 **Devouring Blade** (`DevouringBlade`)
 The pinnacle Blade Warlock Invocation. Enhances your Pact weapon attacks with additional effects — the weapon literally consumes what it strikes, dealing enhanced damage and applying debilitating conditions.
-
-![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
 ##  Build Recommendations
 
@@ -188,8 +166,6 @@ The pinnacle Blade Warlock Invocation. Enhances your Pact weapon attacks with ad
 - `PactOfTheTome` + `BookOfAncientSecrets` — ritual casting from any class list.
 - `ArmorOfShadows` + `OneWithShadows` — free AC and free invisibility in darkness.
 - `BeguilingInfluence` + `MaskOfManyFaces` — the ultimate social infiltrator.
-
----
 
 *For the full Warlock class breakdown, see [[Warlock]].*
 *For Patron-specific features, see [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]].*

@@ -1,4 +1,4 @@
-﻿![Knowledge Domain Banner](banners/knowledge-domain-banner.svg)
+![Knowledge Domain Banner](banners/knowledge-domain-banner.svg)
 
 <div align="center">
 
@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 > *Every mind is a library. Every secret is a door.*
 > *Your god didn't give you a sword. They gave you a key.*
 > *They think because you wear armor you don't understand the mind. They're wrong.*
-
----
 
 ## What Is the Knowledge Domain?
 
@@ -21,8 +17,6 @@ The Knowledge Domain is a **Cleric subclass** built around the divine gift of un
 This is the most **versatile and intellectually powerful** Cleric subclass in the mod. You gain Expertise in two skills at Level 3, access to some of the best psychic spells in the game, and at Level 6, a feature that fundamentally changes how your spells interact with enemy minds.
 
 This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 9, and a spell list that includes two spells — **Mind Spike** and **Synaptic Static** — that no other Cleric Domain can access.
-
-![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
 
 ## Class Features
 
@@ -37,8 +31,6 @@ This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 
 | 7 | Knowledge Domain Spells (expanded) |
 | 9 | Knowledge Domain Spells (expanded) |
 
-![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
-
 ## Level 1 Features
 
 ###  Blessings of Knowledge
@@ -50,8 +42,6 @@ At Level 1, before you even choose spells, you gain proficiency in two languages
 More importantly, you gain **Expertise** in those same two skills — doubling your proficiency bonus on those checks.
 
 > *From Level 1, you are the party's authority on arcane, historical, natural, and religious knowledge. Not just competent — expert. Before combat even starts, you've already provided value.*
-
-![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -70,23 +60,17 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 **Mind Spike** (Level 2) deals psychic damage and reveals the target's location — it cuts through invisibility and hiding. **Synaptic Static** (Level 5) is a psychic explosion that impairs concentration and forces a penalty die on all subsequent ability checks. These are among the best psychic spells in the game, and the Knowledge Domain Cleric is the only Cleric who has them always prepared.
 
----
-
 ###  Mind Magic
 
 *The mind is a weapon. You just learned how to aim it.*
 
 A passive gained at Level 3 that enhances your psychic and enchantment spells. Mind Magic gives your mind-affecting spells additional potency — targets that fail their saves against your psychic effects suffer compounded consequences beyond the initial effect.
 
----
-
 ###  Skills Expertise
 
 At Level 3, in addition to the skills from Blessings of Knowledge, you choose **2 additional skills** from any list and gain **Expertise** in them as well.
 
 > *By Level 3, a Knowledge Domain Cleric can have Expertise in 4 skills. That is more skill mastery than most dedicated skill classes achieve at this level.*
-
-![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -105,8 +89,6 @@ Unfettered Mind enhances your Channel Divinity and psychic spells with a persist
 
 > *Unfettered Mind turns information gathering into battlefield control. A Charmed creature doesn't attack you. It answers your questions. In the right encounter, this feature ends a fight without a single spell slot spent.*
 
-![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The Knowledge Domain is a **psychic controller and skill powerhouse** that rewards preparation, positioning, and reading the encounter before it starts.
@@ -121,7 +103,5 @@ The Knowledge Domain is a **psychic controller and skill powerhouse** that rewar
 > *You don't need to kill everything in the room.*
 > *You need to know which ones to kill, which ones to charm, and which ones to ask nicely.*
 > *With the Knowledge Domain, you know all three before initiative is even rolled.*
-
----
 
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

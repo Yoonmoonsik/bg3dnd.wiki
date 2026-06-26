@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 This mod updates Baldur's Gate 3's ruleset to match the 2024 Player's Handbook (5.5e).
 
 → For the full breakdown, see **[[The Overhaul]]**
-
----
 
 ## Wiki Pages
 
@@ -28,8 +24,6 @@ This mod updates Baldur's Gate 3's ruleset to match the 2024 Player's Handbook (
 | [[Spells and Items]] | New spells, firearms, armor, and unique loot |
 | [[Localization and Compatibility]] | Languages, installation, and compatibility notes |
 
----
-
 ## Localization
 
 | Language | Status |
@@ -43,8 +37,6 @@ This mod updates Baldur's Gate 3's ruleset to match the 2024 Player's Handbook (
 |  Russian |  [External Patch](https://mod.io/g/baldursgate3/m/dnd-55e-all-in-one-beyond-russian-localization) |
 |  Chinese (Simplified) |  [External Patch](https://mod.io/g/baldursgate3/m/dnd-phb-2024-all-in-one-chs) |
 
----
-
 ## Installation & Compatibility
 
 - **Install via:** BG3 Mod Manager (in-game)
@@ -52,14 +44,10 @@ This mod updates Baldur's Gate 3's ruleset to match the 2024 Player's Handbook (
 -  Not compatible with saves from before a major version update
 -  May conflict with other class or feat overhaul mods
 
----
-
 ## Coming Soon
 
 - **PSION** — Full psionic class currently in development
 - Additional subclasses and feat sources planned
-
----
 
 ## Credits
 
@@ -68,8 +56,6 @@ This mod updates Baldur's Gate 3's ruleset to match the 2024 Player's Handbook (
 | Original Mod | [Yoonmoonsik](https://github.com/Yoonmoonsik) |
 | Spanish Localization | [HermexVar](https://github.com/incolhermex-droid) |
 | Korean / Japanese Localization | [Eolaloe](https://www.nexusmods.com/profile/Eolaloe)
-
----
 
 - **mod.io:** https://mod.io/g/baldursgate3/m/dnd55e
 - **GitHub:** https://github.com/Yoonmoonsik/dnd55e

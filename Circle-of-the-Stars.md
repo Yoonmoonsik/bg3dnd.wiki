@@ -1,17 +1,11 @@
-﻿![Circle of the Stars Banner](banners/circle-of-the-stars-banner.svg)
-
----
+![Circle of the Stars Banner](banners/circle-of-the-stars-banner.svg)
 
 > *Every constellation is a choice. Every star, a spell.*
 > *You read the sky and bring it down.*
 
----
-
 ## What Is the Circle of the Stars?
 
 The Circle of the Stars is a **Druid subclass** built around **Starry Form** — a 10-minute transformation that channels the power of three constellations. Starry Form at Level 3 offers three distinct buff forms: Archer adds a free radiant cantrip shot each turn, Chalice heals nearby allies when you cast restoration spells, and Dragon grants Concentration advantage and bonus hit points. Cosmic Omen at Level 6 provides a d6 modifier to rolls each Short Rest. Twinkling Constellations at Level 10 upgrades all three Starry Forms simultaneously.
-
-![Circle of the Stars Divider](banners/circle-of-the-stars-divider.svg)
 
 ## Class Features
 
@@ -22,8 +16,6 @@ The Circle of the Stars is a **Druid subclass** built around **Starry Form** —
 | 3 | Star Map, Starry Form |
 | 6 | Cosmic Omen |
 | 10 | Twinkling Constellations |
-
----
 
 ### Level 3
 
@@ -41,8 +33,6 @@ As a Bonus Action, you can expend a use of your Wild Shape to take on a starry f
 | **Chalice** | Whenever you cast a spell using a spell slot that restores Hit Points to a creature, you or another creature within 30 feet of you can regain Hit Points equal to 1d8 + your Wisdom modifier. |
 | **Dragon** | You gain resistance to all damage types. When you make a Concentration check, you treat a roll of 9 or lower as a 10. |
 
----
-
 ### Level 6
 
 **Cosmic Omen**
@@ -53,14 +43,10 @@ Whenever you finish a Long Rest, you can consult your Star Map for omens. When y
 
 You can use this Reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a Long Rest.
 
----
-
 ### Level 10
 
 **Twinkling Constellations**
 The constellations of your Starry Form improve. The 1d8 of the Archer and Chalice forms each become 2d8, and while the Dragon form is active, you have a Fly Speed of 20 feet and can hover.
-
-![Circle of the Stars Divider](banners/circle-of-the-stars-divider.svg)
 
 ## Playstyle Notes
 
@@ -74,7 +60,5 @@ The three forms serve three different party roles in the same day:
 Cosmic Omen at Level 6 converts each Short Rest into a day's supply of +/- d6 reaction modifiers. At high proficiency bonus (4+), this is 4 reactions per Long Rest — enough to swing several important rolls.
 
 Twinkling Constellations at Level 10 upgrades Archer and Chalice from 1d8 to 2d8, and gives Dragon form flight. The flight is particularly notable — 20 feet hover while maintaining Resistance to all damage makes the Level 10 Dragon form a strong sustained defensive posture.
-
----
 
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

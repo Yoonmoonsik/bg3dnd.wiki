@@ -1,17 +1,11 @@
-﻿![Necromancer Banner](banners/necromancer-banner.svg)
-
----
+![Necromancer Banner](banners/necromancer-banner.svg)
 
 > *The dead don't stop obeying.*
 > *They never tire, never fear.*
 
----
-
 ## What Is the Necromancer?
 
 The Necromancer is a **Wizard subclass** built around commanding undead and thriving alongside them. Grim Harvest at Level 3 restores HP when you kill with spells — a sustained combat healing mechanic. Undead Thralls at Level 6 upgrades your animated undead: they deal extra damage equal to your Proficiency Bonus and have extra maximum HP equal to your Wizard level. Inured to Undeath at Level 10 grants Necrotic damage Resistance and immunity to HP maximum reduction.
-
-![Necromancer Divider](banners/necromancer-divider.svg)
 
 ## Class Features
 
@@ -23,16 +17,12 @@ The Necromancer is a **Wizard subclass** built around commanding undead and thri
 | 6 | Undead Thralls |
 | 10 | Inured to Undeath |
 
----
-
 ### Level 3
 
 **Grim Harvest**
 Once per turn when you kill one or more creatures with a spell of Level 1 or higher, you regain Hit Points equal to twice the spell's level, or three times the spell's level if the spell belongs to the Necromancy school.
 
 This benefit doesn't apply to creatures that are already Undead.
-
----
 
 ### Level 6
 
@@ -42,14 +32,10 @@ Whenever you create an Undead creature using a Necromancy spell, it has these ex
 - The creature's Hit Point maximum is increased by an amount equal to your Wizard level.
 - The creature adds your Proficiency Bonus to its weapon damage rolls.
 
----
-
 ### Level 10
 
 **Inured to Undeath**
 You have Resistance to Necrotic damage. Your Hit Point maximum can't be reduced.
-
-![Necromancer Divider](banners/necromancer-divider.svg)
 
 ## Playstyle Notes
 
@@ -60,7 +46,5 @@ Grim Harvest at Level 3 turns kill spells into healing: a Level 3 Fireball that 
 Inured to Undeath at Level 10 is a defensive baseline: Necrotic Resistance and HP maximum immunity. In BG3, many boss-tier undead abilities reduce HP maximums or deal Necrotic damage. Immunity to both means the Necromancer doesn't degrade in sustained fights against undead-adjacent bosses (Shadowheart enemies, Shar-associated combat).
 
 The Necromancer builds best with party compositions that can protect the Wizard long enough to build an undead horde. Once Animate Dead and Create Undead are online, the Necromancer effectively adds 2–4 additional combatants per Long Rest cycle without spending per-round actions.
-
----
 
 **[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

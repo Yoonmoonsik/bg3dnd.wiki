@@ -1,17 +1,11 @@
-﻿![Circle of the Land Banner](banners/circle-of-the-land-banner.svg)
-
----
+![Circle of the Land Banner](banners/circle-of-the-land-banner.svg)
 
 > *Every land has a voice. You learned to listen.*
 > *Now it speaks through you.*
 
----
-
 ## What Is the Circle of the Land?
 
 The Circle of the Land is a **Druid subclass** built around an expanded, terrain-specific spell list that changes every Long Rest. At Level 3, you choose Arid, Polar, Temperate, or Tropical — each granting access to a distinct set of spells that would not normally be available to a Druid. Natural Recovery restores spell slots on Short Rest. Nature's Ward at Level 10 grants poison and disease immunity plus elemental resistance tied to your current land type.
-
-![Circle of the Land Divider](banners/circle-of-the-land-divider.svg)
 
 ## Class Features
 
@@ -21,8 +15,6 @@ The Circle of the Land is a **Druid subclass** built around an expanded, terrain
 |---|---|
 | 3 | Circle of the Land Spells, Land's Aid, Natural Recovery |
 | 10 | Nature's Ward |
-
----
 
 ### Level 3
 
@@ -48,14 +40,10 @@ You can expend a Wild Shape use to activate a healing aura tied to your chosen l
 **Natural Recovery**
 You can recover a portion of expended spell slots when you finish a Short Rest. The recovered slots can be of 1st or 2nd level, and their combined level cannot exceed half your Druid level (rounded up).
 
----
-
 ### Level 10
 
 **Nature's Ward**
 You are immune to the Poisoned condition, and you have Resistance to a damage type associated with your current land choice in the Circle Spells feature: Fire (Arid), Cold (Polar), Lightning (Temperate), or Poison (Tropical).
-
-![Circle of the Land Divider](banners/circle-of-the-land-divider.svg)
 
 ## Playstyle Notes
 
@@ -66,7 +54,5 @@ Natural Recovery at Level 3 is one of the most valuable features in the game for
 The cantrip from each land type effectively gives the Circle of the Land a bonus elemental cantrip that fits the terrain. Combined with Elemental Fury at Level 7 (Potent Spellcasting adds Wisdom to cantrip damage), this cantrip becomes a notable damage source.
 
 Nature's Ward at Level 10 provides both defensive immunity (Poison) and a resistance that matches the offensive damage type you're focused on — a Land Druid hitting with Fire Bolt (Arid) also gets Fire Resistance, adding survivability in the same niche they're attacking.
-
----
 
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

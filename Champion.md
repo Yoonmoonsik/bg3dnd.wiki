@@ -1,16 +1,10 @@
-﻿![Champion Banner](banners/champion-banner.svg)
-
----
+![Champion Banner](banners/champion-banner.svg)
 
 > *You don't need tricks. You just need to hit harder, more often, and keep going.*
-
----
 
 ## What Is the Champion?
 
 The Champion is a **Fighter subclass** built around critical hits and athletic excellence. Improved Critical at Level 3 expands the critical hit range from 20 to 19-20. Remarkable Athlete adds Advantage on Initiative and Athletics checks, plus an additional effect on critical hits. Additional Fighting Style at Level 7 grants a second Fighting Style from the Fighter list. Heroic Warrior at Level 10 grants a new Heroic Inspiration at the start of each turn, ensuring consistent access to the d20 reroll mechanic.
-
-![Champion Divider](banners/champion-divider.svg)
 
 ## Class Features
 
@@ -22,8 +16,6 @@ The Champion is a **Fighter subclass** built around critical hits and athletic e
 | 7 | Additional Fighting Style |
 | 10 | Heroic Warrior |
 
----
-
 ### Level 3
 
 **Improved Critical**
@@ -34,21 +26,15 @@ Thanks to your athleticism, you have Advantage on Initiative rolls and Strength 
 
 In addition, when you score a Critical Hit with a weapon attack, you gain an additional effect tied to your athletic prowess.
 
----
-
 ### Level 7
 
 **Additional Fighting Style**
 You gain another Fighting Style from the Fighter list. Choosing Interception allows you to reduce damage to nearby allies as a Reaction.
 
----
-
 ### Level 10
 
 **Heroic Warrior**
 The thrill of battle drives you toward victory. During combat, you can give yourself Heroic Inspiration whenever you start your turn without it.
-
-![Champion Divider](banners/champion-divider.svg)
 
 ## Playstyle Notes
 
@@ -61,7 +47,5 @@ Remarkable Athlete at Level 3 also adds Initiative Advantage — pairing with th
 Heroic Warrior at Level 10 gives Heroic Inspiration every turn. Heroic Inspiration allows a d20 reroll once, making every turn's roll safe to commit to. Since it refreshes at the start of the turn, it's always available as long as you start without one — which means you'll use it every turn you can.
 
 Additional Fighting Style at Level 7 doubles the passive bonuses from the Fighting Style system. Common picks: Defense (+1 AC while armored) or Protection (Reaction shield for nearby allies).
-
----
 
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

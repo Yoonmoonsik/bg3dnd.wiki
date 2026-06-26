@@ -1,8 +1,6 @@
-﻿# ![10_races](banners/10_races.svg)
+# ![10_races](banners/10_races.svg)
 
 All base races have been reworked with updated traits and spell progression by level. Four additional races are accessible by selecting a **Level 1 Passive as Human**.
-
----
 
 ##  All Races at a Glance
 
@@ -22,8 +20,6 @@ All base races have been reworked with updated traits and spell progression by l
 | **Kalashtar** | Via Human passive | Dual Mind, Mental Discipline, Severed from Dreams |
 | **Orc** | Standard | Adrenaline Rush, Darkvision, Relentless Endurance |
 | **Tiefling** | Standard | Darkvision, Thaumaturgy |
-
----
 
 ##  Standard Races
 
@@ -88,8 +84,6 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 
 *Subraces:* Asmodeus, Mephistopheles, Zariel
 
----
-
 ##  New Races (Via Human Passive)
 
 These four races are not selectable directly at character creation. Instead, choose **Human** and select the corresponding **Level 1 Passive** to play as one of them.
@@ -121,7 +115,5 @@ These four races are not selectable directly at character creation. Instead, cho
 - **Dual Mind** — Advantage on Wisdom saving throws
 - **Mental Discipline** — Resistance to psychic damage
 - **Severed from Dreams** — Immune to spells that require the target to dream
-
----
 
 ← [[Feats]], [[Backgrounds]] →

@@ -1,4 +1,4 @@
-﻿![Apocalypse Domain Banner](banners/apocalypse-domain-banner.svg)
+![Apocalypse Domain Banner](banners/apocalypse-domain-banner.svg)
 
 <div align="center">
 
@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 > *Other Clerics pray for peace. For healing. For guidance.*
 > *You received a vision of the end — and you said yes.*
 > *They didn't ask for salvation. They asked for an ending. You deliver.*
-
----
 
 ## What Is the Apocalypse Domain?
 
@@ -21,8 +17,6 @@ The Apocalypse Domain is a **Cleric subclass** built around one idea: total anni
 This is the most **offensive Cleric subclass in the mod**. Your spell list is a catalog of destruction. Your Channel Divinity locks enemies in place. Your Level 6 feature turns death into a chain reaction. You are not here to keep anyone alive. You are here to make sure nothing is left standing.
 
 This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 9, and one of the most aggressive expanded spell lists in the entire class roster.
-
-![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
 
 ## Class Features
 
@@ -35,8 +29,6 @@ This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 
 | 6 | All Will Be Dust |
 | 7 | Apocalypse Domain Spells (expanded) |
 | 9 | Apocalypse Domain Spells (expanded) |
-
-![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -53,15 +45,11 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 > **10 spells of pure destruction** — darkness, terror, poison, ice, and plague. From Level 3, you have tools that most Clerics never see. From Level 9, you're dropping Cloudkill and Insect Plague as always-prepared options.
 
----
-
 ###  Visions of Annihilation
 
 *The apocalypse isn't coming. You're showing them what it looks like.*
 
 A new action resource — `VisionsOfAnnihilation` — that replenishes on rest. This resource powers your Channel Divinity and other Apocalypse features, representing the overwhelming psychic weight of the end you've witnessed.
-
----
 
 ###  Doom Song
 
@@ -74,8 +62,6 @@ Your **Channel Divinity** option at Level 3. Doom Song projects the apocalyptic 
 - **Save:** Wisdom against your Spell Save DC
 
 > *Most Channel Divinity options are support tools. Doom Song is a lockdown. In the right encounter, it ends a fight before it starts.*
-
-![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -94,8 +80,6 @@ When a creature **dies within range**, `AllWillBeDust` triggers automatically:
 
 This passive is **always active** — no charges, no action cost, no decisions. It simply fires every time something near you dies.
 
-![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The Apocalypse Domain is a **pure offense Cleric** with a chain-reaction passive that rewards aggressive positioning and kill sequencing.
@@ -111,7 +95,5 @@ The Apocalypse Domain is a **pure offense Cleric** with a chain-reaction passive
 > *You ask: "How many of them can I kill before my turn ends?"*
 >
 > *The answer is: more than they expected.*
-
----
 
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

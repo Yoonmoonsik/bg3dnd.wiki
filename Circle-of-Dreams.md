@@ -1,17 +1,11 @@
-﻿![Circle of Dreams Banner](banners/circle-of-dreams-banner.svg)
-
----
+![Circle of Dreams Banner](banners/circle-of-dreams-banner.svg)
 
 > *The Feywild doesn't sleep. Neither does its Druid.*
 > *Rest is a gift you give to others.*
 
----
-
 ## What Is the Circle of Dreams?
 
 The Circle of Dreams is a **Druid subclass** that draws power from the Feywild's Summer and Gloaming Courts. Balm of the Summer Court at Level 3 provides a scalable pool of healing dice — equal to your Druid level in d6s — that you can distribute to injured creatures as a Bonus Action. Hearth of Moonlight and Shadow at Level 6 lets you conjure a protective refuge and gain the benefits of a Short Rest as an Action. Hidden Paths at Level 10 grants Wisdom-modifier teleportation uses per Long Rest, plus the ability to teleport allies.
-
-![Circle of Dreams Divider](banners/circle-of-dreams-divider.svg)
 
 ## Class Features
 
@@ -23,8 +17,6 @@ The Circle of Dreams is a **Druid subclass** that draws power from the Feywild's
 | 6 | Hearth of Moonlight and Shadow |
 | 10 | Hidden Paths |
 
----
-
 ### Level 3
 
 **Balm of the Summer Court**
@@ -34,14 +26,10 @@ As a Bonus Action, you can expend a number of those dice to restore Hit Points t
 
 You regain all expended dice when you finish a Long Rest.
 
----
-
 ### Level 6
 
 **Hearth of Moonlight and Shadow**
 Home can be wherever you are. You draw upon the Gloaming Court's quiet dominion over shadow and secrecy, wrapping yourself and your allies in its subtle protection. As an Action, you invoke this power to conjure a protective refuge and immediately gain the benefits of a Short Rest.
-
----
 
 ### Level 10
 
@@ -49,8 +37,6 @@ Home can be wherever you are. You draw upon the Gloaming Court's quiet dominion 
 You can use the hidden, magical pathways that some fey use to traverse space in the blink of an eye. As a Bonus Action on your turn, you can teleport up to 30 feet to an unoccupied space you can see. Alternatively, you can use your Action to teleport one willing creature you touch up to 30 feet to an unoccupied space you can see.
 
 You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
-
-![Circle of Dreams Divider](banners/circle-of-dreams-divider.svg)
 
 ## Playstyle Notes
 
@@ -61,7 +47,5 @@ The pool of d6s scales automatically with Druid level, meaning this feature gets
 Hearth of Moonlight and Shadow at Level 6 provides a free Short Rest on demand. Combined with Wild Shape (which also recovers on Short Rest), this means you can recover Wild Shape uses mid-encounter or between fights without finding an inn.
 
 Hidden Paths at Level 10 adds tactical teleportation. The Bonus Action teleport is personal; the Action teleport moves an ally — useful for repositioning a grappled or flanked party member. With high Wisdom, you get multiple uses per Long Rest, making it a regular tool rather than a once-per-day emergency.
-
----
 
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

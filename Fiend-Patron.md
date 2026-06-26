@@ -1,4 +1,4 @@
-﻿![Fiend Patron Banner](banners/fiend-patron-banner.svg)
+![Fiend Patron Banner](banners/fiend-patron-banner.svg)
 
 <div align="center">
 
@@ -6,21 +6,15 @@
 
 </div>
 
----
-
 > *Hell doesn't give power freely. But the terms were acceptable. To you, at least.*
 > *Every enemy that falls near you feeds your patron's gift.*
 > *That's not a coincidence. That's the contract working as intended.*
-
----
 
 ## What Is the Fiend Patron?
 
 The Fiend Patron is a **Warlock subclass** built around a pact with a being from the Lower Planes — a Pit Fiend, a Balor, an Archdevil, or another entity of infernal power. Where the Celestial heals and the Archfey teleports, the Fiend Patron Warlock **feeds on death** — every nearby kill strengthens you, and your patron's luck occasionally bends impossible rolls in your favor.
 
 This subclass centers on **Dark One's Blessing** — a passive that grants Temporary HP whenever an enemy dies near you — alongside **Dark One's Own Luck** (a guaranteed bonus to a critical roll once per rest) and **Fiendish Resilience** (adaptive damage resistance). Together, these features make the Fiend Patron one of the most **survivable** Warlock subclasses, sustained directly by combat itself.
-
-![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
 ## Class Features
 
@@ -31,8 +25,6 @@ This subclass centers on **Dark One's Blessing** — a passive that grants Tempo
 | 3 | Fiend Spells, Dark One's Blessing |
 | 6 | Dark One's Own Luck |
 | 10 | Fiendish Resilience |
-
-![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
 ## Level 3 Features
 
@@ -46,8 +38,6 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 | 5 | Fireball, Stinking Cloud |
 | 7 | Fire Shield, Wall of Fire |
 | 9 | Insect Plague |
-
----
 
 ###  Dark One's Blessing
 
@@ -65,8 +55,6 @@ Temporary HP: Charisma modifier + Warlock level
 
 > *Dark One's Blessing means every enemy that dies within 10 feet of you makes you tankier. In a fight against multiple weak enemies, this can stack significant Temporary HP before the encounter even reaches its midpoint. The closer you fight, the more you benefit — this is a Fiend Patron that wants to be near the action, not behind it.*
 
-![Fiend Patron Divider](banners/fiend-patron-divider.svg)
-
 ## Level 6 Features
 
 ###  Dark One's Own Luck
@@ -75,8 +63,6 @@ Once per rest, when you make an ability check or saving throw, you can add **1d1
 
 > *Dark One's Own Luck is a guaranteed safety net — declared after the dice lands, so you only use it when you know it's needed. A failed Concentration save becomes a success. A narrow miss on a Death saving throw becomes a stabilization. One use per rest means it has to count.*
 
-![Fiend Patron Divider](banners/fiend-patron-divider.svg)
-
 ## Level 10 Features
 
 ###  Fiendish Resilience
@@ -84,8 +70,6 @@ Once per rest, when you make an ability check or saving throw, you can add **1d1
 Choose one damage type after completing a rest. You gain **Resistance to that damage type** until your next rest.
 
 > *Fiendish Resilience is adaptive armor based on prediction. Walking into a dragon's lair? Choose its breath damage type. Heading into an undead crypt? Choose Necrotic. The Fiend Patron rewards scouting and planning — choose correctly and an entire encounter becomes half as dangerous.*
-
-![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
 ##  Playstyle Notes
 
@@ -100,7 +84,5 @@ The Fiend Patron is a **sustain-through-combat Warlock** that grows tankier the 
 
 > *The Fiend Patron doesn't need careful resource management to survive.*
 > *It needs enemies to die near it. The deal handles the rest.*
-
----
 
 **[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

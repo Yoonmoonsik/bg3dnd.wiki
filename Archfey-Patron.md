@@ -1,4 +1,4 @@
-﻿![Archfey Patron Banner](banners/archfey-patron-banner.svg)
+![Archfey Patron Banner](banners/archfey-patron-banner.svg)
 
 <div align="center">
 
@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 > *The fey don't lie. They just make the truth look like something else entirely.*
 > *Your patron is ancient, powerful, and utterly unconcerned with your survival.*
 > *What it gave you was not a gift. It was a loan. The interest is interesting.*
-
----
 
 ## What Is the Archfey Patron?
 
@@ -21,8 +17,6 @@ The Archfey Patron is a **Warlock subclass** built around a pact with a powerful
 Where other Warlocks project raw magical force or cursed energy, the Archfey Patron Warlock moves. **Steps of the Fey** at Level 3 is a Misty Step-based system with four variants — teleport and taunt, teleport and terrify, teleport and refresh allies, or teleport and vanish. At Level 6, **Misty Escape** gives you a reaction teleport when you take damage. At Level 10, **Beguiling Defenses** protects you from charm effects and lets you turn them back on attackers.
 
 The Archfey is the most **mobile** Warlock subclass and the most **fey** in identity — every feature involves teleportation, glamour, or the unsettling beauty of fey magic.
-
-![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
 ## Class Features
 
@@ -33,8 +27,6 @@ The Archfey is the most **mobile** Warlock subclass and the most **fey** in iden
 | 3 | Archfey Spells, Steps of the Fey |
 | 6 | Misty Escape |
 | 10 | Beguiling Defenses |
-
-![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
 ## Level 3 Features
 
@@ -48,8 +40,6 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 | 5 | Blink, Plant Growth |
 | 7 | Dominate Beast, Greater Invisibility |
 | 9 | Dominate Person |
-
----
 
 ###  Steps of the Fey
 
@@ -67,8 +57,6 @@ Your defining Level 3 feature. You gain charges of the `MistyStep` action resour
 | 22–23 | 6 |
 | 24+ | 7 |
 
----
-
 ####  Taunting Step
 
 ```
@@ -84,8 +72,6 @@ SpellFlags: HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold
 
 > *Taunting Step is a hit-and-run control tool. Teleport away from a melee threat, apply Goading Attack from your origin point to lock them onto you, then deal with them on your terms.*
 
----
-
 ####  Dreadful Step
 
 ```
@@ -97,8 +83,6 @@ OriginSpellProperties: GROUND:CreateExplosion(Projectile_DreadfulStep)
 - Launch `Projectile_DreadfulStep` from origin — enemies who fail the Wisdom save take **2d10 Psychic damage** in addition to `GOADING_ATTACK`
 
 > *Dreadful Step is the damage variant of Taunting Step. Same teleport, same Wisdom save — but failure now costs 2d10 Psychic as well as the Goading condition. Use this when the taunt isn't enough by itself.*
-
----
 
 ####  Refreshing Step
 
@@ -114,8 +98,6 @@ AoEConditions: Ally()
 
 > *Refreshing Step is a support-oriented teleport. Position yourself near your party and apply a beneficial status to everyone in range as part of the movement. No action cost beyond the Bonus Action and one MistyStep charge.*
 
----
-
 ####  Disappearing Step
 
 ```
@@ -129,8 +111,6 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 
 > *Disappearing Step is your escape hatch. Teleport to safety and vanish for 2 turns. Enemies lose track of you immediately. Use it when you need to reset a bad position or buy time for a critical spell.*
 
-![Archfey Patron Divider](banners/archfey-patron-divider.svg)
-
 ## Level 6 Features
 
 ###  Misty Escape
@@ -142,8 +122,6 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 - **Effect:** Immediately teleport up to 60 feet to an unoccupied space you can see
 
 > *Misty Escape turns incoming damage into a repositioning opportunity. The moment you're hit, you can be somewhere else — before the rest of the attack sequence resolves. Combined with Disappearing Step's Invisibility, an Archfey Warlock who is threatened can teleport away and vanish in the same round.*
-
-![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
 ## Level 10 Features
 
@@ -163,8 +141,6 @@ IsHidden: True
 
 > *Beguiling Defenses gives you complete immunity to the condition your patron is most associated with — and once per rest, turns a failed charm attempt into a weapon. An enemy Enchantment Wizard who tries to charm you just accidentally gave you control of them for the rest of the encounter.*
 
-![Archfey Patron Divider](banners/archfey-patron-divider.svg)
-
 ##  Playstyle Notes
 
 The Archfey Patron is a **mobile controller** that fights through positioning, charm immunity, and the constant threat of disappearing.
@@ -181,7 +157,5 @@ The Archfey Patron is a **mobile controller** that fights through positioning, c
 > *It fights everywhere — and nowhere — at once.*
 > *Your patron gave you the ability to be somewhere else at a moment's notice.*
 > *Use it. Constantly.*
-
----
 
 **[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

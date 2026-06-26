@@ -1,17 +1,11 @@
-﻿![Mind Domain Banner](banners/mind-domain-banner.svg)
-
----
+![Mind Domain Banner](banners/mind-domain-banner.svg)
 
 > *The mind is the first battlefield. Most people fight in it without knowing.*
 > *You chose it deliberately.*
 
----
-
 ## What Is the Mind Domain?
 
 The Mind Domain is a **Cleric subclass** that channels psychic and mental power through divine faith. Psychic Feedback at Level 3 uses Channel Divinity to impose Disadvantage on an enemy's saving throw — after they've already rolled a success. Psychic Force amplifies all Cleric spells dealing Radiant or Psychic damage with bonus Psychic damage equal to your Charisma modifier. Gestalt Anchor at Level 6 projects a calming psychic aura that boosts mental saves for you and your allies.
-
-![Mind Domain Divider](banners/mind-domain-divider.svg)
 
 ## Class Features
 
@@ -21,8 +15,6 @@ The Mind Domain is a **Cleric subclass** that channels psychic and mental power 
 |---|---|
 | 3 | Mind Domain Spells, Psychic Feedback, Psychic Force |
 | 6 | Gestalt Anchor |
-
----
 
 ### Level 3
 
@@ -35,8 +27,6 @@ When a creature you can see within 30 feet of yourself succeeds on a saving thro
 **Psychic Force**
 You learn to buffet your foes with mental power. When you cast a Cleric spell that deals Radiant or Psychic damage, each target of that spell takes extra Psychic damage equal to your Charisma modifier.
 
----
-
 ### Level 6
 
 **Gestalt Anchor**
@@ -46,14 +36,10 @@ You and your allies in the projection gain a +2 bonus to Intelligence, Wisdom, a
 
 If another Mind Domain Cleric is present, a creature can only benefit from one Gestalt Anchor at a time.
 
-![Mind Domain Divider](banners/mind-domain-divider.svg)
-
 ## Playstyle Notes
 
 The Mind Domain is the **psychic control** Cleric. Psychic Feedback is a uniquely powerful Channel Divinity use — it fires as a Reaction *after* the enemy has already succeeded, forcing a reroll at Disadvantage. Against high-stakes saves (like a failed Save or Suck spell connecting), this is a second chance without spending another spell slot. Since it's Channel Divinity rather than a spell slot, it refreshes on Short Rest at Level 2.
 
 Psychic Force at Level 3 pairs with any Radiant or Psychic spell — *Guiding Bolt*, *Inflict Wounds* (Psychic version via spells), *Sacred Flame*, and others all trigger the bonus. Against melee-range enemies, this can add significant damage on spells you were casting anyway. Gestalt Anchor at Level 6 functions as a passive aura — the +2 bonus to Int/Wis/Cha saves applies to all allies within 10 feet without consuming any action.
-
----
 
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

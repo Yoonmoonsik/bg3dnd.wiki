@@ -1,4 +1,4 @@
-﻿![Astral Domain Banner](banners/astral-domain-banner.svg)
+![Astral Domain Banner](banners/astral-domain-banner.svg)
 
 <div align="center">
 
@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 > *Your deity does not dwell in temples or forests or seas.*
 > *They dwell between things — in the space that separates one place from another.*
 > *Space is not an obstacle. It's a resource. You just learned how to spend it.*
-
----
 
 ## What Is the Astral Domain?
 
@@ -21,8 +17,6 @@ The Astral Domain is a **completely original Cleric subclass** — not found in 
 At Level 3 you gain **Create Void** — a Channel Divinity that deals force damage and pushes enemies with gravitational force — and **Planar Reach**, a dedicated action resource for spatial effects. At Level 6, **Spatial Exchange** lets you swap positions with any character on the battlefield as a Bonus Action.
 
 This is the most **tactically unique** Cleric subclass in the mod, and one of the few features in the game built entirely around repositioning rather than damage or healing.
-
-![Astral Domain Divider](banners/astral-domain-divider.svg)
 
 ## Class Features
 
@@ -35,8 +29,6 @@ This is the most **tactically unique** Cleric subclass in the mod, and one of th
 | 6 | Spatial Exchange |
 | 7 | Astral Domain Spells (expanded) |
 | 9 | Astral Domain Spells (expanded) |
-
-![Astral Domain Divider](banners/astral-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -52,8 +44,6 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 | 9 | Dispel Evil and Good, Wall of Stone |
 
 > **9 spells total** — a toolkit built around speed, evasion, and spatial control. **Blink** at Level 5 lets you phase in and out of the Ethereal Plane. **Slow** at the same level reduces up to six creatures' speed, AC, and actions. **Dimension Door** at Level 7 lets you teleport yourself and one ally up to 500 feet. **Wall of Stone** at Level 9 creates a permanent barrier that reshapes the physical environment.
-
----
 
 ###  Create Void — Channel Divinity
 
@@ -80,8 +70,6 @@ DamageType: Force
 
 The void uses `Spiritual Weapon` sound and animation assets — the effect is visually dramatic without requiring custom assets.
 
----
-
 ###  Planar Reach
 
 *The astral plane bends to your will. It takes practice.*
@@ -91,8 +79,6 @@ A new action resource — `PlanarReach` — that replenishes on rest. This resou
 Planar Reach charges appear on your action resource panel, giving you visible feedback on how many spatial manipulations you have available.
 
 > *Planar Reach is the engine behind the Astral Domain. Every spatial feature costs it. Managing your charges — when to use Create Void, when to hold Planar Reach for Spatial Exchange — is the core decision space of this subclass.*
-
-![Astral Domain Divider](banners/astral-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -119,8 +105,6 @@ Key differences from `Trickster's Transposition` (the Trickery Domain's version)
 >
 > *The applications are limited only by your imagination and the number of ChannelDivinity charges you have.*
 
-![Astral Domain Divider](banners/astral-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The Astral Domain is a **spatial controller** that treats the battlefield as a resource to be spent rather than a static environment to fight in.
@@ -136,10 +120,6 @@ The Astral Domain is a **spatial controller** that treats the battlefield as a r
 > *It asks: "Where should everyone be standing right now?"*
 > *And then it moves them there.*
 
----
-
 >  **Note:** The Astral Domain is an **original creation** exclusive to this mod — it does not exist in any official D&D sourcebook. It was designed and implemented by Yoonmoonsik as a unique addition to the Cleric class.
-
----
 
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

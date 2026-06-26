@@ -1,9 +1,7 @@
-﻿#
+#
 ![09_feats](banners/09_feats.svg)
 
 Over 80 feats are available, spanning multiple sourcebooks.
-
----
 
 ## Player's Handbook 2024
 
@@ -63,8 +61,6 @@ Over 80 feats are available, spanning multiple sourcebooks.
 - **Skulker** — Hide when lightly obscured. Ranged misses don't reveal position. No Disadvantage on Perception in dim light.
 - **Slasher** — On a hit, reduce the target's speed by 10 ft. On a critical hit, impose Disadvantage on attacks until your next turn.
 
----
-
 ## Xanathar's Guide to Everything
 
 - **Dragon Fear** *(Dragonborn only)* — Roar to frighten creatures instead of using Breath Weapon.
@@ -77,15 +73,11 @@ Over 80 feats are available, spanning multiple sourcebooks.
 - **Orcish Fury** *(Half-Orc only)* — +1 Str or Con. Extra damage die on weapon attacks. Reaction attack when using Relentless Endurance.
 - **Squat Nimbleness** *(Dwarf or small race)* — +1 Str or Dex. +5 speed. Proficiency and possible expertise in Acrobatics or Athletics.
 
----
-
 ## Tasha's Cauldron of Everything
 
 - **Eldritch Adept** — Learn one Eldritch Invocation from the Warlock list (prerequisites apply).
 - **Fighting Initiate** — Learn one Fighting Style from the Fighter list.
 - **Metamagic Adept** — Learn two Metamagic options. Gain 2 Sorcery Points per Long Rest.
-
----
 
 ## Forgotten Realms: Heroes of Faerûn
 
@@ -115,8 +107,6 @@ Over 80 feats are available, spanning multiple sourcebooks.
 - **Spellfire Adept** — Your spells and attacks ignore Resistance to Radiant damage. When you deal Radiant damage with a spell, damage rolls of 1 are rerolled.
 - **Zhentarim Tactics** — Retaliate: immediately after a creature within 5 ft hits you with a melee attack, make an Opportunity Attack against it.
 
----
-
 ## The Lord of the Rings Roleplaying
 
 - **Deadly Archery** — Bonus Action to gain Advantage on ranged weapon attacks this turn; you cannot move before using it, and your speed becomes 0 afterward.
@@ -124,7 +114,5 @@ Over 80 feats are available, spanning multiple sourcebooks.
 - **Fierce Shot** — Use Strength (instead of Dexterity) for both attack and damage rolls with ranged weapons.
 - **Gleam of Wrath** — Bonus Action: your melee weapon emits dim sunlight in a 10 ft radius for 10 turns and deals Radiant damage instead of its normal type.
 - **Nimbleness** — +1 bonus to AC (lost while Incapacitated or holding a Shield).
-
----
 
 ← [[Weapon Mastery]], [[Races]] →

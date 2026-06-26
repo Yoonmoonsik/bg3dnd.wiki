@@ -1,17 +1,11 @@
-﻿![Circle of the Moon Banner](banners/circle-of-the-moon-banner.svg)
-
----
+![Circle of the Moon Banner](banners/circle-of-the-moon-banner.svg)
 
 > *You don't just become the beast.*
 > *You become the moon's version of the beast.*
 
----
-
 ## What Is the Circle of the Moon?
 
 The Circle of the Moon is a **Druid subclass** built around maximizing Wild Shape survivability and mobility. Circle Forms at Level 3 triples the Temporary Hit Points you gain when entering Wild Shape — turning every transformation into a massive HP buffer. Improved Circle Forms at Level 6 adds your Wisdom modifier to Constitution saving throws while transformed. Moonlight Step at Level 10 grants Wisdom-modifier-per-Long-Rest teleportation as a Bonus Action.
-
-![Circle of the Moon Divider](banners/circle-of-the-moon-divider.svg)
 
 ## Class Features
 
@@ -23,8 +17,6 @@ The Circle of the Moon is a **Druid subclass** built around maximizing Wild Shap
 | 6 | Improved Circle Forms |
 | 10 | Moonlight Step |
 
----
-
 ### Level 3
 
 **Circle Forms**
@@ -32,21 +24,15 @@ You can channel lunar magic when you assume a Wild Shape form, granting you the 
 
 When you enter Wild Shape, you gain Temporary Hit Points equal to **three times** your Druid level (compared to the base once per Druid level).
 
----
-
 ### Level 6
 
 **Improved Circle Forms**
 While in a Wild Shape form, you can add your Wisdom modifier to your Constitution saving throws.
 
----
-
 ### Level 10
 
 **Moonlight Step**
 You magically transport yourself, reappearing amid a burst of moonlight. As a Bonus Action, you teleport up to 30 feet to an unoccupied space you can see. You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
-
-![Circle of the Moon Divider](banners/circle-of-the-moon-divider.svg)
 
 ## Playstyle Notes
 
@@ -59,7 +45,5 @@ Improved Circle Forms at Level 6 adds Wisdom-to-Constitution saves while transfo
 Moonlight Step at Level 10 adds positioning utility: teleport as a Bonus Action up to Wisdom-modifier times per Long Rest. With a 20 Wisdom (+5 modifier), that's 5 teleports. Useful for repositioning in and out of melee, jumping gaps, or escaping grapples.
 
 Pair with Primal Order: Warden for Medium Armor access. In human form the Warden Moon Druid has solid AC; in Wild Shape the Circle Forms Temp HP absorbs the rest.
-
----
 
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

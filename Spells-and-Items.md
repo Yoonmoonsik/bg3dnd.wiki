@@ -1,8 +1,6 @@
-﻿# ![12_spells_items](banners/12_spells_items.svg)
+# ![12_spells_items](banners/12_spells_items.svg)
 
 Over **60 new and revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
-
----
 
 ##  New & Revised Spells
 
@@ -21,8 +19,6 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Finger Guns** | [[Gunslinger]] | Unique to the [[Gunslinger]] class |
 | **Hellfire** | [[Illrigger]] | Unique to the [[Illrigger]] class |
 
----
-
 ### Levels 1–2
 
 | SPELL | LEVEL | NOTES |
@@ -38,8 +34,6 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Tasha's Mind Whip** | 2 | Psychic damage + limit target's actions |
 | **Warding Bond** | 2 | Link to an ally to share damage and grant resistances |
 
----
-
 ### Levels 3–5
 
 | SPELL | LEVEL | NOTES |
@@ -54,16 +48,12 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Steel Wind Strike** | 5 | Teleport and attack up to 5 creatures |
 | **Synaptic Static** | 5 | Psychic explosion that impairs concentration |
 
----
-
 ### Levels 6+
 
 | SPELL | LEVEL | NOTES |
 | :--- | :--- | :--- |
 | **Circle of Death** | 6 | Necrotic damage in a massive sphere |
 | **Disintegrate** *(revised)* | 6 | Updated mechanics for the 2024 PHB version |
-
----
 
 ##  New Items & Equipment
 
@@ -80,8 +70,6 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 
 Firearms are **exclusive to the Gunslinger class** and cannot be used effectively by other classes.
 
----
-
 ###  Class-Specific Equipment
 
 | ITEM | CLASS | LOCATION |
@@ -89,8 +77,6 @@ Firearms are **exclusive to the Gunslinger class** and cannot be used effectivel
 | **Moon Sickle** | [[Druid]], [[Ranger]] | Front of the Idol of Silvanus |
 | **Holy Avenger** | [[Paladin]] | Rosymorn Monastery |
 | **True Name** | [[Illrigger]] | He Who Was |
-
----
 
 ###  Notable New Items
 
@@ -115,10 +101,6 @@ Firearms are **exclusive to the Gunslinger class** and cannot be used effectivel
 | **The Sacred Star** | Dank Crypt |
 | **Xyanyde** | — |
 
----
-
 *For class features that interact with spells, see [[Classes]].*
-
----
 
 ← [[Backgrounds]], [[Localization and Compatibility]] →

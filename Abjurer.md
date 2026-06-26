@@ -1,17 +1,11 @@
-﻿![Abjurer Banner](banners/abjurer-banner.svg)
-
----
+![Abjurer Banner](banners/abjurer-banner.svg)
 
 > *You don't stop them from hurting you.*
 > *You make it so it doesn't matter.*
 
----
-
 ## What Is the Abjurer?
 
 The Abjurer is a **Wizard subclass** specialized in protection magic. Arcane Ward at Level 3 creates a persistent Hit Point shield that rebuilds whenever you cast an Abjuration spell with a spell slot. While the ward has HP, damage hits the ward instead of you — and your own resistances apply first. While the ward has HP, you also ignore concentration checks from damage. Projected Ward at Level 6 lets you redirect the ward's absorption to any creature within 30 feet as a Reaction. Improved Abjuration at Level 10 restores the full ward on every Short Rest.
-
-![Abjurer Divider](banners/abjurer-divider.svg)
 
 ## Class Features
 
@@ -22,8 +16,6 @@ The Abjurer is a **Wizard subclass** specialized in protection magic. Arcane War
 | 3 | Arcane Ward |
 | 6 | Projected Ward |
 | 10 | Improved Abjuration |
-
----
 
 ### Level 3
 
@@ -36,21 +28,15 @@ Additionally, while the ward has HP, you ignore concentration checks from damage
 
 The ward rebuilds when you cast Abjuration spells: each Abjuration spell cast with a spell slot restores the ward's HP equal to twice the spell's level.
 
----
-
 ### Level 6
 
 **Projected Ward**
 When a creature that you can see within 30 feet of yourself takes damage, you can take a Reaction to cause your Arcane Ward to absorb that damage. If this damage reduces the ward to 0 Hit Points, the warded creature takes any remaining damage.
 
----
-
 ### Level 10
 
 **Improved Abjuration**
 Each time you take a Short Rest, your Arcane Ward is fully restored.
-
-![Abjurer Divider](banners/abjurer-divider.svg)
 
 ## Playstyle Notes
 
@@ -61,7 +47,5 @@ The concentration ignore effect while the ward has HP is significant: in BG3, hi
 Projected Ward at Level 6 converts the personal shield into a party-wide absorb. As a Reaction, you can redirect incoming damage from any ally within 30 feet through your ward. This makes the Abjurer the strongest passive damage-reduction supporter in the game at Level 6.
 
 Improved Abjuration at Level 10 makes the Short Rest ward restoration automatic — no Abjuration spell cast required. Two Short Rests per Long Rest means the ward can fully restore twice per day, providing effectively triple the ward HP value across a full adventuring day.
-
----
 
 **[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

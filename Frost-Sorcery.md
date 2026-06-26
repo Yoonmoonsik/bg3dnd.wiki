@@ -1,17 +1,11 @@
-﻿![Frost Sorcery Banner](banners/frost-sorcery-banner.svg)
-
----
+![Frost Sorcery Banner](banners/frost-sorcery-banner.svg)
 
 > *Your blood runs cold. That's not a metaphor.*
 > *It's why you're still standing.*
 
----
-
 ## What Is the Frost Sorcery?
 
 The Frost Sorcery is a **Sorcerer subclass** with Cold as its elemental identity. Create Ice at Level 3 lets you generate icy difficult terrain as a Bonus Action, optionally spending Sorcery Points to expand the coverage. Frost Spells provides an always-prepared list of Cold and control spells. Frozen Body increases your Hit Points by Sorcerer level and reduces movement cost on ice. Cold-Hearted at Level 6 adds Charisma modifier to Cold spell damage, reduces Large or smaller creatures' Speed on hits, and grants Cold Resistance.
-
-![Frost Sorcery Divider](banners/frost-sorcery-divider.svg)
 
 ## Class Features
 
@@ -21,8 +15,6 @@ The Frost Sorcery is a **Sorcerer subclass** with Cold as its elemental identity
 |---|---|
 | 3 | Create Ice, Frost Spells, Frozen Body |
 | 6 | Cold-Hearted |
-
----
 
 ### Level 3
 
@@ -40,14 +32,10 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 **Frozen Body**
 Your skin takes on a faintly ice-like, crystalline glow. Your Hit Point maximum increases by 3, and it increases by 1 whenever you gain another Sorcerer level. In addition, Difficult Terrain composed of ice or snow doesn't cost you extra movement, and when you walk on ice, you only spend 1 foot of movement for every 2 feet you move.
 
----
-
 ### Level 6
 
 **Cold-Hearted**
 When you deal Cold damage to a Large or smaller creature with a spell, you can attempt to freeze it in place — that creature's Speed is reduced by 15 feet. When you deal Cold damage with a spell, you add your Charisma modifier to the damage. You have Resistance to Cold damage.
-
-![Frost Sorcery Divider](banners/frost-sorcery-divider.svg)
 
 ## Playstyle Notes
 
@@ -62,7 +50,5 @@ The Frost Spells list covers multiple roles:
 - Burst damage: Cone of Cold, Ice Knife
 - Mobility: Misty Step
 - Sustained combat: Fire Shield (reflecting damage to melee attackers)
-
----
 
 **[[Sorcerer]]**, [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]]

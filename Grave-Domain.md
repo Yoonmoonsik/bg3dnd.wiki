@@ -1,4 +1,4 @@
-﻿![Grave Domain Banner](banners/grave-domain-banner.svg)
+![Grave Domain Banner](banners/grave-domain-banner.svg)
 
 <div align="center">
 
@@ -6,21 +6,15 @@
 
 </div>
 
----
-
 > *You don't serve death. You serve the line between life and death.*
 > *That line exists for a reason. You are the reason it holds.*
 > *You don't choose who lives or dies. You make sure it happens on your terms.*
-
----
 
 ## What Is the Grave Domain?
 
 The Grave Domain is a **Cleric subclass** built around the idea that death is not evil — it is inevitable, sacred, and necessary. Grave Clerics don't raise undead or revel in destruction. They ensure that life ends when it should, that the dying find peace, and that those who cling to life beyond their time are **pulled back into balance**.
 
 This is a **support and control hybrid** with a unique mechanic: **Path to the Grave** marks an enemy for doubled damage, and **Sentinel at Death's Door** protects allies from critical hits. At every level, the Grave Domain rewards positioning, timing, and reading the battlefield.
-
-![Grave Domain Divider](banners/grave-domain-divider.svg)
 
 ## Class Features
 
@@ -33,8 +27,6 @@ This is a **support and control hybrid** with a unique mechanic: **Path to the G
 | 6 | Sentinel at Death's Door |
 | 7 | Grave Domain Spells (expanded) |
 | 9 | Grave Domain Spells (expanded) |
-
-![Grave Domain Divider](banners/grave-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -51,8 +43,6 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 > **10 spells total** — a toolkit that spans healing, protection, debuffing, and resurrection. Every level brings something useful.
 
----
-
 ###  Circle of Mortality
 
 *Life doesn't need to be generous. It just needs to be present.*
@@ -64,8 +54,6 @@ When you cast a healing spell to restore HP to a creature at **0 hit points**, y
 - No action cost — completely passive
 
 > *Stabilizing a downed ally is now maximally efficient. Every healing word, every cure wounds, every spell that brings someone back from 0 hits at full power. The margin between alive and dead just got wider.*
-
----
 
 ###  Path to the Grave
 
@@ -79,8 +67,6 @@ Channel Divinity option. As an action, you curse a creature you can see within 3
 
 > *Path to the Grave turns any ally's attack into a guaranteed critical. A Rogue's Sneak Attack. A Fighter's Action Surge. A Paladin's Divine Smite. You don't deal the damage — you make sure someone else's damage counts double.*
 
----
-
 ###  Pull of Death
 
 *Death pulls at the wounded. You simply give it a hand.*
@@ -93,8 +79,6 @@ A passive that scales with level:
 | 11+ | 1d6 necrotic |
 
 When you hit a creature with a weapon attack or spell, you can trigger Pull of Death to deal additional necrotic damage. This represents the Grave Domain's constant pressure — every attack drains a little more life from those already close to death.
-
-![Grave Domain Divider](banners/grave-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -113,8 +97,6 @@ A new **action resource**: `SentinelAtDeathsDoor` — replenishes on rest, scali
 
 The number of charges scales with your **Wisdom modifier**, rewarding investment in your primary stat.
 
-![Grave Domain Divider](banners/grave-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The Grave Domain is a **battlefield controller disguised as a support Cleric**. Your core loop:
@@ -128,7 +110,5 @@ The Grave Domain is a **battlefield controller disguised as a support Cleric**. 
 > *You don't need to be the one dealing damage. You need to be the one deciding who takes it, when they take it, and whether your allies survive it.*
 
 The Grave Domain rewards players who **read the battlefield** — who to mark, when to intervene, when to let death do its work naturally.
-
----
 
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

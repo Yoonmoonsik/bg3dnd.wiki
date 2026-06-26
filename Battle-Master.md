@@ -1,16 +1,10 @@
-﻿![Battle Master Banner](banners/battle-master-banner.svg)
-
----
+![Battle Master Banner](banners/battle-master-banner.svg)
 
 > *Combat is a language. You speak it fluently.*
-
----
 
 ## What Is the Battle Master?
 
 The Battle Master is a **Fighter subclass** built around a library of **Maneuvers** — tactical moves that spend Superiority Dice to add effects to attacks, grant reactions, or improve allies' actions. Combat Superiority at Level 3 provides four d8 Superiority Dice and access to maneuvers like Trip Attack, Disarming Attack, Commanding Strike, and Precision Attack. Superiority Dice recover on Short Rest. Improved Combat Superiority at Level 10 upgrades the dice from d8 to d10.
-
-![Battle Master Divider](banners/battle-master-divider.svg)
 
 ## Class Features
 
@@ -21,8 +15,6 @@ The Battle Master is a **Fighter subclass** built around a library of **Maneuver
 | 3 | Combat Superiority, Student of War, Know Your Enemy |
 | 7 | Improved Combat Superiority (d8 → d8 with 5 dice) |
 | 10 | Improved Combat Superiority (d10) |
-
----
 
 ### Level 3
 
@@ -55,21 +47,15 @@ You gain proficiency with one type of Artisan's Tools of your choice.
 **Know Your Enemy**
 After spending at least 1 minute observing or interacting with a creature outside of combat, you can identify notable characteristics relative to your own stats: equal, superior, or inferior in each ability score.
 
----
-
 ### Level 7
 
 **Improved Combat Superiority**
 Your Superiority Dice pool increases to 5 dice.
 
----
-
 ### Level 10
 
 **Improved Combat Superiority**
 Your Superiority Dice change from d8s to d10s.
-
-![Battle Master Divider](banners/battle-master-divider.svg)
 
 ## Playstyle Notes
 
@@ -80,7 +66,5 @@ Superiority Dice recover on Short Rest, meaning the Battle Master plays effectiv
 The strength of the maneuver system is that it doesn't require choosing between damage and tactics — Disarming Attack, Trip Attack, and Menacing Attack all add Superiority Die damage on top of their effect. The tactical benefit comes for free with the damage.
 
 At higher levels, Know Your Enemy provides information that informs which maneuvers to prioritize: if you know a creature has a low Strength save, Trip Attack becomes more reliable. If they have high Constitution, avoid maneuvers that target that save.
-
----
 
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

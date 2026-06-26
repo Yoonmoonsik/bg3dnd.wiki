@@ -1,4 +1,4 @@
-﻿![Hexblade Banner](banners/hexblade-banner.svg)
+![Hexblade Banner](banners/hexblade-banner.svg)
 
 <div align="center">
 
@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 > *The Hexblade is not a spellcaster who learned to fight.*
 > *It is a weapon that learned to think.*
 > *The sword chose you. Now make your enemies regret it.*
-
----
 
 ## What Is the Hexblade?
 
@@ -21,8 +17,6 @@ The Hexblade is a **Warlock subclass** built around a pact with a powerful entit
 This rework gives the Hexblade a complete mechanical identity centered on a new resource: **Hexblade Manifest** — a pool of charges scaled directly to your Charisma modifier that changes how Hex works at its core.
 
 This is no longer a subclass that frontloads one good feature. It has a full progression from Level 3 to Level 10 with meaningful choices at every step.
-
-![Hexblade Divider](banners/hexblade-divider.svg)
 
 ## Class Features
 
@@ -33,8 +27,6 @@ This is no longer a subclass that frontloads one good feature. It has a full pro
 | 3 | Hexblade Spells, Hexblade Manifest, Draining Slash, Harrowing Blade, Stymying Mark |
 | 6 | Life Stealer, Hungering Hex |
 | 10 | Armor of Hexes |
-
-![Hexblade Divider](banners/hexblade-divider.svg)
 
 ## Level 3 Features
 
@@ -50,8 +42,6 @@ Your pact grants you a permanently expanding spell list. These spells are always
 | 9 | Steel Wind Strike |
 
 > **Key change:** Hex can now be cast by consuming a **Hexblade Manifest** charge instead of a spell slot. If you have a Manifest charge available, Hex costs nothing from your Pact Magic.
-
----
 
 ###  Hexblade Manifest
 
@@ -69,8 +59,6 @@ A new action resource that regenerates on rest. The number of charges you receiv
 
 This makes **Charisma investment directly rewarding** — not just for spell DCs and attack rolls, but for the frequency of your core class loop.
 
----
-
 ###  Hexblade's Mark Effects — Choose Your Style
 
 At Level 3, you gain access to three **toggleable passive effects** that all trigger on attack against a **Hexed target**. Only one can be active at a time — this is a combat decision, not a passive bonus.
@@ -79,19 +67,13 @@ At Level 3, you gain access to three **toggleable passive effects** that all tri
 When you hit a Hexed target, force a **Constitution saving throw** against your Spell Save DC.
 - **Failure:** The target is inflicted with `DRAINING_SLASH` — a debilitating status that reduces their effectiveness.
 
----
-
 #### Harrowing Blade
 When you hit a Hexed target, force a **Wisdom saving throw** against your Spell Save DC.
 - **Failure:** The target is inflicted with `HARROWING_BLADE`.
 - **Additionally:** If you attack a target that does **not** have Hex on them, you still deal **1d6 necrotic damage** as your blade hungers.
 
----
-
 #### Stymying Mark
 When you hit a Hexed target, apply `STYMYING_MARK` — a status that impairs their ability to act effectively.
-
-![Hexblade Divider](banners/hexblade-divider.svg)
 
 ## Level 6 Features
 
@@ -104,16 +86,12 @@ When you miss an attack against a **Hexed target**, the miss is not wasted — y
 
 > *Missing stopped being a dead turn. The Hex persists. The drain continues.*
 
----
-
 ###  Hungering Hex *(Hidden Passive)*
 
 - Trigger: When a **Hexed character** is reduced to 0 HP by your damage
 - Effect: Regain **1d8 + Charisma modifier** hit points instantly
 
 This passive is hidden — it works automatically in the background without cluttering your hotbar. It rewards focusing your Hex on priority targets and finishing them yourself.
-
-![Hexblade Divider](banners/hexblade-divider.svg)
 
 ## Level 10 Features
 
@@ -140,8 +118,6 @@ The number of `ArmorOfHexes` charges scales identically to Hexblade Manifest:
 
 > *At high Charisma, Armor of Hexes can absorb enormous amounts of damage over the course of a long fight. This is a melee subclass that can now survive being in melee.*
 
-![Hexblade Divider](banners/hexblade-divider.svg)
-
 ##  Playstyle Notes
 
 The Hexblade is a **Charisma-first melee striker** with strong curse-based debuffs and surprising survivability at later levels.
@@ -155,7 +131,5 @@ The Hexblade is a **Charisma-first melee striker** with strong curse-based debuf
 6. At Level 10, use your **Reaction** to absorb punishment and stay in the fight
 
 > *The more Charisma you stack, the more Hex you cast. The more you cast, the more you drain. The more you drain, the longer you survive. Everything feeds everything.*
-
----
 
 **[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

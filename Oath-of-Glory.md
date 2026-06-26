@@ -1,17 +1,11 @@
-﻿![Oath of Glory Banner](banners/oath-of-glory-banner.svg)
-
----
+![Oath of Glory Banner](banners/oath-of-glory-banner.svg)
 
 > *A Paladin of Glory doesn't just fight.*
 > *They make every fight worth watching.*
 
----
-
 ## What Is the Oath of Glory?
 
 The Oath of Glory is a **Paladin subclass** built around inspiring physical excellence and speed. Inspiring Glory at Level 3 lets you spend Channel Oath to distribute Temporary Hit Points among nearby creatures. Peerless Athlete grants Advantage on Athletics and Acrobatics checks and extended jump distance. The Oath of Glory Spells provide battle-support options. Aura of Alacrity at Level 7 increases your Speed by 10 feet and grants allies in range an equal bonus.
-
-![Oath of Glory Divider](banners/oath-of-glory-divider.svg)
 
 ## Class Features
 
@@ -21,8 +15,6 @@ The Oath of Glory is a **Paladin subclass** built around inspiring physical exce
 |---|---|
 | 3 | Inspiring Glory, Oath of Glory Spells, Peerless Athlete |
 | 7 | Aura of Alacrity |
-
----
 
 ### Level 3
 
@@ -39,14 +31,10 @@ The magic of your oath ensures that you always have certain spells ready.
 **Peerless Athlete**
 You have Advantage on Strength (Athletics) and Dexterity (Acrobatics) checks, and the distance of your Long and High Jumps increases by 10 feet (this extra distance costs movement as normal).
 
----
-
 ### Level 7
 
 **Aura of Alacrity**
 Your Speed increases by 10 feet. Your allies within your aura gain the same speed bonus at the start of their turns.
-
-![Oath of Glory Divider](banners/oath-of-glory-divider.svg)
 
 ## Playstyle Notes
 
@@ -59,7 +47,5 @@ Peerless Athlete gives Advantage on all Athletics and Acrobatics checks — cove
 The Oath of Glory Spells are particularly strong. *Magic Weapon* scales any weapon attack into a +1/+2/+3 bonus — stacking with Paladin's already high attack modifier. *Haste* at Level 9 doubles speed and adds an extra attack action (the most powerful combat buff in the game). *Heroism* grants temporary HP equal to Charisma modifier every turn while concentrating.
 
 Aura of Alacrity at Level 7 provides a flat speed increase to every ally in range each turn — in practice, this makes the Glory Paladin the fastest melee combatant in the party while also speeding up everyone who stays nearby.
-
----
 
 **[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

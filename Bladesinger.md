@@ -1,17 +1,11 @@
-﻿![Bladesinger Banner](banners/bladesinger-banner.svg)
-
----
+![Bladesinger Banner](banners/bladesinger-banner.svg)
 
 > *You didn't choose between the sword and the spell.*
 > *You chose both. That's not arrogance — it's efficiency.*
 
----
-
 ## What Is the Bladesinger?
 
 The Bladesinger is a **Wizard subclass** that combines elven melee martial arts with arcane magic. Training in War and Song at Level 3 grants proficiency with all non-Heavy, non-Two-Handed melee weapons and allows using them as a spellcasting focus. Bladesong lets you activate a magical state that adds Intelligence modifier to AC, Speed, Acrobatics, and concentration saves — scaled by Intelligence. Extra Attack at Level 6 gives a second weapon attack per attack action. Song of Defense at Level 10 lets you expend a spell slot to reduce incoming damage while Bladesong is active.
-
-![Bladesinger Divider](banners/bladesinger-divider.svg)
 
 ## Class Features
 
@@ -22,8 +16,6 @@ The Bladesinger is a **Wizard subclass** that combines elven melee martial arts 
 | 3 | Bladesong, Training in War and Song |
 | 6 | Extra Attack |
 | 10 | Song of Defense |
-
----
 
 ### Level 3
 
@@ -42,21 +34,15 @@ The Bladesong ends early if you are Incapacitated or if you make an attack roll 
 
 *Uses per Long Rest equal your Intelligence modifier (minimum 1). Uses also restore when you expend Arcane Recovery charges.*
 
----
-
 ### Level 6
 
 **Extra Attack**
 You can attack twice, instead of once, whenever you take the Attack action on your turn.
 
----
-
 ### Level 10
 
 **Song of Defense**
 You can direct your magic to absorb damage while your Bladesong is active. When you take damage, you can use your Reaction to expend one spell slot and reduce that damage by an amount equal to five times the slot's level.
-
-![Bladesinger Divider](banners/bladesinger-divider.svg)
 
 ## Playstyle Notes
 
@@ -67,7 +53,5 @@ The Concentration bonus is the Bladesinger's strongest non-obvious synergy: Inte
 Extra Attack at Level 6 makes the Bladesinger genuinely competitive in melee: two weapon attacks + a cantrip option (via War Magic from multiclass or natural spellcasting) per turn. Combined with Intelligence-based weapon-as-focus, a Longsword swing and a Fireball can happen from the same full attack action economy.
 
 Song of Defense at Level 10 converts spell slots into damage reduction: a Level 5 slot reduces incoming damage by 25. As a Reaction, this doesn't consume your action — you attack on your turn and absorb damage on theirs.
-
----
 
 **[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

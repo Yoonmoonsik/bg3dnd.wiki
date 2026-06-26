@@ -1,4 +1,4 @@
-﻿![Celestial Patron Banner](banners/celestial-patron-banner.svg)
+![Celestial Patron Banner](banners/celestial-patron-banner.svg)
 
 <div align="center">
 
@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 > *Most Warlocks make deals with things that dwell in darkness.*
 > *You made yours with something that burns.*
 > *Your patron shines. You are what it shines through.*
-
----
 
 ## What Is the Celestial Patron?
 
@@ -21,8 +17,6 @@ The Celestial Patron is a **Warlock subclass** built around a pact with a powerf
 This is the only Warlock subclass in the mod with a dedicated healing resource: **Healing Light** — a pool of charges that scales with your Warlock level and lets you heal allies or yourself as a Bonus Action. At Level 6, **Radiant Soul** adds your Charisma modifier to radiant damage. At Level 10, **Celestial Resilience** applies a protective status to allies around you once per Short Rest.
 
 The Celestial Patron is the answer to "can a Warlock support a party?" The answer is yes — without sacrificing the class's identity.
-
-![Celestial Patron Divider](banners/celestial-patron-divider.svg)
 
 ## Class Features
 
@@ -41,8 +35,6 @@ The Celestial Patron is the answer to "can a Warlock support a party?" The answe
 | 11 | +1 Healing Light charge |
 | 12 | +1 Healing Light charge |
 
-![Celestial Patron Divider](banners/celestial-patron-divider.svg)
-
 ## Level 3 Features
 
 ###  Celestial Spells
@@ -57,8 +49,6 @@ Your Patron grants an expanding spell list that is **always prepared** and doesn
 | 9 | Greater Restoration |
 
 > **7 spells total** — a healing and radiant toolkit that no other Warlock Patron provides. **Revivify** at Level 5 means you always have resurrection available. **Greater Restoration** at Level 9 is one of the most powerful condition-clearing spells in the game.
-
----
 
 ###  Healing Light
 
@@ -79,8 +69,6 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 >
 > *The resource panel shows your current charges, making triage decisions visible and explicit.*
 
-![Celestial Patron Divider](banners/celestial-patron-divider.svg)
-
 ## Level 6 Features
 
 ###  Radiant Soul
@@ -91,8 +79,6 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 - Healing spells that restore HP
 
 > *Radiant Soul stacks Charisma into every radiant spell you cast. Sacred Flame, Guiding Bolt, Wall of Fire — all gain your Charisma modifier as bonus damage. Since Charisma is already your spellcasting ability and primary stat, this is pure additive value with no extra investment required.*
-
-![Celestial Patron Divider](banners/celestial-patron-divider.svg)
 
 ## Level 10 Features
 
@@ -109,8 +95,6 @@ SpellProperties: ApplyStatus(CELESTIAL_RESILIENCE,100,-1)
 
 > *Celestial Resilience is a protective AoE buff that covers your entire nearby party in one action. The status persists until removed — it is not a time-limited effect. Short Rest replenishment means you can use it once between encounters, making it reliable pre-combat preparation for every fight.*
 
-![Celestial Patron Divider](banners/celestial-patron-divider.svg)
-
 ##  Playstyle Notes
 
 The Celestial Patron is a **radiant support Warlock** that brings healing and protective utility without abandoning offensive capability.
@@ -126,7 +110,5 @@ The Celestial Patron is a **radiant support Warlock** that brings healing and pr
 > *The Celestial Patron doesn't ask you to choose between dealing damage and supporting allies.*
 > *It gives you both — and a Bonus Action economy to use them at the same time.*
 > *Your patron is a being of light. You fight like it.*
-
----
 
 **[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

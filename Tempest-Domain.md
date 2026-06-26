@@ -1,17 +1,11 @@
-﻿![Tempest Domain Banner](banners/tempest-domain-banner.svg)
-
----
+![Tempest Domain Banner](banners/tempest-domain-banner.svg)
 
 > *Thunder doesn't negotiate. Lightning doesn't hesitate.*
 > *You serve a god of storms. Act like it.*
 
----
-
 ## What Is the Tempest Domain?
 
 The Tempest Domain is a **Cleric subclass** that channels storm power into both offense and defense. At Level 3, Wrath of the Storm lets you release lightning or thunder as a Reaction when hit in melee, and Destructive Wrath maximizes thunder and lightning damage using Channel Divinity. Thunderbolt Strike at Level 6 pushes creatures 10 feet whenever you deal Lightning damage. The Tempest Domain also grants Heavy Armor and Martial Weapon proficiencies at Level 3.
-
-![Tempest Domain Divider](banners/tempest-domain-divider.svg)
 
 ## Class Features
 
@@ -21,8 +15,6 @@ The Tempest Domain is a **Cleric subclass** that channels storm power into both 
 |---|---|
 | 3 | Tempest Domain Spells, Wrath of the Storm, Destructive Wrath, Heavy Armor, Martial Weapons |
 | 6 | Thunderbolt Strike |
-
----
 
 ### Level 3
 
@@ -45,14 +37,10 @@ You can use this feature a number of times equal to your Wisdom modifier (minimu
 **Destructive Wrath**
 When you roll Thunder or Lightning damage, you can expend a use of Channel Divinity to deal maximum damage instead of rolling.
 
----
-
 ### Level 6
 
 **Thunderbolt Strike**
 When you deal Lightning damage to a Large or smaller creature, you can push it up to 10 feet away from you.
-
-![Tempest Domain Divider](banners/tempest-domain-divider.svg)
 
 ## Playstyle Notes
 
@@ -61,7 +49,5 @@ The Tempest Domain is the **storm-damage martial** Cleric. Heavy Armor and Marti
 Destructive Wrath pairs perfectly with *Shatter* (3d8 Thunder in a 10-foot sphere) or *Call Lightning* (3d10 Lightning per bolt) — maximizing the damage dice without extra spell slots. Thunderbolt Strike at Level 6 adds 10-foot forced movement to every Lightning damage instance, enabling repeated repositioning that complements *Call Lightning*'s sustained bolt attacks.
 
 The Domain Spell list covers fog, thunder zones, and weather control: *Fog Cloud* for obscurement, *Thunderwave* for push + damage, *Call Lightning* for sustained area control, *Sleet Storm* for difficult terrain and Concentration disruption.
-
----
 
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

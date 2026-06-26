@@ -1,17 +1,11 @@
-﻿![Viking Banner](banners/viking-banner.svg)
-
----
+![Viking Banner](banners/viking-banner.svg)
 
 > *Cold doesn't bother you. Giants don't impress you.*
 > *That's what the North does to a person.*
 
----
-
 ## What Is the Viking?
 
 The Viking is a **Fighter subclass** built around northern resilience, momentum, and the mastery of axes, swords, and spears. Seaborne at Level 3 grants Advantage on Strength and Dexterity saves against being moved, pushed, or knocked prone. Viking Weapon Mastery adds Proficiency Bonus to damage rolls with Battleaxe, Longsword, or Spear when you have Mastery with those weapons. Savage Charge at Level 7 adds a Bonus Action Dash after a single melee attack hit. Call of the Northlands at Level 10 grants Cold Resistance and Advantage against Dragons, Giants, and Large-or-bigger creatures.
-
-![Viking Divider](banners/viking-divider.svg)
 
 ## Class Features
 
@@ -23,8 +17,6 @@ The Viking is a **Fighter subclass** built around northern resilience, momentum,
 | 7 | Savage Charge |
 | 10 | Call of the Northlands |
 
----
-
 ### Level 3
 
 **Seaborne**
@@ -33,21 +25,15 @@ You are used to being aboard rocking ships and other vehicles. You have Advantag
 **Viking Weapon Mastery**
 If you have Weapon Mastery with a Battleaxe, Longsword, or Spear, you can add your Proficiency Bonus to a damage roll with that weapon.
 
----
-
 ### Level 7
 
 **Savage Charge**
 As an Attack action, make a single melee attack. If the attack hits, you can use a Bonus Action to take the Dash action. Movement granted by this Dash action does not provoke Opportunity Attacks.
 
----
-
 ### Level 10
 
 **Call of the Northlands**
 You are accustomed to the harsh conditions and vicious monsters of the Northlands. You have Resistance to Cold damage. You have Advantage on attack rolls against Dragons, Giants, and Large or bigger creatures.
-
-![Viking Divider](banners/viking-divider.svg)
 
 ## Playstyle Notes
 
@@ -58,7 +44,5 @@ Seaborne provides defensive stability — Advantage on forced movement saves pre
 Savage Charge at Level 7 extends your mobility after a successful hit: attack once as your Attack action, then Dash without Opportunity Attacks as a Bonus Action. This turns every melee hit into an effective repositioning — you can close distance, hit, then move to a better tactical position or disengage from dangerous melee.
 
 Call of the Northlands at Level 10 is the defining combat specialty: Advantage against Dragons, Giants, and Large+ creatures. In the late game, these are precisely the enemies the Fighter needs to challenge most — bosses and powerful monsters are frequently Large or bigger. Cold Resistance adds passive survivability in the same thematic niche.
-
----
 
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

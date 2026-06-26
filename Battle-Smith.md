@@ -1,16 +1,10 @@
-﻿![Battle Smith Banner](banners/battle-smith-banner.svg)
-
----
+![Battle Smith Banner](banners/battle-smith-banner.svg)
 
 > *You didn't just build a sword. You built a sword that knows when to use itself.*
-
----
 
 ## What Is the Battle Smith?
 
 The Battle Smith is an **Artificer Specialist** that combines frontline combat with a mechanical companion — the Steel Defender. You gain Martial Weapon proficiency and use your Intelligence modifier for magic weapon attacks through **Battle Ready**, turning the Artificer's primary stat into a combat stat. With Extra Attack at Level 5 and Arcane Jolt at Level 9, the Battle Smith is a self-sufficient attacker that also sustains allies through damage.
-
-![Battle Smith Divider](banners/battle-smith-divider.svg)
 
 ## Class Features
 
@@ -21,8 +15,6 @@ The Battle Smith is an **Artificer Specialist** that combines frontline combat w
 | 3 | Battle Smith Spells, Battle Ready, Steel Defender |
 | 5 | Extra Attack |
 | 9 | Arcane Jolt |
-
----
 
 ### Level 3
 
@@ -45,14 +37,10 @@ Your combat training and your experiments with magic have paid off in two ways.
 **Steel Defender**
 Your tinkering has borne you a companion: a Steel Defender. It is friendly to you and your companions, and it obeys your commands. If it has died, you can use your smith's tools as an action and expend a spell slot of 1st level or higher to revive it.
 
----
-
 ### Level 5
 
 **Extra Attack**
 You can attack twice, instead of once, whenever you take the Attack action on your turn.
-
----
 
 ### Level 9
 
@@ -65,8 +53,6 @@ When you hit a target with an attack roll using a magic weapon, or when your Ste
 
 You can use this energy a number of times equal to your Intelligence modifier (minimum of once), but you can do so no more than once per turn. You regain all expended uses when you finish a Long Rest.
 
-![Battle Smith Divider](banners/battle-smith-divider.svg)
-
 ## Playstyle Notes
 
 The Battle Smith is the most **self-sufficient and versatile** Artificer Specialist. Battle Ready at Level 3 means you build one stat — Intelligence — and it powers both your spells and your weapon attacks. The Steel Defender acts independently, adding pressure and triggering Arcane Jolt at Level 9. Extra Attack at Level 5 doubles your attack action output, matching the Armorer.
@@ -76,7 +62,5 @@ What defines the Battle Smith:
 - **Steel Defender** — a durable companion that attacks, threatens, and Deflects attacks against allies
 - **Extra Attack at Level 5** — two attacks plus Steel Defender on the same turn
 - **Arcane Jolt at Level 9** — on any hit, choose +2d6 force damage OR restore 2d6 HP to a nearby ally; the choice is made after you see the result
-
----
 
 **[[Artificer]]**, [[Alchemist]], [[Armorer]], [[Artillerist]], [[Battle Smith]]

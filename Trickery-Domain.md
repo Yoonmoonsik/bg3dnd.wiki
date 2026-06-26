@@ -1,4 +1,4 @@
-﻿![Trickery Domain Banner](banners/trickery-domain-banner.svg)
+![Trickery Domain Banner](banners/trickery-domain-banner.svg)
 
 <div align="center">
 
@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 > *Your god is a liar. A cheat. A divine trickster who finds rules amusing and breaking them amusing.*
 > *They chose you for exactly that reason.*
 > *Which one is real? That's the point. They can't know either.*
-
----
 
 ## What Is the Trickery Domain?
 
@@ -21,8 +17,6 @@ The Trickery Domain is a **Cleric subclass** built around deception, illusion, a
 This rework gives the Trickery Domain a fully implemented **Invoke Duplicity** Channel Divinity, a stealth buff in **Blessing of the Trickster**, and a Level 6 feature — **Trickster's Transposition** — that allows instant positional swaps with the duplicate once per turn. The spell list covers invisibility, fear, charm, confusion, and at Level 9, Dominate Person and Seeming.
 
 The Trickery Domain is the only Cleric subclass that rewards **moving around the battlefield** rather than holding a position.
-
-![Trickery Domain Divider](banners/trickery-domain-divider.svg)
 
 ## Class Features
 
@@ -35,8 +29,6 @@ The Trickery Domain is the only Cleric subclass that rewards **moving around the
 | 6 | Trickster's Transposition, Cloak of Shadows |
 | 7 | Trickery Domain Spells (expanded) |
 | 9 | Trickery Domain Spells (expanded) |
-
-![Trickery Domain Divider](banners/trickery-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -53,8 +45,6 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 > **10 spells total** — a toolkit built entirely around deception and control. **Pass Without Trace** at Level 3 gives your whole party +10 to Stealth checks. **Hypnotic Pattern** at Level 5 is one of the strongest crowd control spells in the game. At Level 9, **Seeming** lets your entire party change appearance, and **Dominate Person** turns any humanoid into a temporary asset.
 
----
-
 ###  Blessing of the Trickster
 
 *The shadows want you. Let them have you — for now.*
@@ -66,8 +56,6 @@ A buff spell that grants one willing ally **Advantage on Dexterity (Stealth) che
 - Flagged as `Invisible` — the casting is subtle and doesn't reveal your position
 
 > *Blessing of the Trickster is the best stealth buff in the game for a single target. Combined with Pass Without Trace on the whole party, your designated scout becomes effectively undetectable. Reconnaissance, ambushes, bypassing encounters entirely — this is where the Trickery Domain earns its name before a single attack roll is made.*
-
----
 
 ###  Invoke Duplicity — Channel Divinity
 
@@ -89,8 +77,6 @@ The duplicate:
 > *Invoke Duplicity costs your Bonus Action and one Channel Divinity charge — a meaningful investment. What you get in return is a second presence on the battlefield that enemies must account for. Every attack directed at the duplicate is an attack not directed at you or your allies.*
 
 The `MinorIllusion` character definition removes all damage resistances from the duplicate — it has **no resistances inherited from you**. A creature that destroys the duplicate does so cleanly, without benefiting from your defensive traits.
-
-![Trickery Domain Divider](banners/trickery-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -116,8 +102,6 @@ SpellFlags: Invisible;Temporary
 >
 > *Used correctly, you can place the duplicate in melee with an enemy, take your turn safely at range, then swap to the duplicate's position to flank — all in the same round.*
 
----
-
 ###  Cloak of Shadows
 
 *Sometimes the best trick is simply not being there.*
@@ -125,8 +109,6 @@ SpellFlags: Invisible;Temporary
 Gained at Level 6 via a dedicated spell list entry. Cloak of Shadows lets you cast **Invisibility** on yourself as an action without expending a spell slot — once per rest.
 
 > *Cloak of Shadows is your get-out-of-danger tool. When things go wrong, when you're targeted, when the battlefield position is untenable — disappear. The Trickery Domain always has an exit.*
-
-![Trickery Domain Divider](banners/trickery-domain-divider.svg)
 
 ##  Playstyle Summary
 
@@ -142,7 +124,5 @@ The Trickery Domain is a **mobile illusionist** that wins fights by controlling 
 
 > *The Trickery Domain doesn't win fights by being stronger than the enemy.*
 > *It wins by making the enemy fight something that isn't there — until it's too late.*
-
----
 
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

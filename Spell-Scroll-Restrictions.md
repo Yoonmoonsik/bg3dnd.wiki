@@ -1,10 +1,8 @@
-﻿#  Spell Scroll Restrictions
+#  Spell Scroll Restrictions
 
 > *In the 2024 Player's Handbook, a spell scroll can only be used by a class that has that spell on its list. This mod enforces that rule — completely.*
 
 Before this system, any character could use any scroll. A Barbarian could pull a Fireball scroll out of a chest and cast it without a second thought. That's not how scrolls work in 5.5e — and now, it's not how they work in BG3 either.
-
----
 
 ##  How It Works
 
@@ -15,8 +13,6 @@ The system operates on a simple but powerful logic:
 **Rule 2** — If a spell **is listed**, it can only be used by characters who have that spell on their class list.
 
 **Rule 3** — Certain martial subclasses that dip into arcane magic are treated as **Wizard proxies** — they gain access to Wizard-list scrolls once they reach the required level.
-
----
 
 ##  Wizard-List Proxies
 
@@ -29,8 +25,6 @@ These subclasses access the Wizard scroll list at **Level 3+**, representing the
 | **Spellslinger** | [[Gunslinger]] | Level 3+ |
 | **Architect of Ruin** | [[Illrigger]] | Level 3+ |
 | **Carver Guild** | [[Monster Hunter]] | Level 3+ |
-
----
 
 ##  Full Spell Restriction List
 
@@ -123,8 +117,6 @@ These subclasses access the Wizard scroll list at **Level 3+**, representing the
 | Fire Shield (Chill) | [[Druid]], [[Sorcerer]], [[Wizard]] |
 | Flame Blade | [[Druid]], [[Sorcerer]] |
 
----
-
 ##  Technical Implementation
 
 This system was built entirely in script — no hardcoded item changes, no individual scroll edits. A single `SpellScroll.khn` file handles the entire restriction logic:
@@ -140,8 +132,6 @@ CanUseSpellScroll(spell, entity)
 
 This means the system is **forward compatible** — new scrolls added in future updates will automatically follow the same rules without requiring individual edits.
 
----
-
 ##  Why This Matters
 
 This isn't just a rules-accuracy change — it's a fundamental shift in how loot works.
@@ -149,8 +139,6 @@ This isn't just a rules-accuracy change — it's a fundamental shift in how loot
 Finding a high-level scroll used to mean "free spell, whoever picks it up." Now it means something. A **Fireball scroll** in the hands of your Sorcerer is a powerful resource. In the hands of your Barbarian, it's trade goods.
 
 Scrolls have weight again. Plan accordingly.
-
----
 
 *For related mechanics, see [[Core Rules]] and [[Spells and Items]].*
 

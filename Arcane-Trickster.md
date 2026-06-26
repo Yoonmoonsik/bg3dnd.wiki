@@ -1,16 +1,10 @@
-﻿![Arcane Trickster Banner](banners/arcane-trickster-banner.svg)
-
----
+![Arcane Trickster Banner](banners/arcane-trickster-banner.svg)
 
 > *Why pick the lock when you can just make it forget there's a door?*
-
----
 
 ## What Is the Arcane Trickster?
 
 The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spellcasting onto the Rogue's core. Mage Hand Legerdemain at Level 3 upgrades Mage Hand with invisible action options — picking locks, disarming traps, and sleight of hand checks from a distance. Spellcasting gives access to Wizard spells (Enchantment and Illusion specialties). Magical Ambush at Level 9 applies Disadvantage on saving throws against your spells when you're hidden or Invisible.
-
-![Arcane Trickster Divider](banners/arcane-trickster-divider.svg)
 
 ## Class Features
 
@@ -20,8 +14,6 @@ The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spel
 |---|---|
 | 3 | Mage Hand Legerdemain, Spellcasting |
 | 9 | Magical Ambush |
-
----
 
 ### Level 3
 
@@ -36,16 +28,12 @@ You can perform one of these tasks without being noticed by a creature if you su
 **Spellcasting**
 You augment your Rogue skills with the ability to cast spells using Intelligence as your spellcasting ability. You can prepare spells from the Wizard spell list, with emphasis on Enchantment and Illusion schools.
 
----
-
 ### Level 9
 
 **Magical Ambush**
 If you are Invisible when you cast a spell on a creature, it has Disadvantage on any saving throw it makes against the spell on the same turn.
 
 *Triggers from: Sneaking (clear, lightly obscured, or heavily obscured) or Invisible status.*
-
-![Arcane Trickster Divider](banners/arcane-trickster-divider.svg)
 
 ## Playstyle Notes
 
@@ -56,7 +44,5 @@ Magical Ambush at Level 9 creates a powerful loop: Hide (Cunning Action Bonus Ac
 The Intelligence-based spellcasting creates a stat split: Rogues typically maximize Dexterity, but the Arcane Trickster also benefits from high Intelligence for spell save DC and Mage Hand Legerdemain checks. This can be managed by prioritizing Dexterity first and Intelligence second.
 
 Enchantment spells like Charm Person and Hold Person pair well with Sneak Attack: a charmed or paralyzed target creates automatic Advantage on melee attacks, guaranteeing Sneak Attack without needing an ally adjacent.
-
----
 
 **[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

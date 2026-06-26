@@ -1,17 +1,11 @@
-﻿![Circle of the Spores Banner](banners/circle-of-the-spores-banner.svg)
-
----
+![Circle of the Spores Banner](banners/circle-of-the-spores-banner.svg)
 
 > *Decay is not an ending. It is a transformation.*
 > *You understand this better than anyone.*
 
----
-
 ## What Is the Circle of the Spores?
 
 The Circle of the Spores is a **Druid subclass** that embraces the necromantic side of nature — the cycle of decay, fungus, and rebirth. At Level 3, Symbiotic Entity lets you expend Wild Shape to supercharge your spore abilities, gaining Temporary Hit Points and adding necrotic damage to melee attacks. Fungal Infestation at Level 6 animates slain humanoids and beasts as fungal zombies that fight for you. Spreading Spores at Level 10 extends your spore cloud into a persistent zone.
-
-![Circle of the Spores Divider](banners/circle-of-the-spores-divider.svg)
 
 ## Class Features
 
@@ -22,8 +16,6 @@ The Circle of the Spores is a **Druid subclass** that embraces the necromantic s
 | 3 | Halo of Spores, Symbiotic Entity |
 | 6 | Fungal Infestation |
 | 10 | Spreading Spores |
-
----
 
 ### Level 3
 
@@ -37,8 +29,6 @@ As a Bonus Action, you can expend a use of your Wild Shape to supercharge your s
 
 This benefit ends early if you have no Temporary Hit Points remaining.
 
----
-
 ### Level 6
 
 **Fungal Infestation**
@@ -48,16 +38,12 @@ The animated creature is animated for 1 hour, after which it collapses and dies.
 
 You can use this feature a number of times equal to your Wisdom modifier (minimum once), and you regain all expended uses when you finish a Long Rest.
 
----
-
 ### Level 10
 
 **Spreading Spores**
 You gain the ability to seed an area with deadly spores. As a Bonus Action while your Symbiotic Entity feature is active, you can hurl spores up to 30 feet away, where they swirl in a 10-foot cube for 1 minute. The spores disappear early if you use this feature again, if you dismiss them as a Bonus Action, or if your Symbiotic Entity feature is no longer active.
 
 Whenever a creature moves into the cube or starts its turn there, that creature must succeed on a Constitution saving throw against your spell save DC or take your Halo of Spores damage; the creature can take this damage no more than once per turn. While the cube of spores persists, you can't use your Halo of Spores Reaction.
-
-![Circle of the Spores Divider](banners/circle-of-the-spores-divider.svg)
 
 ## Playstyle Notes
 
@@ -68,7 +54,5 @@ Symbiotic Entity's Temporary Hit Points scale quickly — 4× Druid level means 
 Fungal Infestation at Level 6 is highly situational but powerful in the right encounters — any fight that kills multiple humanoids gives you Reaction-speed zombie reinforcements. With Wisdom modifier 4, that's 4 uses per Long Rest.
 
 Spreading Spores at Level 10 converts the single-target Halo reaction into a persistent zone. Place it on a chokepoint or on top of a grappled enemy for repeated forced saves each turn — no Reaction required from that point on.
-
----
 
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

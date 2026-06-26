@@ -1,17 +1,11 @@
-﻿![Scion of the Three Banner](banners/scion-of-the-three-banner.svg)
-
----
+![Scion of the Three Banner](banners/scion-of-the-three-banner.svg)
 
 > *You chose Bhaal. Or Bane. Or Myrkul.*
 > *None of them chose you back — but the power is real regardless.*
 
----
-
 ## What Is the Scion of the Three?
 
 The Scion of the Three is a **Rogue subclass** dedicated to one of the Dead Three gods of death: Bane, Bhaal, or Myrkul. Bloodthirst at Level 3 provides a Reaction teleport and attack when a nearby creature becomes Bloodied. Dread Allegiance grants resistance to a specific damage type and a matching cantrip based on your chosen deity, using Intelligence as the spellcasting ability. Strike Fear at Level 9 unlocks a Cunning Strike: Terrify option and grants Advantage on attacks against Frightened targets.
-
-![Scion of the Three Divider](banners/scion-of-the-three-divider.svg)
 
 ## Class Features
 
@@ -21,8 +15,6 @@ The Scion of the Three is a **Rogue subclass** dedicated to one of the Dead Thre
 |---|---|
 | 3 | Bloodthirst, Dread Allegiance |
 | 9 | Strike Fear |
-
----
 
 ### Level 3
 
@@ -38,16 +30,12 @@ You form a Dread Allegiance by choosing one of the Dead Three: Bane, Bhaal, or M
 | **Bhaal** | Blade Ward | Poison |
 | **Myrkul** | Chill Touch | Necrotic |
 
----
-
 ### Level 9
 
 **Strike Fear**
 You gain the **Cunning Strike: Terrify** option. While a target is Frightened, you have Advantage on attack rolls against it.
 
 **Cunning Strike: Terrify** — The target must succeed on a Wisdom saving throw, or it has the Frightened condition for 1 minute. At the end of each of its turns, the Frightened target repeats the save, ending the effect on itself on a success.
-
-![Scion of the Three Divider](banners/scion-of-the-three-divider.svg)
 
 ## Playstyle Notes
 
@@ -58,7 +46,5 @@ This creates a synergy loop: deal Sneak Attack damage → target becomes Bloodie
 Dread Allegiance lets you choose your defensive and utility identity at Level 3. Bhaal (Poison Resistance + Blade Ward) leans defensive. Myrkul (Necrotic Resistance + Chill Touch) is more offensive — Chill Touch prevents healing and applies Necrotic damage. Bane (Psychic Resistance + Minor Illusion) leans utility.
 
 Strike Fear at Level 9 creates a persistent Frightened control loop. Apply Terrify with Cunning Strike → target is Frightened (Disadvantage on attacks, can't move toward you) → Advantage on all your attacks against them. Combined with Bloodthirst (Reaction attack) and the Frightened Advantage, the Level 9 Scion delivers reliable damage without Cunning Action Hide.
-
----
 
 **[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

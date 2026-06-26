@@ -1,4 +1,4 @@
-﻿![War Domain Banner](banners/war-domain-banner.svg)
+![War Domain Banner](banners/war-domain-banner.svg)
 
 <div align="center">
 
@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 > *Other Clerics stay in the back.*
 > *You are the front line. The shield. The sword. The answer.*
 > *Your god doesn't want prayers. They want results.*
-
----
 
 ## What Is the War Domain?
 
@@ -21,8 +17,6 @@ The War Domain is a **Cleric subclass** built for one purpose: fighting. It is t
 This rework gives the War Domain a completely new resource — **War Priest Action Points** — that replenish on Short Rest, a Channel Divinity that enhances attack rolls, and a spell list that ends with **Steel Wind Strike** as an always-prepared option at Level 9.
 
 The War Domain Cleric is the answer to "what if the Cleric just hit things?" It turns out the answer is: very effectively.
-
-![War Domain Divider](banners/war-domain-divider.svg)
 
 ## Class Features
 
@@ -36,8 +30,6 @@ The War Domain Cleric is the answer to "what if the Cleric just hit things?" It 
 | 7 | War Domain Spells (expanded) |
 | 8 | Divine Strike |
 | 9 | War Domain Spells (expanded) |
-
-![War Domain Divider](banners/war-domain-divider.svg)
 
 ## Level 3 Features
 
@@ -53,8 +45,6 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 | 9 | Hold Monster, Steel Wind Strike |
 
 > **10 spells total** — a mix of buffs, summons, and control. **Spirit Guardians** at Level 5 and **Steel Wind Strike** at Level 9 are two of the strongest spells available to any martial caster. The War Domain Cleric has both always prepared.
-
----
 
 ###  War Priest
 
@@ -86,8 +76,6 @@ Conditions: not HasPassive('ExtraAttack')
 | 22–23 | 6 |
 | 24+ | 7 |
 
----
-
 ###  Guided Strike — Channel Divinity
 
 *Your god doesn't let you miss what matters.*
@@ -99,8 +87,6 @@ Your Channel Divinity option at Level 3. When you make an attack roll, you can u
 - **Timing:** Declared after seeing the roll, before knowing if it hits
 
 > *Guided Strike is one of the most reliable Channel Divinity options in the game. +10 to an attack roll is the difference between hitting and missing on almost any result. Use it on your highest-damage attack, or when a critical miss would waste a major resource.*
-
-![War Domain Divider](banners/war-domain-divider.svg)
 
 ## Level 6 Features
 
@@ -114,8 +100,6 @@ When an ally within range makes an attack roll, you can use your **Reaction** to
 
 > *War God's Blessing doubles the value of your Channel Divinity. You're no longer just boosting your own attacks — you're the party's guaranteed hit insurance. A Rogue's Sneak Attack. A Paladin's Divine Smite setup. A Fighter's Action Surge. Any of these can be turned into a guaranteed hit with your reaction.*
 
-![War Domain Divider](banners/war-domain-divider.svg)
-
 ## Level 8 Features
 
 ###  Divine Strike
@@ -125,8 +109,6 @@ When an ally within range makes an attack roll, you can use your **Reaction** to
 At Level 8, your weapon attacks deal an extra **1d8 damage** of your deity's damage type once per turn. This is the War Domain's version of Blessed Strikes — delivered one level later but with the same core benefit.
 
 > *Divine Strike at Level 8 means your weapon attacks permanently deal bonus damage. Combined with War Priest Bonus Action attacks and Spirit Guardians, the War Domain Cleric puts out consistent damage every round.*
-
-![War Domain Divider](banners/war-domain-divider.svg)
 
 ##  Playstyle Summary
 
@@ -144,7 +126,5 @@ The War Domain is a **frontline martial Cleric** that fights alongside its party
 > *It asks you to do both. Your god expects nothing less.*
 > *Short Rest recharges your War Priest points. Long Rest recharges your spells.*
 > *There is no downtime. There is only the next fight.*
-
----
 
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

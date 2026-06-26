@@ -1,16 +1,10 @@
-﻿![Swarm Keeper Banner](banners/swarm-keeper-banner.svg)
-
----
+![Swarm Keeper Banner](banners/swarm-keeper-banner.svg)
 
 > *Alone, each is nothing. Together, they're enough to bury you alive.*
-
----
 
 ## What Is the Swarm Keeper?
 
 The Swarm Keeper is a **Ranger subclass** built around a magical swarm of creatures that surrounds you at all times. Gathered Swarm at Level 3 triggers on weapon hits — forcing the target to move, knocking them Prone, or granting you movement. Writhing Tide at Level 7 lets you temporarily fly by riding the swarm. Mighty Swarm at Level 11 upgrades Gathered Swarm's damage and adds Restrained as an option.
-
-![Swarm Keeper Divider](banners/swarm-keeper-divider.svg)
 
 ## Class Features
 
@@ -21,8 +15,6 @@ The Swarm Keeper is a **Ranger subclass** built around a magical swarm of creatu
 | 3 | Gathered Swarm, Swarm Keeper Spells |
 | 7 | Writhing Tide |
 | 11 | Mighty Swarm |
-
----
 
 ### Level 3
 
@@ -40,14 +32,10 @@ Your connection to the swarm ensures you always have certain spells prepared.
 *Level 5:* Web  
 *Level 9:* Insect Plague
 
----
-
 ### Level 7
 
 **Writhing Tide**
 You can use a Bonus Action to seize a swarm of nature spirits and ride atop it. Until the end of your turn, you gain a Fly Speed equal to your Speed. You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
-
----
 
 ### Level 11
 
@@ -58,8 +46,6 @@ Your Gathered Swarm grows mightier in the following ways:
 - If a target is moved by the swarm, it has the Prone condition until the start of its next turn.
 - If a target fails its saving throw against the swarm, it also has the Restrained condition until the start of your next turn.
 
-![Swarm Keeper Divider](banners/swarm-keeper-divider.svg)
-
 ## Playstyle Notes
 
 The Swarm Keeper is the **battlefield control** Ranger subclass. Gathered Swarm triggers on every weapon hit — no action cost, no resource expenditure beyond the hit itself. The forced movement option is the most tactically flexible: push enemies into hazards, into Spirit Guardians radius, off ledges, or away from vulnerable allies.
@@ -69,7 +55,5 @@ The Prone option at Level 3 costs 1d6 extra damage + Strength save or Prone: a g
 Writhing Tide at Level 7 gives flying on demand for a full turn — useful for reaching elevated enemies, escaping melee, or attacking over obstacles. It uses Proficiency Bonus, so 3 uses at Level 7 (PB +3) scaling to 4 at Level 9.
 
 Mighty Swarm at Level 11 upgrades all three options: more damage, auto-Prone on moved targets, and Restrained as a new condition on failed saves. Restrained reduces Speed to 0, imposes Disadvantage on attack rolls, and gives Advantage on attack rolls against the target — making it one of the strongest control conditions in the game.
-
----
 
 **[[Ranger]]**, [[Beast Master]], [[Fey Wanderer]], [[Gloom Stalker]], [[Hollow Warden]], [[Hunter]], [[Swarm Keeper]], [[Winter Walker]]

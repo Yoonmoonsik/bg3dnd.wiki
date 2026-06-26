@@ -1,4 +1,4 @@
-﻿![Kensei Banner](banners/kensei-banner.svg)
+![Kensei Banner](banners/kensei-banner.svg)
 
 <div align="center">
 
@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 > *Most monks abandon weapons. You mastered them.*
 > *The sword is not a tool you use. It is an extension of what you already are.*
 > *The sword is not separate from the monk. It is the monk, extended.*
-
----
 
 ## What Is the Way of the Kensei?
 
@@ -21,8 +17,6 @@ The Way of the Kensei is a **Monk subclass** built around weapon mastery — the
 This rework implements the Kensei fully: **Kensei Weapons** at Level 3 with Agile Parry and Kensei's Shot, **Magic Kensei Weapons and Deft Strike** at Level 6, and **Sharpen the Blade** at Level 11 — a Ki-powered weapon enchantment that applies a stacking accuracy and damage bonus to your Kensei weapon for 10 turns.
 
 The Kensei is the Monk subclass for players who want to fight with a blade and still feel like a Monk.
-
-![Kensei Divider](banners/kensei-divider.svg)
 
 ## Class Features
 
@@ -33,8 +27,6 @@ The Kensei is the Monk subclass for players who want to fight with a blade and s
 | 3 | Kensei Weapons, Agile Parry, Kensei's Shot |
 | 6 | Magic Kensei Weapons, Deft Strike |
 | 11 | Sharpen the Blade |
-
-![Kensei Divider](banners/kensei-divider.svg)
 
 ## Level 3 Features
 
@@ -52,8 +44,6 @@ Compatible weapon types for Kensei designation:
 
 > *The Kensei weapon list covers the primary one-handed precision weapons. A Rapier Kensei and a Longsword Kensei have meaningfully different damage profiles — d8 vs d8, but with different reach and mastery properties.*
 
----
-
 ###  Agile Parry
 
 *The weapon is also a shield. You just had to learn to use it that way.*
@@ -61,8 +51,6 @@ Compatible weapon types for Kensei designation:
 When you make an **unarmed strike** as part of the Attack action while holding a Kensei weapon, you gain **+2 AC** until the start of your next turn.
 
 > *Agile Parry rewards mixing unarmed strikes and weapon attacks — a natural part of the Kensei's combat style. Every turn you mix both, you get the AC bonus. It is passive and automatic as long as you play to the subclass's identity.*
-
----
 
 ###  Kensei's Shot
 
@@ -78,8 +66,6 @@ ApplyStatus: KENSEIS_SHOT
 
 > *Kensei's Shot bridges the gap between melee and ranged combat. A Kensei carrying a bow as a secondary weapon can use a Bonus Action to enhance their next arrow before switching to melee — or open with a boosted ranged attack before closing distance.*
 
-![Kensei Divider](banners/kensei-divider.svg)
-
 ## Level 6 Features
 
 ###  Magic Kensei Weapons
@@ -87,8 +73,6 @@ ApplyStatus: KENSEIS_SHOT
 Your Kensei weapons are now treated as **magical** for the purpose of overcoming resistance and immunity to non-magical damage. This is the Kensei equivalent of Ki-Empowered Strikes — applied specifically to your designated weapons.
 
 > *At Level 6, your Kensei weapon bypasses the resistances that non-magical weapons cannot. Combined with Ki-Empowered Strikes (which covers unarmed), a Level 6+ Kensei is fully equipped against resistant enemies regardless of which attack type they use.*
-
----
 
 ###  Deft Strike
 
@@ -105,8 +89,6 @@ Effect: DealDamage(MartialArts, weapon damage type)
 Spend **1 Ki Point** when you hit to deal **additional damage equal to your Martial Arts die** in your weapon's damage type.
 
 > *Deft Strike is a Ki sink that rewards hit confirmation — you only spend the Ki when the attack lands. At Monk Level 6-10 (d8 Martial Arts), this adds 1d8 of your weapon's damage type on a confirmed hit. Efficient and precise — exactly what the Kensei should be.*
-
-![Kensei Divider](banners/kensei-divider.svg)
 
 ## Level 11 Features
 
@@ -132,8 +114,6 @@ The number of Ki Points spent determines the bonus:
 >
 > *10 turns covers most combat encounters entirely. Use it at the start of a boss fight and forget about it until it expires.*
 
-![Kensei Divider](banners/kensei-divider.svg)
-
 ##  Playstyle Summary
 
 The Way of the Kensei is a **precision weapon striker** that combines the Monk's action economy with weapon-enhanced accuracy and damage.
@@ -148,7 +128,5 @@ The Way of the Kensei is a **precision weapon striker** that combines the Monk's
 
 > *The Kensei is the most equipment-dependent Monk — but also the one that gets the most out of a good weapon.*
 > *Find your weapon. Designate it. Sharpen it. And use it until there's nothing left to cut.*
-
----
 
 **[[Monk]]**, [[Way of Mercy]], [[Way of the Four Elements]], [[Way of the Kensei]], [[Way of the Open Hand]]

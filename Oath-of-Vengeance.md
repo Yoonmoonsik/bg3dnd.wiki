@@ -1,16 +1,10 @@
-﻿![Oath of Vengeance Banner](banners/oath-of-vengeance-banner.svg)
-
----
+![Oath of Vengeance Banner](banners/oath-of-vengeance-banner.svg)
 
 > *They made a mistake. You're the consequence.*
-
----
 
 ## What Is the Oath of Vengeance?
 
 The Oath of Vengeance is a **Paladin subclass** built around relentless single-target pursuit and Opportunity Attack punishment. Vow of Enmity at Level 3 uses Channel Oath to grant Advantage on all attacks against one target for 1 minute. Relentless Avenger at Level 7 reduces a struck enemy's Speed to 0 on an Opportunity Attack hit, and grants you increased movement on your next turn.
-
-![Oath of Vengeance Divider](banners/oath-of-vengeance-divider.svg)
 
 ## Class Features
 
@@ -20,8 +14,6 @@ The Oath of Vengeance is a **Paladin subclass** built around relentless single-t
 |---|---|
 | 3 | Oath of Vengeance Spells, Vow of Enmity |
 | 7 | Relentless Avenger |
-
----
 
 ### Level 3
 
@@ -36,14 +28,10 @@ Your connection to this divine oath ensures you always have certain spells ready
 **Vow of Enmity**
 As a Bonus Action, you can expend one use of your Channel Oath to make a vow of enmity against a creature you can see within 10 feet of you. You gain Advantage on attack rolls against the creature for 1 minute or until it drops to 0 Hit Points or falls Unconscious.
 
----
-
 ### Level 7
 
 **Relentless Avenger**
 If you hit an enemy with an Opportunity Attack, you can reduce the creature's Speed to 0 until the end of the current turn. And your movement speed increases on your next turn.
-
-![Oath of Vengeance Divider](banners/oath-of-vengeance-divider.svg)
 
 ## Playstyle Notes
 
@@ -54,7 +42,5 @@ The Oath of Vengeance is the **highest single-target damage** Paladin. Vow of En
 *Hold Person* at Level 5 is the Vengeance Paladin's combo setup: Paralyze a target (Paralyzed = auto-critical within 5 feet), then spend your action attacking with Advantage. Every melee hit against a Paralyzed target within 5 feet is a guaranteed Critical — smiting on every attack doubles to quadruples Smite dice.
 
 Relentless Avenger at Level 7 adds zone control to the Opportunity Attack: hit them when they try to move away, reduce their Speed to 0, and your movement increases next turn. This prevents kiting while enabling pursuit. Paired with the Hold Person/Paralyzed combo, enemies that try to flee after breaking a save find they can't.
-
----
 
 **[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

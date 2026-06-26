@@ -1,4 +1,4 @@
-﻿![Undead Patron Banner](banners/undead-patron-banner.svg)
+![Undead Patron Banner](banners/undead-patron-banner.svg)
 
 <div align="center">
 
@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 > *You've made a pact with a creature that defies the cycle of life and death.*
 > *A powerful lich. A vampire. An entity that has walked past death and come back.*
 > *They know the routes past the doors of death. You're about to learn them too.*
-
----
 
 ## What Is the Undead Patron?
 
@@ -21,8 +17,6 @@ The Undead Patron is a **Warlock subclass** built around a pact with an ancient 
 Where other Warlocks project raw magical force, the Undead Patron Warlock **becomes something the living fear**. From Level 3, you project terror, ignore the resistances that protect most enemies from necrotic damage, and at Level 10 become immune to necrotic damage entirely.
 
 This is a **full progression subclass** with features at Levels 3, 6, and 10, and an expanding spell list across all odd levels through Level 9.
-
-![Undead Patron Divider](banners/undead-patron-divider.svg)
 
 ## Class Features
 
@@ -37,8 +31,6 @@ This is a **full progression subclass** with features at Levels 3, 6, and 10, an
 | 9 | Undead Spells (expanded) |
 | 10 | Necrotic Husk |
 
-![Undead Patron Divider](banners/undead-patron-divider.svg)
-
 ## Level 3 Features
 
 ###  Form of Dread
@@ -52,8 +44,6 @@ Form of Dread grants two distinct benefits that work together:
 
 > *You become immune to the very condition you inflict. Your patron didn't just give you power — it gave you the shape of fear itself.*
 
----
-
 ###  Undead Spells
 
 Your pact grants you a permanently expanded spell list that grows as you level. These spells are always prepared and do not count against your Prepared Spells limit.
@@ -66,8 +56,6 @@ Your pact grants you a permanently expanded spell list that grows as you level. 
 | 9 | Danse Macabre, Cloudkill |
 
 > **10 spells total** added to your list across the full progression — a toolkit built for fear, death, and control.
-
-![Undead Patron Divider](banners/undead-patron-divider.svg)
 
 ## Level 6 Features
 
@@ -83,8 +71,6 @@ Grave Touched is a three-part passive that fundamentally changes how your necrot
 
 > *At Level 6, your necrotic damage stops being ignorable. Resistance means nothing. Your minimum rolls get better. And you stop being vulnerable to one of the most common crowd-control vectors in the game.*
 
-![Undead Patron Divider](banners/undead-patron-divider.svg)
-
 ## Level 10 Features
 
 ###  Necrotic Husk
@@ -98,8 +84,6 @@ This is the natural endpoint of the progression:
 
 > *You are no longer simply a conduit for death. You have become something adjacent to it.*
 
-![Undead Patron Divider](banners/undead-patron-divider.svg)
-
 ##  Playstyle Notes
 
 The Undead Patron is a **Charisma-based control and necrotic striker** that becomes increasingly resilient to its own damage type while making enemies more vulnerable to it.
@@ -112,7 +96,5 @@ The Undead Patron is a **Charisma-based control and necrotic striker** that beco
 - At Level 10, you absorb necrotic damage entirely — enemy Warlocks, necromancers, and undead deal zero damage of their primary type to you
 
 > *Fear up. Resistance down. Death floors raised. And at the end of it all, immunity to the thing that should have killed you.*
-
----
 
 **[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

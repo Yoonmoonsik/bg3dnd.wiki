@@ -1,12 +1,10 @@
-﻿<div align="center">
+<div align="center">
 
 ![01_header](banners/01_header.svg)
 
 </div>
 
 Baldur's Gate 3 shipped with D&D 5e (2014). This mod updates the ruleset to the 2024 Player's Handbook (5.5e).
-
----
 
 ## At a Glance
 
@@ -21,8 +19,6 @@ Baldur's Gate 3 shipped with D&D 5e (2014). This mod updates the ruleset to the 
 | [Spells](https://github.com/Yoonmoonsik/dnd55e/wiki/Spells-and-Items) | 60+ new and revised spells across all levels |
 | [Items](https://github.com/Yoonmoonsik/dnd55e/wiki/Spells-and-Items) | New weapons, armor, and unique loot with specific locations |
 | [[Core Rules]] | 8 foundational mechanics updated for 5.5e |
-
----
 
 ##  [[Core Rules]]
 
@@ -52,8 +48,6 @@ These changes affect **every character** regardless of class or build.
 - Jump
 - Shove
 - Topple
-
----
 
 ##  [[Classes]]
 
@@ -104,8 +98,6 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 | **[[Artificer]]** *(NEW)* | [[Alchemist]], [[Armorer]], [[Artillerist]], [[Battle Smith]] |
 | **[[Monster Hunter]]** *(NEW)* | [[Carver Guild]], [[Devourer Guild]], [[Occultist Guild]] |
 
----
-
 ##  New Classes
 
 ###  [[Gunslinger]]
@@ -130,8 +122,6 @@ Subclasses: **[[Alchemist]]**, **[[Armorer]]**, **[[Artillerist]]**
 
 **Psion** — A full psionic class. In development.
 
----
-
 ##  [[Weapon Mastery]]
 
 Every martial character — [[Barbarian]], [[Fighter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Monk]], and all new classes — gains **[[Weapon Mastery]]** at Level 1. Each weapon type carries a Mastery property.
@@ -146,8 +136,6 @@ Every martial character — [[Barbarian]], [[Fighter]], [[Paladin]], [[Ranger]],
 - **Slow** — cuts the target's speed
 - **Flex** — changes your damage die depending on one-handed or two-handed grip
 
----
-
 ##  [[Feats]]
 
 **PHB 2024** — All Origin Feats revised. New additions: Healer, Crusher, Fey Touched, Shadow Touched, Inspiring Leader, Poisoner, Skulker, Slasher, Skill Expert, Mounted Combatant, Piercer.
@@ -159,8 +147,6 @@ Every martial character — [[Barbarian]], [[Fighter]], [[Paladin]], [[Ranger]],
 **Forgotten Realms: Heroes of Faerûn** — Eight Origin Feats tied to the factions of Faerûn: Harper Agent, Spellfire Spark, Zhentarim Ruffian, and more.
 
 **The Lord of the Rings Roleplaying** — Deadly Archery, Dragon-Slayer, Fierce Shot, Gleam of Wrath, Nimbleness.
-
----
 
 ##  [[Races]]
 
@@ -174,15 +160,11 @@ All base races rebuilt with updated traits and level-based spell progression. Pi
 
 **Kalashtar** — Advantage on Wisdom saves, psychic resistance, and immunity to dream-based spells.
 
----
-
 ##  [[Backgrounds]]
 
 **19 from the PHB** — Acolyte to Wayfarer. Each grants an Origin Feat at character creation.
 
 **18 from Forgotten Realms: Heroes of Faerûn** — Dragon Cultist, Harper, Zhentarim Mercenary, Spellfire Initiate, Purple Dragon Squire, and more.
-
----
 
 ##  [[Spells and Items]]
 
@@ -203,5 +185,3 @@ Spell scrolls enforce class restrictions matching the 2024 PHB. Each scroll can 
 - 50+ spells with specific class restrictions implemented
 - **Wizard-list proxies** — Arcane Trickster, Eldritch Knight, Gunslinger (Spellslinger), Illrigger (Architect of Ruin), and Monster Hunter gain access to Wizard-list scrolls at Level 3+
 - Unlisted spells remain freely usable by any character
-
----
