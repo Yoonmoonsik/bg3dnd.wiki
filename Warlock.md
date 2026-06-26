@@ -1,4 +1,4 @@
-﻿![Warlock Banner](banners/warlock-banner.svg)
+![Warlock Banner](banners/warlock-banner.svg)
 
 <div align="center">
 
@@ -17,8 +17,6 @@ Your Patron is chosen at **Level 3** and defines everything about your Warlock's
 - [[Hexblade Patron]] — Shadow pact, Cursed blade, Void Manifest
 - [[Undead Patron]] — Form of Dread, Grave Touched, Necrotic Husk
 
-![Warlock Divider](banners/warlock-divider.svg)
-
 ## Core Warlock Traits
 
 | TRAIT | DETAIL |
@@ -29,8 +27,6 @@ Your Patron is chosen at **Level 3** and defines everything about your Warlock's
 | **Skill Proficiencies** | *Choose 2:* Arcana, Deception, History, Intimidation, Investigation, Nature, or Religion |
 | **Weapon Proficiencies** | Simple weapons |
 | **Armor Training** | Light armor |
-
-![Warlock Divider](banners/warlock-divider.svg)
 
 ## Class Features
 
@@ -111,13 +107,10 @@ Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or
 
 > *Shadow Blade gives Pact of the Blade Warlocks a powerful alternative weapon that synergizes with the class's darkness-adjacent identity.*
 
-![Warlock Divider](banners/warlock-divider.svg)
-
 ##  Playstyle Notes
 
 The Warlock's ceiling is set by **Invocation selection**, not level. Agonizing Blast converts Eldritch Blast into the game's most consistent damage cantrip; Thirsting Blade enables dual attacks on Pact of the Blade builds; Armor of Shadows eliminates armor dependency. First-level Invocation picks shape identity for the entire campaign — choose for your Patron's playstyle.
 
 Pact Magic's Short Rest recovery changes encounter math. Two slots sounds constrained until you count the rests: two Short Rests per Long Rest means six high-level spell casts in a typical day — matching a full caster's non-nova output at the same level. At Level 11, three slots plus Mystic Arcanum adds a free 6th-level spell per Long Rest on top.
-
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
