@@ -1,4 +1,4 @@
-﻿![Artificer Banner](banners/artificer-banner.svg)
+![Artificer Banner](banners/artificer-banner.svg)
 
 <div align="center">
 
@@ -15,8 +15,6 @@ Your Specialist is chosen at **Level 3** and defines your Artificer's approach t
 - [[Artillerist]] — Eldritch Cannon, Arcane Firearm, Explosive Cannon
 - [[Battle Smith]] — Battle Ready, Steel Defender, Extra Attack (Level 5), Arcane Jolt
 
-![Artificer Divider](banners/artificer-divider.svg)
-
 ## Core Artificer Traits
 
 | TRAIT | DETAIL |
@@ -27,8 +25,6 @@ Your Specialist is chosen at **Level 3** and defines your Artificer's approach t
 | **Skill Proficiencies** | *Choose 2:* Arcana, History, Investigation, Medicine, Nature, Perception, or Sleight of Hand |
 | **Weapon Proficiencies** | Simple weapons |
 | **Armor Training** | Light and Medium armor and Shields |
-
-![Artificer Divider](banners/artificer-divider.svg)
 
 ## Class Features
 
@@ -90,8 +86,6 @@ Your Replicate Magic Item now allows you to create up to four magic items per Lo
 **Spell-Storing Item**
 Your growing mastery over infusions and arcane craftsmanship deepens your well of magical power. You gain one additional spell slot of 1st, 2nd, and 3rd level each. These extra spell slots reflect the increased efficiency and stability with which you channel magic through your creations.
 
-![Artificer Divider](banners/artificer-divider.svg)
-
 ## Playstyle Notes
 
 The Artificer's daily loop is **Replicate Magic Item into Flash of Genius**. The item pool (2 items at Level 2, scaling to 4 at Level 10) provides utility that spell slots can't cover — infusions refresh each Long Rest to match what the next session demands. Flash of Genius at Level 7 converts the same Intelligence investment into a Reaction save-booster: when an ally within 30 feet is about to fail a saving throw, your INT modifier can flip the result.
@@ -103,7 +97,5 @@ Subclass defines the combat identity:
 - **Armorer** — Arcane Armor with two distinct models (Guardian melee, Infiltrator stealth/ranged); Extra Attack at Level 5
 - **Artillerist** — Eldritch Cannon summon provides persistent damage independent of your action; Arcane Firearm adds a bonus die to any spell cast through it
 - **Battle Smith** — Steel Defender companion acts independently each turn; Arcane Jolt converts hits into healing for allies or bonus damage
-
----
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
