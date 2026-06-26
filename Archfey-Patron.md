@@ -40,7 +40,14 @@ The Archfey is the most **mobile** Warlock subclass and the most **fey** in iden
 
 ###  Archfey Spells
 
-Your Patron grants an always-prepared spell list that doesn't count against your Pact Magic limit. *(Spell list entries referenced from the mod's spell list implementation.)*
+Your Patron grants an always-prepared spell list that doesn't count against your Pact Magic limit:
+
+| WARLOCK LEVEL | SPELLS ADDED |
+|---|---|
+| 3 | Faerie Fire · Sleep · Calm Emotions · Misty Step · Phantasmal Force |
+| 5 | Blink · Plant Growth |
+| 7 | Dominate Beast · Greater Invisibility |
+| 9 | Dominate Person |
 
 ---
 

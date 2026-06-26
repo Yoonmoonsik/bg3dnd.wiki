@@ -38,7 +38,14 @@ This subclass centers on **Dark One's Blessing** — a passive that grants Tempo
 
 ###  Fiend Spells
 
-Your Patron grants an always-prepared spell list that doesn't count against your Pact Magic limit — themed around fire, darkness, and infernal destruction.
+Your Patron grants an always-prepared spell list that doesn't count against your Pact Magic limit — themed around fire, darkness, and infernal destruction:
+
+| WARLOCK LEVEL | SPELLS ADDED |
+|---|---|
+| 3 | Burning Hands · Command · Hold Person · Scorching Ray |
+| 5 | Fireball · Stinking Cloud |
+| 7 | Fire Shield · Wall of Fire |
+| 9 | Insect Plague |
 
 ---
 

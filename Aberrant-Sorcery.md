@@ -27,7 +27,14 @@ The Aberrant Sorcery is a **Sorcerer subclass** born from exposure to Far Realm 
 ### Level 3
 
 **Psionic Spells**
-When you reach certain Sorcerer levels specified in the Psionic Spells table, you always have the listed psionic and aberration-themed spells prepared. These spells don't count against your Sorcerer spells known limit.
+When you reach certain Sorcerer levels, you always have the listed spells prepared. These spells don't count against your Sorcerer spells known limit.
+
+| SORCERER LEVEL | SPELLS ADDED |
+|---|---|
+| 3 | Mind Sliver · Arms of Hadar · Dissonant Whispers · Calm Emotions · Detect Thoughts |
+| 5 | Hunger of Hadar |
+| 7 | Evard's Black Tentacles |
+| 9 | Telekinesis |
 
 ---
 
