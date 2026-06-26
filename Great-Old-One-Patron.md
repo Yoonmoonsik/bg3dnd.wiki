@@ -18,7 +18,7 @@
 
 The Great Old One Patron is a **Warlock subclass** built around a pact with an entity of incomprehensible age and alien intelligence — Cthulhu, an Elder Brain, an Aboleth of cosmic proportions, or something that doesn't have a name because nothing survived the encounter to give it one.
 
-Where other Warlocks fight with fire, shadow, or radiant light, the Great Old One Patron Warlock **unravels the minds of enemies**. **Eldritch Hex** at Level 10 lets you choose which ability score to debilitate — imposing Disadvantage on all checks and saving throws for that stat. **Entropic Ward** gives you a reaction slot-burning ward that neutralizes attacks. **Thought Shield** makes you resistant to psychic damage and reflects it back at attackers.
+Where other Warlocks fight with fire, shadow, or radiant light, the Great Old One Patron Warlock **unravels the minds of enemies**. **Mortal Reminder** at Level 3 makes every kill a crowd-control event — witnesses must save or become Frightened. **Entropic Ward** at Level 6 gives you a reaction that burns a Pact slot to impose Disadvantage on an incoming attack. **Eldritch Hex** at Level 10 lets you choose which ability score to debilitate — imposing Disadvantage on all checks and saving throws for that stat. **Thought Shield** makes you resistant to psychic damage and reflects it back at attackers.
 
 This is the most **mind-focused, debilitation-oriented** Warlock subclass in the mod.
 
@@ -30,7 +30,7 @@ This is the most **mind-focused, debilitation-oriented** Warlock subclass in the
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Great Old One Spells · Dark One's Own Luck · Fiendish Resilience |
+| 3 | Great Old One Spells · Mortal Reminder |
 | 6 | Entropic Ward |
 | 10 | Thought Shield · Eldritch Hex · Hex (always prepared) |
 
@@ -40,27 +40,24 @@ This is the most **mind-focused, debilitation-oriented** Warlock subclass in the
 
 ###  Great Old One Spells
 
-Your Patron grants an always-prepared spell list that doesn't count against your Pact Magic limit. *(Spell list entries from mod implementation.)*
+Your Patron grants an always-prepared spell list that doesn't count against your Pact Magic limit:
+
+| WARLOCK LEVEL | SPELLS ADDED |
+|---|---|
+| 3 | Dissonant Whispers · Hideous Laughter · Detect Thoughts · Phantasmal Force |
+| 5 | Fear · Hunger of Hadar |
+| 7 | Confusion · Death Ward |
+| 9 | Telekinesis |
 
 ---
 
-###  Dark One's Own Luck
+###  Mortal Reminder
 
-*The void tilts in your favor. Don't ask why.*
+*Something dies near you. Those who watched feel wrong about it.*
 
-`DarkOnesOwnLuck` — once per rest, when you make an ability check or saving throw, you can add **1d10** to the roll after seeing the initial result.
+`ClarifiedMortality` — when you reduce an enemy to 0 HP, creatures within 30 feet that witnessed the kill must succeed on a **Wisdom saving throw** (DC = your spell save DC) or become **Frightened** of you until the end of your next turn.
 
-> *Dark One's Own Luck is the Great Old One's signature gift — a guaranteed +1 to +10 on any check or save, declared after the dice hits the table. It turns near-misses into successes and failed saves into narrow victories.*
-
----
-
-###  Fiendish Resilience
-
-*Something from beyond the stars is watching over you. The sensation is unsettling.*
-
-`FiendishResilience` — choose one damage type after completing a rest. You gain **Resistance to that damage type** until your next rest.
-
-> *Fiendish Resilience is adaptive armor — you choose what to resist based on what you expect to face. Fire for the dragon encounter. Psychic for the mindflayer. Cold for the undead dungeon. It rewards planning and pays off when the encounter matches your prediction.*
+> *Mortal Reminder turns each kill into a crowd-control event. In fights against groups, landing a kill can cascade — enemies nearby fail their Wisdom saves and spend their next turn unable to approach you, granting your party time and space. The effect scales naturally with your spell save DC.*
 
 ![Great Old One Divider](banners/great-old-one-divider.svg)
 
@@ -154,7 +151,7 @@ This commit (b337c55) introduced **14 files** and **349 additions, 62 modificati
 - `SpellLists.tbl` — New entry: "Warlock The Great Old One Level 10" — adds `Target_Hex` to always-prepared list
 - `Progressions.tbl` — Level 10 updated: replaced `Thought_Shield_Psychic_Reflection` with `GreatOldOne_10_EldritchHex` + `AddSpells` selector for Hex spell list
 - `Interrupt.stats` — 3 new interrupts: `Interrupt_EntropicWard_3/4/5` (extending base EntropicWard, each with different slot cost)
-- `Passive.stats` — 5 new passives: `DarkOnesOwnLuck` · `FiendishResilience` · `EntropicWard` · `GreatOldOne_10_EldritchHex` · `Thought_Shield_Psychic_Resistance`
+- `Passive.stats` — 4 new GOO passives: `ClarifiedMortality` · `EntropicWard` · `GreatOldOne_10_EldritchHex` · `Thought_Shield_Psychic_Resistance`
 - `Status_BOOST.stats` — 6 new status effects: `ELDRITCH_HEX_STRENGTH/DEXTERITY/CONSTITUTION/INTELLIGENCE/WISDOM/CHARISMA`
 - `Status_BOOST.stats` — 2 bug fixes: removed leading whitespace from `OnApplyFunctors` in Dark One's Blessing statuses
 - `english.xml` — Complete localization
@@ -176,12 +173,11 @@ Each variant applies **two separate Disadvantage boosts** — one for ability ch
 The Great Old One Patron is a **psychic debilitator** that wins by making enemies less capable rather than by dealing direct damage.
 
 **Your combat identity:**
-1. **Hex** — always prepared at Level 10; the foundation of your kit
-2. **Eldritch Hex** — choose your variant based on the enemy's key stat; Constitution for casters, Strength for melee, Wisdom for smart enemies
-3. **Dark One's Own Luck** — once per rest safety net for critical ability checks or saves
-4. **Fiendish Resilience** — pre-combat damage type resistance based on what you expect
-5. **Entropic Ward** — expensive but decisive when a hit would cost too much; Disadvantage on the attack + Advantage on your next
-6. **Thought Shield** — passive psychic resistance + reflection; mindflayer encounters become trivially easier
+1. **Mortal Reminder** — on every kill, force nearby witnesses to Wisdom save or become Frightened; cascades in multi-enemy fights
+2. **Entropic Ward** — expensive but decisive when a hit would cost too much; Disadvantage on the attack + Advantage on your next
+3. **Hex** — always prepared at Level 10; the foundation of your debilitation kit
+4. **Eldritch Hex** — choose your variant based on the enemy's key stat; Constitution for casters, Strength for melee, Wisdom for smart enemies
+5. **Thought Shield** — passive psychic resistance + reflection; mindflayer encounters become trivially easier
 
 > *The Great Old One Patron doesn't ask: "How much damage can I deal?"*
 > *It asks: "What can my enemy no longer do?"*

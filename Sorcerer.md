@@ -46,6 +46,7 @@ Sorcerers choose a **Sorcerous Origin** at Level 3.
 |---|---|
 | 1 | Innate Sorcery · Spellcasting |
 | 2 | Font of Magic · Metamagic |
+| 3 | Sorcerous Origin |
 | 5 | Sorcerous Restoration |
 | 7 | Sorcery Incarnate |
 

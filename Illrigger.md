@@ -6,18 +6,34 @@
 
 ---
 
+> *The Illrigger is not a fallen hero. A fallen hero chose wrong.*
+> *The Illrigger chose deliberately — and Hell rewards deliberate choices.*
+
+---
+
+## What Is the Illrigger?
+
+The Illrigger is a **new class** added by this mod — a Hell-pact martial character who enforces infernal law through **Baleful Interdict**, a seal-burning system that marks enemies and unleashes infernal power when those seals are consumed.
+
+Where the Paladin channels divine oath, the Illrigger channels hellfire and authority. **Baleful Interdict** at Level 1 lets you mark creatures with seals — placed on attack or as a Bonus Action — and your Covenant determines what happens when those seals are burned: crowd control, precision strikes, self-sustain through blood, or stealth-based assassination.
+
+**Infernal Discipline** at Level 2 defines the Illrigger's combat identity: fight unarmored on Charisma (Bravado), swap to Charisma for attack and damage rolls (Lies), push targets with two-handed weapons (Brutal), or gain scaling saves against nearby enemies (Inexorable). **Infernal Conduit** at Level 6 adds ally strengthening or enemy drain. **Blood Price** at Level 10 converts Hit Dice into bonus saves.
+
+Covenant is chosen at **Level 3** and is the primary identity of the subclass — see **Infernal Covenants** below.
+
+---
+
 ##  Core Traits
 
-| Trait | Details |
-|-------|---------|
+| TRAIT | DETAIL |
+|---|---|
 | **Hit Die** | d10 |
+| **Primary Ability** | Strength / Charisma |
 | **Armor Training** | Light · Medium · Shields |
 | **Weapon Proficiencies** | Simple Weapons · Martial Weapons |
 | **Saving Throws** | Constitution · Charisma |
 | **Skill Proficiencies** | Choose 2 from: Arcana · Athletics · Deception · Insight · Intimidation · Investigation · Persuasion · Religion · Stealth |
-| **Primary Ability** | Strength / Charisma |
-
-> *The Illrigger is not a fallen hero. A fallen hero chose wrong. The Illrigger chose deliberately — and Hell rewards deliberate choices.*
+| **Subclass** | Unlocks at Level 3 |
 
 ---
 
@@ -92,6 +108,25 @@ Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to 
 - [[Painkiller]] — Precision · Devastation · Dispater's Strategy
 - [[Sanguine Knight]] — Blood · Sacrifice · Sutekh's Power
 - [[Shadowmaster]] — Stealth · Assassination · Shadow Mark
+
+---
+
+## Playstyle Notes
+
+The Illrigger is a **seal-engine melee class** that rewards aggressive positioning and Covenant synergy.
+
+**Baleful Interdict** is the engine — seals accumulate and burn. Choose your Covenant based on how you want to burn them: Hellspeaker for control and charm, Painkiller for precision damage, Sanguine Knight for self-sustain through sacrifice, Shadowmaster for stealth and assassination.
+
+**Infernal Discipline** at Level 2 is a build-defining choice:
+- **Lies** — turns the Illrigger into a Charisma-to-attack melee character; pair with Bravado for full Charisma-AC-attack-damage scaling
+- **Inexorable** — a tank option; stay in the thick of multiple enemies to stack up to +5 on every saving throw
+- **Brutal** — two-hander specialist; every hit is a potential 10-foot push
+- **Lissome** — skirmisher; hit and reposition freely without provoking opportunity attacks
+
+Extra Attack at Level 5 doubles your attack economy. Infernal Conduit at Level 6 adds sustain through ally buffing or enemy draining. Blood Price at Level 10 converts hit dice into emergency save boosters — especially useful for Concentration and death saves.
+
+> *The Illrigger doesn't fight with hope. It fights with a contract.*
+> *Everything it does, it does deliberately. That's the whole point.*
 
 ---
 

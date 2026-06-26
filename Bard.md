@@ -83,6 +83,13 @@ You can add half your Proficiency Bonus (rounded down) to any ability check you 
 
 ---
 
+### Level 3
+
+**Bard College**
+At Level 3, you choose a Bard College, which defines your secondary identity and how your Bardic Inspiration interacts with combat. See **Bard Colleges** below.
+
+---
+
 ### Level 5
 
 **Font of Inspiration**
