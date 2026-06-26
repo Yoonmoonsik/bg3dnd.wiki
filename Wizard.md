@@ -6,6 +6,22 @@
 
 </div>
 
+## Arcane Traditions
+
+Your Tradition is chosen at **Level 3** and defines your school of magical specialization.
+
+- [[Abjurer]] — Arcane Ward, Projected Ward, Improved Abjuration
+- [[Bladesinger]] — Bladesong, Training in War and Song, Extra Attack, Song of Defense
+- [[Conjurer]] — Minor Conjuration, Benign Transposition, Focused Conjuration
+- [[Diviner]] — Portent, Expert Divination, The Third Eye
+- [[Enchanter]] — Hypnotic Gaze, Instinctive Charm, Split Enchantment
+- [[Evoker]] — Potent Cantrip, Sculpt Spells, Empowered Evocation
+- [[Illusionist]] — Improved Illusions, Phantasmal Creatures, Illusory Self
+- [[Necromancer]] — Grim Harvest, Undead Thralls, Inured to Undeath
+- [[Transmuter]] — Minor Alchemy, Transmuter's Stone, Master Transmuter
+
+![Wizard Divider](banners/wizard-divider.svg)
+
 ## Core Wizard Traits
 
 | TRAIT | DETAIL |
@@ -44,22 +60,6 @@ At Wizard levels 2, 4, and 7, you add one Ritual spell of your choice to your sp
 
 **Scholar**
 While studying magic, you also specialized in another field of study. Choose one of the following skills in which you have proficiency: Arcana, History, Investigation, Medicine, Nature, or Religion. You have Expertise in the chosen skill.
-
-![Wizard Divider](banners/wizard-divider.svg)
-
-## Arcane Traditions
-
-Your Tradition is chosen at **Level 3** and defines your school of magical specialization.
-
-- [[Abjurer]] — Arcane Ward, Projected Ward, Improved Abjuration
-- [[Bladesinger]] — Bladesong, Training in War and Song, Extra Attack, Song of Defense
-- [[Conjurer]] — Minor Conjuration, Benign Transposition, Focused Conjuration
-- [[Diviner]] — Portent, Expert Divination, The Third Eye
-- [[Enchanter]] — Hypnotic Gaze, Instinctive Charm, Split Enchantment
-- [[Evoker]] — Potent Cantrip, Sculpt Spells, Empowered Evocation
-- [[Illusionist]] — Improved Illusions, Phantasmal Creatures, Illusory Self
-- [[Necromancer]] — Grim Harvest, Undead Thralls, Inured to Undeath
-- [[Transmuter]] — Minor Alchemy, Transmuter's Stone, Master Transmuter
 
 ![Wizard Divider](banners/wizard-divider.svg)
 
