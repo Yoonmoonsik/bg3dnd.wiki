@@ -106,6 +106,7 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 - [[Knowledge Domain]] — Lore · Mind Magic · Insight
 - [[Life Domain]] — Healing · Restoration · Preservation
 - [[Light Domain]] — Radiance · Dawn · Sacred Fire
+- [[Mind Domain]] — Psionic Power · Mental Dominance · Psychic Force
 - Nature Domain — Wilderness · Beasts · Natural Order
 - Tempest Domain — Storm · Thunder · Lightning
 - [[Trickery Domain]] — Deception · Stealth · Illusion
