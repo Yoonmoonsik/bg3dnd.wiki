@@ -112,7 +112,7 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 
 A full martial class built around firearms, the **Risk** resource, and high-reward combat decisions. Gains Weapon Mastery at Level 1 with access to firearms.
 
-Subclasses: **High Roller**, **Spellslinger**, **White Hat**
+Subclasses: **[[High Roller]]**, **[[Spellslinger]]**, **[[White Hat]]**
 
 ###  [[Illrigger]]
 
