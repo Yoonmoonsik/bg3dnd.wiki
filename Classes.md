@@ -168,9 +168,10 @@ The Artificer is a half-caster class that combines spellcasting with magical ite
 
 ### Subclasses
 
-- **Alchemist** — Experimental Elixirs, Alchemical Savant, Restorative Reagents.
-- **Armorer** — Arcane Armor, Armor Model, Extra Attack (Lvl 5), Improved Armorer.
-- **Artillerist** — Eldritch Cannon, Arcane Firearm, Explosive Cannon.
+- **[[Alchemist]]** — Experimental Elixir, Alchemical Savant, Restorative Reagents.
+- **[[Armorer]]** — Arcane Armor, Armor Model, Extra Attack (Lvl 5), Improved Armorer.
+- **[[Artillerist]]** — Eldritch Cannon, Arcane Firearm, Explosive Cannon.
+- **[[Battle Smith]]** — Battle Ready, Steel Defender, Extra Attack (Lvl 5), Arcane Jolt.
 
 ---
 

@@ -114,7 +114,7 @@ Your growing mastery over infusions and arcane craftsmanship deepens your well o
 
 Your Specialist is chosen at **Level 3** and defines your Artificer's approach to magical invention.
 
-- [[Alchemist]] — Experimental Elixirs · Alchemical Savant · Restorative Reagents
+- [[Alchemist]] — Experimental Elixir · Alchemical Savant · Restorative Reagents
 - [[Armorer]] — Arcane Armor · Armor Model · Extra Attack (Level 5) · Improved Armorer
 - [[Artillerist]] — Eldritch Cannon · Arcane Firearm · Explosive Cannon
 - [[Battle Smith]] — Battle Ready · Steel Defender · Extra Attack (Level 5) · Arcane Jolt
