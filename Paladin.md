@@ -6,6 +6,20 @@
 
 </div>
 
+## Sacred Oaths
+
+Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
+
+- [[Oath of the Ancients]] — Nature's Wrath, Aura of Warding
+- [[Oath of the Crown]] — Champion Challenge, Turn the Tide
+- [[Oath of Devotion]] — Sacred Weapon, Aura of Devotion
+- [[Oath of Glory]] — Inspiring Glory, Peerless Athlete, Aura of Alacrity
+- [[Oath of the Noble Genies]] — Elemental Smite, Genie Spells, Aura of Elemental Shielding
+- [[Oath of Vengeance]] — Vow of Enmity, Relentless Avenger
+- [[Oathbreaker]] — Control Undead, Dreadful Aspect, Aura of Hate
+
+![Paladin Divider](banners/paladin-divider.svg)
+
 ## Core Paladin Traits
 
 | TRAIT | DETAIL |
@@ -90,20 +104,6 @@ You radiate a courageous Aura in a 10-foot Emanation. You and creatures in the A
 
 **Radiant Strikes**
 Your strikes now carry supernatural power. When you hit a target with an attack roll using a Melee weapon or an Unarmed Strike, the target takes an extra 1d8 Radiant damage.
-
-![Paladin Divider](banners/paladin-divider.svg)
-
-## Sacred Oaths
-
-Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
-
-- [[Oath of the Ancients]] — Nature's Wrath, Aura of Warding
-- [[Oath of the Crown]] — Champion Challenge, Turn the Tide
-- [[Oath of Devotion]] — Sacred Weapon, Aura of Devotion
-- [[Oath of Glory]] — Inspiring Glory, Peerless Athlete, Aura of Alacrity
-- [[Oath of the Noble Genies]] — Elemental Smite, Genie Spells, Aura of Elemental Shielding
-- [[Oath of Vengeance]] — Vow of Enmity, Relentless Avenger
-- [[Oathbreaker]] — Control Undead, Dreadful Aspect, Aura of Hate
 
 ![Paladin Divider](banners/paladin-divider.svg)
 
