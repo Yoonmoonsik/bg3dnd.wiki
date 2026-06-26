@@ -1,5 +1,44 @@
 ﻿![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
 
+##  Gunslinger Archetypes
+
+Your archetype is chosen at **Level 3** and defines your Gunslinger's identity beyond raw marksmanship.
+
+### [[High Roller]]
+
+*Fortune, Bluff, Calculated Chaos*
+
+| LEVEL | FEATURE | DESCRIPTION |
+|---|---|---|
+| 3 | **Poker Face** | Gain proficiency with all Gaming Sets and one skill of your choice: Deception, Insight, or Perception. |
+| 3 | **Liar's Dice** | Expend a Risk Die to roll a d20. On a 10+, the damage of your next ranged weapon attack is doubled. On a 9 or lower, your ranged weapon attack damage this turn is halved. |
+| 6 | **Risky Business** | Once per turn when you make an attack roll against an enemy without Disadvantage, you can choose to make the roll with Disadvantage. When you do, you regain one expended Risk Die. |
+| 10 | **Risk Taker** | You can use your Maverick Spirit and Skin of Your Teeth maneuvers without expending a Risk Die. When you do, roll a d6 instead. |
+
+### [[Spellslinger]]
+
+*Arcane Fusion, Spell & Shot, Counter-Mage*
+
+| LEVEL | FEATURE | DESCRIPTION |
+|---|---|---|
+| 3 | **Spellcasting** | You gain the ability to cast spells, using the Wizard spell list. |
+| 3 | **Bang, You're Dead!** | You learn the **Finger Guns** cantrip. **Arcane Shot:** When you hit a target with a Finger Guns attack, you can expend one Risk Die and add it to the damage roll. |
+| 6 | **Spellshot** | When you take the Attack action, you can replace one of the attacks with a casting of one of your Wizard cantrips that has a casting time of an action. |
+| 10 | **Counter-Mage** | **Concentration-Breaker:** Whenever you make a ranged attack roll, you disrupt protective magic and break the target's concentration. **Antimagic Shot:** A Critical Hit against a Gut Shot target also prevents it from casting spells or taking the Magic action while lodged. **Inured to Magic:** When you fail a saving throw against a spell or magical effect, take a Reaction to roll 1d6 and add it to the result. |
+
+### [[White Hat]]
+
+*The Law, No Fear, Long Arm of Justice*
+
+| LEVEL | FEATURE | DESCRIPTION |
+|---|---|---|
+| 3 | **Lay Down the Law** | Reaction: when an ally within 60 ft is hit by an attack, expend one Risk Die to make a ranged weapon attack against the attacker. The ally gains Temporary HP equal to the Risk Die roll. |
+| 3 | **Steely-Eyed** | You are immune to the Frightened condition (inactive while Incapacitated). |
+| 6 | **Reach for the Skies** | When you score a Critical Hit, the target must succeed on a Wisdom saving throw (Maneuver save DC) or become Frightened for 1 minute. The target can repeat the save at the end of each of its turns. |
+| 10 | **Long Arm of the Law** | Once per turn when you hit a creature with a ranged weapon attack, force a Strength saving throw. On a failed save, the target has the Restrained condition for 2 turns. |
+
+![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
+
 ## Core Gunslinger Traits
 
 | TRAIT | DETAIL |
@@ -98,45 +137,6 @@ Your attack rolls with Ranged weapons now score a Critical Hit on a roll of **18
 
 **Overkill**
 When you deal damage with a Ranged weapon that doesn't add your ability modifier to the roll, you add your ability modifier nonetheless. If you already add your modifier to the damage roll, the target takes an extra **1d8** damage of the weapon's type.
-
-![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
-
-##  Gunslinger Archetypes
-
-Your archetype is chosen at **Level 3** and defines your Gunslinger's identity beyond raw marksmanship.
-
-### [[High Roller]]
-
-*Fortune, Bluff, Calculated Chaos*
-
-| LEVEL | FEATURE | DESCRIPTION |
-|---|---|---|
-| 3 | **Poker Face** | Gain proficiency with all Gaming Sets and one skill of your choice: Deception, Insight, or Perception. |
-| 3 | **Liar's Dice** | Expend a Risk Die to roll a d20. On a 10+, the damage of your next ranged weapon attack is doubled. On a 9 or lower, your ranged weapon attack damage this turn is halved. |
-| 6 | **Risky Business** | Once per turn when you make an attack roll against an enemy without Disadvantage, you can choose to make the roll with Disadvantage. When you do, you regain one expended Risk Die. |
-| 10 | **Risk Taker** | You can use your Maverick Spirit and Skin of Your Teeth maneuvers without expending a Risk Die. When you do, roll a d6 instead. |
-
-### [[Spellslinger]]
-
-*Arcane Fusion, Spell & Shot, Counter-Mage*
-
-| LEVEL | FEATURE | DESCRIPTION |
-|---|---|---|
-| 3 | **Spellcasting** | You gain the ability to cast spells, using the Wizard spell list. |
-| 3 | **Bang, You're Dead!** | You learn the **Finger Guns** cantrip. **Arcane Shot:** When you hit a target with a Finger Guns attack, you can expend one Risk Die and add it to the damage roll. |
-| 6 | **Spellshot** | When you take the Attack action, you can replace one of the attacks with a casting of one of your Wizard cantrips that has a casting time of an action. |
-| 10 | **Counter-Mage** | **Concentration-Breaker:** Whenever you make a ranged attack roll, you disrupt protective magic and break the target's concentration. **Antimagic Shot:** A Critical Hit against a Gut Shot target also prevents it from casting spells or taking the Magic action while lodged. **Inured to Magic:** When you fail a saving throw against a spell or magical effect, take a Reaction to roll 1d6 and add it to the result. |
-
-### [[White Hat]]
-
-*The Law, No Fear, Long Arm of Justice*
-
-| LEVEL | FEATURE | DESCRIPTION |
-|---|---|---|
-| 3 | **Lay Down the Law** | Reaction: when an ally within 60 ft is hit by an attack, expend one Risk Die to make a ranged weapon attack against the attacker. The ally gains Temporary HP equal to the Risk Die roll. |
-| 3 | **Steely-Eyed** | You are immune to the Frightened condition (inactive while Incapacitated). |
-| 6 | **Reach for the Skies** | When you score a Critical Hit, the target must succeed on a Wisdom saving throw (Maneuver save DC) or become Frightened for 1 minute. The target can repeat the save at the end of each of its turns. |
-| 10 | **Long Arm of the Law** | Once per turn when you hit a creature with a ranged weapon attack, force a Strength saving throw. On a failed save, the target has the Restrained condition for 2 turns. |
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
