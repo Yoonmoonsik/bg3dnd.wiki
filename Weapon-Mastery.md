@@ -50,4 +50,4 @@ This adds a layer of **pre-combat decision making** — do you want Cleave for c
 
 ---
 
-← [[New Classes]] · [[Feats]] →
+← [[Classes]] · [[Feats]] →

@@ -157,4 +157,4 @@ What every Monk shares:
 *For individual Tradition breakdowns, click any Tradition in the table above.*
 *For the full class list, see [[Classes]].*
 
-← [[Classes]] · [[New Classes]] →
+← [[Classes]] · [[Weapon Mastery]] →

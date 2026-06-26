@@ -162,4 +162,4 @@ What every Warlock shares:
 *For the full Invocation list, see [[Eldritch Invocations]].*
 *For the full class list, see [[Classes]].*
 
-← [[Classes]] · [[New Classes]] →
+← [[Classes]] · [[Weapon Mastery]] →

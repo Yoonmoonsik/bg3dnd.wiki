@@ -117,7 +117,7 @@ Firearms are **exclusive to the Gunslinger class** and cannot be used effectivel
 
 ---
 
-*For class features that interact with spells, see [[Classes]] and [[New Classes]].*
+*For class features that interact with spells, see [[Classes]].*
 
 ---
 

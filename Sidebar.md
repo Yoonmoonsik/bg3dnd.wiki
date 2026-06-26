@@ -4,7 +4,6 @@
 - [[Core Rules]]
 - [[Spell Scroll Restrictions]]
 - [[Classes]]
-- [[New Classes]]
 - [[Weapon Mastery]]
 - [[Feats]]
 - [[Races]]

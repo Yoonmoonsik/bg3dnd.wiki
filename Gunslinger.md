@@ -138,4 +138,4 @@ What every Gunslinger shares:
 *For individual Archetype breakdowns, click any Archetype in the table above.*
 *For the full class list, see [[Classes]].*
 
-← [[Classes]] · [[New Classes]] →
+← [[Classes]] · [[Weapon Mastery]] →
