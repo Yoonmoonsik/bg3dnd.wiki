@@ -17,7 +17,7 @@ Baldur's Gate 3 shipped with D&D 5e (2014). This mod updates the ruleset to the 
 | Weapon Mastery | New combat layer for all martial characters |
 | [[Feats]] | 80+ feats from PHB, Xanathar's, Tasha's, Forgotten Realms, LOTR |
 | [[Races]] | All base races reworked + 4 new races via Human passive |
-| Backgrounds | 37 backgrounds (19 PHB + 18 Forgotten Realms) with Origin Feats |
+| [[Backgrounds]] | 37 backgrounds (19 PHB + 18 Forgotten Realms) with Origin Feats |
 | [Spells](https://github.com/Yoonmoonsik/dnd55e/wiki/Spells-and-Items) | 60+ new and revised spells across all levels |
 | [Items](https://github.com/Yoonmoonsik/dnd55e/wiki/Spells-and-Items) | New weapons, armor, and unique loot with specific locations |
 | [[Core Rules]] | 8 foundational mechanics updated for 5.5e |
