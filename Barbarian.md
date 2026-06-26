@@ -56,8 +56,6 @@ While not wearing armor, your Armor Class equals 10 + your Dexterity modifier + 
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest. You gain one additional choice at Levels 4 and 10.
 
----
-
 ### Level 2
 
 **Danger Sense**
@@ -65,8 +63,6 @@ You gain an uncanny sense of when things nearby aren't as they should be, giving
 
 **Reckless Attack**
 You can throw aside all concern for defense to attack with fierce desperation. When you make your first attack roll on your turn, you can decide to attack recklessly. Doing so gives you Advantage on attack rolls using Strength until the start of your next turn, but attack rolls against you have Advantage during that time.
-
----
 
 ### Level 3
 
@@ -78,8 +74,6 @@ In addition, while your Rage is active, you can channel primal power when you at
 **Primal Path**
 Choose a subclass. See **Primal Paths** below.
 
----
-
 ### Level 5
 
 **Extra Attack**
@@ -87,8 +81,6 @@ You can attack twice, instead of once, whenever you take the Attack action on yo
 
 **Fast Movement**
 Your speed increases by 10 feet while you aren't wearing Heavy Armor.
-
----
 
 ### Level 7
 
@@ -98,8 +90,6 @@ Your instincts are so honed that you have Advantage on Initiative rolls.
 **Instinctive Pounce**
 As part of the Bonus Action you take to enter your Rage, you can move up to half your Speed.
 
----
-
 ### Level 9
 
 **Brutal Strike**
@@ -107,8 +97,6 @@ If you use Reckless Attack, the target takes an extra 1d10 damage of the same ty
 
 - **Forceful Blow.** The target is pushed 15 feet straight away from you. You can then move up to half your Speed straight toward the target without provoking Opportunity Attacks.
 - **Hamstring Blow.** The target's Speed is reduced by 20 feet until the start of your next turn. A target can be affected by only one Hamstring Blow at a time — the most recent one.
-
----
 
 ### Level 11
 
@@ -130,15 +118,13 @@ Your Path is chosen at **Level 3** and defines what your Rage draws from.
 
 ## Playstyle Notes
 
-The Barbarian's core loop is straightforward: Rage as a Bonus Action, attack Recklessly for Advantage, absorb hits through Resistance and high HP, and end the fight before it becomes a war of attrition.
-
-The key mechanic shift in 2024 is Reckless Attack as a per-attack choice rather than a class-wide toggle. Brutal Strike at Level 9 rewards Reckless Attack directly — giving extra damage and forced movement or speed reduction on top of the existing Advantage. Combined with Feral Instinct's Initiative Advantage, the Barbarian is nearly always first to set the terms of the fight.
+Feral Instinct (Initiative Advantage) into Reckless Attack into Brutal Strike is the Barbarian's core damage sequence — acting first sets up Reckless Advantage, which Brutal Strike converts into bonus damage plus forced movement or speed reduction on the same hit.
 
 Subclass choice defines the secondary identity:
-- **Berserker** — the most straightforward; Frenzy during Rage deals extra d6s, and Retaliation turns any damage taken into a free Reaction attack
-- **World Tree** — healing support during Rage; Vitality of the Tree grants Temp HP on Rage start and distributes Temp HP each turn
-- **Zealot** — divine energy on every Rage hit; Warrior of the Gods provides a healing pool to prevent death
-- **Shadow Gnawer** — shadow and darkness control; Creeping Fog teleports 30 ft as an action, Consume Darkness heals while in dim light/darkness
+- **Berserker** — damage amplification; Retaliation turns incoming hits into free Reaction attacks, rewarding a tank positioning
+- **World Tree** — party sustain engine; Vitality of the Tree distributes Temp HP to allies each turn while Raging
+- **Zealot** — divine energy on every Rage hit; Warrior of the Gods provides a healing pool that makes death nearly impossible while Enraged
+- **Shadow Gnawer** — mobility and darkness control; Creeping Fog teleports 30 ft as an action, Consume Darkness heals in dim light or darkness
 
 ---
 
