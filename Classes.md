@@ -4,7 +4,7 @@
 
 ---
 
-**Classes** · Artificer · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
@@ -152,6 +152,8 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 
 ## Artificer
 
+> Full Class See: [[Artificer]]
+
 *Masters of magical invention. Artificers use their genius to create wonders — and to turn those wonders into weapons.*
 
 The Artificer is a half-caster class that combines spellcasting with magical item creation and mechanical ingenuity.
@@ -178,7 +180,7 @@ The Artificer is a half-caster class that combines spellcasting with magical ite
 
 ---
 
-**Classes** · Artificer · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
