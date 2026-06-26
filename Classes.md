@@ -4,7 +4,7 @@
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]
 
 ---
 
@@ -273,8 +273,29 @@ The Sorcerer is a full spellcaster built around Charisma, Sorcery Points, and Me
 
 ##  Wizard
 
-**Ritual Adept** — Gained at Level 2. Cast any ritual spell you know without preparing it, as long as you have your spellbook.  
-**Scholar** — Gained at Level 2. Expertise in Arcana, History, Investigation, Medicine, Nature, or Religion.
+> Full Class See: [[Wizard]]
+
+*You studied it until it became part of you. That is the only magic that matters.*
+
+The Wizard is a full spellcaster built around Intelligence, the Spellbook, and the broadest spell list in the game. Arcane Recovery at Level 1 restores spell slots on Short Rest. Ritual Adept at Level 2 adds rotating free ritual spells. Scholar at Level 2 grants Expertise in one academic skill. The Wizard's core advantage is versatility: access to virtually every utility, control, and damage spell in the game.
+
+### Core Features
+
+- **Lvl 1** — Arcane Recovery · Spellcasting
+- **Lvl 2** — Ritual Adept · Scholar
+- **Lvl 5** — Memorize Spell
+
+### Subclasses
+
+- **[[Abjurer]]** — Arcane Ward · Projected Ward · Improved Abjuration
+- **[[Bladesinger]]** — Training in War and Song · Bladesong · Extra Attack · Song of Defense
+- **[[Conjurer]]** — Minor Conjuration · Benign Transposition · Focused Conjuration
+- **[[Diviner]]** — Portent · Expert Divination · The Third Eye
+- **[[Enchanter]]** — Hypnotic Gaze · Instinctive Charm · Split Enchantment
+- **[[Evoker]]** — Potent Cantrip · Sculpt Spells · Empowered Evocation
+- **[[Illusionist]]** — Improved Illusions · Phantasmal Creatures · Illusory Self
+- **[[Necromancer]]** — Grim Harvest · Undead Thralls · Inured to Undeath
+- **[[Transmuter]]** — Minor Alchemy · Transmuter's Stone · Master Transmuter
 
 ---
 
@@ -381,7 +402,7 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]
 
 ---
 
