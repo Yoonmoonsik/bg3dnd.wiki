@@ -87,6 +87,13 @@ You gain two Metamagic options. You gain additional options as you level.
 
 ---
 
+### Level 3
+
+**Sorcerous Origin**
+At Level 3, you choose a Sorcerous Origin — the source of the innate magic that runs through you. Your Origin defines your bonus spell list, passive features, and identity. See **Sorcerous Origins** below.
+
+---
+
 ### Level 5
 
 **Sorcerous Restoration**
