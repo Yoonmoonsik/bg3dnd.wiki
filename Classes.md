@@ -124,7 +124,7 @@ Three entirely new classes have been added to Baldur's Gate 3 — not reworks of
 
 ---
 
-## ![05_gunslinger](banners/05_gunslinger.svg)
+## Gunslinger
 
 > Full Class See: [[Gunslinger]]
 
@@ -152,7 +152,7 @@ Gunslingers are a full martial class built around **firearms**, the **Risk** res
 
 ---
 
-## ![06_illrigger](banners/06_illrigger.svg)
+## Illrigger
 
 *Knights, assassins, and terror-commandos of Hell. Illriggers carry out their archdevil's infernal will — commanding the battlefield through a unique Seal system.*
 
@@ -179,7 +179,7 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 
 ---
 
-## ![07_artificer](banners/07_artificer.svg)
+## Artificer
 
 *Masters of magical invention. Artificers use their genius to create wonders — and to turn those wonders into weapons.*
 
@@ -205,7 +205,7 @@ The Artificer is a half-caster class that combines spellcasting with magical ite
 
 ---
 
-## ![13_coming_soon](banners/13_coming_soon.svg)
+## Coming Soon
 
 | CLASS | STATUS |
 | :--- | :--- |
