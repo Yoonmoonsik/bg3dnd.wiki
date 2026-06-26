@@ -4,6 +4,10 @@
 
 ---
 
+**Classes** · Artificer · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+
+---
+
 ##  Barbarian
 
 **Primal Knowledge** — Gained at Level 3. Expands the Barbarian's skill options beyond pure combat.  
