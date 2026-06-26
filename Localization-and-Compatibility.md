@@ -56,4 +56,6 @@ The Spanish localization covers both **Castilian Spanish** and **Latin American 
 
 *For questions, bug reports, or compatibility issues, use the Comments section on mod.io or open an Issue on GitHub.*
 
+---
+
 ← [[Spells and Items]], ←←← [[Home]] →→→

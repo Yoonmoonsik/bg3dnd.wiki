@@ -68,4 +68,6 @@ The Spellslinger is a **hybrid caster-marksman** that uses Wizard cantrips as bo
 
 > *Other casters worry about losing concentration in melee. The Spellslinger doesn't have that problem — their best spells are delivered at the speed of a bullet, and enemy casters can't maintain theirs while being shot at.*
 
+---
+
 **[[Gunslinger]]**, [[High Roller]], [[Spellslinger]], [[White Hat]]

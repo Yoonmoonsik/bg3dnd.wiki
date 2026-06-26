@@ -109,4 +109,6 @@ College selection defines the secondary identity:
 - **Swords** — melee Bard with Blade Flourish maneuvers; Extra Attack at Level 6
 - **Valor** — martial Bard with full weapon and armor access; War Magic swaps attacks for cantrips
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

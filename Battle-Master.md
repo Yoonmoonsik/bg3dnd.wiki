@@ -67,4 +67,6 @@ The strength of the maneuver system is that it doesn't require choosing between 
 
 At higher levels, Know Your Enemy provides information that informs which maneuvers to prioritize: if you know a creature has a low Strength save, Trip Attack becomes more reliable. If they have high Constitution, avoid maneuvers that target that save.
 
+---
+
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

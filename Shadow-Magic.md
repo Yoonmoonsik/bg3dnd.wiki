@@ -70,4 +70,6 @@ Strength of the Grave provides a functional "second life" once per Long Rest —
 
 Eyes of the Dark's 2-Sorcery-Point Darkness spell creates obscured zones that the Shadow Sorcerer (with Darkvision 120ft) can operate inside freely. Casting spells from within Darkness zones creates Advantage on attack rolls against blinded creatures.
 
+---
+
 **[[Sorcerer]]**, [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]]

@@ -88,4 +88,6 @@ Subclass defines the combat identity:
 - **Devourer** — consume monster remains for stacking mutations; Synchronized Response lets the whole party chain Reactions off each other
 - **Occultist** — limited arcane spell access plus Arcane Interference to disrupt concentration; Mage Hunter converts incoming spell saves into offensive advantage
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

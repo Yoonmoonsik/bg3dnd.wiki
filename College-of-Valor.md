@@ -40,4 +40,6 @@ The College of Valor is the **martial generalist** Bard. Combat Inspiration chan
 
 War Magic at Level 6 creates an attack-and-cantrip turn: when you take the Attack action and get two attacks, you can fire one attack and replace the other with a Bard cantrip. This means *Vicious Mockery* or *Thunderclap* can fire alongside a sword swing in the same action. The combination of full martial kit (Medium Armor + Shield + Martial Weapons), Combat Inspiration's flexible timing, and War Magic's action economy makes the Valor Bard the most capable in direct fights.
 
+---
+
 **[[Bard]]**, [[College of Dance]], [[College of Glamour]], [[College of Lore]], [[College of Moon]], [[College of Swords]], [[College of Valor]]

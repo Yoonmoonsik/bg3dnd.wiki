@@ -46,4 +46,6 @@ Moonlight Step at Level 10 adds positioning utility: teleport as a Bonus Action 
 
 Pair with Primal Order: Warden for Medium Armor access. In human form the Warden Moon Druid has solid AC; in Wild Shape the Circle Forms Temp HP absorbs the rest.
 
+---
+
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

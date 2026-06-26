@@ -47,4 +47,6 @@ Divine Allegiance at Level 7 is a high-risk defensive reaction: redirect any dam
 
 *Compelled Duel* (always prepared) is the canonical Paladin control spell: force one creature to fight you or have Disadvantage on attacks against others, while preventing you from moving away. Pairs with Champion Challenge for complete zone lock.
 
+---
+
 **[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

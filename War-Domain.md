@@ -127,4 +127,6 @@ The War Domain is a **frontline martial Cleric** that fights alongside its party
 > *Short Rest recharges your War Priest points. Long Rest recharges your spells.*
 > *There is no downtime. There is only the next fight.*
 
+---
+
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

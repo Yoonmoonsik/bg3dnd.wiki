@@ -50,4 +50,6 @@ Aquatic Affinity at Level 6 doubles the Emanation from 5 feet to 10 feet — eff
 
 This subclass pairs well with Potent Spellcasting from Elemental Fury at Level 7, adding Wisdom modifier to Ray of Frost damage to complement the cold/lightning theme.
 
+---
+
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

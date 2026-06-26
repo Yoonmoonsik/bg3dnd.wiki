@@ -104,4 +104,6 @@ The Knowledge Domain is a **psychic controller and skill powerhouse** that rewar
 > *You need to know which ones to kill, which ones to charm, and which ones to ask nicely.*
 > *With the Knowledge Domain, you know all three before initiative is even rolled.*
 
+---
+
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

@@ -47,4 +47,6 @@ Trusty Mount is free Find Steed with no spell slot cost and Intelligence-based s
 
 Horse Lord at Level 9 provides out-of-combat mount sustainability: 2 × Rogue level TempHP per minute of care. At Level 9, that's 18 TempHP before each encounter. Not powerful in a burst sense, but ensures the mount enters combat durable.
 
+---
+
 **[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

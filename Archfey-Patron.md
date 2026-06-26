@@ -158,4 +158,6 @@ The Archfey Patron is a **mobile controller** that fights through positioning, c
 > *Your patron gave you the ability to be somewhere else at a moment's notice.*
 > *Use it. Constantly.*
 
+---
+
 **[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

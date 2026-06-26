@@ -52,4 +52,6 @@
 
 *For the full list of Origin Feats and General Feats, see [[Feats]].*
 
+---
+
 ← [[Races]], [[Spells and Items]] →

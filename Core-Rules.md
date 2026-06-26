@@ -98,4 +98,6 @@ Heavy weapons now require minimum ability scores to wield effectively.
 
 *These core changes affect the entire game — every class, every build, every encounter.*
 
+---
+
 ← [[Home]], [[Spell Scroll Restrictions]] →

@@ -104,4 +104,6 @@ The Way of Mercy is a **Ki-economy hybrid** that gives you genuine flexibility e
 
 > *The Mercy Monk never has a "wrong" Ki spend. Harm or heal — both are right. Which one is right depends on who needs it most.*
 
+---
+
 **[[Monk]]**, [[Way of Mercy]], [[Way of the Four Elements]], [[Way of the Kensei]], [[Way of the Open Hand]]

@@ -116,4 +116,6 @@ These four races are not selectable directly at character creation. Instead, cho
 - **Mental Discipline** — Resistance to psychic damage
 - **Severed from Dreams** — Immune to spells that require the target to dream
 
+---
+
 ← [[Feats]], [[Backgrounds]] →

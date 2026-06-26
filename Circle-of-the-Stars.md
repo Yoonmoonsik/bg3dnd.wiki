@@ -61,4 +61,6 @@ Cosmic Omen at Level 6 converts each Short Rest into a day's supply of +/- d6 re
 
 Twinkling Constellations at Level 10 upgrades Archer and Chalice from 1d8 to 2d8, and gives Dragon form flight. The flight is particularly notable — 20 feet hover while maintaining Resistance to all damage makes the Level 10 Dragon form a strong sustained defensive posture.
 
+---
+
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

@@ -48,4 +48,6 @@ Projected Ward at Level 6 converts the personal shield into a party-wide absorb.
 
 Improved Abjuration at Level 10 makes the Short Rest ward restoration automatic — no Abjuration spell cast required. Two Short Rests per Long Rest means the ward can fully restore twice per day, providing effectively triple the ward HP value across a full adventuring day.
 
+---
+
 **[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

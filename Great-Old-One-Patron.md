@@ -133,4 +133,6 @@ The Great Old One Patron is a **psychic debilitator** that wins by making enemie
 > *It asks: "What can my enemy no longer do?"*
 > *By Level 10, the answer is: whatever stat you chose. Completely.*
 
+---
+
 **[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

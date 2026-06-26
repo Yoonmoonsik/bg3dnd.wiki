@@ -44,4 +44,6 @@ Exceptional Training at Level 7 removes the need to spend a Bonus Action command
 
 **Beast of the Sky** is generally the strongest pick: it can reach flying enemies, attack from range, and reposition freely. **Beast of the Land** has the highest damage potential with two attacks at Level 11 via Bestial Fury.
 
+---
+
 **[[Ranger]]**, [[Beast Master]], [[Fey Wanderer]], [[Gloom Stalker]], [[Hollow Warden]], [[Hunter]], [[Swarm Keeper]], [[Winter Walker]]

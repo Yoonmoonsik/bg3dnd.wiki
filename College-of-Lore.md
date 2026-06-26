@@ -36,4 +36,6 @@ The College of Lore is the **knowledge and control** Bard. Cutting Words is a ve
 
 The real payoff is Magical Discoveries at Level 6, which mirrors Magical Secrets 4 levels early. Two spells from any class list opens enormous flexibility: *Counterspell* or *Shield* from Wizard, *Healing Word* from Cleric, *Conjure Animals* from Druid — whatever the party most needs. Combined with the base Bard's 3 skill choices plus Lore's 3 Bonus Proficiencies plus Expertise in 2 skills, the Lore Bard covers more of the skill check space than almost any other class.
 
+---
+
 **[[Bard]]**, [[College of Dance]], [[College of Glamour]], [[College of Lore]], [[College of Moon]], [[College of Swords]], [[College of Valor]]

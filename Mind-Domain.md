@@ -42,4 +42,6 @@ The Mind Domain is the **psychic control** Cleric. Psychic Feedback is a uniquel
 
 Psychic Force at Level 3 pairs with any Radiant or Psychic spell — *Guiding Bolt*, *Inflict Wounds* (Psychic version via spells), *Sacred Flame*, and others all trigger the bonus. Against melee-range enemies, this can add significant damage on spells you were casting anyway. Gestalt Anchor at Level 6 functions as a passive aura — the +2 bonus to Int/Wis/Cha saves applies to all allies within 10 feet without consuming any action.
 
+---
+
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

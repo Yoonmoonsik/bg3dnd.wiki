@@ -42,4 +42,6 @@ The World Tree Barbarian is the most **party-oriented** Primal Path. Vitality of
 
 Branches of the Tree at Level 6 adds Reaction-based positioning — pull an enemy 20 feet toward you, then zero their Speed. This prevents kiting and repositioning while your Rage is active. Battering Roots at Level 10 extends reach by 10 feet with Heavy or Versatile weapons, converting your Reckless Attack damage into both a reach advantage and a double mastery property — push or topple on top of whatever mastery you were already applying.
 
+---
+
 **[[Barbarian]]**, [[Berserker]], [[Shadow Gnawer]], [[World Tree]], [[Zealot]]

@@ -43,4 +43,6 @@ The Death Domain is the **necromantic offensive** Cleric subclass. Reaper at Lev
 
 Inescapable Destruction at Level 6 removes the ceiling on Necrotic damage against resistant creatures — monsters with Necrotic resistance (many undead, devils, and death-adjacent creatures) take full damage from your spells. Combined with *Blight* at Level 9 (4d6 direct damage Necrotic) and *Vampiric Touch* at Level 7 (self-healing Necrotic melee), the Death Domain Cleric functions as a sustained Necrotic damage dealer while maintaining the Cleric's spell support role.
 
+---
+
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

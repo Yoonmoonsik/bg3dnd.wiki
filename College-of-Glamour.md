@@ -40,4 +40,6 @@ Mantle of Inspiration is one of the strongest Bardic Inspiration uses in the gam
 
 Mantle of Majesty at Level 6 converts *Command* into a sustained Bonus Action loop — one cast per turn for a minute, no spell slots required. Against Charmed creatures (which you can reliably create via Beguiling Magic), those *Command* saves auto-fail.
 
+---
+
 **[[Bard]]**, [[College of Dance]], [[College of Glamour]], [[College of Lore]], [[College of Moon]], [[College of Swords]], [[College of Valor]]

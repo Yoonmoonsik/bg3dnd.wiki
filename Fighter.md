@@ -110,4 +110,6 @@ Subclass defines the secondary identity:
 - **Viking** — harsh-land survivability and bonus damage with mastery weapons
 - **Arcane Archer** — magical arrow effects attached to physical ranged attacks
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

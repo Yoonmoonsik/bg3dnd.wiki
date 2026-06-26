@@ -104,4 +104,6 @@ Subclass defines the secondary identity:
 - **Frost** — Cold-identity subclass; Cold damage bonus + Resistance + icy terrain control
 - **Storm** — Lightning/Thunder identity with mobility and reactive damage
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

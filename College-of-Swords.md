@@ -41,4 +41,6 @@ The College of Swords is the **melee martial** Bard. Blade Flourish at Level 3 i
 
 With Font of Inspiration at Level 5 recovering uses on Short Rest, Blade Flourish is available throughout a dungeon rather than rationed per Long Rest. The Swords Bard functions as a secondary melee combatant with the Bard spell list as backup — less spell power than Lore, more damage than Dance, more martial options than Glamour.
 
+---
+
 **[[Bard]]**, [[College of Dance]], [[College of Glamour]], [[College of Lore]], [[College of Moon]], [[College of Swords]], [[College of Valor]]

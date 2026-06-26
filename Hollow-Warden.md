@@ -50,4 +50,6 @@ Hungering Might at Level 7 adds Wisdom modifier to Constitution saves — one of
 
 Rot and Violence at Level 11 creates a Frightened damage synergy: apply Frightened (via Wrathful Smite or Spirit Guardians), then deal Wisdom modifier bonus damage to all Frightened targets. Combined with Menacing Aura spreading Frightened to nearby creatures, this creates an aura loop in dense combat.
 
+---
+
 **[[Ranger]]**, [[Beast Master]], [[Fey Wanderer]], [[Gloom Stalker]], [[Hollow Warden]], [[Hunter]], [[Swarm Keeper]], [[Winter Walker]]

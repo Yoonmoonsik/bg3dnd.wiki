@@ -63,4 +63,6 @@ What defines the Battle Smith:
 - **Extra Attack at Level 5** — two attacks plus Steel Defender on the same turn
 - **Arcane Jolt at Level 9** — on any hit, choose +2d6 force damage OR restore 2d6 HP to a nearby ally; the choice is made after you see the result
 
+---
+
 **[[Artificer]]**, [[Alchemist]], [[Armorer]], [[Artillerist]], [[Battle Smith]]

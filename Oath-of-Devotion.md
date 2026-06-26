@@ -46,4 +46,6 @@ Aura of Devotion at Level 7 provides blanket Charmed immunity. Charmed is one of
 
 The Oath Spells cover utility and protection: *Shield of Faith* (+2 AC Concentration), *Aid* (increases HP maximum for three creatures), *Beacon of Hope* (grants Advantage on Wisdom saves + death saves), and *Freedom of Movement* (immunity to difficult terrain and slowing effects). These provide flexible battlefield support without relying on nova burst damage.
 
+---
+
 **[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

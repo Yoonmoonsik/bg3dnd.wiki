@@ -95,4 +95,6 @@ Subclass defines the secondary identity:
 - **Beast Master** — Companion-based action economy; Beast acts independently each turn
 - **Swarm Keeper** — Swarm-based forced movement and flying speed
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

@@ -97,4 +97,6 @@ The Undead Patron is a **Charisma-based control and necrotic striker** that beco
 
 > *Fear up. Resistance down. Death floors raised. And at the end of it all, immunity to the thing that should have killed you.*
 
+---
+
 **[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

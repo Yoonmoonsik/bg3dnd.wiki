@@ -49,4 +49,6 @@ War Magic at Level 7 is the first opportunity to blend melee and spellcasting in
 
 Eldritch Strike at Level 10 creates a setup sequence: hit with a weapon, then cast a spell targeting the same creature — they roll their save at Disadvantage. Pair with *Hold Person* (Paralyzed on save failure) or *Slow* (halved speed, reduced actions on save failure) for maximum impact on a single target.
 
+---
+
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

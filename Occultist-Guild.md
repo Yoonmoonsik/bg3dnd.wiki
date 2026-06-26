@@ -46,4 +46,6 @@ The Occultist Guild is the **anti-caster specialist** of the three guilds. Arcan
 
 Mage Hunter at Level 7 also gives personal resilience: Advantage on all spell saving throws means the Occultist is the most durable monster hunter against magical enemies. The limited spellcasting (Intelligence-based, Abjuration/Evocation focused) provides utility and defense while staying true to the martial identity.
 
+---
+
 **[[Monster Hunter]]**, [[Carver Guild]], [[Devourer Guild]], [[Occultist Guild]]

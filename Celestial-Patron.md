@@ -111,4 +111,6 @@ The Celestial Patron is a **radiant support Warlock** that brings healing and pr
 > *It gives you both — and a Bonus Action economy to use them at the same time.*
 > *Your patron is a being of light. You fight like it.*
 
+---
+
 **[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

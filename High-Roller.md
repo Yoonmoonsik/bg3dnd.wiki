@@ -64,4 +64,6 @@ The High Roller is a **variance-embracing striker** that turns the base Gunsling
 
 > *Other Gunslingers spend Risk Dice carefully. The High Roller spends them fast, earns them back, and doubles down every time the odds are even close to fair.*
 
+---
+
 **[[Gunslinger]]**, [[High Roller]], [[Spellslinger]], [[White Hat]]

@@ -92,4 +92,6 @@ The Way of the Open Hand is a **battlefield controller** that turns every Flurry
 > *The Open Hand Monk doesn't ask: "How much damage did I deal?"*
 > *It asks: "How much damage did my positioning enable?"*
 
+---
+
 **[[Monk]]**, [[Way of Mercy]], [[Way of the Four Elements]], [[Way of the Kensei]], [[Way of the Open Hand]]

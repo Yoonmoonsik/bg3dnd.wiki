@@ -55,4 +55,6 @@ What defines the Armorer:
 - **Extra Attack at Level 5** — the only Artificer Specialist that competes with full martials on attack action output
 - **Armorer Spells** give control, damage, and evasion without spending prepared slots
 
+---
+
 **[[Artificer]]**, [[Alchemist]], [[Armorer]], [[Artillerist]], [[Battle Smith]]

@@ -58,4 +58,6 @@ Curving Shot at Level 7 reduces wasted shots: miss on one target, redirect to an
 
 Magic Arrow ensures that at Level 7, every arrow bypasses nonmagical resistance — relevant for enemies immune to nonmagical attacks. Combined with Arcane Shots, this makes the Arcane Archer effective even against physically resistant enemies.
 
+---
+
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

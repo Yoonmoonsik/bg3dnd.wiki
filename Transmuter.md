@@ -54,4 +54,6 @@ Master Transmuter at Level 10 is the subclass's emergency tool: Panacea removes 
 
 The tradeoff is that you destroy your Transmuter's Stone on use, resetting to a Long Rest cooldown. The strategic question is when to hold the stone vs. consume it — a daily buff for the whole day, or a single overwhelming use when the moment demands.
 
+---
+
 **[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

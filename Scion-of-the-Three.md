@@ -47,4 +47,6 @@ Dread Allegiance lets you choose your defensive and utility identity at Level 3.
 
 Strike Fear at Level 9 creates a persistent Frightened control loop. Apply Terrify with Cunning Strike → target is Frightened (Disadvantage on attacks, can't move toward you) → Advantage on all your attacks against them. Combined with Bloodthirst (Reaction attack) and the Frightened Advantage, the Level 9 Scion delivers reliable damage without Cunning Action Hide.
 
+---
+
 **[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

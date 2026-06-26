@@ -49,4 +49,6 @@ Bend Luck at Level 6 is a consistent 2-Sorcery-Point investment for ±1d4 on any
 
 Controlled Chaos at Level 11 removes the worst Wild Magic Surge outcomes — rolling twice and choosing the better result filters out the most catastrophic effects while preserving the beneficial ones.
 
+---
+
 **[[Sorcerer]]**, [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]]

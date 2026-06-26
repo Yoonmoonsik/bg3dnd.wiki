@@ -132,4 +132,6 @@ The Hexblade is a **Charisma-first melee striker** with strong curse-based debuf
 
 > *The more Charisma you stack, the more Hex you cast. The more you cast, the more you drain. The more you drain, the longer you survive. Everything feeds everything.*
 
+---
+
 **[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

@@ -59,4 +59,6 @@ Defensive Tactics at Level 7 has three solid options:
 
 Superior Hunter's Prey at Level 11 turns Hunter's Mark into a chain: hit the marked target for Hunter's Mark extra damage, then deal that same dice to any other creature within 30 feet. This doubles the value of Hunter's Mark in any fight with at least two enemies.
 
+---
+
 **[[Ranger]]**, [[Beast Master]], [[Fey Wanderer]], [[Gloom Stalker]], [[Hollow Warden]], [[Hunter]], [[Swarm Keeper]], [[Winter Walker]]

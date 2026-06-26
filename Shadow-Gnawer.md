@@ -41,4 +41,6 @@ The Shadow Gnawer is the **battlefield control** Barbarian. Shadow Smoke at Leve
 
 Creeping Fog at Level 6 gives the Barbarian something they usually lack: mobility without provoking Opportunity Attacks. Teleport 30 feet, attack, then Shadow Smoke follows you to the new position. Consume Darkness at Level 10 provides sustain — if you're fighting in dim light or darkness (which Shadow Smoke naturally creates around you), you heal every Bonus Action while Raging.
 
+---
+
 **[[Barbarian]]**, [[Berserker]], [[Shadow Gnawer]], [[World Tree]], [[Zealot]]

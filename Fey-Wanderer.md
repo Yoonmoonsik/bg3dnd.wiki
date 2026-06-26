@@ -53,4 +53,6 @@ Beguiling Twist at Level 7 provides blanket Charmed and Frightened immunity — 
 
 Misty Wanderer at Level 11 gives free teleportation equal to Wisdom modifier — at 20 Wisdom, that's 5 free Misty Steps per Long Rest. Combined with Roving (+15 ft Speed) and the Ranger's medium-armor mobility, the Fey Wanderer is one of the most mobile subclasses at high levels.
 
+---
+
 **[[Ranger]]**, [[Beast Master]], [[Fey Wanderer]], [[Gloom Stalker]], [[Hollow Warden]], [[Hunter]], [[Swarm Keeper]], [[Winter Walker]]

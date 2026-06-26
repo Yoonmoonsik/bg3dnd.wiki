@@ -76,4 +76,6 @@ Subclass defines the secondary identity:
 - **Necromancer** — Undead army building with improved undead thralls
 - **Transmuter** — Adaptive combat buffs via Transmuter's Stone
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

@@ -45,4 +45,6 @@ The College of Moon is the **primal support** Bard. Moon's Inspiration creates a
 
 Lunar Vitality amplifies healing spells — spend a Bardic Inspiration die when casting any healing spell to add the die's result to HP restored plus give 10-foot speed. This isn't a replacement for dedicated healing; it's an amplifier that makes *Healing Word* or *Mass Cure Wounds* noticeably more effective on the turns you have Inspiration to spend. Blessings of Moonlight at Level 6 gives always-prepared *Moonbeam* with bonus healing on cast, completing the nature-healer identity.
 
+---
+
 **[[Bard]]**, [[College of Dance]], [[College of Glamour]], [[College of Lore]], [[College of Moon]], [[College of Swords]], [[College of Valor]]

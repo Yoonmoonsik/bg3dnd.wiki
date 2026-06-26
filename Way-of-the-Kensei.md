@@ -129,4 +129,6 @@ The Way of the Kensei is a **precision weapon striker** that combines the Monk's
 > *The Kensei is the most equipment-dependent Monk — but also the one that gets the most out of a good weapon.*
 > *Find your weapon. Designate it. Sharpen it. And use it until there's nothing left to cut.*
 
+---
+
 **[[Monk]]**, [[Way of Mercy]], [[Way of the Four Elements]], [[Way of the Kensei]], [[Way of the Open Hand]]

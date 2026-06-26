@@ -45,4 +45,6 @@ The College of Dance is the **mobile melee Bard**. Dazzling Footwork at Level 3 
 
 Extra Attack at Level 6 gives the Dance Bard two attacks plus Agile Strikes, creating a hybrid casting-and-melee turn structure. Inspiring Movement turns movement into a group benefit: spend one Inspiration die to move you and an ally simultaneously without Opportunity Attacks.
 
+---
+
 **[[Bard]]**, [[College of Dance]], [[College of Glamour]], [[College of Lore]], [[College of Moon]], [[College of Swords]], [[College of Valor]]

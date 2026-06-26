@@ -45,4 +45,6 @@ The Intelligence-based spellcasting creates a stat split: Rogues typically maxim
 
 Enchantment spells like Charm Person and Hold Person pair well with Sneak Attack: a charmed or paralyzed target creates automatic Advantage on melee attacks, guaranteeing Sneak Attack without needing an ally adjacent.
 
+---
+
 **[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

@@ -170,4 +170,6 @@ The pinnacle Blade Warlock Invocation. Enhances your Pact weapon attacks with ad
 *For the full Warlock class breakdown, see [[Warlock]].*
 *For Patron-specific features, see [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]].*
 
+---
+
 ← [[Warlock]], [[Archfey Patron]] →

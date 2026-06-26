@@ -85,4 +85,6 @@ The Fiend Patron is a **sustain-through-combat Warlock** that grows tankier the 
 > *The Fiend Patron doesn't need careful resource management to survive.*
 > *It needs enemies to die near it. The deal handles the rest.*
 
+---
+
 **[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

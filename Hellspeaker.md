@@ -68,4 +68,6 @@ The Hellspeaker is a **social-combat hybrid** that wins fights before they fully
 > *Other Illriggers mark their targets and destroy them.*
 > *The Hellspeaker marks theirs and makes them wish they'd surrendered.*
 
+---
+
 **[[Illrigger]]**, [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]

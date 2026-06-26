@@ -60,4 +60,6 @@ Psychic Veil at Level 9 provides 1-hour Invisibility as a Magic action — this 
 
 Psychic Teleportation costs a Psionic Die but provides on-demand teleportation as a Bonus Action — escape grapples, reach elevated targets, or reposition after Sneak Attack from unexpected angles.
 
+---
+
 **[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

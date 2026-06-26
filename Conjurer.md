@@ -42,4 +42,6 @@ Benign Transposition at Level 6 provides on-demand teleportation that recharges 
 
 Focused Conjuration is one of the strongest Level 10 features in any Wizard subclass: unconditional Concentration immunity while maintaining a Conjuration spell means you never have to make Concentration checks for those spells. Conjure Elemental (Level 5), Summon Greater Demon, or Animate Objects become permanent-until-ended rather than conditional.
 
+---
+
 **[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

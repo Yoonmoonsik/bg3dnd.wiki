@@ -55,4 +55,6 @@ The cantrip from each land type effectively gives the Circle of the Land a bonus
 
 Nature's Ward at Level 10 provides both defensive immunity (Poison) and a resistance that matches the offensive damage type you're focused on — a Land Druid hitting with Fire Bolt (Arid) also gets Fire Resistance, adding survivability in the same niche they're attacking.
 
+---
+
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

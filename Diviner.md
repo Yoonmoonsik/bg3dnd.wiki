@@ -50,4 +50,6 @@ Expert Divination at Level 6 creates a slot-recovery loop: casting Divination sp
 
 The Third Eye at Level 10 is a permanent always-on benefit. See Invisibility is the most universally impactful: invisible creatures (including Rogue Invisible, Darkness zones, and stealth attackers) are visible to you automatically, without requiring action.
 
+---
+
 **[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

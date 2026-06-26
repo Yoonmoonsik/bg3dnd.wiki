@@ -104,4 +104,6 @@ Subclass defines the secondary role:
 - **Circle of the Stars** — three distinct buff forms via Starry Form; Cosmic Omen manipulates rolls each Short Rest
 - **Circle of the Unbroken** — melee caster using Shillelagh as spellcasting focus; Extra Attack at Level 6, War Magic at Level 10
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

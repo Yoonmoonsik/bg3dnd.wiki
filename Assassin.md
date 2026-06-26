@@ -44,4 +44,6 @@ Roving Aim at Level 9 removes the last downside of the Assassin's core toolkit. 
 
 Assassin's Tools supports non-combat applications: Disguise Self for infiltration, Poisoner's Kit for coating weapons with contact poison before encounters.
 
+---
+
 **[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

@@ -55,4 +55,6 @@ Fungal Infestation at Level 6 is highly situational but powerful in the right en
 
 Spreading Spores at Level 10 converts the single-target Halo reaction into a persistent zone. Place it on a chokepoint or on top of a grappled enemy for repeated forced saves each turn — no Reaction required from that point on.
 
+---
+
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

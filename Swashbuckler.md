@@ -44,4 +44,6 @@ Rakish Audacity's Initiative bonus (Charisma modifier) stacks with Dexterity for
 
 Panache at Level 9 converts Charisma into a battlefield control tool. Against a hostile target, a successful contested Persuasion check forces the enemy to focus on you (Disadvantage on attacks against anyone else) without spending any combat resources. Against non-hostile targets, it applies the Charmed condition — valuable for social encounters or redirecting neutral creatures.
 
+---
+
 **[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

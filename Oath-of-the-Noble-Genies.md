@@ -51,4 +51,6 @@ The Genie Spells list is notable for Utility access: *Mirror Image* at Level 5 p
 
 Aura of Elemental Shielding at Level 7 is an exceptional party defensive feature: Resistance to all five common elemental damage types (Acid, Cold, Fire, Lightning, Thunder) for every ally within 10 feet. Many high-damage spell AOEs use these types. Combined with the base Aura of Protection at Level 6, the Noble Genies Paladin provides extraordinary defensive utility.
 
+---
+
 **[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

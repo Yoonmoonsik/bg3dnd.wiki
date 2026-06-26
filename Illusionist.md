@@ -43,4 +43,6 @@ Phantasmal Creatures at Level 6 gives two free summons per Long Rest — no spel
 
 Illusory Self at Level 10 is the subclass's defensive centerpiece: automatic miss on one attack as a Reaction, with multiple charges. With its multiple interrupts (up to 6 based on the passive data), the Illusionist can negate 6 attacks per Long Rest. Against a boss with 4 attacks per round, this is meaningful damage negation: the Illusionist cannot be hit by those attacks without charges being expended first.
 
+---
+
 **[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

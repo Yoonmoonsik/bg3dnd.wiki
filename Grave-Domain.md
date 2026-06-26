@@ -111,4 +111,6 @@ The Grave Domain is a **battlefield controller disguised as a support Cleric**. 
 
 The Grave Domain rewards players who **read the battlefield** — who to mark, when to intervene, when to let death do its work naturally.
 
+---
+
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

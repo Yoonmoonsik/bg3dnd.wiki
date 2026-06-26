@@ -53,4 +53,6 @@ What defines the Alchemist:
 - **Alchemist Spells** cover healing, debuff, and control — Mass Healing Word at Level 9 is one of the strongest party-wide recovery tools in the game
 - **Alchemical Savant** applies to healing and Acid/Fire/Poison damage, making every relevant spell roll +Int
 
+---
+
 **[[Artificer]]**, [[Alchemist]], [[Armorer]], [[Artillerist]], [[Battle Smith]]

@@ -46,4 +46,6 @@ Draconic Lore's Expertise in History is a minor utility boost, but the real draw
 
 Draconic Magic at Level 10 is the defining upgrade: you can now cast spells while in Dragon Shape. Standard Wild Shape prevents spellcasting, which means Druids normally choose between casting and transforming. Draconic Magic removes that tradeoff — you can stay in Dragon Shape for the AC and form bonuses while maintaining full spell access. Pair with Primal Order: Warden for Medium Armor base AC, then add the Level 10 +2 AC bonus in dragon form.
 
+---
+
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

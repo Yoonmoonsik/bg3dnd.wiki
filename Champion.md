@@ -48,4 +48,6 @@ Heroic Warrior at Level 10 gives Heroic Inspiration every turn. Heroic Inspirati
 
 Additional Fighting Style at Level 7 doubles the passive bonuses from the Fighting Style system. Common picks: Defense (+1 AC while armored) or Protection (Reaction shield for nearby allies).
 
+---
+
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

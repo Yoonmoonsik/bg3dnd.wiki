@@ -107,4 +107,6 @@ Subclass defines the secondary identity:
 - **Scion of the Three** — Intelligence-based death god affiliation; Frightened synergy
 - **Highway Rider** — Firearms + mounted combat; Intelligence-based steed and ranged dominance
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

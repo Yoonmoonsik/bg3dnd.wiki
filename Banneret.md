@@ -47,4 +47,6 @@ Rallying Surge at Level 10 is the defining feature: when you use Action Surge, y
 
 The Banneret rewards Strength + Charisma builds — two stats it would use simultaneously from Strength (attacks and Saving Throws) and Charisma (Group Recovery and Rallying Surge scaling).
 
+---
+
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

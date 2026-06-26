@@ -113,4 +113,6 @@ Subclass defines the combat identity:
 - **Four Elements** — elemental attacks convert Ki into spell-like ranged and area damage
 - **Kensei** — weapon-based Monk with attack and damage bonuses on chosen weapons
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

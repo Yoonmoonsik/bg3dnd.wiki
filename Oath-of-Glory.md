@@ -48,4 +48,6 @@ The Oath of Glory Spells are particularly strong. *Magic Weapon* scales any weap
 
 Aura of Alacrity at Level 7 provides a flat speed increase to every ally in range each turn — in practice, this makes the Glory Paladin the fastest melee combatant in the party while also speeding up everyone who stays nearby.
 
+---
+
 **[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

@@ -68,4 +68,6 @@ The Painkiller is a **precision striker and party accelerator** that maximizes s
 > *The Painkiller doesn't gamble on damage rolls.*
 > *It calculates the result — then delivers it.*
 
+---
+
 **[[Illrigger]]**, [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]

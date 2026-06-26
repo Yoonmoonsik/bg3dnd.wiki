@@ -37,4 +37,6 @@ The Berserker is the **purest damage-focused** Barbarian subclass. Frenzy at Lev
 
 Mindless Rage at Level 6 closes a key Barbarian vulnerability — mind control and fear effects that would end Rage or waste turns. Retaliation at Level 10 is a free melee hit any time something damages you within 5 feet, turning the Barbarian's tendency to absorb hits into consistent output. In a fight where you're tanking multiple attacks, that's a free Reaction attack on nearly every round.
 
+---
+
 **[[Barbarian]]**, [[Berserker]], [[Shadow Gnawer]], [[World Tree]], [[Zealot]]

@@ -43,4 +43,6 @@ Dampen Elements at Level 6 is the defining reactive feature: as a Reaction, gran
 
 The nature spell list gives access to control options outside the core Cleric list: *Plant Growth* (difficult terrain in a 100-foot radius), *Spike Growth* (8d4 per 5 ft of movement), and *Grasping Vine* (pull creatures toward a position) fill roles the standard Cleric spell list doesn't cover.
 
+---
+
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

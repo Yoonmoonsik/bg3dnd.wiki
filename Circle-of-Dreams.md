@@ -48,4 +48,6 @@ Hearth of Moonlight and Shadow at Level 6 provides a free Short Rest on demand. 
 
 Hidden Paths at Level 10 adds tactical teleportation. The Bonus Action teleport is personal; the Action teleport moves an ally — useful for repositioning a grappled or flanked party member. With high Wisdom, you get multiple uses per Long Rest, making it a regular tool rather than a once-per-day emergency.
 
+---
+
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

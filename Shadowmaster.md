@@ -74,4 +74,6 @@ The Shadowmaster is a **single-target elimination specialist** that locks down i
 > *The Shadowmaster doesn't chase its targets.*
 > *It marks them — and waits for them to understand there's no way out.*
 
+---
+
 **[[Illrigger]]**, [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]

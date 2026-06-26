@@ -49,4 +49,6 @@ The Elemental Resistance option (1 Sorcery Point for 1 hour) is extremely cost-e
 
 Dragon Wings at Level 11 is the subclass capstone: 10 minutes of flight that recharges on Long Rest. Not the most impactful Level 11 feature compared to other subclasses' sustained benefits, but vertical mobility is powerful in BG3's multi-level dungeon design.
 
+---
+
 **[[Sorcerer]]**, [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]]

@@ -41,4 +41,6 @@ Resistance to both Lightning and Thunder from Heart of the Storm covers the two 
 
 Storm's Fury at Level 11 turns every incoming melee attack into a potential Strength save or 20-foot push. Against melee-focused enemies, this creates a feedback loop: they approach to attack, get dealt Sorcerer-level Lightning damage and pushed back 20 feet. Combined with Tempestuous Magic (reposition after cast), the Storm Sorcerer maintains extreme positional control.
 
+---
+
 **[[Sorcerer]]**, [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]]

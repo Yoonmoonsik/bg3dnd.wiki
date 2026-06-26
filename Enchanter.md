@@ -46,4 +46,6 @@ Split Enchantment at Level 10 doubles all single-target Enchantment spells. Hold
 
 The Enchanter functions best in encounters with multiple dangerous humanoids or creatures vulnerable to Wisdom saves. Against targets with low Wisdom modifiers, the Enchantment spell list is effectively auto-success territory.
 
+---
+
 **[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

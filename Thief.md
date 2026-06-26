@@ -41,4 +41,6 @@ Second-Story Work gives full Climb Speed — no difficult terrain penalties when
 
 Supreme Sneak at Level 9 gives the Thief the best stealth re-entry: Hide as a Bonus Action after each attack (on turns where you use Cunning Action for Dash or Withdraw rather than Hide). Combined with Stealth Advantage on half-Speed movement, the Thief can maintain stealth positioning turn-to-turn more reliably than any other subclass.
 
+---
+
 **[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

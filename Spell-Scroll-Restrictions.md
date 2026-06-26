@@ -142,4 +142,6 @@ Scrolls have weight again. Plan accordingly.
 
 *For related mechanics, see [[Core Rules]] and [[Spells and Items]].*
 
+---
+
 ← [[Core Rules]], [[Classes]] →

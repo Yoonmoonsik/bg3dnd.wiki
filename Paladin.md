@@ -116,4 +116,6 @@ Channel Oath at Level 3 (Short Rest recovery) and the subclass oath features def
 - **Crown** — loyalty and defense-focused, Turn the Tide heals
 - **Oathbreaker** — necromantic inversion; Aura of Hate adds Charisma to undead and fiend damage
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

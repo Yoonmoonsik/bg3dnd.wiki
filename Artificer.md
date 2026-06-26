@@ -98,4 +98,6 @@ Subclass defines the combat identity:
 - **Artillerist** — Eldritch Cannon summon provides persistent damage independent of your action; Arcane Firearm adds a bonus die to any spell cast through it
 - **Battle Smith** — Steel Defender companion acts independently each turn; Arcane Jolt converts hits into healing for allies or bonus damage
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

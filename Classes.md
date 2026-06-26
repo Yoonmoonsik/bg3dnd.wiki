@@ -416,6 +416,8 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 
 - **Psion** — A full psionic class. Planned once an official version is published.
 
+---
+
 **Classes**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
 
 ← [Spell Scroll Usage Restrictions](https://github.com/Yoonmoonsik/dnd55e/wiki/Spell-Scroll-Restrictions), [[Weapon Mastery]] →

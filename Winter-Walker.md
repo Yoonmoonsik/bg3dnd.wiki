@@ -53,4 +53,6 @@ Fortifying Soul at Level 7 is a party heal scaled to Wisdom modifier: at 20 Wisd
 
 Chilling Retribution at Level 11 is the subclass's premium defensive tool: a Reaction Stun on an attack that hits you. Stunned for 2 turns is an extremely powerful condition — Stunned creatures automatically fail Strength and Dexterity saves, lose their action, and grant Advantage to attackers. On a failed Wisdom save, this effectively removes the attacker from combat for two turns.
 
+---
+
 **[[Ranger]]**, [[Beast Master]], [[Fey Wanderer]], [[Gloom Stalker]], [[Hollow Warden]], [[Hunter]], [[Swarm Keeper]], [[Winter Walker]]

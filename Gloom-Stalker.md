@@ -55,4 +55,6 @@ Iron Mind at Level 7 fills one of the Ranger's natural defensive gaps: Wisdom sa
 
 Stalker's Flurry at Level 11 makes the Dreadful Strike a consistent fear tool: 2d8 Psychic + Wisdom save or Frightened. Against enemies with low Wisdom, this creates a persistent Frightened loop when the Gloom Stalker maintains Hunter's Mark on a primary target.
 
+---
+
 **[[Ranger]]**, [[Beast Master]], [[Fey Wanderer]], [[Gloom Stalker]], [[Hollow Warden]], [[Hunter]], [[Swarm Keeper]], [[Winter Walker]]

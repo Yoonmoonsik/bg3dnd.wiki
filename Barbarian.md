@@ -117,4 +117,6 @@ Subclass choice defines the secondary identity:
 - **Zealot** — divine energy on every Rage hit; Warrior of the Gods provides a healing pool that makes death nearly impossible while Enraged
 - **Shadow Gnawer** — mobility and darkness control; Creeping Fog teleports 30 ft as an action, Consume Darkness heals in dim light or darkness
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

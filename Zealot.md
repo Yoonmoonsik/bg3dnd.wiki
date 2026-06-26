@@ -43,4 +43,6 @@ The Zealot is the **most durable** Primal Path. Warrior of the Gods at Level 3 g
 
 Divine Fury's damage scales with Barbarian level — half your level as a flat bonus on top of 1d6, so at Level 11 that's 1d6+5 Radiant or Necrotic on every Rage turn's first hit. Fanatical Focus at Level 6 adds Rage Damage bonus to all saves while Raging, covering the Barbarian's traditionally weak save profile. Zealous Presence at Level 10 is a powerful party-wide buff that lets the Zealot function as both tank and force multiplier for a round.
 
+---
+
 **[[Barbarian]]**, [[Berserker]], [[Shadow Gnawer]], [[World Tree]], [[Zealot]]

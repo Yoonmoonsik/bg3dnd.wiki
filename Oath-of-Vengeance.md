@@ -43,4 +43,6 @@ The Oath of Vengeance is the **highest single-target damage** Paladin. Vow of En
 
 Relentless Avenger at Level 7 adds zone control to the Opportunity Attack: hit them when they try to move away, reduce their Speed to 0, and your movement increases next turn. This prevents kiting while enabling pursuit. Paired with the Hold Person/Paralyzed combo, enemies that try to flee after breaking a save find they can't.
 
+---
+
 **[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

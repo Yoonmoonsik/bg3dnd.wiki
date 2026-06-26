@@ -117,4 +117,6 @@ The Life Domain is a **dedicated healer** that makes every healing action return
 > *Every ally is harder to kill. Every fall is recoverable. Every fight goes longer because you're there.*
 > *That's not passive. That's the most aggressive thing a Cleric can do.*
 
+---
+
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

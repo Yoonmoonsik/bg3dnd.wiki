@@ -56,4 +56,6 @@ Writhing Tide at Level 7 gives flying on demand for a full turn — useful for r
 
 Mighty Swarm at Level 11 upgrades all three options: more damage, auto-Prone on moved targets, and Restrained as a new condition on failed saves. Restrained reduces Speed to 0, imposes Disadvantage on attack rolls, and gives Advantage on attack rolls against the target — making it one of the strongest control conditions in the game.
 
+---
+
 **[[Ranger]]**, [[Beast Master]], [[Fey Wanderer]], [[Gloom Stalker]], [[Hollow Warden]], [[Hunter]], [[Swarm Keeper]], [[Winter Walker]]

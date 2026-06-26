@@ -145,4 +145,6 @@ Subclass defines the secondary identity:
 - **Spellslinger** — INT-based Wizard spell access layered on the martial chassis; Spellshot swaps one attack per turn for a cantrip
 - **White Hat** — party protector; Lay Down the Law fires a ranged Reaction attack when an ally is hit, granting TempHP equal to the Risk Die roll
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

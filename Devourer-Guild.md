@@ -38,4 +38,6 @@ The Devourer Guild is the most **mechanically unique** of the three guilds. Tran
 
 Gnawing Hunger at Level 10 turns every successful melee attack into 6 Temporary HP, creating a self-sustaining combat loop: you hit, you absorb, you counter through Studied Response, and the Reaction hit also generates HP. Combined with Expert Strike adding Intelligence to every damage roll, the Devourer eventually has a continuously renewing health buffer from melee combat alone.
 
+---
+
 **[[Monster Hunter]]**, [[Carver Guild]], [[Devourer Guild]], [[Occultist Guild]]

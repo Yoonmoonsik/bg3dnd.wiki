@@ -41,4 +41,6 @@ The Carver Guild is the **armored frontliner** of the three Monster Hunter Guild
 
 True Grit at Level 7 pairs naturally with the base class's Studied Response: you can stand in melee against fear-inducing creatures without flinching, and still counter their attacks with Reaction strikes. Terrorize the Terrors at Level 10 makes those Reaction strikes carry a fear proc, completing a loop — you hit them, Reaction-attack them, and now they might be Frightened on top of having Disadvantage.
 
+---
+
 **[[Monster Hunter]]**, [[Carver Guild]], [[Devourer Guild]], [[Occultist Guild]]

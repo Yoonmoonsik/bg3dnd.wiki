@@ -52,4 +52,6 @@ What defines the Artillerist:
 - **Explosive Cannon** at Level 9 — escalates cannon output significantly
 - **Artillerist Spells** emphasize raw damage: Scorching Ray, Fireball, Conjure Barrage
 
+---
+
 **[[Artificer]]**, [[Alchemist]], [[Armorer]], [[Artillerist]], [[Battle Smith]]

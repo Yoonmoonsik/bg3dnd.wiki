@@ -49,4 +49,6 @@ The Oathbreaker Spell list supports the necromantic theme: *Animate Dead* at Lev
 
 Control Undead allows you to convert enemy undead into allies mid-combat — using the battlefield's own constructs against it.
 
+---
+
 **[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

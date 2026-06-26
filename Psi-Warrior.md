@@ -57,4 +57,6 @@ Telekinetic Thrust at Level 7 adds significant utility — after hitting with Ps
 
 Guarded Mind at Level 10 provides passive Psychic resistance and mental condition immunity — Charmed and Frightened are two of the most disruptive conditions in the game, and blanket immunity prevents both from affecting your combat performance.
 
+---
+
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

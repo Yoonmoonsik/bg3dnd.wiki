@@ -54,4 +54,6 @@ Extra Attack at Level 6 makes the Bladesinger genuinely competitive in melee: tw
 
 Song of Defense at Level 10 converts spell slots into damage reduction: a Level 5 slot reduces incoming damage by 25. As a Reaction, this doesn't consume your action — you attack on your turn and absorb damage on theirs.
 
+---
+
 **[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

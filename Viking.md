@@ -45,4 +45,6 @@ Savage Charge at Level 7 extends your mobility after a successful hit: attack on
 
 Call of the Northlands at Level 10 is the defining combat specialty: Advantage against Dragons, Giants, and Large+ creatures. In the late game, these are precisely the enemies the Fighter needs to challenge most — bosses and powerful monsters are frequently Large or bigger. Cold Resistance adds passive survivability in the same thematic niche.
 
+---
+
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

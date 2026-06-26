@@ -46,4 +46,6 @@ Psychic Defenses at Level 6 fills two immunities simultaneously: Charmed and Fri
 
 The silent casting mechanic has particular value in BG3's social and stealth encounters: Psionic Sorcery lets you affect NPC minds without them seeing you cast.
 
+---
+
 **[[Sorcerer]]**, [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]]

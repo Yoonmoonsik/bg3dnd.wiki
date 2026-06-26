@@ -47,4 +47,6 @@ Inured to Undeath at Level 10 is a defensive baseline: Necrotic Resistance and H
 
 The Necromancer builds best with party compositions that can protect the Wizard long enough to build an undead horde. Once Animate Dead and Create Undead are online, the Necromancer effectively adds 2–4 additional combatants per Long Rest cycle without spending per-round actions.
 
+---
+
 **[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

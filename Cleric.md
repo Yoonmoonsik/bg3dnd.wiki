@@ -87,4 +87,6 @@ The Cleric's core advantage is **spell preparation flexibility** layered on top 
 
 Divine Order at Level 1 creates a second fork before the Domain enters play. Protector (Martial weapons + Heavy Armor) and Thaumaturge (extra cantrip + Religion Expertise) produce fundamentally different Clerics from the same Domain — a Protector Life Cleric is a frontline anchor; a Thaumaturge Life Cleric is a pure support caster.
 
+---
+
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

@@ -52,4 +52,6 @@ Runic Shield at Level 7 is a Reaction that forces an attacker to reroll their hi
 
 Great Stature at Level 10 bumps the Giant's Might bonus from 1d6 to 1d8. Combined with Hill Rune's Damage Resistance while armored, the Level 10 Rune Knight is both harder to kill and dealing consistent extra damage in every fight.
 
+---
+
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

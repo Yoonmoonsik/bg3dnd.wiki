@@ -125,4 +125,6 @@ The Trickery Domain is a **mobile illusionist** that wins fights by controlling 
 > *The Trickery Domain doesn't win fights by being stronger than the enemy.*
 > *It wins by making the enemy fight something that isn't there — until it's too late.*
 
+---
+
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

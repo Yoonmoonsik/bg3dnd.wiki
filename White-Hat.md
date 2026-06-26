@@ -61,4 +61,6 @@ The White Hat is a **control-oriented enforcer** that protects allies reactively
 
 > *The High Roller gambles. The Spellslinger improvises. The White Hat doesn't need either — there is no cover, no fear, and no escape from the sentence already passed.*
 
+---
+
 **[[Gunslinger]]**, [[High Roller]], [[Spellslinger]], [[White Hat]]

@@ -48,4 +48,6 @@ The Clockwork Spells list is fully protective: Aid (HP maximum increase), Lesser
 
 Restore Balance works offensively too: cancel an enemy's Advantage on their saving throw against your spell (e.g., a creature with Advantage on Wisdom saves about to roll against your Hold Person). This converts a likely-success into a normal-probability roll.
 
+---
+
 **[[Sorcerer]]**, [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]]

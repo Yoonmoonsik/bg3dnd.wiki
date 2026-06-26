@@ -69,4 +69,6 @@ The Sanguine Knight is a **self-sustaining frontliner** that becomes progressive
 > *The Sanguine Knight doesn't fear a long fight.*
 > *It feeds on one.*
 
+---
+
 **[[Illrigger]]**, [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]

@@ -55,4 +55,6 @@ Shillelagh Mastery at Level 6 grants Extra Attack — unique among Druid subclas
 
 War Druid at Level 10 adds the cantrip-replacement attack from the War Magic tradition. Replace one attack with a Druid cantrip — *Shillelagh* (to rebuff the weapon if it expired), *Thornwhip* (pull + damage), or any other cantrip with an action cast time. Combined with Extra Attack, this creates a per-turn pattern of: one weapon attack + one cantrip, all using the same weapon as a focus.
 
+---
+
 **[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

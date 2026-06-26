@@ -49,4 +49,6 @@ Hold the Line at Level 10 is the defining battlefield control feature: you now t
 
 Warding Maneuver at Level 7 is a reliable reaction: a 1d8 AC roll averages 4.5, which often tips a marginal hit into a miss. It functions on yourself, your mount, or any adjacent creature.
 
+---
+
 **[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

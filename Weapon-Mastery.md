@@ -41,4 +41,6 @@ This adds a layer of **pre-combat decision making** — do you want Cleave for c
 
 *Weapon Mastery interacts directly with several class features, including the Fighter's **Tactical Master** (Level 9) and the Rogue's **Cunning Strike** (Level 5).*
 
+---
+
 ← [[Classes]], [[Feats]] →

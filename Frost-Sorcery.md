@@ -51,4 +51,6 @@ The Frost Spells list covers multiple roles:
 - Mobility: Misty Step
 - Sustained combat: Fire Shield (reflecting damage to melee attackers)
 
+---
+
 **[[Sorcerer]]**, [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]]

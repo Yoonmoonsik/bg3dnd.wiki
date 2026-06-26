@@ -96,4 +96,6 @@ The Apocalypse Domain is a **pure offense Cleric** with a chain-reaction passive
 >
 > *The answer is: more than they expected.*
 
+---
+
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

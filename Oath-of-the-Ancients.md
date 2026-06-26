@@ -43,4 +43,6 @@ Aura of Warding at Level 7 is the defining defensive feature: Resistance to all 
 
 The main tradeoff is that Nature's Wrath requires proximity (10 feet) and targets physical saves (Strength or Dex), so enemies with high physical stats may resist. Ensnaring Strike on hits provides a ranged alternative at the cost of Concentration.
 
+---
+
 **[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

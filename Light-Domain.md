@@ -108,4 +108,6 @@ The Light Domain is a **radiant damage dealer with a reaction-based defensive sy
 > *Wisdom isn't just your spellcasting stat. It's your Warding Flare budget, your Spell Save DC, and your damage output.*
 > *Every point of Wisdom you invest returns value on every turn of every fight.*
 
+---
+
 **[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

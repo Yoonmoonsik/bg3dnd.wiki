@@ -46,4 +46,6 @@ Counterspell is on the Spellfire Spells list (always prepared at Level 5), ensur
 
 The Spellfire Spells list is hybrid offensive-support: Guiding Bolt (2d6 Radiant + Advantage on next attack against target), Scorching Ray, Aura of Vitality (2d6 healing as Bonus Action for 1 minute), Greater Restoration, Flame Strike. This gives the Spellfire Sorcerer meaningful healing options without being a dedicated healer.
 
+---
+
 **[[Sorcerer]]**, [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]]

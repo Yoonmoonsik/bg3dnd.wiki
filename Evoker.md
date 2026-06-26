@@ -42,4 +42,6 @@ Potent Cantrip at Level 3 eliminates the "wasted action" problem: Fire Bolt miss
 
 Empowered Evocation at Level 10 adds Intelligence modifier to one Evocation damage roll per cast. At 20 Intelligence (+5), every Fireball, Lightning Bolt, or Ice Storm gets +5 damage. This stacks with the Empowered Metamagic option (Sorcerer), making multiclass Sorcerer/Wizard Evokers particularly efficient.
 
+---
+
 **[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]
