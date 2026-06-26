@@ -1,4 +1,4 @@
-﻿![Druid Banner](banners/druid-banner.svg)
+![Druid Banner](banners/druid-banner.svg)
 
 <div align="center">
 
@@ -19,8 +19,6 @@ Your Circle is chosen at **Level 3** and defines what natural force you draw pow
 - [[Circle of the Stars]] — Starry Form, Cosmic Omen, Twinkling Constellations
 - [[Circle of the Unbroken]] — Improved Shillelagh, Wild Recovery, Shillelagh Mastery, War Druid
 
-![Druid Divider](banners/druid-divider.svg)
-
 ## Core Druid Traits
 
 | TRAIT | DETAIL |
@@ -31,8 +29,6 @@ Your Circle is chosen at **Level 3** and defines what natural force you draw pow
 | **Skill Proficiencies** | *Choose 2:* Arcana, Animal Handling, Insight, Medicine, Nature, Perception, Religion, or Survival |
 | **Weapon Proficiencies** | Simple weapons |
 | **Armor Training** | Light armor and Shields |
-
-![Druid Divider](banners/druid-divider.svg)
 
 ## Class Features
 
@@ -90,8 +86,6 @@ You channel elemental energy into your attacks. Choose one of the following opti
 
 **Primal Strike.** Once on each of your turns when you hit a creature with an attack roll using a weapon or a Beast form's attack in Wild Shape, you can cause the target to take an extra 1d8 elemental damage (Cold, Fire, Lightning, or Thunder — chosen when you select this feature).
 
-![Druid Divider](banners/druid-divider.svg)
-
 ## Playstyle Notes
 
 The Druid's defining advantage is **dual-body economy**: Wild Shape gives you a second pool of hit points that absorbs damage while your spell slots stay intact. Enter Wild Shape when under threat — take damage as the beast, return as the caster with full HP and spells ready. Concentration spells like *Entangle* and *Spike Growth* survive the transformation, letting you set up control before shifting.
@@ -109,6 +103,5 @@ Subclass defines the secondary role:
 - **Circle of the Spores** — necromantic flavor; Fungal Infestation animates corpses as fungal zombies
 - **Circle of the Stars** — three distinct buff forms via Starry Form; Cosmic Omen manipulates rolls each Short Rest
 - **Circle of the Unbroken** — melee caster using Shillelagh as spellcasting focus; Extra Attack at Level 6, War Magic at Level 10
-
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
