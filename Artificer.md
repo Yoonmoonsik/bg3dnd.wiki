@@ -1,4 +1,4 @@
-![Artificer Banner](banners/artificer-banner.svg)
+﻿![Artificer Banner](banners/artificer-banner.svg)
 
 <div align="center">
 
@@ -6,33 +6,16 @@
 
 </div>
 
----
-
-> *Any sufficiently advanced technology is indistinguishable from magic.*
-> *You stopped distinguishing them years ago — and the results speak for themselves.*
-
----
-
-## What Is the Artificer?
-
-The Artificer is a **half-caster class** that treats magic as a science — a craft to be mastered, replicated, and turned into tools. Where other spellcasters channel raw divine or arcane power, the Artificer **creates**. Every spell is a prototype. Every magic item is a product. Every problem is an engineering challenge.
-
-The Artificer is the only class that begins **spellcasting at Level 2** instead of Level 1 — trading early magic for a unique magic item creation system called **Replicate Magic Item**, which grows in scale and power across the full class progression. **Intelligence** powers everything: your spell save DC, your attack rolls, and your signature Level 7 reaction all scale with the same stat.
-
-![Artificer Divider](banners/artificer-divider.svg)
-
-## Core Traits
+## Core Artificer Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d8 |
 | **Primary Ability** | Intelligence |
-| **Spellcasting Ability** | Intelligence |
-| **Armor Training** | Light Armor · Medium Armor · Shields |
-| **Weapon Proficiencies** | Simple Weapons |
-| **Saving Throws** | Constitution · Intelligence |
-| **Skill Proficiencies** | Choose 2 from: Arcana · History · Investigation · Medicine · Nature · Perception · Sleight of Hand |
-| **Subclass** | Unlocks at Level 3 |
+| **Hit Point Die** | D8 per Artificer level |
+| **Saving Throw Proficiencies** | Constitution and Intelligence |
+| **Skill Proficiencies** | *Choose 2:* Arcana, History, Investigation, Medicine, Nature, Perception, or Sleight of Hand |
+| **Weapon Proficiencies** | Simple weapons |
+| **Armor Training** | Light and Medium armor and Shields |
 
 ![Artificer Divider](banners/artificer-divider.svg)
 
@@ -49,8 +32,6 @@ The Artificer is the only class that begins **spellcasting at Level 2** instead 
 | 7 | Flash of Genius |
 | 10 | Magic Item Adept |
 | 11 | Spell-Storing Item |
-
----
 
 ### Level 2
 
@@ -72,20 +53,14 @@ You have learned arcane plans that you use to make magic items.
 
 When you reach 6th and 10th level in this class, the number of magic items you can create at the end of a Long Rest increases to three and four, respectively.
 
----
-
 ### Level 3
 
 You choose an **Artificer Specialist** that defines your area of invention. See [Artificer Specialists](#artificer-specialists) below.
-
----
 
 ### Level 6
 
 **Magic Item Tinker**
 You can replicate more powerful magic items.
-
----
 
 ### Level 7
 
@@ -94,14 +69,10 @@ When you or a creature you can see within 30 feet of you fails a saving throw, y
 
 You can take this Reaction a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.
 
----
-
 ### Level 10
 
 **Magic Item Adept**
 Your Replicate Magic Item now allows you to create up to four magic items per Long Rest.
-
----
 
 ### Level 11
 
@@ -123,15 +94,15 @@ Your Specialist is chosen at **Level 3** and defines your Artificer's approach t
 
 ## Playstyle Notes
 
-The Artificer rewards players who value **flexibility and tool access** over raw power. Every Long Rest, your magic item inventory refreshes — adapting to what the next encounter demands. Flash of Genius at Level 7 turns a reliable Intelligence investment into a save-conversion reaction that can help your entire party.
+The Artificer's daily loop is **Replicate Magic Item into Flash of Genius**. The item pool (2 items at Level 2, scaling to 4 at Level 10) provides utility that spell slots can't cover — infusions refresh each Long Rest to match what the next session demands. Flash of Genius at Level 7 converts the same Intelligence investment into a Reaction save-booster: when an ally within 30 feet is about to fail a saving throw, your INT modifier can flip the result.
 
-What every Artificer shares:
-- **Replicate Magic Item** — a magic item creation system that scales from 2 items at Level 2 to 4 items at Level 10
-- **Half-caster spellcasting** starting at Level 2, powered by Intelligence
-- **Flash of Genius** at Level 7 — a reactive save-bonus that scales with your primary stat and works on allies within 30 feet
-- **Light and Medium armor** access from Level 1 — viable in melee or ranged without multiclassing
+Spell-Storing Item at Level 11 adds a flat expansion to the spell slot pool — additional 1st, 2nd, and 3rd level slots that don't require preparation trade-offs.
 
-> *Other classes cast spells. The Artificer builds things that cast spells — and then builds more things.*
+Subclass defines the combat identity:
+- **Alchemist** — Experimental Elixir produces a random potion effect each Long Rest; Alchemical Savant adds INT modifier to healing and damage spells
+- **Armorer** — Arcane Armor with two distinct models (Guardian melee, Infiltrator stealth/ranged); Extra Attack at Level 5
+- **Artillerist** — Eldritch Cannon summon provides persistent damage independent of your action; Arcane Firearm adds a bonus die to any spell cast through it
+- **Battle Smith** — Steel Defender companion acts independently each turn; Arcane Jolt converts hits into healing for allies or bonus damage
 
 ---
 

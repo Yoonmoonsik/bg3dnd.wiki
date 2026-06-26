@@ -1,36 +1,15 @@
-![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
+﻿![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
 
----
-
-<div align="center">
-
-> *In a world where wizards level mountains and gods walk the earth,*
-*one class brings something even they can't counterspell:*
-**a bullet moving faster than thought.**
-
-</div>
-
----
-
-## What Is the Gunslinger?
-
-The Gunslinger is an **entirely original class** built around firearms — a category of weapon that exists nowhere else in standard Baldur's Gate 3. This is not a Fighter with a different weapon type. It's a full martial class with its own resource (**Risk**), its own Weapon Mastery integration, and a complete progression built specifically around the rhythm of reloading, aiming, and pulling the trigger.
-
-No spellcaster in this mod can counterspell a bullet. That's the entire pitch — and the class delivers on it from Level 1.
-
-![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
-
-##  Core Traits
+## Core Gunslinger Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d10 |
-| **Armor Training** | Light Armor · Medium Armor |
-| **Weapon Proficiencies** | Simple Weapons · Martial Weapons · **Firearms** |
-| **Skill Proficiencies** | Choose 3: Acrobatics, Athletics, Insight, Intimidation, Perception, Sleight of Hand, Stealth |
-| **Saving Throws** | Dexterity · Intelligence |
-| **Primary Ability** | Dexterity / Wisdom |
-| **Subclass** | Unlocks at Level 3 |
+| **Primary Ability** | Dexterity or Wisdom |
+| **Hit Point Die** | D10 per Gunslinger level |
+| **Saving Throw Proficiencies** | Dexterity and Intelligence |
+| **Skill Proficiencies** | *Choose 3:* Acrobatics, Athletics, Insight, Intimidation, Perception, Sleight of Hand, or Stealth |
+| **Weapon Proficiencies** | Simple and Martial weapons, and Firearms |
+| **Armor Training** | Light and Medium armor |
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
@@ -49,8 +28,6 @@ No spellcaster in this mod can counterspell a bullet. That's the entire pitch �
 | 9 | Critical Shot (18–20) |
 | 11 | Overkill |
 
----
-
 ### Level 1
 
 **Firearm Expert**
@@ -66,8 +43,6 @@ Choose one fighting style to define your approach to combat. Your style reflects
 
 **Weapon Mastery**
 Your training with firearms goes beyond mechanics — it's instinct. Choose two firearms whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest.
-
----
 
 ### Level 2
 
@@ -97,13 +72,9 @@ Risk unlocks a set of maneuvers you can spend dice on:
 
 > *Risk is the Gunslinger's defining resource — a dice pool available every Short Rest, fueling both offensive and defensive options.*
 
----
-
 ### Level 3
 
 You choose a **Gunslinger Archetype** that defines your style beyond raw marksmanship. See [Gunslinger Archetypes](#gunslinger-archetypes) below.
-
----
 
 ### Level 5
 
@@ -113,21 +84,15 @@ You can attack twice, instead of once, whenever you take the Attack action on yo
 **Gut Shot**
 Whenever you score a Critical Hit against a Large or smaller creature with a ranged attack using a weapon, the projectile lodges itself in the target. For 3 turns, its Speed is halved and it has Disadvantage on attack rolls.
 
----
-
 ### Level 7
 
 **Evasion**
 When you're subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail.
 
----
-
 ### Level 9
 
 **Critical Shot (Upgrade)**
 Your attack rolls with Ranged weapons now score a Critical Hit on a roll of **18, 19, or 20** on the d20.
-
----
 
 ### Level 11
 
@@ -140,8 +105,6 @@ When you deal damage with a Ranged weapon that doesn't add your ability modifier
 
 Your archetype is chosen at **Level 3** and defines your Gunslinger's identity beyond raw marksmanship.
 
----
-
 ### [[High Roller]]
 
 *Fortune · Bluff · Calculated Chaos*
@@ -153,8 +116,6 @@ Your archetype is chosen at **Level 3** and defines your Gunslinger's identity b
 | 6 | **Risky Business** | Once per turn when you make an attack roll against an enemy without Disadvantage, you can choose to make the roll with Disadvantage. When you do, you regain one expended Risk Die. |
 | 10 | **Risk Taker** | You can use your Maverick Spirit and Skin of Your Teeth maneuvers without expending a Risk Die. When you do, roll a d6 instead. |
 
----
-
 ### [[Spellslinger]]
 
 *Arcane Fusion · Spell & Shot · Counter-Mage*
@@ -165,8 +126,6 @@ Your archetype is chosen at **Level 3** and defines your Gunslinger's identity b
 | 3 | **Bang, You're Dead!** | You learn the **Finger Guns** cantrip. **Arcane Shot:** When you hit a target with a Finger Guns attack, you can expend one Risk Die and add it to the damage roll. |
 | 6 | **Spellshot** | When you take the Attack action, you can replace one of the attacks with a casting of one of your Wizard cantrips that has a casting time of an action. |
 | 10 | **Counter-Mage** | **Concentration-Breaker:** Whenever you make a ranged attack roll, you disrupt protective magic and break the target's concentration. **Antimagic Shot:** A Critical Hit against a Gut Shot target also prevents it from casting spells or taking the Magic action while lodged. **Inured to Magic:** When you fail a saving throw against a spell or magical effect, take a Reaction to roll 1d6 and add it to the result. |
-
----
 
 ### [[White Hat]]
 
@@ -183,16 +142,14 @@ Your archetype is chosen at **Level 3** and defines your Gunslinger's identity b
 
 ##  Playstyle Notes
 
-The Gunslinger rewards players who **embrace variance**. Risk is not a safety net — it's a dice pool you choose to spend every turn, on top of an already-strong martial chassis with Extra Attack and full Weapon Mastery access.
+The Gunslinger's defining resource is **Risk** — a Short Rest dice pool that fuels maneuvers across multiple encounters per Long Rest cycle. Bite the Bullet (TempHP), Dodge Roll (repositioning), and Grazing Shot (interrupt on hit) distribute value across combats rather than concentrating it in a single high-impact turn.
 
-What every Gunslinger shares:
-- **Firearms** as the signature weapon category, unavailable to any other class
-- **Risk** — a Short Rest dice pool fueling maneuvers, reactions, and subclass abilities
-- **Critical Shot** — crits start at 19-20 and improve to 18-20 at level 9
-- **Gut Shot** — crits lodge the bullet, halving speed and imposing Disadvantage for 3 turns
-- **Overkill** at Level 11 — ability modifier always applies to ranged damage, plus 1d8 extra
+Critical Shot at Level 2 (19-20) into Gut Shot creates a compounding payoff: the critical hit lodges the bullet, imposing Disadvantage on the target's attacks for 3 turns — which increases the probability of subsequent crits on that same Disadvantaged target. At Level 9, Critical Shot expands to 18-20.
 
-> *Other martial classes hit hard. The Gunslinger hits hard, then asks the dice if it should hit harder.*
+Subclass defines the secondary identity:
+- **High Roller** — variance amplifier; Liar's Dice doubles damage on a d20 roll of 10+, Risky Business regenerates Risk Dice from Disadvantage attacks
+- **Spellslinger** — INT-based Wizard spell access layered on the martial chassis; Spellshot swaps one attack per turn for a cantrip
+- **White Hat** — party protector; Lay Down the Law fires a ranged Reaction attack when an ally is hit, granting TempHP equal to the Risk Die roll
 
 ---
 

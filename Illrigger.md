@@ -4,36 +4,16 @@
 
 </div>
 
----
-
-> *The Illrigger is not a fallen hero. A fallen hero chose wrong.*
-> *The Illrigger chose deliberately — and Hell rewards deliberate choices.*
-
----
-
-## What Is the Illrigger?
-
-The Illrigger is a **new class** added by this mod — a Hell-pact martial character who enforces infernal law through **Baleful Interdict**, a seal-burning system that marks enemies and unleashes infernal power when those seals are consumed.
-
-Where the Paladin channels divine oath, the Illrigger channels hellfire and authority. **Baleful Interdict** at Level 1 lets you mark creatures with seals — placed on attack or as a Bonus Action — and your Covenant determines what happens when those seals are burned: crowd control, precision strikes, self-sustain through blood, or stealth-based assassination.
-
-**Infernal Discipline** at Level 2 defines the Illrigger's combat identity: fight unarmored on Charisma (Bravado), swap to Charisma for attack and damage rolls (Lies), push targets with two-handed weapons (Brutal), or gain scaling saves against nearby enemies (Inexorable). **Infernal Conduit** at Level 6 adds ally strengthening or enemy drain. **Blood Price** at Level 10 converts Hit Dice into bonus saves.
-
-Covenant is chosen at **Level 3** and is the primary identity of the subclass — see **Infernal Covenants** below.
-
----
-
-##  Core Traits
+## Core Illrigger Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d10 |
-| **Primary Ability** | Strength / Charisma |
-| **Armor Training** | Light · Medium · Shields |
-| **Weapon Proficiencies** | Simple Weapons · Martial Weapons |
-| **Saving Throws** | Constitution · Charisma |
-| **Skill Proficiencies** | Choose 2 from: Arcana · Athletics · Deception · Insight · Intimidation · Investigation · Persuasion · Religion · Stealth |
-| **Subclass** | Unlocks at Level 3 |
+| **Primary Ability** | Strength or Charisma |
+| **Hit Point Die** | D10 per Illrigger level |
+| **Saving Throw Proficiencies** | Constitution and Charisma |
+| **Skill Proficiencies** | *Choose 2:* Arcana, Athletics, Deception, Insight, Intimidation, Investigation, Persuasion, Religion, or Stealth |
+| **Weapon Proficiencies** | Simple and Martial weapons |
+| **Armor Training** | Light and Medium armor and Shields |
 
 ---
 
@@ -48,8 +28,6 @@ You can place only a limited number of seals before resting, and you regain all 
 
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest.
-
----
 
 ### Level 2
 
@@ -68,28 +46,20 @@ Choose one of the following:
 
 **Unfettered** — When you use your Baleful Interdict to place or burn a seal, its range is 60 feet instead of 30 feet. When you gain the Infernal Conduit feature at 6th level, its range is 30 feet instead of touch.
 
----
-
 ### Level 5
 
 **Extra Attack**
 You can attack twice, instead of once, whenever you take the Attack action on your turn.
-
----
 
 ### Level 6
 
 **Infernal Conduit**
 You can strengthen your allies at the cost of yourself—or drain your enemy's life force for your own gain.
 
----
-
 ### Level 10
 
 **Blood Price**
 You can strengthen your defenses at the cost of your vitality. Whenever you fail a saving throw, you can spend one of your Hit Dice, rolling it and adding the number rolled to the result of the save.
-
----
 
 ### Level 11
 
@@ -123,10 +93,7 @@ The Illrigger is a **seal-engine melee class** that rewards aggressive positioni
 - **Brutal** — two-hander specialist; every hit is a potential 10-foot push
 - **Lissome** — skirmisher; hit and reposition freely without provoking opportunity attacks
 
-Extra Attack at Level 5 doubles your attack economy. Infernal Conduit at Level 6 adds sustain through ally buffing or enemy draining. Blood Price at Level 10 converts hit dice into emergency save boosters — especially useful for Concentration and death saves.
-
-> *The Illrigger doesn't fight with hope. It fights with a contract.*
-> *Everything it does, it does deliberately. That's the whole point.*
+Blood Price at Level 10 is most powerful on Inexorable builds already stacking +5 saves from melee range — spending a Hit Die on a failed roll converts a potential Concentration break or death save failure into a likely success.
 
 ---
 
