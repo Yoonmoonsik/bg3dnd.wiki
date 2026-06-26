@@ -99,7 +99,7 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 | **Sorcerer** | Wild Magic, Draconic, Storm, Shadow, Divine Soul |
 | **[[Warlock]]** | [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]] |
 | **Wizard** | Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Necromancy, Transmutation, Bladesinging |
-| **[[Gunslinger]]** *(NEW)* | High Roller, Spellslinger, White Hat |
+| **[[Gunslinger]]** *(NEW)* | [[High Roller]], [[Spellslinger]], [[White Hat]] |
 | **[[Illrigger]]** *(NEW)* | Hellspeaker, Painkiller, Sanguine Knight, Shadowmaster |
 | **Artificer** *(NEW)* | Alchemist, Armorer, Artillerist |
 | **Monster Hunter** *(NEW)* | Carver Guild, Devourer Guild, Occultist Guild |
