@@ -6,7 +6,7 @@
 
 ---
 
-**[[Classes]]** · [[Artificer]] · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**[[Classes]]** · [[Artificer]] · [[Barbarian]] · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
@@ -99,4 +99,4 @@ Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to 
 
 ---
 
-**[[Classes]]** · [[Artificer]] · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**[[Classes]]** · [[Artificer]] · [[Barbarian]] · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard

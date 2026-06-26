@@ -4,15 +4,34 @@
 
 ---
 
-**Classes** · [[Artificer]] · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
 ##  Barbarian
 
-**Primal Knowledge** — Gained at Level 3. Expands the Barbarian's skill options beyond pure combat.  
-**Brutal Strike** — Gained at Level 9. When you forgo Reckless Attack's Advantage, you can apply powerful Brutal Strike effects instead.  
-**Instinctive Pounce** — Move up to half your speed as part of entering Rage.
+> Full Class See: [[Barbarian]]
+
+*You have a vitality and a power that most people can't fathom. That is enough.*
+
+The Barbarian is a full martial class built around Rage — a combat state that grants bonus damage, resistance to physical damage, and unique Primal Path abilities.
+
+### Core Features
+
+- **Lvl 1** — Rage · Unarmored Defense · Weapon Mastery
+- **Lvl 2** — Danger Sense · Reckless Attack
+- **Lvl 3** — Primal Knowledge · Primal Path
+- **Lvl 5** — Extra Attack · Fast Movement
+- **Lvl 7** — Feral Instinct · Instinctive Pounce
+- **Lvl 9** — Brutal Strike
+- **Lvl 11** — Relentless Rage
+
+### Subclasses
+
+- **[[Berserker]]** — Frenzy · Mindless Rage · Retaliation
+- **[[Shadow Gnawer]]** — Shadow Smoke · Creeping Fog · Consume Darkness
+- **[[World Tree]]** — Vitality of the Tree · Branches of the Tree · Battering Roots
+- **[[Zealot]]** — Divine Fury · Warrior of the Gods · Fanatical Focus · Zealous Presence
 
 ---
 
@@ -206,7 +225,7 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 
 ---
 
-**Classes** · [[Artificer]] · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
