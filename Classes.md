@@ -136,7 +136,7 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 ### Core Features
 
 - **Lvl 1** — Baleful Interdict
-- **Lvl 2** — Combat Mastery · Interdiction
+- **Lvl 2** — Infernal Discipline
 - **Lvl 6** — Infernal Conduit
 - **Lvl 10** — Blood Price
 - **Lvl 11** — Terrorizing Force
