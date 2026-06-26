@@ -1,4 +1,4 @@
-﻿![Bard Banner](banners/bard-banner.svg)
+![Bard Banner](banners/bard-banner.svg)
 
 <div align="center">
 
@@ -17,8 +17,6 @@ Your College is chosen at **Level 3** and defines how your Bardic Inspiration wo
 - [[College of Swords]] — Blade Flourish, Fighting Style, Extra Attack
 - [[College of Valor]] — Combat Inspiration, Martial Training, Extra Attack, War Magic
 
-![Bard Divider](banners/bard-divider.svg)
-
 ## Core Bard Traits
 
 | TRAIT | DETAIL |
@@ -29,8 +27,6 @@ Your College is chosen at **Level 3** and defines how your Bardic Inspiration wo
 | **Skill Proficiencies** | *Choose 3:* Any skill |
 | **Weapon Proficiencies** | Simple weapons |
 | **Armor Training** | Light armor |
-
-![Bard Divider](banners/bard-divider.svg)
 
 ## Class Features
 
@@ -99,8 +95,6 @@ You've learned secrets from various magical traditions. Whenever you reach a Bar
 **Bardic Inspiration (d10)**
 Your Bardic Inspiration die increases to a d10.
 
-![Bard Divider](banners/bard-divider.svg)
-
 ## Playstyle Notes
 
 The Bard's core resource is Bardic Inspiration — a die that compounds in value based on how your College applies it. Short Rest recovery at Level 5 removes conservation pressure — allocate freely and restock between encounters rather than hoarding for guaranteed moments.
@@ -114,6 +108,5 @@ College selection defines the secondary identity:
 - **Moon** — primal-themed; Moon's Inspiration pairs inspiration use with teleportation and healing
 - **Swords** — melee Bard with Blade Flourish maneuvers; Extra Attack at Level 6
 - **Valor** — martial Bard with full weapon and armor access; War Magic swaps attacks for cantrips
-
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
