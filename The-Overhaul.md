@@ -16,11 +16,11 @@ Baldur's Gate 3 shipped with D&D 5e (2014). This mod updates the ruleset to the 
 | New Classes | [[Artificer]] • [[Gunslinger]] • [[Illrigger]] • [[Monster Hunter]] |
 | Weapon Mastery | New combat layer for all martial characters |
 | [[Feats]] | 80+ feats from PHB, Xanathar's, Tasha's, Forgotten Realms, LOTR |
-| Races | All base races reworked + 4 new races via Human passive |
+| [[Races]] | All base races reworked + 4 new races via Human passive |
 | Backgrounds | 37 backgrounds (19 PHB + 18 Forgotten Realms) with Origin Feats |
 | Spells | 60+ new and revised spells across all levels |
 | Items | New weapons, armor, and unique loot with specific locations |
-| Core Rules | 8 foundational mechanics updated for 5.5e |
+| [[Core Rules]] | 8 foundational mechanics updated for 5.5e |
 
 ---
 
@@ -55,7 +55,7 @@ These changes affect **every character** regardless of class or build.
 
 ---
 
-##  Classes
+##  [[Classes]]
 
 Every subclass now unlocks at Level 3 for unified progression across the board.
 
@@ -87,18 +87,18 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 
 | CLASS | SUBCLASSES |
 | :--- | :--- |
-| **[[Barbarian]]** | Berserker · Shadow Gnawer · World Tree · Zealot |
-| **[[Bard]]** | College of Dance · College of Glamour · College of Lore · College of Moon · College of Swords · College of Valor |
+| **[[Barbarian]]** | [[Berserker]] · [[Shadow Gnawer]] · [[World Tree]] · [[Zealot]] |
+| **[[Bard]]** | [[College of Dance]] · [[College of Glamour]] · [[College of Lore]] · [[College of Moon]] · [[College of Swords]] · [[College of Valor]] |
 | **[[Cleric]]** | [[Apocalypse Domain]] · [[Astral Domain]] · [[Death Domain]] · [[Grave Domain]] · [[Knowledge Domain]] · [[Life Domain]] · [[Light Domain]] · [[Mind Domain]] · [[Nature Domain]] · [[Tempest Domain]] · [[Trickery Domain]] · [[War Domain]] |
-| **[[Druid]]** | Circle of Dragons · Circle of Dreams · Circle of the Land · Circle of the Moon · Circle of the Sea · Circle of the Spores · Circle of the Stars · Circle of the Unbroken |
-| **[[Fighter]]** | Arcane Archer · Banneret · Battle Master · Cavalier · Champion · Eldritch Knight · Psi Warrior · Rune Knight · Viking |
+| **[[Druid]]** | [[Circle of Dragons]] · [[Circle of Dreams]] · [[Circle of the Land]] · [[Circle of the Moon]] · [[Circle of the Sea]] · [[Circle of the Spores]] · [[Circle of the Stars]] · [[Circle of the Unbroken]] |
+| **[[Fighter]]** | [[Arcane Archer]] · [[Banneret]] · [[Battle Master]] · [[Cavalier]] · [[Champion]] · [[Eldritch Knight]] · [[Psi Warrior]] · [[Rune Knight]] · [[Viking]] |
 | **[[Monk]]** | [[Way of the Open Hand]] · [[Way of Mercy]] · [[Way of the Four Elements]] · [[Way of the Kensei]] |
-| **[[Paladin]]** | Oath of the Ancients · Oath of the Crown · Oath of Devotion · Oath of Glory · Oath of the Noble Genies · Oath of Vengeance · Oathbreaker |
-| **[[Ranger]]** | Beast Master · Fey Wanderer · Gloom Stalker · Hollow Warden · Hunter · Swarm Keeper · Winter Walker |
-| **[[Rogue]]** | Arcane Trickster · Assassin · Highway Rider · Scion of the Three · Soulknife · Swashbuckler · Thief |
-| **[[Sorcerer]]** | Aberrant Sorcery · Clockwork Sorcery · Draconic Sorcery · Frost Sorcery · Shadow Magic · Spellfire Sorcery · Storm Sorcery · Wild Magic Sorcery |
+| **[[Paladin]]** | [[Oath of the Ancients]] · [[Oath of the Crown]] · [[Oath of Devotion]] · [[Oath of Glory]] · [[Oath of the Noble Genies]] · [[Oath of Vengeance]] · [[Oathbreaker]] |
+| **[[Ranger]]** | [[Beast Master]] · [[Fey Wanderer]] · [[Gloom Stalker]] · [[Hollow Warden]] · [[Hunter]] · [[Swarm Keeper]] · [[Winter Walker]] |
+| **[[Rogue]]** | [[Arcane Trickster]] · [[Assassin]] · [[Highway Rider]] · [[Scion of the Three]] · [[Soulknife]] · [[Swashbuckler]] · [[Thief]] |
+| **[[Sorcerer]]** | [[Aberrant Sorcery]] · [[Clockwork Sorcery]] · [[Draconic Sorcery]] · [[Frost Sorcery]] · [[Shadow Magic]] · [[Spellfire Sorcery]] · [[Storm Sorcery]] · [[Wild Magic Sorcery]] |
 | **[[Warlock]]** | [[Archfey Patron]] · [[Celestial Patron]] · [[Fiend Patron]] · [[Great Old One Patron]] · [[Hexblade Patron]] · [[Undead Patron]] |
-| **[[Wizard]]** | Abjurer · Bladesinger · Conjurer · Diviner · Enchanter · Evoker · Illusionist · Necromancer · Transmuter |
+| **[[Wizard]]** | [[Abjurer]] · [[Bladesinger]] · [[Conjurer]] · [[Diviner]] · [[Enchanter]] · [[Evoker]] · Illusionist · Necromancer · [[Transmuter]] |
 | **[[Gunslinger]]** *(NEW)* | [[High Roller]] · [[Spellslinger]] · [[White Hat]] |
 | **[[Illrigger]]** *(NEW)* | [[Hellspeaker]] · [[Painkiller]] · [[Sanguine Knight]] · [[Shadowmaster]] |
 | **[[Artificer]]** *(NEW)* | [[Alchemist]] · [[Armorer]] · [[Artillerist]] · [[Battle Smith]] |
