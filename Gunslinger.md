@@ -4,7 +4,7 @@
 
 <div align="center">
 
-*In a world where wizards level mountains and gods walk the earth,*
+> *In a world where wizards level mountains and gods walk the earth,*
 *one class brings something even they can't counterspell:*
 **a bullet moving faster than thought.**
 
