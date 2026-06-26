@@ -184,7 +184,7 @@ All base races rebuilt with updated traits and level-based spell progression. Pi
 
 ---
 
-##  Spells & Items
+##  [[Spells & Items]]
 
 New cantrips: **Green-Flame Blade**, **Mind Sliver**, **Sorcerous Burst**, **Starry Wisp**, **Sword Burst**, **Thunderclap**, **Word of Radiance**, **True Strike** (redesigned).
 
