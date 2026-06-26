@@ -1,4 +1,4 @@
-﻿![Cleric Banner](banners/cleric-banner.svg)
+![Cleric Banner](banners/cleric-banner.svg)
 
 <div align="center">
 
@@ -23,8 +23,6 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 - [[Trickery Domain]] — Deception, Stealth, Illusion
 - [[War Domain]] — Combat, Strength, Victory
 
-![Cleric Divider](banners/cleric-divider.svg)
-
 ## Core Cleric Traits
 
 | TRAIT | DETAIL |
@@ -35,8 +33,6 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 | **Skill Proficiencies** | *Choose 2:* History, Insight, Medicine, Persuasion, or Religion |
 | **Weapon Proficiencies** | Simple weapons |
 | **Armor Training** | Light and Medium armor and Shields *(Heavy via Divine Order: Protector)* |
-
-![Cleric Divider](banners/cleric-divider.svg)
 
 ## Class Features
 
@@ -85,13 +81,10 @@ Choose one option that enhances your attacks with divine power:
 
 > *Blessed Strikes is a passive power boost that rewards your primary stat investment. Wisdom is never wasted on a Cleric.*
 
-![Cleric Divider](banners/cleric-divider.svg)
-
 ##  Playstyle Notes
 
 The Cleric's core advantage is **spell preparation flexibility** layered on top of a fixed Domain identity. Domain spells are always prepared — they define the floor. Every Long Rest you build around them with the remaining slots: healing into damage, utility into control, or pure redundancy for the toughest encounters.
 
 Divine Order at Level 1 creates a second fork before the Domain enters play. Protector (Martial weapons + Heavy Armor) and Thaumaturge (extra cantrip + Religion Expertise) produce fundamentally different Clerics from the same Domain — a Protector Life Cleric is a frontline anchor; a Thaumaturge Life Cleric is a pure support caster.
-
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
