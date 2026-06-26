@@ -1,12 +1,10 @@
-![Wizard Banner](banners/wizard-banner.svg)
+﻿![Wizard Banner](banners/wizard-banner.svg)
 
 <div align="center">
 
 ![Wizard Badge](banners/wizard-badge.svg)
 
 </div>
-
----
 
 ## Core Wizard Traits
 
@@ -31,8 +29,6 @@
 | 2 | Ritual Adept · Scholar |
 | 3 | Arcane Tradition |
 
----
-
 ### Level 1
 
 **Arcane Recovery**
@@ -40,8 +36,6 @@ When you finish a Short Rest, you can regain expended spell slots. The spell slo
 
 **Spellcasting**
 You cast spells using Intelligence as your spellcasting ability. You maintain a Spellbook and prepare a number of Wizard spells equal to your Intelligence modifier + your Wizard level.
-
----
 
 ### Level 2
 
@@ -88,6 +82,5 @@ Subclass defines the secondary identity:
 - **Necromancer** — Undead army building with improved undead thralls
 - **Transmuter** — Adaptive combat buffs via Transmuter's Stone
 
----
 
 **[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]

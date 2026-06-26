@@ -6,8 +6,6 @@
 
 </div>
 
----
-
 ## Core Warlock Traits
 
 | TRAIT | DETAIL |
@@ -31,7 +29,6 @@
 | 2 | Magical Cunning |
 | 5 | Eldritch Invocations (expanded) |
 | 11 | Mystic Arcanum |
----
 
 ###  Pact Magic
 
@@ -47,8 +44,6 @@ The Warlock's spellcasting works differently from every other caster. You have *
 | 11+ | 3 | 5th |
 
 > *Pact Magic rewards Short Rests. A Warlock who rests between encounters fights at full power every time. In an adventuring day with multiple Short Rests, the Warlock's effective spell output matches or exceeds other casters.*
-
----
 
 ###  Eldritch Invocations — From Level 1
 
@@ -79,23 +74,17 @@ The Warlock gains **Eldritch Invocations** starting at **Level 1** — permanent
 
 > *Full Invocation list with details available in [[Eldritch Invocations]].*
 
----
-
 ###  Magical Cunning
 
 Gained at Level 2. Once per Long Rest, as an Action, you can recover **half your expended Pact Magic slots** (rounded up).
 
 > *Magical Cunning is a middle-ground recovery tool — not as fast as Short Rest recovery, but available when a Short Rest isn't. In a long dungeon push without rest opportunities, Magical Cunning keeps you relevant.*
 
----
-
 ###  Mystic Arcanum
 
 Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or higher** without expending a spell slot.
 
 > *Mystic Arcanum gives the Warlock access to high-level spell power that Pact Magic normally can't reach. At Level 11, this is a free 6th-level spell once per Long Rest — on top of your regular Pact Magic.*
-
----
 
 ###  Shadow Blade (New Addition)
 
@@ -126,18 +115,9 @@ Your Patron is chosen at **Level 3** and defines everything about your Warlock's
 
 ##  Playstyle Notes
 
-The Warlock rewards players who **plan around Short Rests** and invest in Invocations that match their combat role.
+The Warlock's ceiling is set by **Invocation selection**, not level. Agonizing Blast converts Eldritch Blast into the game's most consistent damage cantrip; Thirsting Blade enables dual attacks on Pact of the Blade builds; Armor of Shadows eliminates armor dependency. First-level Invocation picks shape identity for the entire campaign — choose for your Patron's playstyle.
 
-What every Warlock shares:
-- **Eldritch Blast** as the primary cantrip — enhanced by Invocations like Agonizing Blast and Repelling Blast into a powerful reliable damage option
-- **Pact Magic** that recovers on Short Rest — always at maximum spell level
-- **Invocations** that define your secondary identity beyond the Patron
-- **Charisma** as the single primary stat — attack rolls, spell save DC, and social skills all flow from one investment
+Pact Magic's Short Rest recovery changes encounter math. Two slots sounds constrained until you count the rests: two Short Rests per Long Rest means six high-level spell casts in a typical day — matching a full caster's non-nova output at the same level. At Level 11, three slots plus Mystic Arcanum adds a free 6th-level spell per Long Rest on top.
 
-> *The Warlock doesn't run out of power. It manages it.*
-> *Two slots is not a limitation. It's a discipline.*
-> *Use them well, rest, and use them again.*
-
----
 
 **[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]

@@ -1,12 +1,10 @@
-![Druid Banner](banners/druid-banner.svg)
+﻿![Druid Banner](banners/druid-banner.svg)
 
 <div align="center">
 
 ![Druid Badge](banners/druid-badge.svg)
 
 </div>
-
----
 
 ## Core Druid Traits
 
@@ -33,8 +31,6 @@
 | 5 | Wild Resurgence |
 | 7 | Elemental Fury |
 
----
-
 ### Level 1
 
 **Spellcasting**
@@ -50,8 +46,6 @@ You align yourself with one of the following natural disciplines at Level 1:
 
 **Primal Order: Magician.** You know one extra cantrip from the Druid spell list. In addition, your mystical connection to nature gives you a bonus to your Intelligence (Arcana or Nature) checks. The bonus equals your Wisdom modifier (minimum bonus of +1).
 
----
-
 ### Level 2
 
 **Wild Shape**
@@ -62,21 +56,15 @@ You can use Wild Shape twice. You regain one expended use when you finish a Shor
 **Wild Companion**
 You can summon a Familiar using Find Familiar as a ritual.
 
----
-
 ### Level 3
 
 **Druid Circle**
 Choose a subclass. See **Druid Circles** below.
 
----
-
 ### Level 5
 
 **Wild Resurgence**
 You can restore one use of Wild Shape by expending a spell slot (no action required).
-
----
 
 ### Level 7
 
@@ -110,7 +98,7 @@ The Druid's defining advantage is **dual-body economy**: Wild Shape gives you a 
 
 Primal Order at Level 1 provides an immediate identity split. Warden Druids pick up Medium Armor and Martial Weapons, pairing well with melee-range subclasses like Circle of the Moon and Circle of the Unbroken. Magician Druids add a cantrip plus Wisdom-to-Arcana/Nature, fitting pure caster builds.
 
-Elemental Fury at Level 7 upgrades the Druid's damage floor. Potent Spellcasting scales Druid cantrips with Wisdom (turning *Shillelagh* or *Produce Flame* into consistent damage), while Primal Strike adds 1d8 elemental to every hit in Wild Shape or with a weapon — useful for Moon and Unbroken builds that stay in melee.
+Elemental Fury at Level 7 follows the same split: Potent Spellcasting for caster builds, Primal Strike for melee and Wild Shape builds.
 
 Subclass defines the secondary role:
 - **Circle of Dragons** — Wild Shape becomes a dragon form; scale AC and eventually cast while transformed
@@ -122,6 +110,5 @@ Subclass defines the secondary role:
 - **Circle of the Stars** — three distinct buff forms via Starry Form; Cosmic Omen manipulates rolls each Short Rest
 - **Circle of the Unbroken** — melee caster using Shillelagh as spellcasting focus; Extra Attack at Level 6, War Magic at Level 10
 
----
 
 **[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]

@@ -1,12 +1,10 @@
-![Bard Banner](banners/bard-banner.svg)
+﻿![Bard Banner](banners/bard-banner.svg)
 
 <div align="center">
 
 ![Bard Badge](banners/bard-badge.svg)
 
 </div>
-
----
 
 ## Core Bard Traits
 
@@ -36,8 +34,6 @@
 | 9 | Expertise (2 more) |
 | 10 | Magical Secrets · Bardic Inspiration (d10) |
 
----
-
 ### Level 1
 
 **Bardic Inspiration**
@@ -54,8 +50,6 @@ You have learned to untangle and reshape the fabric of reality in harmony with y
 - **Spell List:** Bard spell list (Charisma-based)
 - **Prepared Spells:** Number increases with Bard level
 
----
-
 ### Level 2
 
 **Expertise**
@@ -66,14 +60,10 @@ At Bard level 9, you gain Expertise in two more of your skill proficiencies of y
 **Jack of All Trades**
 You can add half your Proficiency Bonus (rounded down) to any ability check you make that doesn't already use your Proficiency Bonus.
 
----
-
 ### Level 3
 
 **Bard College**
 At Level 3, you choose a Bard College, which defines your secondary identity and how your Bardic Inspiration interacts with combat. See **Bard Colleges** below.
-
----
 
 ### Level 5
 
@@ -83,14 +73,10 @@ You now regain all expended Bardic Inspiration uses when you finish a Short or L
 **Bardic Inspiration (d8)**
 Your Bardic Inspiration die increases to a d8.
 
----
-
 ### Level 7
 
 **Countercharm**
 You can use musical notes or words of power to disrupt mind-influencing effects. If you or a creature within 30 feet of you fails a saving throw against an effect that applies the Charmed or Frightened condition, you can take a Reaction to cause the save to be rerolled, and the new roll has Advantage.
-
----
 
 ### Level 10
 
@@ -117,7 +103,7 @@ Your College is chosen at **Level 3** and defines how your Bardic Inspiration wo
 
 ## Playstyle Notes
 
-The Bard's core resource is Bardic Inspiration — a renewable die that multiplies its value based on your College. Font of Inspiration at Level 5 changes this from a Long Rest resource to a Short Rest resource, dramatically increasing availability. Countercharm at Level 7 adds consistent Reaction value against the most common control conditions.
+The Bard's core resource is Bardic Inspiration — a die that compounds in value based on how your College applies it. Short Rest recovery at Level 5 removes conservation pressure — allocate freely and restock between encounters rather than hoarding for guaranteed moments.
 
 Magical Secrets at Level 10 is the Bard's most powerful long-term tool. By opening the prepared spell list to Cleric, Druid, and Wizard spells, you can fill any gap in your build — healing, utility, damage types, or concentration tools — without multiclassing.
 
@@ -129,6 +115,5 @@ College selection defines the secondary identity:
 - **Swords** — melee Bard with Blade Flourish maneuvers; Extra Attack at Level 6
 - **Valor** — martial Bard with full weapon and armor access; War Magic swaps attacks for cantrips
 
----
 
 **[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]

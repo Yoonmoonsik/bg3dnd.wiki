@@ -1,12 +1,10 @@
-![Sorcerer Banner](banners/sorcerer-banner.svg)
+﻿![Sorcerer Banner](banners/sorcerer-banner.svg)
 
 <div align="center">
 
 ![Sorcerer Badge](banners/sorcerer-badge.svg)
 
 </div>
-
----
 
 ## Core Sorcerer Traits
 
@@ -33,8 +31,6 @@
 | 5 | Sorcerous Restoration |
 | 7 | Sorcery Incarnate |
 
----
-
 ### Level 1
 
 **Innate Sorcery**
@@ -44,8 +40,6 @@ You can use this feature twice, and you regain all expended uses of it when you 
 
 **Spellcasting**
 You cast spells using Charisma as your spellcasting ability. You know a fixed number of Sorcerer spells and can cast them with spell slots that increase with your level.
-
----
 
 ### Level 2
 
@@ -68,21 +62,15 @@ You gain two Metamagic options. You gain additional options as you level.
 | **Subtle** | 1 SP | Cast without Verbal or Somatic components |
 | **Twinned** | 1 SP | Target a second creature with a single-target spell |
 
----
-
 ### Level 3
 
 **Sorcerous Origin**
 At Level 3, you choose a Sorcerous Origin — the source of the innate magic that runs through you. Your Origin defines your bonus spell list, passive features, and identity. See **Sorcerous Origins** below.
 
----
-
 ### Level 5
 
 **Sorcerous Restoration**
 When you finish a Short Rest, you regain a number of expended Sorcery Points equal to your Sorcerer level divided by five (rounded down, minimum 1).
-
----
 
 ### Level 7
 
@@ -108,11 +96,9 @@ Your Origin is chosen at **Level 3** and defines the magical heritage that shape
 
 ## Playstyle Notes
 
-The Sorcerer's defining advantage over other full casters is **Metamagic**. Where a Wizard casts the same spell every time, a Sorcerer can Quicken (cast as Bonus Action), Twin (hit two targets), Heighten (impose Disadvantage on saves), or Empower (reroll damage dice) — spending Sorcery Points to reshape the spell's output each time.
+The Sorcerer's defining advantage is **Metamagic** — Quickened (Bonus Action cast), Twinned (second target), Heightened (Disadvantage on saves), Empowered (reroll damage dice) — each reshaping a spell's output at Sorcery Point cost. Innate Sorcery's +1 DC and attack Advantage run for a full minute per activation; the key window is Heightened save-or-suck spells like Hold Person or Banishment, where DC+1 plus Disadvantage compounds into near-guaranteed control.
 
-Innate Sorcery's +1 DC and attack roll Advantage apply for a full minute (10 rounds of combat) per activation, making it a sustained combat buff rather than a single-turn burst. Combined with Heightened Metamagic (+2 SP) during that window, save-or-suck spells like Hold Person or Banishment become dramatically more reliable.
-
-Sorcerous Restoration at Level 5 partially resolves the Sorcerer's resource tension: Short Rest partial recovery of Sorcery Points. Because every spell slot can become Sorcery Points, this functionally grants partial spell recovery on Short Rests.
+Sorcerous Restoration at Level 5 extends effective capacity: Short Rest partial SP recovery, and since slots convert to SP and back, this functionally grants partial spell recovery between Long Rests.
 
 Subclass defines the secondary identity:
 - **Draconic** — Natural armor without a shield; elemental affinity adds Cha mod to matching damage
@@ -124,6 +110,5 @@ Subclass defines the secondary identity:
 - **Frost** — Cold-identity subclass; Cold damage bonus + Resistance + icy terrain control
 - **Storm** — Lightning/Thunder identity with mobility and reactive damage
 
----
 
 **[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]

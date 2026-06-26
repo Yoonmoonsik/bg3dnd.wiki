@@ -1,12 +1,10 @@
-![Ranger Banner](banners/ranger-banner.svg)
+﻿![Ranger Banner](banners/ranger-banner.svg)
 
 <div align="center">
 
 ![Ranger Badge](banners/ranger-badge.svg)
 
 </div>
-
----
 
 ## Core Ranger Traits
 
@@ -34,8 +32,6 @@
 | 9 | Expertise |
 | 10 | Tireless |
 
----
-
 ### Level 1
 
 **Favored Enemy**
@@ -46,8 +42,6 @@ You always have the Hunter's Mark spell prepared. You can cast it twice without 
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices when you finish a Long Rest.
 
----
-
 ### Level 2
 
 **Deft Explorer**
@@ -56,28 +50,20 @@ You have developed the skills of a seasoned explorer. You gain Expertise in one 
 **Spellcasting**
 You have learned to cast spells using Wisdom as your spellcasting ability. You prepare a number of Ranger spells equal to half your Ranger level (rounded down) + your Wisdom modifier.
 
----
-
 ### Level 5
 
 **Extra Attack**
 You can attack twice, instead of once, whenever you take the Attack action on your turn.
-
----
 
 ### Level 6
 
 **Roving**
 Your Speed increases by 15 feet while you aren't wearing Heavy Armor.
 
----
-
 ### Level 9
 
 **Expertise**
 You gain Expertise in another one of your skill proficiencies.
-
----
 
 ### Level 10
 
@@ -115,6 +101,5 @@ Subclass defines the secondary identity:
 - **Beast Master** — Companion-based action economy; Beast acts independently each turn
 - **Swarm Keeper** — Swarm-based forced movement and flying speed
 
----
 
 **[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]

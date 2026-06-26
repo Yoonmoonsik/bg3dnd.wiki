@@ -1,12 +1,10 @@
-![Fighter Banner](banners/fighter-banner.svg)
+﻿![Fighter Banner](banners/fighter-banner.svg)
 
 <div align="center">
 
 ![Fighter Badge](banners/fighter-badge.svg)
 
 </div>
-
----
 
 ## Core Fighter Traits
 
@@ -34,8 +32,6 @@
 | 9 | Indomitable · Tactical Master |
 | 11 | Two Extra Attacks |
 
----
-
 ### Level 1
 
 **Fighting Style**
@@ -49,8 +45,6 @@ You can use Second Wind once, regaining the use when you finish a Short or Long 
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices when you finish a Long Rest.
 
----
-
 ### Level 2
 
 **Action Surge**
@@ -59,14 +53,10 @@ Once per Short Rest, on your turn, you can take one additional action beyond you
 **Tactical Mind**
 You have a mind for tactics on and off the battlefield. You can expend a use of your Second Wind to push yourself toward success. You roll 1d10 and add the number rolled to the ability check, potentially turning it into a success.
 
----
-
 ### Level 3
 
 **Martial Archetype**
 Choose a subclass. See **Martial Archetypes** below.
-
----
 
 ### Level 5
 
@@ -76,8 +66,6 @@ You can attack twice, instead of once, whenever you take the Attack action on yo
 **Tactical Shift**
 Whenever you activate your Second Wind with a Bonus Action, you can move up to half your Speed without provoking Opportunity Attacks.
 
----
-
 ### Level 9
 
 **Indomitable**
@@ -85,8 +73,6 @@ If you fail a saving throw, you can instead treat it as a success. Once you use 
 
 **Tactical Master**
 When you make a weapon attack, you can additionally apply one of the Push, Sap, or Slow mastery properties to that attack.
-
----
 
 ### Level 11
 
@@ -130,6 +116,5 @@ Subclass defines the secondary identity:
 - **Viking** — harsh-land survivability and bonus damage with mastery weapons
 - **Arcane Archer** — magical arrow effects attached to physical ranged attacks
 
----
 
 **[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]

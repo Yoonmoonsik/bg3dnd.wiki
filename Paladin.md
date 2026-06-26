@@ -1,12 +1,10 @@
-![Paladin Banner](banners/paladin-banner.svg)
+﻿![Paladin Banner](banners/paladin-banner.svg)
 
 <div align="center">
 
 ![Paladin Badge](banners/paladin-badge.svg)
 
 </div>
-
----
 
 ## Core Paladin Traits
 
@@ -36,8 +34,6 @@
 | 10 | Aura of Courage |
 | 11 | Radiant Strikes |
 
----
-
 ### Level 1
 
 **Lay on Hands**
@@ -47,8 +43,6 @@ As a Bonus Action, you can touch a creature and draw power from the pool to rest
 
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them.
-
----
 
 ### Level 2
 
@@ -61,8 +55,6 @@ You always have the Divine Smite spell prepared. In addition, you can cast it wi
 **Spellcasting**
 You cast Paladin spells using Charisma as your spellcasting modifier.
 
----
-
 ### Level 3
 
 **Channel Oath**
@@ -70,8 +62,6 @@ You can channel oath energy directly from the Outer Planes, using it to fuel mag
 
 **Sacred Oath**
 Choose a subclass. See **Sacred Oaths** below.
-
----
 
 ### Level 5
 
@@ -81,28 +71,20 @@ You can attack twice, instead of once, whenever you take the Attack action on yo
 **Faithful Steed**
 You can call on the aid of an otherworldly steed. You always have the Find Steed spell prepared.
 
----
-
 ### Level 6
 
 **Aura of Protection**
 You radiate a protective, magical Aura in a 10-foot Emanation. Whenever you or a creature in the Aura fails a saving throw, that creature can add your Charisma modifier to the saving throw, potentially turning it into a success. A creature can benefit from only one Aura of Protection at a time.
-
----
 
 ### Level 9
 
 **Abjure Foes**
 As an Action, you can expend one use of your Channel Oath to overwhelm creatures with divine power. Each creature of your choice in a 60-foot Cone must succeed on a Wisdom saving throw or become Frightened of you for 1 minute or until it takes any damage. The saving throw DC equals 8 + your Charisma modifier + your Proficiency Bonus.
 
----
-
 ### Level 10
 
 **Aura of Courage**
 You radiate a courageous Aura in a 10-foot Emanation. You and creatures in the Aura can't be given the Frightened condition. If a creature is already Frightened when it enters the Aura, that condition is suppressed while the creature is there.
-
----
 
 ### Level 11
 
@@ -129,8 +111,6 @@ Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 
 The Paladin's defining feature is **Aura of Protection at Level 6**. Adding Charisma modifier (+5 at 20 Cha) to all saving throws for every ally within 10 feet is one of the strongest passive effects in the game. In a party that clusters together, this aura raises the effective save DC floor against Wisdom and Charisma saves (which many high-level spells target) by 5 points.
 
-Lay on Hands at Level 1 is the Paladin's primary healing resource — a pool of hit points (5× level = 55 at Level 11) that can be distributed across a session. Unlike spell slots, Lay on Hands can top off multiple targets without costing a single spell slot.
-
 Paladin's Smite removes the old nova-burst incentive. You have Divine Smite always prepared, and one free Long-Rest cast. After that, you spend spell slots like normal — but the key shift is that you're not dumping all your slots on turn 1 anymore, since only one slot is auto-converted to a smite per cast.
 
 Channel Oath at Level 3 (Short Rest recovery) and the subclass oath features define the Paladin's tactical identity:
@@ -142,6 +122,5 @@ Channel Oath at Level 3 (Short Rest recovery) and the subclass oath features def
 - **Crown** — loyalty and defense-focused, Turn the Tide heals
 - **Oathbreaker** — necromantic inversion; Aura of Hate adds Charisma to undead and fiend damage
 
----
 
 **[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]

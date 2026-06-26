@@ -1,12 +1,10 @@
-![Rogue Banner](banners/rogue-banner.svg)
+﻿![Rogue Banner](banners/rogue-banner.svg)
 
 <div align="center">
 
 ![Rogue Badge](banners/rogue-badge.svg)
 
 </div>
-
----
 
 ## Core Rogue Traits
 
@@ -34,8 +32,6 @@
 | 7 | Evasion · Reliable Talent |
 | 11 | Improved Sneak Attack |
 
----
-
 ### Level 1
 
 **Expertise**
@@ -49,21 +45,15 @@ Once per turn, you can deal extra damage to one creature you hit with an attack 
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices when you finish a Long Rest.
 
----
-
 ### Level 2
 
 **Cunning Action**
 Your quick thinking and agility allow you to move and act quickly. On your turn, you can take one of the following actions as a Bonus Action: Dash, Disengage, or Hide.
 
----
-
 ### Level 3
 
 **Steady Aim**
 As a Bonus Action, you give yourself Advantage on your next attack roll on the current turn. You can use this feature only if you haven't moved during this turn, and after you use it, your Speed is 0 until the end of the current turn.
-
----
 
 ### Level 5
 
@@ -79,8 +69,6 @@ You've developed cunning ways to use your Sneak Attack. When you deal Sneak Atta
 **Uncanny Dodge**
 When an attacker that you can see hits you with an attack roll, you can use your Reaction to halve the attack's damage against you (round down).
 
----
-
 ### Level 7
 
 **Evasion**
@@ -88,8 +76,6 @@ You can nimbly dodge out of the way of certain dangers. When you're subjected to
 
 **Reliable Talent**
 By Level 7, your skill expertise has become reliable. Whenever you make an ability check that uses a skill or tool proficiency, treat a d20 roll of 9 or lower as a 10.
-
----
 
 ### Level 11
 
@@ -114,9 +100,7 @@ Your Archetype is chosen at **Level 3** and defines your criminal specialty.
 
 ## Playstyle Notes
 
-The Rogue's defining resource is **Sneak Attack** — a single roll per turn that delivers burst damage when conditions are met. With Cunning Action (Level 2) providing free Hide each turn, Rogues can reliably set up Advantage for Sneak Attack without depending on allies. Steady Aim at Level 3 provides guaranteed Advantage at the cost of movement — a trade that works well in ranged builds.
-
-Cunning Strike at Level 5 changes the calculus: instead of maximizing raw Sneak Attack dice, you choose between damage and control. Trip (Prone) creates melee Advantage for next-turn Sneak Attacks. Withdraw converts offense into repositioning. The choice makes every Rogue turn a tactical decision.
+The Rogue's damage concentrates into a single hit per turn — Sneak Attack — making every positioning and action economy decision serve that one roll. Cunning Strike at Level 5 adds a second variable: spend 1d6 on a control effect (Trip for next-turn melee Advantage, Poison for sustained debuff, Withdraw for repositioning) or keep the full dice for burst damage. That trade-off applies every turn.
 
 Evasion at Level 7 provides extreme AOE damage reduction: full immunity to area damage on a successful Dexterity save, half on failure. Combined with high Dexterity, most area spells deal zero damage to the Rogue.
 
@@ -129,6 +113,5 @@ Subclass defines the secondary identity:
 - **Scion of the Three** — Intelligence-based death god affiliation; Frightened synergy
 - **Highway Rider** — Firearms + mounted combat; Intelligence-based steed and ranged dominance
 
----
 
 **[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]
