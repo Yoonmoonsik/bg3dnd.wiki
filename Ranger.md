@@ -6,6 +6,20 @@
 
 </div>
 
+## Ranger Conclaves
+
+Your Conclave is chosen at **Level 3** and defines your hunting specialization.
+
+- [[Beast Master]] — Primal Companion, Exceptional Training, Bestial Fury
+- [[Fey Wanderer]] — Dreadful Strikes, Otherworldly Glamour, Beguiling Twist, Misty Wanderer
+- [[Gloom Stalker]] — Dread Ambusher, Umbral Sight, Iron Mind, Stalker's Flurry
+- [[Hollow Warden]] — Wrath of the Wild, Hungering Might, Rot and Violence
+- [[Hunter]] — Hunter's Prey, Defensive Tactics, Superior Hunter's Prey
+- [[Swarm Keeper]] — Gathered Swarm, Writhing Tide, Mighty Swarm
+- [[Winter Walker]] — Frigid Explorer, Hunter's Rime, Fortifying Soul, Chilling Retribution
+
+![Ranger Divider](banners/ranger-divider.svg)
+
 ## Core Ranger Traits
 
 | TRAIT | DETAIL |
@@ -69,20 +83,6 @@ You gain Expertise in another one of your skill proficiencies.
 
 **Tireless**
 Primal forces now help fuel you on your journeys. As a Magic action, you can give yourself a number of Temporary Hit Points equal to 1d8 plus your Wisdom modifier (minimum of 1). You can use this action a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
-
-![Ranger Divider](banners/ranger-divider.svg)
-
-## Ranger Conclaves
-
-Your Conclave is chosen at **Level 3** and defines your hunting specialization.
-
-- [[Beast Master]] — Primal Companion, Exceptional Training, Bestial Fury
-- [[Fey Wanderer]] — Dreadful Strikes, Otherworldly Glamour, Beguiling Twist, Misty Wanderer
-- [[Gloom Stalker]] — Dread Ambusher, Umbral Sight, Iron Mind, Stalker's Flurry
-- [[Hollow Warden]] — Wrath of the Wild, Hungering Might, Rot and Violence
-- [[Hunter]] — Hunter's Prey, Defensive Tactics, Superior Hunter's Prey
-- [[Swarm Keeper]] — Gathered Swarm, Writhing Tide, Mighty Swarm
-- [[Winter Walker]] — Frigid Explorer, Hunter's Rime, Fortifying Soul, Chilling Retribution
 
 ![Ranger Divider](banners/ranger-divider.svg)
 
