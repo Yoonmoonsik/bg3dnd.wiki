@@ -1,4 +1,4 @@
-﻿![Ranger Banner](banners/ranger-banner.svg)
+![Ranger Banner](banners/ranger-banner.svg)
 
 <div align="center">
 
@@ -18,8 +18,6 @@ Your Conclave is chosen at **Level 3** and defines your hunting specialization.
 - [[Swarm Keeper]] — Gathered Swarm, Writhing Tide, Mighty Swarm
 - [[Winter Walker]] — Frigid Explorer, Hunter's Rime, Fortifying Soul, Chilling Retribution
 
-![Ranger Divider](banners/ranger-divider.svg)
-
 ## Core Ranger Traits
 
 | TRAIT | DETAIL |
@@ -30,8 +28,6 @@ Your Conclave is chosen at **Level 3** and defines your hunting specialization.
 | **Skill Proficiencies** | *Choose 3:* Animal Handling, Athletics, Insight, Investigation, Nature, Perception, Stealth, or Survival |
 | **Weapon Proficiencies** | Simple and Martial weapons |
 | **Armor Training** | Light and Medium armor and Shields |
-
-![Ranger Divider](banners/ranger-divider.svg)
 
 ## Class Features
 
@@ -84,8 +80,6 @@ You gain Expertise in another one of your skill proficiencies.
 **Tireless**
 Primal forces now help fuel you on your journeys. As a Magic action, you can give yourself a number of Temporary Hit Points equal to 1d8 plus your Wisdom modifier (minimum of 1). You can use this action a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
 
-![Ranger Divider](banners/ranger-divider.svg)
-
 ## Playstyle Notes
 
 The Ranger's defining loop is **Hunter's Mark into Extra Attack**. Hunter's Mark adds 1d6 Slashing/Piercing to each hit against the marked target, which stacks multiplicatively with Extra Attack at Level 5. With two weapon attacks per turn and Hunter's Mark, the Ranger deals consistent single-target damage without burning spell slots — Favored Enemy's free casts sustain this indefinitely.
@@ -100,6 +94,5 @@ Subclass defines the secondary identity:
 - **Hollow Warden** — Eldritch transformation subclass with Frightened synergy at Level 11
 - **Beast Master** — Companion-based action economy; Beast acts independently each turn
 - **Swarm Keeper** — Swarm-based forced movement and flying speed
-
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
