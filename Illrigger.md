@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 ![Illrigger Banner](banners/illrigger-banner.svg)
 
@@ -13,8 +13,6 @@ Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to 
 - [[Sanguine Knight]] — Blood, Sacrifice, Sutekh's Power
 - [[Shadowmaster]] — Stealth, Assassination, Shadow Mark
 
----
-
 ## Core Illrigger Traits
 
 | TRAIT | DETAIL |
@@ -25,8 +23,6 @@ Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to 
 | **Skill Proficiencies** | *Choose 2:* Arcana, Athletics, Deception, Insight, Intimidation, Investigation, Persuasion, Religion, or Stealth |
 | **Weapon Proficiencies** | Simple and Martial weapons |
 | **Armor Training** | Light and Medium armor and Shields |
-
----
 
 ##  Class Features
 
@@ -79,8 +75,6 @@ Your attacks are empowered with devastating might. When you hit with a weapon at
 
 Choose one damage type: Cold, Fire, Necrotic, or Poison.
 
----
-
 ## Playstyle Notes
 
 The Illrigger is a **seal-engine melee class** that rewards aggressive positioning and Covenant synergy.
@@ -94,7 +88,5 @@ The Illrigger is a **seal-engine melee class** that rewards aggressive positioni
 - **Lissome** — skirmisher; hit and reposition freely without provoking opportunity attacks
 
 Blood Price at Level 10 is most powerful on Inexorable builds already stacking +5 saves from melee range — spending a Hit Die on a failed roll converts a potential Concentration break or death save failure into a likely success.
-
----
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
