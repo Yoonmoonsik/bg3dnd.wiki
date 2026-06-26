@@ -66,13 +66,31 @@ The Bard is a full spellcaster built around Charisma and Bardic Inspiration — 
 
 > Full Class See: [[Cleric]]
 
-**Divine Order** — Chosen at Level 1. Either *Protector* (armor & martial weapons) or *Thaumaturge* (extra cantrip & Religion expertise).  
-**Sear Undead** — Gained at Level 5. Channel Divinity can deal radiant damage to undead when using Turn Undead.  
-**Blessed Strikes** — Gained at Level 7. Add a die of radiant damage to weapon or cantrip attacks.
+*The gods speak. You are the word made flesh. Every spell you cast is a prayer answered.*
+
+The Cleric is a full spellcaster that channels divine power through Wisdom. Divine Order at Level 1 defines your combat role — Protector for heavy armor and martial weapons, Thaumaturge for an extra cantrip and Religion Expertise. Channel Divinity at Level 2 fuels subclass-specific Short Rest effects. Blessed Strikes at Level 7 permanently enhances weapons or cantrips with divine damage.
+
+### Core Features
+
+- **Lvl 1** — Spellcasting · Divine Order
+- **Lvl 2** — Channel Divinity
+- **Lvl 5** — Sear Undead
+- **Lvl 7** — Blessed Strikes
 
 ### Subclasses
 
-- **[[Apocalypse Domain]]** · **[[Astral Domain]]** · **[[Death Domain]]** · **[[Grave Domain]]** · **[[Knowledge Domain]]** · **[[Life Domain]]** · **[[Light Domain]]** · **[[Mind Domain]]** · **[[Nature Domain]]** · **[[Tempest Domain]]** · **[[Trickery Domain]]** · **[[War Domain]]**
+- **[[Apocalypse Domain]]** — Doom Song · Visions of Annihilation · Entropic Cascade
+- **[[Astral Domain]]** — Create Void · Planar Reach · Astral Domain Spells
+- **[[Death Domain]]** — Reaper · Inescapable Destruction · Improved Reaper
+- **[[Grave Domain]]** — Circle of Mortality · Path to the Grave · Sentinel at Death's Door
+- **[[Knowledge Domain]]** — Blessings of Knowledge · Read Thoughts · Visions of the Past
+- **[[Life Domain]]** — Disciple of Life · Preserve Life · Blessed Healer
+- **[[Light Domain]]** — Warding Flare · Radiance of the Dawn · Improved Flare
+- **[[Mind Domain]]** — Psychic Feedback · Psychic Force · Gestalt Anchor
+- **[[Nature Domain]]** — Acolyte of Nature · Charm Animals and Plants · Dampen Elements
+- **[[Tempest Domain]]** — Wrath of the Storm · Destructive Wrath · Thunderbolt Strike
+- **[[Trickery Domain]]** — Blessing of the Trickster · Invoke Duplicity · Cloak of Shadows
+- **[[War Domain]]** — War Priest · Guided Strike · War God's Blessing
 
 ---
 
@@ -136,9 +154,27 @@ The Fighter is the broadest martial class — full armor and weapon proficiency,
 
 ##  Monk
 
-**Monk's Focus** — Replaces the Ki point system with a revised action economy resource.  
-**Uncanny Metabolism** — Gained at Level 2. Regain Focus points and heal when you roll Initiative.  
-**Deflect Attacks** — Gained at Level 3. Reduce incoming weapon damage and redirect it as a thrown attack.
+> Full Class See: [[Monk]]
+
+*No armor. No magic. Just discipline — and the conviction that it's enough.*
+
+The Monk is a full martial class built around Ki — pure physical and spiritual discipline. No armor, no spells, no equipment dependency: the Monk uses its own body as the primary weapon. Martial Arts scales the unarmed damage die with level. Uncanny Metabolism at Level 2 can restore all Ki when rolling Initiative. Stunning Strike at Level 5 is the defining debuff: spend 1 Ki on a hit, force a Constitution save, and stun the target for a full round on failure.
+
+### Core Features
+
+- **Lvl 1** — Martial Arts · Unarmored Defense · Unarmored Movement
+- **Lvl 2** — Ki · Flurry of Blows · Uncanny Metabolism
+- **Lvl 3** — Deflect Missiles
+- **Lvl 5** — Extra Attack · Stunning Strike · Ki-Empowered Strikes
+- **Lvl 7** — Evasion · Stillness of Mind
+- **Lvl 10** — Heightened Focus · Self-Restoration
+
+### Subclasses
+
+- **[[Way of the Open Hand]]** — Open Hand Technique · Wholeness of Body · Quivering Palm
+- **[[Way of Mercy]]** — Harm and Heal · Ki as Medicine and Poison
+- **[[Way of the Four Elements]]** — Elemental Attunement · Aura Combat
+- **[[Way of the Kensei]]** — Weapon Mastery · Precision · Sword Saint
 
 ---
 
@@ -261,13 +297,26 @@ The Sorcerer is a full spellcaster built around Charisma, Sorcery Points, and Me
 
 ##  Warlock
 
-**Eldritch Invocations from Level 1** — Warlocks now gain their first Invocation at Level 1, with **20+ Invocations** available including:
-- Pact of the Blade
-- Pact of the Chain
-- Pact of the Tome
+> Full Class See: [[Warlock]]
 
-**Magical Cunning** — Gained at Level 2. Recover half your Pact Magic slots on a Short Rest once per Long Rest.  
-**Mystic Arcanum** — Gained at Level 11. Cast a high-level spell once per Long Rest without expending a spell slot.
+*You didn't earn this power. You made a deal for it. Know the difference — because your patron does.*
+
+The Warlock is a Charisma-based spellcaster powered by a pact with an otherworldly patron. Pact Magic provides very few spell slots — but they recover on Short Rest and always scale to your highest available level. Eldritch Invocations from Level 1 provide 20+ permanent abilities, including all three Pact Boons (Blade, Chain, Tome). Magical Cunning at Level 2 recovers half your slots mid-day. Mystic Arcanum at Level 11 adds a free 6th-level-or-higher spell once per Long Rest.
+
+### Core Features
+
+- **Lvl 1** — Pact Magic · Eldritch Invocations
+- **Lvl 2** — Magical Cunning
+- **Lvl 11** — Mystic Arcanum
+
+### Subclasses
+
+- **[[Archfey Patron]]** — Fey magic · Charm · Fear · Twinkling Steps
+- **[[Celestial Patron]]** — Sacred flame · Healing light · Radiant power
+- **[[Fiend Patron]]** — Dark One's Blessing · Hellish power · Fire and darkness
+- **[[Great Old One Patron]]** — Eldritch Hex · Entropic Ward · Thought Shield
+- **[[Hexblade Patron]]** — Shadow pact · Cursed blade · Void Manifest
+- **[[Undead Patron]]** — Form of Dread · Grave Touched · Necrotic Husk
 
 ---
 
