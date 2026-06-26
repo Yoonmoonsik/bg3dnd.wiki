@@ -8,18 +8,16 @@
 
 ---
 
-## Core Traits
+## Core Druid Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d8 |
 | **Primary Ability** | Wisdom |
-| **Armor Training** | Light Armor · Shields |
-| **Weapon Proficiencies** | Simple Weapons |
-| **Saving Throws** | Intelligence · Wisdom |
-| **Skill Proficiencies** | Choose 2 from: Arcana · Animal Handling · Insight · Medicine · Nature · Perception · Religion · Survival |
-| **Spellcasting** | Wisdom |
-| **Subclass** | Unlocks at Level 3 |
+| **Hit Point Die** | D8 per Druid level |
+| **Saving Throw Proficiencies** | Intelligence and Wisdom |
+| **Skill Proficiencies** | *Choose 2:* Arcana, Animal Handling, Insight, Medicine, Nature, Perception, Religion, or Survival |
+| **Weapon Proficiencies** | Simple weapons |
+| **Armor Training** | Light armor and Shields |
 
 ![Druid Divider](banners/druid-divider.svg)
 

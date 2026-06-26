@@ -8,18 +8,16 @@
 
 ---
 
-## Core Traits
+## Core Paladin Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d10 |
-| **Primary Ability** | Strength or Dexterity + Charisma |
-| **Armor Training** | Light Armor · Medium Armor · Heavy Armor · Shields |
-| **Weapon Proficiencies** | Simple Weapons · Martial Weapons |
-| **Saving Throws** | Wisdom · Charisma |
-| **Skill Proficiencies** | Choose 2 from: Athletics · Insight · Intimidation · Medicine · Persuasion · Religion |
-| **Spellcasting** | Charisma |
-| **Subclass** | Unlocks at Level 3 |
+| **Primary Ability** | Strength or Dexterity, and Charisma |
+| **Hit Point Die** | D10 per Paladin level |
+| **Saving Throw Proficiencies** | Wisdom and Charisma |
+| **Skill Proficiencies** | *Choose 2:* Athletics, Insight, Intimidation, Medicine, Persuasion, or Religion |
+| **Weapon Proficiencies** | Simple and Martial weapons |
+| **Armor Training** | Light, Medium, and Heavy armor and Shields |
 
 ![Paladin Divider](banners/paladin-divider.svg)
 

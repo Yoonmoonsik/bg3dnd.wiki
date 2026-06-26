@@ -8,18 +8,16 @@
 
 ---
 
-## Core Traits
+## Core Warlock Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d8 |
 | **Primary Ability** | Charisma |
-| **Spellcasting** | Pact Magic (Short Rest recovery) |
-| **Armor Training** | Light Armor |
-| **Weapon Proficiencies** | Simple Weapons |
-| **Saving Throws** | Wisdom · Charisma |
-| **Skill Proficiencies** | Choose 2 from: Arcana · Deception · History · Intimidation · Investigation · Nature · Religion |
-| **Spell Slots** | 1 slot (Lvl 1) → 2 slots (Lvl 2+), all at highest available level |
+| **Hit Point Die** | D8 per Warlock level |
+| **Saving Throw Proficiencies** | Wisdom and Charisma |
+| **Skill Proficiencies** | *Choose 2:* Arcana, Deception, History, Intimidation, Investigation, Nature, or Religion |
+| **Weapon Proficiencies** | Simple weapons |
+| **Armor Training** | Light armor |
 
 ![Warlock Divider](banners/warlock-divider.svg)
 

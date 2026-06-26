@@ -8,18 +8,16 @@
 
 ---
 
-## Core Traits
+## Core Wizard Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d6 |
 | **Primary Ability** | Intelligence |
+| **Hit Point Die** | D6 per Wizard level |
+| **Saving Throw Proficiencies** | Intelligence and Wisdom |
+| **Skill Proficiencies** | *Choose 2:* Arcana, History, Insight, Investigation, Medicine, or Religion |
+| **Weapon Proficiencies** | Simple weapons |
 | **Armor Training** | None |
-| **Weapon Proficiencies** | Simple Weapons |
-| **Saving Throws** | Intelligence · Wisdom |
-| **Skill Proficiencies** | Choose 2 from: Arcana · History · Insight · Investigation · Medicine · Religion |
-| **Spellcasting** | Intelligence · Full-caster |
-| **Subclass** | Unlocks at Level 3 |
 
 ![Wizard Divider](banners/wizard-divider.svg)
 

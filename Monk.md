@@ -8,18 +8,16 @@
 
 ---
 
-## Core Traits
+## Core Monk Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d8 |
-| **Primary Abilities** | Dexterity · Wisdom |
-| **Spellcasting** | None (Ki replaces spells) |
-| **Armor Training** | None — Unarmored Defense applies |
-| **Weapon Proficiencies** | Simple Weapons · Shortswords · Scimitars |
-| **Saving Throws** | Strength · Dexterity |
-| **Skill Proficiencies** | Choose 2 from: Acrobatics · Athletics · History · Insight · Religion · Stealth |
-| **Unarmored Defense** | 10 + Dex modifier + Wis modifier |
+| **Primary Ability** | Dexterity and Wisdom |
+| **Hit Point Die** | D8 per Monk level |
+| **Saving Throw Proficiencies** | Strength and Dexterity |
+| **Skill Proficiencies** | *Choose 2:* Acrobatics, Athletics, History, Insight, Religion, or Stealth |
+| **Weapon Proficiencies** | Simple weapons, Shortswords, and Scimitars |
+| **Armor Training** | None |
 
 ![Monk Divider](banners/monk-divider.svg)
 

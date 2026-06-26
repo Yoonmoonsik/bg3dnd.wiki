@@ -8,17 +8,16 @@
 
 ---
 
-## Core Traits
+## Core Cleric Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d8 |
 | **Primary Ability** | Wisdom |
-| **Spellcasting Ability** | Wisdom |
-| **Armor Training** | Light · Medium · Shields *(Heavy via Divine Order: Protector)* |
-| **Weapon Proficiencies** | Simple Weapons |
-| **Saving Throws** | Wisdom · Charisma |
-| **Skill Proficiencies** | Choose 2 from: History · Insight · Medicine · Persuasion · Religion |
+| **Hit Point Die** | D8 per Cleric level |
+| **Saving Throw Proficiencies** | Wisdom and Charisma |
+| **Skill Proficiencies** | *Choose 2:* History, Insight, Medicine, Persuasion, or Religion |
+| **Weapon Proficiencies** | Simple weapons |
+| **Armor Training** | Light and Medium armor and Shields *(Heavy via Divine Order: Protector)* |
 
 ![Cleric Divider](banners/cleric-divider.svg)
 

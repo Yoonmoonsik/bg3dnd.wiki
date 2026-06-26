@@ -8,17 +8,16 @@
 
 ---
 
-## Core Traits
+## Core Rogue Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d8 |
 | **Primary Ability** | Dexterity |
-| **Armor Training** | Light Armor |
-| **Weapon Proficiencies** | Simple Weapons · Hand Crossbows · Longswords · Rapiers · Shortswords |
-| **Saving Throws** | Dexterity · Intelligence |
-| **Skill Proficiencies** | Choose 4 from: Acrobatics · Athletics · Deception · Insight · Intimidation · Investigation · Perception · Performance · Persuasion · Sleight of Hand · Stealth |
-| **Subclass** | Unlocks at Level 3 |
+| **Hit Point Die** | D8 per Rogue level |
+| **Saving Throw Proficiencies** | Dexterity and Intelligence |
+| **Skill Proficiencies** | *Choose 4:* Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Performance, Persuasion, Sleight of Hand, or Stealth |
+| **Weapon Proficiencies** | Simple weapons, Hand Crossbows, Rapiers, Scimitars, and Shortswords |
+| **Armor Training** | Light armor |
 
 ![Rogue Divider](banners/rogue-divider.svg)
 

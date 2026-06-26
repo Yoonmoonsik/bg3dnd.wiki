@@ -8,18 +8,16 @@
 
 ---
 
-## Core Traits
+## Core Bard Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d8 |
 | **Primary Ability** | Charisma |
-| **Armor Training** | Light Armor |
-| **Weapon Proficiencies** | Simple Weapons |
-| **Saving Throws** | Dexterity · Charisma |
-| **Skill Proficiencies** | Choose 3 from any skills |
-| **Spellcasting** | Charisma · Prepared spells |
-| **Subclass** | Unlocks at Level 3 |
+| **Hit Point Die** | D8 per Bard level |
+| **Saving Throw Proficiencies** | Dexterity and Charisma |
+| **Skill Proficiencies** | *Choose 3:* Any skill |
+| **Weapon Proficiencies** | Simple weapons |
+| **Armor Training** | Light armor |
 
 ![Bard Divider](banners/bard-divider.svg)
 

@@ -8,18 +8,16 @@
 
 ---
 
-## Core Traits
+## Core Sorcerer Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d6 |
 | **Primary Ability** | Charisma |
+| **Hit Point Die** | D6 per Sorcerer level |
+| **Saving Throw Proficiencies** | Constitution and Charisma |
+| **Skill Proficiencies** | *Choose 2:* Arcana, Deception, Insight, Intimidation, Persuasion, or Religion |
+| **Weapon Proficiencies** | Simple weapons |
 | **Armor Training** | None |
-| **Weapon Proficiencies** | Simple Weapons |
-| **Saving Throws** | Constitution · Charisma |
-| **Skill Proficiencies** | Choose 2 from: Arcana · Deception · Insight · Intimidation · Persuasion · Religion |
-| **Spellcasting** | Charisma · Full-caster |
-| **Subclass** | Unlocks at Level 3 |
 
 ![Sorcerer Divider](banners/sorcerer-divider.svg)
 

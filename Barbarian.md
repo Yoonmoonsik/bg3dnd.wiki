@@ -7,17 +7,16 @@
 </div>
 
 
-## Core Traits
+## Core Barbarian Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d12 |
 | **Primary Ability** | Strength |
-| **Armor Training** | Light Armor · Medium Armor · Shields *(no Heavy Armor while Raging)* |
-| **Weapon Proficiencies** | Simple Weapons · Martial Weapons |
-| **Saving Throws** | Strength · Constitution |
-| **Skill Proficiencies** | Choose 2 from: Animal Handling · Athletics · Intimidation · Nature · Perception · Survival |
-| **Subclass** | Unlocks at Level 3 |
+| **Hit Point Die** | D12 per Barbarian level |
+| **Saving Throw Proficiencies** | Strength and Constitution |
+| **Skill Proficiencies** | *Choose 2:* Animal Handling, Athletics, Intimidation, Nature, Perception, or Survival |
+| **Weapon Proficiencies** | Simple and Martial weapons |
+| **Armor Training** | Light and Medium armor and Shields |
 
 ![Barbarian Divider](banners/barbarian-divider.svg)
 

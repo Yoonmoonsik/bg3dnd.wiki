@@ -8,17 +8,16 @@
 
 ---
 
-## Core Traits
+## Core Fighter Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d10 |
 | **Primary Ability** | Strength or Dexterity |
-| **Armor Training** | Light Armor · Medium Armor · Heavy Armor · Shields |
-| **Weapon Proficiencies** | Simple Weapons · Martial Weapons |
-| **Saving Throws** | Strength · Constitution |
-| **Skill Proficiencies** | Choose 2 from: Acrobatics · Animal Handling · Athletics · History · Insight · Intimidation · Perception · Survival |
-| **Subclass** | Unlocks at Level 3 |
+| **Hit Point Die** | D10 per Fighter level |
+| **Saving Throw Proficiencies** | Strength and Constitution |
+| **Skill Proficiencies** | *Choose 2:* Acrobatics, Animal Handling, Athletics, History, Insight, Intimidation, Perception, or Survival |
+| **Weapon Proficiencies** | Simple and Martial weapons |
+| **Armor Training** | Light, Medium, and Heavy armor and Shields |
 
 ![Fighter Divider](banners/fighter-divider.svg)
 

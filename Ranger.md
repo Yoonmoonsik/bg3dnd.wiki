@@ -8,18 +8,16 @@
 
 ---
 
-## Core Traits
+## Core Ranger Traits
 
 | TRAIT | DETAIL |
 |---|---|
-| **Hit Die** | d10 |
 | **Primary Ability** | Dexterity or Strength |
-| **Armor Training** | Light Armor · Medium Armor · Shields |
-| **Weapon Proficiencies** | Simple Weapons · Martial Weapons |
-| **Saving Throws** | Strength · Dexterity |
-| **Skill Proficiencies** | Choose 3 from: Animal Handling · Athletics · Insight · Investigation · Nature · Perception · Stealth · Survival |
-| **Spellcasting** | Wisdom · Half-caster |
-| **Subclass** | Unlocks at Level 3 |
+| **Hit Point Die** | D10 per Ranger level |
+| **Saving Throw Proficiencies** | Strength and Dexterity |
+| **Skill Proficiencies** | *Choose 3:* Animal Handling, Athletics, Insight, Investigation, Nature, Perception, Stealth, or Survival |
+| **Weapon Proficiencies** | Simple and Martial weapons |
+| **Armor Training** | Light and Medium armor and Shields |
 
 ![Ranger Divider](banners/ranger-divider.svg)
 
