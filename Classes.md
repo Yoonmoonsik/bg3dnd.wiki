@@ -4,7 +4,7 @@
 
 ---
 
-**Classes** · [[Artificer]] · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
@@ -175,13 +175,38 @@ The Artificer is a half-caster class that combines spellcasting with magical ite
 
 ---
 
+## Monster Hunter
+
+> Full Class See: [[Monster Hunter]]
+
+*You have studied every monster that has ever tried to kill you. You survived. They didn't. That's the credential.*
+
+The Monster Hunter is a full martial class built around **Intelligence** as a combat stat. Where Fighters rely on strength and Rangers on instinct, the Monster Hunter turns knowledge into damage — Expert Strike adds Intelligence to every attack and damage roll.
+
+### Core Features
+
+- **Lvl 1** — Weapon Mastery
+- **Lvl 2** — Fighting Style · Studied Response
+- **Lvl 5** — Expert Strike
+- **Lvl 6** — Improved Monster Hunting
+- **Lvl 9** — Knowledgeable Defense
+- **Lvl 11** — Extra Attack
+
+### Subclasses
+
+- **[[Carver Guild]]** — Heavy Armor · Close Quarters · True Grit · Terrorize the Terrors
+- **[[Devourer Guild]]** — Transmuting Metabolism · Synchronized Response · Gnawing Hunger
+- **[[Occultist Guild]]** — Spellcasting · Arcane Interference · Mage Hunter · Occult Knowledge
+
+---
+
 ## Coming Soon
 
 - **Psion** — A full psionic class. Planned once an official version is published.
 
 ---
 
-**Classes** · [[Artificer]] · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · Monster Hunter · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · Barbarian · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
