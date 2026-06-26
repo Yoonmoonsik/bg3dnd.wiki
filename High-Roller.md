@@ -1,4 +1,4 @@
-﻿![High Roller Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/high-roller-banner.svg)
+![High Roller Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/high-roller-banner.svg)
 
 ---
 
@@ -11,7 +11,7 @@
 
 The High Roller is a **Gunslinger archetype** built around fortune, bluffing, and calculated chaos. A gambler, a risk-taker, a manipulator of luck itself — the High Roller doesn't just fight, they **play the odds**. Whether at the card table or the battlefield, they always have one more trick up their sleeve.
 
-This archetype takes the base class's **Risk** mechanic and pushes it further — bigger dice, better outcomes, and a Level 10 capstone that turns a lucky roll into a bonus attack.
+This archetype takes the base class's **Risk** mechanic and pushes it further — bigger potential payouts, a unique double-or-nothing gamble on every shot, and a Level 10 capstone that makes the most dangerous maneuvers free to use.
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
@@ -33,9 +33,9 @@ This archetype takes the base class's **Risk** mechanic and pushes it further �
 
 *You've learned to read people the way others read books.*
 
-Gain proficiency in **Insight** and **Deception**. When you make a Charisma (Deception) check, add your **Wisdom modifier** as a bonus.
+You gain proficiency with all **Gaming Sets** and in **one skill of your choice**: Deception, Insight, or Perception.
 
-> *Poker Face stacks two skills that are normally opposed — reading people and lying to them — into one cohesive toolkit. The Wisdom bonus to Deception means your perceptiveness directly fuels your ability to bluff.*
+> *Poker Face rounds out the High Roller's out-of-combat identity — a gambler who is equally at home reading a room and winning at cards. Pick Deception to lean into the bluffer, Insight to read your opponents, or Perception to never miss a tell.*
 
 ---
 
@@ -43,9 +43,12 @@ Gain proficiency in **Insight** and **Deception**. When you make a Charisma (Dec
 
 *Confidence is a weapon. You've sharpened yours.*
 
-Once per **Short Rest**, you can force a creature that can see you to make a **Wisdom saving throw**. On a failure, they are **Charmed** by you until the end of your next turn.
+By expending a **Risk Die**, you roll a **d20**.
 
-> *Liar's Dice is a single-target social/combat hybrid tool — a free Charm attempt that costs no spell slot and refreshes on Short Rest. Use it to neutralize a dangerous attacker for a turn, or to open a social encounter on your terms.*
+- On a **10 or higher**: the damage of your next ranged weapon attack is **doubled**.
+- On a **9 or lower**: the damage of your ranged weapon attacks **this turn is halved**.
+
+> *Liar's Dice is the signature gamble — a literal double-or-nothing on your main damage source. A 55% chance to double your next shot vs. a 45% chance to halve all your attacks this turn. The math is positive in expectation, but the variance is real. Use it when you need a burst of damage and can afford the risk.*
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
@@ -55,9 +58,9 @@ Once per **Short Rest**, you can force a creature that can see you to make a **W
 
 *The rules of the house just changed. You wrote the new ones.*
 
-Your **Risk** feature now adds a **d8 instead of a d6**, and on a result of 1, you no longer subtract — you simply add nothing. The house rules are yours now.
+Once per turn when you make an attack roll against an enemy **without Disadvantage**, you can choose to make the roll **with Disadvantage**. When you do, you **regain one expended Risk Die**.
 
-> *Risky Business is a pure upgrade to your core resource with zero downside added. The floor goes from "lose value" to "no value" — meaning every Risk roll from Level 6 onward is either neutral or beneficial. This single change makes Risk dramatically safer to use every single turn.*
+> *Risky Business lets you convert a reliable attack into Risk Die economy. Voluntarily take Disadvantage on a turn where you have Advantage or a confident hit to recoup a spent die. Pairs well with the base class's Maverick Spirit and Skin of Your Teeth — the more Risk Dice you cycle, the more often you can use all your maneuvers.*
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
@@ -67,23 +70,23 @@ Your **Risk** feature now adds a **d8 instead of a d6**, and on a result of 1, y
 
 *The moment the odds flip in your favor — that's the moment you live for.*
 
-When you use **Risk** and roll a **4 or higher**, you can make **one additional firearm attack** as a **Bonus Action**.
+You can use your **Maverick Spirit** and **Skin of Your Teeth** maneuvers without expending a Risk Die. When you do, roll a **d6** instead of a Risk Die.
 
-> *Risk Taker turns your highest-value Risk outcomes into extra damage on top of the bonus you already gained. At Level 10, a good Risk roll isn't just "more damage on this attack" — it's an entirely free follow-up shot. Combined with Extra Attack from Level 5, a great turn can mean three or more firearm attacks.*
+> *Risk Taker makes your two most defensive maneuvers free — no longer costing from your Risk Die pool at all. A d6 replacement roll instead of a full die means some reduced potency, but the key gain is decoupling your survival tools from your offensive resources. Your Risk Dice are now fully available for Liar's Dice and Risky Business.*
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
 ##  Playstyle Summary
 
-The High Roller is a **variance-embracing striker** that turns the base Gunslinger's gamble mechanic into the centerpiece of every turn.
+The High Roller is a **variance-embracing striker** that turns the base Gunslinger's Risk pool into an offensive engine with consistent regeneration.
 
 **Your combat loop:**
-1. **Attack + Risk** — every attack rolls a Risk die; from Level 6, the worst case is "no bonus," never "penalty"
-2. **Liar's Dice** — open dangerous encounters by Charming the biggest threat for a turn
-3. **Poker Face** — out-of-combat, you're the party's best liar and best lie detector simultaneously
-4. **Risk Taker** at Level 10 — every Risk roll of 4+ becomes a bonus shot; the math compounds fast
+1. **Liar's Dice** — spend a Risk Die before a high-value shot to double the damage; 55% chance to pay off big
+2. **Risky Business** — voluntarily take Disadvantage on a favourable attack to recover the spent die
+3. **Risk Taker** at Level 10 — Maverick Spirit and Skin of Your Teeth cost no dice; your full pool goes toward damage
+4. **Poker Face** — social toolkit that earns its keep outside of combat
 
-> *Other Gunslingers calculate. The High Roller bets — and by Level 6, the bet is rigged in their favor.*
+> *Other Gunslingers spend Risk Dice carefully. The High Roller spends them fast, earns them back, and doubles down every time the odds are even close to fair.*
 
 ---
 

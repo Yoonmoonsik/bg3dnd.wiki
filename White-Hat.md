@@ -1,4 +1,4 @@
-﻿![White Hat Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/white-hat-banner.svg)
+![White Hat Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/white-hat-banner.svg)
 
 ---
 
@@ -11,7 +11,7 @@
 
 The White Hat is a **Gunslinger archetype** that embodies the law itself — a relentless, principled gunfighter who has appointed themselves enforcer of order in a chaotic world. Where the High Roller bluffs and the Spellslinger fuses magic with bullets, the White Hat brings something neither offers: unshakable resolve and zero tolerance.
 
-This archetype trades risk and trickery for **reliability and control** — fear immunity, mental resistance, battlefield denial, and an inevitability that follows anyone the White Hat has marked.
+This archetype trades variance and trickery for **reliability and control** — protecting allies with reactive fire, fear immunity, on-demand Frightened conditions through crits, and a capstone that Restrains targets with every hit.
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
@@ -33,9 +33,9 @@ This archetype trades risk and trickery for **reliability and control** — fear
 
 *Your reputation precedes you.*
 
-You have **Advantage** on Charisma (Intimidation) checks against creatures who have attacked you or your allies in the last minute.
+You can take a **Reaction** when an ally you can see within **60 feet** is hit by an attack. Expend one **Risk Die** to make a **ranged weapon attack** against the attacker. On use, the ally gains **Temporary Hit Points** equal to the number rolled on the Risk Die.
 
-> *Lay Down the Law rewards staying engaged in a fight. The longer a hostile creature has been attacking your party, the more reliably you can intimidate them afterward — useful for interrogation, forcing surrender, or breaking morale mid-encounter.*
+> *Lay Down the Law is a reactive covering fire that does double duty — you threaten the attacker with return fire and simultaneously shield your ally. The THP scales with the Risk Die roll, so a high result means both a solid hit and meaningful protection. At 60 feet range, almost no battle position is out of reach.*
 
 ---
 
@@ -43,9 +43,9 @@ You have **Advantage** on Charisma (Intimidation) checks against creatures who h
 
 *Fear doesn't reach you. Charm doesn't either, not for long.*
 
-You **cannot be Frightened**. Additionally, when a creature attempts to **Charm** you, you can make a **Wisdom saving throw** to resist the effect — even if the spell or ability would normally not allow one.
+You gain a stoic confidence that bolsters your resolve. You are **immune to the Frightened condition**. This benefit is inactive while you have the Incapacitated condition.
 
-> *Steely-Eyed is a complete immunity to one condition and a guaranteed save chance against another that's normally inescapable. Against enemy enchanters, charm-based bosses, or fear-heavy encounters, the White Hat simply doesn't break the same way other characters do.*
+> *Steely-Eyed is a complete immunity to one of the most debilitating conditions in the game. Fear-based bosses, undead auras, and enemy abilities that rely on the Frightened condition simply don't work on the White Hat. The only exception is Incapacitation — if you can't act, the immunity goes dormant.*
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
@@ -55,9 +55,9 @@ You **cannot be Frightened**. Additionally, when a creature attempts to **Charm*
 
 *A lawful warning. Compliance is optional. The consequences aren't.*
 
-As a **Bonus Action**, you issue a lawful warning to a creature within 30 feet. They must succeed on a **Wisdom saving throw** or spend their **next turn with their hands raised**, unable to take actions or reactions.
+When you score a **Critical Hit** against a creature, you can call for the target to surrender. The target must succeed on a **Wisdom saving throw** against your **Maneuver save DC** or gain the **Frightened condition for 1 minute**. The creature can repeat the Wisdom saving throw at the end of each of its turns, ending the condition on a success.
 
-> *Reach for the Skies is a single-target hard-control option that costs only a Bonus Action — meaning you can still attack, cast, or use other features the same turn you lock an enemy down. Against a single dangerous threat, this can functionally remove them from a full round of combat.*
+> *Reach for the Skies converts every critical hit into a potential fear proc — no action cost, no resource spend, it just happens on a crit. With Critical Shot reducing the threshold to 19-20 (18-20 at Level 9), crits become common enough that the Frightened condition becomes a reliable battlefield tool. Against bosses and powerful single targets, this is consistent soft control that stacks with Gut Shot's Disadvantage.*
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
@@ -67,21 +67,21 @@ As a **Bonus Action**, you issue a lawful warning to a creature within 30 feet. 
 
 *There is no hiding from justice.*
 
-Your firearm attacks **ignore Half Cover and Three-Quarters Cover**. Additionally, creatures you've **marked as targets** cannot benefit from the **Help action** from other creatures.
+Once per turn when you **hit** a creature with a ranged weapon attack, you can force the target to make a **Strength saving throw**. On a failed save, the target has the **Restrained condition for 2 turns**.
 
-> *Long Arm of the Law removes two of the most common defensive tools in the game simultaneously — cover and ally assistance. A marked target behind a wall is still a clean shot. A marked target whose friends try to protect them gets no benefit from it. This is the capstone that makes the White Hat's "nobody escapes" identity mechanically real.*
+> *Long Arm of the Law adds a Restrained condition to one hit per turn — no resource cost, just a Strength save. Restrained halves Speed, gives Disadvantage on attack rolls, and grants Advantage to attackers. Combined with Gut Shot (Disadvantage on attacks) and Reach for the Skies (Frightened), the White Hat stacks three separate conditions on critical hits, making them one of the most control-heavy martials in the mod.*
 
 ![Gunslinger Divider](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-divider.svg)
 
 ##  Playstyle Summary
 
-The White Hat is a **control-oriented enforcer** that trades the High Roller's variance and the Spellslinger's magic for unshakable consistency and battlefield denial.
+The White Hat is a **control-oriented enforcer** that protects allies reactively and locks down enemies through conditions rather than raw damage.
 
 **Your combat identity:**
-1. **Steely-Eyed** — fear and charm-based tactics simply don't work on you; stand your ground through encounters that would break other characters
-2. **Reach for the Skies** — lock down the most dangerous enemy on the field as a Bonus Action, every encounter
-3. **Lay Down the Law** — post-fight, your Intimidation checks against former attackers are reliable
-4. **Long Arm of the Law** at Level 10 — cover and ally support stop protecting your marked target
+1. **Lay Down the Law** — whenever an ally gets hit, you return fire and give them THP at the same time
+2. **Steely-Eyed** — fear and Frightened-based tactics simply don't work on you; stand firm through encounters that break other characters
+3. **Reach for the Skies** — every Critical Hit triggers a Frightened save; with an 18-20 crit range at Level 9, this happens often
+4. **Long Arm of the Law** at Level 10 — one Strength save per turn; a failed save means Restrained for 2 turns on top of everything else
 
 > *The High Roller gambles. The Spellslinger improvises. The White Hat doesn't need either — there is no cover, no fear, and no escape from the sentence already passed.*
 
