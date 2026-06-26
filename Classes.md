@@ -4,7 +4,7 @@
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
@@ -37,8 +37,28 @@ The Barbarian is a full martial class built around Rage — a combat state that 
 
 ##  Bard
 
-**Font of Inspiration** — Gained at Level 5. Recover Bardic Inspiration uses on a Short Rest instead of only Long Rest.  
-**Magical Secrets** — Reworked at Level 10. More flexible spell selection from any class list.
+> Full Class See: [[Bard]]
+
+*You speak, and people listen. You play, and people feel. That's the power.*
+
+The Bard is a full spellcaster built around Charisma and Bardic Inspiration — a die that scales from d6 to d10 and fuels both support effects and subclass mechanics.
+
+### Core Features
+
+- **Lvl 1** — Bardic Inspiration · Spellcasting
+- **Lvl 2** — Expertise · Jack of All Trades
+- **Lvl 5** — Font of Inspiration
+- **Lvl 7** — Countercharm
+- **Lvl 10** — Magical Secrets
+
+### Subclasses
+
+- **[[College of Dance]]** — Dazzling Footwork · Inspiring Movement · Tandem Footwork
+- **[[College of Glamour]]** — Beguiling Magic · Mantle of Inspiration · Mantle of Majesty
+- **[[College of Lore]]** — Cutting Words · Bonus Proficiencies · Magical Discoveries
+- **[[College of Moon]]** — Moon's Inspiration · Primal Lore · Blessings of Moonlight
+- **[[College of Swords]]** — Blade Flourish · Fighting Style · Extra Attack
+- **[[College of Valor]]** — Combat Inspiration · Martial Training · Extra Attack · War Magic
 
 ---
 
@@ -225,7 +245,7 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · Bard · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
