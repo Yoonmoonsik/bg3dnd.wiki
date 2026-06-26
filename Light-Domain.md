@@ -108,33 +108,6 @@ The interrupt system unlocks both `Interrupt_WardingFlare` and `Interrupt_Wardin
 
 ![Light Domain Divider](banners/light-domain-divider.svg)
 
-##  Technical Notes
-
-This implementation spans two commits:
-
-**Commit `b1f220f`** — Spell list implementation:
-- `SpellLists.tbl` — 5 new entries: Channel Divinity list + Level 3, 5, 7, 9 spell lists
-- 10 spells total distributed across 4 levels
-
-**Commit `5d588ca`** — Warding Flare fix (Issue #53):
-- `Passive.stats` — WardingFlare passive corrected with full ActionResource scaling chain
-- `Passive.txt` — Generated output updated to match
-
-The Wisdom scaling implementation:
-```
-ActionResource(WardingFlare,1,0);
-IF(AbilityGreaterThan('Wisdom',13)):ActionResource(WardingFlare,1,0);
-IF(AbilityGreaterThan('Wisdom',15)):ActionResource(WardingFlare,1,0);
-IF(AbilityGreaterThan('Wisdom',17)):ActionResource(WardingFlare,1,0);
-IF(AbilityGreaterThan('Wisdom',19)):ActionResource(WardingFlare,1,0);
-IF(AbilityGreaterThan('Wisdom',21)):ActionResource(WardingFlare,1,0);
-IF(AbilityGreaterThan('Wisdom',23)):ActionResource(WardingFlare,1,0);
-```
-
-Each `IF` block adds 1 charge when Wisdom exceeds that threshold — they stack cumulatively, giving a minimum of 1 charge and a maximum of 7 at Wisdom 24+.
-
-![Light Domain Divider](banners/light-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The Light Domain is a **radiant damage dealer with a reaction-based defensive system** that rewards Wisdom investment at every level.

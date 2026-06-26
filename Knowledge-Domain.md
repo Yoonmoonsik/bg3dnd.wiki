@@ -107,27 +107,6 @@ Unfettered Mind enhances your Channel Divinity and psychic spells with a persist
 
 ![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
 
-##  Technical Notes
-
-This commit introduced **9 files** and **482 lines** of implementation:
-
-- `SpellLists.tbl` — 7 new spell list entries for Knowledge Domain (Levels 1, 3, 5, 7, 9 + Channel Divinity list + Level 6 list)
-- `Progressions.tbl` — Full progression from Level 1 to 9 + UUID `ebe18794` registered in Cleric Level 2 SubClasses list
-- `Passive.stats` — 2 new passives: `Knowledge_3_MindMagic` · `Knowledge_6_UnfetteredMind`
-- `Interrupt.stats` — Interrupt logic for Unfettered Mind's reaction to mind-affecting spells
-- `Status_BOOST.stats` — Status effects for Mind Magic and Unfettered Mind
-- `Target.stats` — New spell: `Target_MindSpike` added to the game
-- `Cleric.khn` — Script integration for the Knowledge Domain's Channel Divinity logic
-- `english.xml` — Complete localization for all features
-
-Key implementation detail — **Synaptic Static cross-class addition**:
-```
-Bard SLevel 5 List → added Target_SynapticStatic
-```
-This commit also added Synaptic Static to the **Bard's Level 5 spell list** — meaning the Knowledge Domain Cleric and the Bard are now the two classes with this spell as an always-available option.
-
-![Knowledge Domain Divider](banners/knowledge-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The Knowledge Domain is a **psychic controller and skill powerhouse** that rewards preparation, positioning, and reading the encounter before it starts.

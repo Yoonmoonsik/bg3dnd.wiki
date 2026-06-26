@@ -128,29 +128,6 @@ At Level 8, your weapon attacks deal an extra **1d8 damage** of your deity's dam
 
 ![War Domain Divider](banners/war-domain-divider.svg)
 
-##  Technical Notes
-
-This commit introduced **12 files** and **398 lines** of implementation:
-
-- `ActionResourceDefinitions` — New resource: `WarPriestActionPoint` with Short Rest replenishment
-- `SpellLists.tbl` — 5 new entries: Channel Divinity list + Level 3, 5, 7, 9 spell lists
-- `Target.stats` — New spell: `WarPriest` — Bonus Action attack with `EXTRA_ATTACK_WARPRIEST` status
-- `Status_BOOST.stats` — `EXTRA_ATTACK_WARPRIEST` status implementation
-- `Progressions.tbl` — Full progression from Level 3 to 9 + UUID registered in Cleric subclass selector
-- `Passive.stats` — 2 new passives: `War_3_WarPriest` · `War_6_WarGodsBlessing`
-- `english.xml` — Complete localization
-
-Key implementation detail — **War Priest condition check**:
-```
-SpellProperties: IF(not HasPassive('ExtraAttack') 
-                 and not HasPassive('ExtraAttack_2') 
-                 and not HasPassive('ExtraAttack_3')):
-                 ApplyStatus(EXTRA_ATTACK_WARPRIEST,100,1)
-```
-The triple Extra Attack check ensures War Priest deactivates at any level of Extra Attack progression — Fighter 5, Fighter 11, Fighter 20. Clean multiclass behavior without edge cases.
-
-![War Domain Divider](banners/war-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The War Domain is a **frontline martial Cleric** that fights alongside its party rather than behind it.

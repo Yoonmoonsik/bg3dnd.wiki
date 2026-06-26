@@ -128,28 +128,6 @@ Gained at Level 6 via a dedicated spell list entry. Cloak of Shadows lets you ca
 
 ![Trickery Domain Divider](banners/trickery-domain-divider.svg)
 
-##  Technical Notes
-
-This commit introduced **10 files** and **371 lines** of implementation:
-
-- `ActionResourceDefinitions.tbl` — Two new entries: `New_Stat_1` (internal Cleric tag) and `WardingFlare` resource definition
-- `SpellLists.tbl` — 6 new lists: Channel Divinity list · Level 3 · Level 5 · Level 6 (Cloak of Shadows) · Level 7 · Level 9
-- `Progressions.tbl` — Full progression Levels 1–9, with spell delivery at Levels 3, 5, 6, 7, 9 and `Trickery_3_InvokeDuplicity` passive at Level 3 + `Trickery_6_TrickstersTransposition` at Level 6
-- `Target.stats` — 3 new spells: `BlessingOfTheTrickster` · `InvokeDuplicity` · `TrickstersTransposition`
-- `Character.stats` — `MinorIllusion` character definition with all damage resistances cleared
-- `Passive.stats` — Passive entries for Invoke Duplicity and Trickster's Transposition
-- `Interrupt.stats` — Interrupt logic for the transposition swap
-- `Status_BOOST.stats` — Status effects supporting the duplicate's behavior
-- `english.xml` — Complete localization
-
-Key implementation detail — **Trickster's Transposition target condition**:
-```
-TargetConditions: Tagged('ACT1_HAG_ILLUSION')
-```
-The duplicate is tagged with `ACT1_HAG_ILLUSION` — the same tag used by hag illusions in Act 1. This is a clever reuse of existing engine infrastructure to identify illusory duplicates without creating a new tag system.
-
-![Trickery Domain Divider](banners/trickery-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The Trickery Domain is a **mobile illusionist** that wins fights by controlling information — what the enemy sees, where you are, and what they think they can hit.

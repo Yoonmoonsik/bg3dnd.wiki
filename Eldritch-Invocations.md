@@ -172,29 +172,6 @@ The pinnacle Blade Warlock Invocation. Enhances your Pact weapon attacks with ad
 
 ![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
 
-##  Technical Notes
-
-The Invocation system was completely restructured in commit `0f63458` — a **unified PassiveList pool** replaces the old level-gated separate lists:
-
-**Before:** Separate passive lists per level tier (Level 2 pool, Level 5 pool, etc.) with `MergedInto` chains.
-
-**After:** A single master pool `ab56f79f` ("5.5 Warlock invocations 12") that contains **all invocations simultaneously**. The `SelectPassives` call at each level pulls from this unified pool, and the game filters by prerequisites internally.
-
-```
-Level 1: SelectPassives(8d8ac513, 1, WarlockInvocations)  — 1 pick from full pool
-Level 2: SelectPassives(ab56f79f, 2, WarlockInvocations)  — 2 picks from master pool
-Level 5: SelectPassives(ab56f79f, 2, WarlockInvocations)  — 2 more picks
-Level 7: SelectPassives(ab56f79f, 1, WarlockInvocations)  — 1 more pick
-Level 9: SelectPassives(ab56f79f, 1, WarlockInvocations)  — 1 more pick
-Level 12: (DevouringBlade available in pool)
-```
-
-Additionally, **Magical Cunning** (`Shout_MagicalCunning`) was added as a spell at Level 2 via a new spell list entry — giving it a proper UI presence rather than being a hidden passive.
-
-The **Pact Boon** was removed from the Level 3 `SelectPassives(PactBoon)` selector and moved into the Level 1 Invocation pool — meaning Pact Boon is now selected at Level 1 as part of your first Invocation choice.
-
-![Eldritch Invocations Divider](banners/eldritch-invocations-divider.svg)
-
 ##  Build Recommendations
 
 **Eldritch Blast Builds:**

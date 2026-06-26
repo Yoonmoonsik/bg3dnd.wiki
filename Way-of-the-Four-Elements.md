@@ -85,23 +85,6 @@ At Level 11, your elemental mastery expands with new disciplines that apply your
 
 ![Four Elements Divider](banners/four-elements-divider.svg)
 
-##  Technical Notes
-
-The VFX update (commit `5ec9dd2`) was specifically focused on visual polish for this subclass:
-
-- 5 distinct particle systems implemented — one per element
-- Updated icon assets for all elemental attunement abilities
-- Animation timing adjusted for each element's visual identity:
-  - Fire: fast, erratic, orange-red cascade
-  - Ice: slow, crystalline, blue-white formation
-  - Lightning: instant flash, arc discharge
-  - Thunder: radial pulse, concussive ring
-  - Acid: dripping, dissolving, green corrosion
-
-The underlying mechanical implementation uses a single `ElementalAttunement` passive that checks which attunement is active and routes damage type accordingly — clean, scalable architecture that allows new elements to be added without restructuring the entire system.
-
-![Four Elements Divider](banners/four-elements-divider.svg)
-
 ##  Playstyle Summary
 
 The Way of the Four Elements is an **elemental striker** that fights in melee while projecting elemental energy outward.

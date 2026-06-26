@@ -109,27 +109,6 @@ Once per **Long Rest**, as a Bonus Action, you can use one of two options:
 
 ![Mercy Divider](banners/mercy-divider.svg)
 
-##  Technical Notes
-
-The Mercy Monk implementation uses a Wisdom-scaling pattern identical to Warding Flare and Wholeness of Body:
-
-```
-Boosts: ActionResource(HandOfHarm,1,0);
-IF(AbilityGreaterThan('Wisdom',13)):ActionResource(HandOfHarm,1,0);
-IF(AbilityGreaterThan('Wisdom',15)):ActionResource(HandOfHarm,1,0);
-...
-```
-
-Hand of Harm and Hand of Healing share the same damage/heal formula:
-```
-DealDamage(MartialArts+WisdomModifier, Necrotic)  // Harm
-Heal(MartialArts+WisdomModifier)                   // Healing
-```
-
-The `FlurryOfHealingAndHarm` resource is flagged `LimitedUse:1` with Long Rest replenishment — strictly once per Long Rest regardless of Ki pool size.
-
-![Mercy Divider](banners/mercy-divider.svg)
-
 ##  Playstyle Summary
 
 The Way of Mercy is a **Ki-economy hybrid** that gives you genuine flexibility every combat turn.

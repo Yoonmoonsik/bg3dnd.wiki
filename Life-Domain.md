@@ -120,27 +120,6 @@ When you cast a healing spell that restores HP to another creature, you also **r
 
 ![Life Domain Divider](banners/life-domain-divider.svg)
 
-##  Technical Notes
-
-This commit introduced **8 files** and **282 lines** of implementation:
-
-- `SpellLists.tbl` — 6 new spell list entries (Level 1 through 9 + Channel Divinity list)
-- `Progressions.tbl` — Full progression from Level 1 to 9 with spell delivery at every odd level
-- `Target.stats` — Complete implementation of `Preserve Life` container spell + 6 variants (`PreserveLife_1` through `PreserveLife_6`)
-- `Passive.stats` — 2 new passives: `DiscipleOfLife` · `BlessedHealer`
-- `Status_BOOST.stats` — Status effects supporting Disciple of Life's bonus healing trigger
-- `Global.khn` — Global script integration
-- `english.xml` — Complete localization
-- `dnd5.5e_Blooded.txt` — Story goal integration confirming Bloodied condition prerequisite for Preserve Life targeting
-
-Key implementation detail — **Preserve Life targeting**:
-```
-TargetConditions: Character() and not Dead() and Blooded()
-```
-The `Blooded()` condition check means Preserve Life is **exclusively a triage tool** — it cannot be used on full-health allies. This is intentional design: the Life Domain rewards reading who needs help, not pre-healing.
-
-![Life Domain Divider](banners/life-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The Life Domain is a **dedicated healer** that makes every healing action return more value than any other Cleric subclass. Your core loop:

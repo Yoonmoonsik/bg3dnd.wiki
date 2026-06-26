@@ -96,28 +96,6 @@ This passive is **always active** — no charges, no action cost, no decisions. 
 
 ![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
 
-##  Technical Notes
-
-This commit introduced **18 files** and **709 lines** of implementation:
-
-- `ActionResourceDefinitions` — New resource: `VisionsOfAnnihilation`
-- `SpellLists` — 4 spell lists (SLevel 2–5) with Domain spells at Levels 3, 5, 7, and 9
-- `Progressions` — Features delivered at Levels 3, 5, 6, 7, and 9 + UUID `4d7bc9f4` registered in Cleric subclass selector
-- `Passive.stats` — 3 new passives: `Apocalypse_3_VisionsOfAnnihilation` · `Apocalypse_3_DoomSong` · `Apocalypse_6_AllWillBeDust`
-- `Status_BOOST.stats` — Status effects for Doom Song's lockdown conditions
-- `Spell_Target.stats` — Targeting logic for Doom Song's area
-- `english.xml` — Complete localization for all features
-- `README_Class_Cleric.MD` — Updated with Apocalypse Domain documentation
-
-Key implementation detail on the **subclass registration**:
-```
-SubClasses: 4d7bc9f4-526f-4902-b9a2-b31577203d02 (ApocalypseDomain)
-            added to the Cleric Level 2 progression SubClasses list
-```
-The Apocalypse Domain UUID was inserted at the **front** of the SubClasses list — meaning it appears first in the subclass selection screen at character creation.
-
-![Apocalypse Domain Divider](banners/apocalypse-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The Apocalypse Domain is a **pure offense Cleric** with a chain-reaction passive that rewards aggressive positioning and kill sequencing.

@@ -115,28 +115,6 @@ The number of charges scales with your **Wisdom modifier**, rewarding investment
 
 ![Grave Domain Divider](banners/grave-domain-divider.svg)
 
-##  Technical Notes
-
-This implementation introduced **21 files** and **710 lines** across:
-
-- `ActionResourceDefinitions` — New resource: `SentinelAtDeathsDoor`
-- `LevelMapValues` — `PullOfDeath` scaling: `1d4` at Level 3, `1d6` at Level 11
-- `SpellLists` — 4 spell lists (SLevel 2–5) with Domain spells assigned per level
-- `Progressions` — Features delivered at Levels 3, 5, 6, 7, and 9 + UUID registered in Cleric subclass selector
-- `Passive.stats` — 4 new passives: `GraveDomain_3_GraveDomainSpells` · `GraveDomain_3_CircleOfMortality` · `GraveDomain_3_PathToTheGrave` · `GraveDomain_3_PullOfDeath`
-- `Interrupt.stats` — Reaction interrupt: `GraveDomain_6_SentinelAtDeathsDoor`
-- `Status_BOOST.stats` — Status effects for Path to the Grave and Circle of Mortality
-- `english.xml` — Complete localization for all features
-- `README_Class_Cleric.MD` — Updated with Grave Domain documentation
-
-Key implementation detail on **Circle of Mortality**:
-```
-IF(HasStatus('DYING',context.Target)):MaximizeHealing()
-```
-The maximize effect only triggers when the target has the `DYING` status — meaning exactly 0 HP. It does not apply to healing targets above 0, keeping the feature precisely scoped to its intended use case.
-
-![Grave Domain Divider](banners/grave-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The Grave Domain is a **battlefield controller disguised as a support Cleric**. Your core loop:

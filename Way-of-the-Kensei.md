@@ -134,28 +134,6 @@ The number of Ki Points spent determines the bonus:
 
 ![Kensei Divider](banners/kensei-divider.svg)
 
-##  Technical Notes
-
-The Kensei implementation (commit `2ddc2d6`) introduced **22 files** and **678 lines**:
-
-- `ActionResourceDefinitions` — New resource: `DeftStrike` (replenish per turn, enables interrupt)
-- `Progressions` — Features at Levels 3, 6, 11 + UUID registered in Monk subclass selector
-- `Passive.stats` — 5 new passives: `Kensei_3_KenseiWeapons` · `Kensei_3_AgileParry` · `Kensei_3_KenseisShot` · `Kensei_6_MagicKenseiWeapons` · `Kensei_6_DeftStrike`
-- `Target.stats` — `KenseisShot` spell + `SharpenTheBlade` spell (3 variants for 1/2/3 Ki)
-- `Status_BOOST.stats` — `KENSEIS_SHOT` · `SHARPEN_THE_BLADE` · `AGILE_PARRY` status effects
-- `Interrupt.stats` — `DeftStrike` interrupt triggered on `OnCastHit`
-- `english.xml` — Complete localization
-
-Key implementation detail — **Sharpen the Blade weapon check**:
-```
-Conditions: (HasWeaponInMainHand('Dagger') or HasWeaponInMainHand('Longsword') 
-             or HasWeaponInMainHand('Rapier') or HasWeaponInMainHand('Scimitar')
-             or HasWeaponInMainHand('Shortsword') or HasWeaponInMainHand('Sickle'))
-```
-Sharpen the Blade explicitly checks for valid weapon types in main hand — you cannot use it with improvised weapons or non-Kensei weapon types, enforcing the subclass's thematic identity.
-
-![Kensei Divider](banners/kensei-divider.svg)
-
 ##  Playstyle Summary
 
 The Way of the Kensei is a **precision weapon striker** that combines the Monk's action economy with weapon-enhanced accuracy and damage.

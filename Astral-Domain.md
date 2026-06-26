@@ -121,29 +121,6 @@ Key differences from `Trickster's Transposition` (the Trickery Domain's version)
 
 ![Astral Domain Divider](banners/astral-domain-divider.svg)
 
-##  Technical Notes
-
-This commit introduced **16 files** and **461 lines** of implementation (with 24 lines modified):
-
-- `ActionResourceDefinitions.tbl` — New resource: `PlanarReach` (UUID `9a8fa384`, replenish on Rest, shown on panel)
-- `ClassDescriptions.tbl` — Full subclass registration: UUID `0a7ae8c2`, `AstralDomain`, Wisdom primary/spellcasting, `MustPrepareSpells: True`
-- `SpellLists.tbl` — 4 new spell lists: SLevel 2 (Level 3), SLevel 3 (Level 5), SLevel 4 (Level 7), SLevel 5 (Level 9)
-- `Progressions.tbl` — Full progression Levels 3, 5, 6, 7, 9. UUID `0a7ae8c2` added to **front** of Cleric Level 2 SubClasses list
-- `Target.stats` — 2 new spells: `CreateVoid` (full implementation) · `SpatialExchange` (extends TrickstersTransposition)
-- `Passive.stats` — 4 new passives: `Astral_3_AstralDomainSpells` · `Astral_3_CreateVoid` · `Astral_3_PlanarReach` · `Astral_3_PlanarReach_Resource`
-- `english.xml` — Complete localization
-- `README_Class_Cleric.MD` — Updated with Astral Domain documentation
-
-Key implementation detail — **Create Void damage formula**:
-```
-SpellSuccess: DealDamage(1d8+ClassLevel(Cleric),Force);
-              Force(-4, TargetToEntity, Neutral, false, true);
-SpellFail: DealDamage((1d8+ClassLevel(Cleric)/2),Force);
-```
-The `Force(-4, TargetToEntity, Neutral)` call applies directional push toward the void's center point — negative value means pull/push inward rather than outward. `false, true` parameters control whether the push ignores terrain and whether it's applied in world space.
-
-![Astral Domain Divider](banners/astral-domain-divider.svg)
-
 ##  Playstyle Summary
 
 The Astral Domain is a **spatial controller** that treats the battlefield as a resource to be spent rather than a static environment to fight in.
