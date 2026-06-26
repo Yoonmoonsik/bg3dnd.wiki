@@ -1,4 +1,4 @@
-﻿![Wizard Banner](banners/wizard-banner.svg)
+![Wizard Banner](banners/wizard-banner.svg)
 
 <div align="center">
 
@@ -20,8 +20,6 @@ Your Tradition is chosen at **Level 3** and defines your school of magical speci
 - [[Necromancer]] — Grim Harvest, Undead Thralls, Inured to Undeath
 - [[Transmuter]] — Minor Alchemy, Transmuter's Stone, Master Transmuter
 
-![Wizard Divider](banners/wizard-divider.svg)
-
 ## Core Wizard Traits
 
 | TRAIT | DETAIL |
@@ -32,8 +30,6 @@ Your Tradition is chosen at **Level 3** and defines your school of magical speci
 | **Skill Proficiencies** | *Choose 2:* Arcana, History, Insight, Investigation, Medicine, or Religion |
 | **Weapon Proficiencies** | Simple weapons |
 | **Armor Training** | None |
-
-![Wizard Divider](banners/wizard-divider.svg)
 
 ## Class Features
 
@@ -61,8 +57,6 @@ At Wizard levels 2, 4, and 7, you add one Ritual spell of your choice to your sp
 **Scholar**
 While studying magic, you also specialized in another field of study. Choose one of the following skills in which you have proficiency: Arcana, History, Investigation, Medicine, Nature, or Religion. You have Expertise in the chosen skill.
 
-![Wizard Divider](banners/wizard-divider.svg)
-
 ## Playstyle Notes
 
 The Wizard's advantage over other Intelligence casters is **spell list breadth**. Every Wizard spell ever scribed into your spellbook is accessible — you aren't limited to a fixed "spells known." Each day you prepare the right mix for the upcoming session, then swap for the next.
@@ -81,6 +75,5 @@ Subclass defines the secondary identity:
 - **Enchanter** — Mind control and charm manipulation
 - **Necromancer** — Undead army building with improved undead thralls
 - **Transmuter** — Adaptive combat buffs via Transmuter's Stone
-
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
