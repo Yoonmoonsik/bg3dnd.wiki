@@ -170,7 +170,7 @@ The Artificer is a half-caster class that combines spellcasting with magical ite
 
 ## Coming Soon
 
-- **Psion** — Currently in development — a full psionic class.
+- **Psion** — A full psionic class. Planned once an official version is published.
 
 ---
 
