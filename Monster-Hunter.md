@@ -1,4 +1,4 @@
-﻿![Monster Hunter Banner](banners/monster-hunter-banner.svg)
+![Monster Hunter Banner](banners/monster-hunter-banner.svg)
 
 <div align="center">
 
@@ -14,8 +14,6 @@ Your Guild is chosen at **Level 3** and defines your Monster Hunter's profession
 - [[Devourer Guild]] — Monster consumption, Transmuting Metabolism, Synchronized Response, Gnawing Hunger
 - [[Occultist Guild]] — Arcane knowledge, Spellcasting, Arcane Interference, Mage Hunter
 
-![Monster Hunter Divider](banners/monster-hunter-divider.svg)
-
 ## Core Monster Hunter Traits
 
 | TRAIT | DETAIL |
@@ -26,8 +24,6 @@ Your Guild is chosen at **Level 3** and defines your Monster Hunter's profession
 | **Skill Proficiencies** | *Choose 3:* Athletics, History, Investigation, Medicine, Nature, Perception, Religion, or Survival |
 | **Weapon Proficiencies** | Simple and Martial weapons |
 | **Armor Training** | Light and Medium armor and Shields |
-
-![Monster Hunter Divider](banners/monster-hunter-divider.svg)
 
 ## Class Features
 
@@ -81,8 +77,6 @@ Whenever a creature forces you to make a saving throw, you can add your Intellig
 **Extra Attack**
 You can attack twice, instead of once, whenever you take the Attack action on your turn.
 
-![Monster Hunter Divider](banners/monster-hunter-divider.svg)
-
 ## Playstyle Notes
 
 The Monster Hunter's defining trait is **single-stat scaling**: Intelligence applies simultaneously to Studied Response (Reaction attack trigger), Expert Strike (attack and damage rolls), and Knowledgeable Defense (all saving throws). Every INT point increase multiplies across offense, reaction value, and survivability — tighter stat investment than any other martial class in the mod.
@@ -93,7 +87,5 @@ Subclass defines the combat identity:
 - **Carver** — heavy armor access; Terrorize the Terrors turns the Frightened condition into a mutual damage multiplier
 - **Devourer** — consume monster remains for stacking mutations; Synchronized Response lets the whole party chain Reactions off each other
 - **Occultist** — limited arcane spell access plus Arcane Interference to disrupt concentration; Mage Hunter converts incoming spell saves into offensive advantage
-
----
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
