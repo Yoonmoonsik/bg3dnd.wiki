@@ -4,7 +4,7 @@
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
@@ -78,9 +78,29 @@ The Bard is a full spellcaster built around Charisma and Bardic Inspiration — 
 
 ##  Druid
 
-**Primal Order** — Chosen at Level 1. Either *Magician* (extra cantrip & arcana) or *Warden* (armor & martial weapons).  
-**Wild Resurgence** — Gained at Level 5. Spend a spell slot to regain Wild Shape uses, or spend Wild Shape to regain a spell slot.  
-**Elemental Fury** — Gained at Level 7. Add elemental damage to your attacks in Wild Shape or as a spellcaster.
+> Full Class See: [[Druid]]
+
+*The land remembers. The beast remembers. You are both at once. That is power enough.*
+
+The Druid is a full spellcaster built around Wisdom, Wild Shape, and the living natural world. Wild Shape at Level 2 converts the Druid into a beast form that maintains Concentration spells, absorbs damage through Temporary Hit Points, and recharges on Short Rest — giving the Druid a second body to cycle through across combat.
+
+### Core Features
+
+- **Lvl 1** — Spellcasting · Druidic · Primal Order
+- **Lvl 2** — Wild Shape · Wild Companion
+- **Lvl 5** — Wild Resurgence
+- **Lvl 7** — Elemental Fury
+
+### Subclasses
+
+- **[[Circle of Dragons]]** — Dragon Shape · Improved Dragon Shape · Draconic Magic
+- **[[Circle of Dreams]]** — Balm of the Summer Court · Hearth of Moonlight and Shadow · Hidden Paths
+- **[[Circle of the Land]]** — Circle of the Land Spells · Natural Recovery · Nature's Ward
+- **[[Circle of the Moon]]** — Circle Forms · Improved Circle Forms · Moonlight Step
+- **[[Circle of the Sea]]** — Wrath of the Sea · Aquatic Affinity · Stormborn
+- **[[Circle of the Spores]]** — Symbiotic Entity · Fungal Infestation · Spreading Spores
+- **[[Circle of the Stars]]** — Starry Form · Cosmic Omen · Twinkling Constellations
+- **[[Circle of the Unbroken]]** — Improved Shillelagh · Wild Recovery · Shillelagh Mastery · War Druid
 
 ---
 
@@ -251,7 +271,7 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · Druid · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · Fighter · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
