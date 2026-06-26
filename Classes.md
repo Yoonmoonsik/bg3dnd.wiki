@@ -4,7 +4,7 @@
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
@@ -144,8 +144,32 @@ The Fighter is the broadest martial class — full armor and weapon proficiency,
 
 ##  Paladin
 
-**Divine Smite** — Completely redesigned as a **prepared spell** rather than a passive resource dump. More strategic, less nova-burst.  
-**Faithful Steed** — Gained at Level 5. Summon a spirit steed as a bonus action.
+> Full Class See: [[Paladin]]
+
+*You made an Oath. Everything else followed from that.*
+
+The Paladin is a half-caster built around Charisma, divine oaths, and Aura of Protection — one of the strongest party-wide defensive passives in the game. Divine Smite is redesigned as a prepared spell with one free Long-Rest cast, removing the nova-burst incentive. Lay on Hands provides a scalable healing pool. Channel Oath (Short Rest) fuels subclass features.
+
+### Core Features
+
+- **Lvl 1** — Lay on Hands · Weapon Mastery
+- **Lvl 2** — Fighting Style · Paladin's Smite · Spellcasting
+- **Lvl 3** — Channel Oath · Sacred Oath
+- **Lvl 5** — Extra Attack · Faithful Steed
+- **Lvl 6** — Aura of Protection
+- **Lvl 9** — Abjure Foes
+- **Lvl 10** — Aura of Courage
+- **Lvl 11** — Radiant Strikes
+
+### Subclasses
+
+- **[[Oath of the Ancients]]** — Nature's Wrath · Aura of Warding
+- **[[Oath of the Crown]]** — Champion Challenge · Turn the Tide · Divine Allegiance
+- **[[Oath of Devotion]]** — Sacred Weapon · Aura of Devotion
+- **[[Oath of Glory]]** — Inspiring Glory · Peerless Athlete · Aura of Alacrity
+- **[[Oath of the Noble Genies]]** — Elemental Smite · Genie's Splendor · Aura of Elemental Shielding
+- **[[Oath of Vengeance]]** — Vow of Enmity · Relentless Avenger
+- **[[Oathbreaker]]** — Control Undead · Dreadful Aspect · Aura of Hate
 
 ---
 
@@ -293,7 +317,7 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · Paladin · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · Ranger · Rogue · Sorcerer · [[Warlock]] · Wizard
 
 ---
 
