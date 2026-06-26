@@ -4,7 +4,7 @@
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · Wizard
 
 ---
 
@@ -233,8 +233,29 @@ The Rogue is a precision martial class built around Sneak Attack, Cunning Action
 
 ##  Sorcerer
 
-**Innate Sorcery** — Gained at Level 1. Bonus action to enter a heightened state that improves your spell save DC and gives Advantage on concentration.  
-**Sorcery Incarnate** — Gained at Level 7. Use Metamagic while Innate Sorcery is active for reduced Sorcery Point costs.
+> Full Class See: [[Sorcerer]]
+
+*You didn't study it. You didn't earn it. It's yours because it was always yours.*
+
+The Sorcerer is a full spellcaster built around Charisma, Sorcery Points, and Metamagic. Innate Sorcery at Level 1 raises spell save DC and grants Concentration Advantage for 1 minute. Font of Magic converts between spell slots and Sorcery Points. Metamagic reshapes spells — Quicken to Bonus Action, Twin to hit two targets, Heighten to impose Disadvantage on saves. Sorcery Incarnate at Level 7 extends Metamagic access when Innate Sorcery is depleted.
+
+### Core Features
+
+- **Lvl 1** — Innate Sorcery · Spellcasting
+- **Lvl 2** — Font of Magic · Metamagic
+- **Lvl 5** — Sorcerous Restoration
+- **Lvl 7** — Sorcery Incarnate
+
+### Subclasses
+
+- **[[Aberrant Sorcery]]** — Psionic Spells · Psionic Sorcery · Psychic Defenses
+- **[[Clockwork Sorcery]]** — Clockwork Spells · Restore Balance · Bastion of Law
+- **[[Draconic Sorcery]]** — Draconic Resilience · Elemental Affinity · Dragon Wings
+- **[[Frost Sorcery]]** — Create Ice · Frozen Body · Cold-Hearted
+- **[[Shadow Magic]]** — Shadow Spells · Power of Shadow · Beasts of Ill Omen
+- **[[Spellfire Sorcery]]** — Spellfire Burst · Spellfire Spells · Absorb Spells
+- **[[Storm Sorcery]]** — Tempestuous Magic · Heart of the Storm · Storm's Fury
+- **[[Wild Magic Sorcery]]** — Wild Magic Surge · Tides of Chaos · Bend Luck · Controlled Chaos
 
 ---
 
@@ -360,7 +381,7 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 
 ---
 
-**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · Sorcerer · [[Warlock]] · Wizard
+**Classes** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · Wizard
 
 ---
 
