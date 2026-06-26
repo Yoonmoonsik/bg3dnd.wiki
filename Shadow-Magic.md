@@ -26,13 +26,18 @@ The Shadow Magic Sorcerer is a **Sorcerer subclass** whose powers were born in t
 
 ### Level 3
 
-**Shadow Spells**
+**Shadow Spells:**
+
 When you reach certain Sorcerer levels, you always have the listed spells prepared.
 
-*Level 3:* Bane · Darkness · Inflict Wounds · Pass Without Trace  
-*Level 5:* Hunger of Hadar · Fear  
-*Level 7:* Greater Invisibility · Phantasmal Killer  
-*Level 9:* Contagion · Cloudkill
+| LEVEL | SPELL |
+|---|---|
+| *Level 3:* | Bane · Darkness · Inflict Wounds · Pass Without Trace  
+| *Level 5:* | Hunger of Hadar · Fear  
+| *Level 7:* | Greater Invisibility · Phantasmal Killer  
+| *Level 9:*|  Contagion · Cloudkill
+
+---
 
 **Power of Shadow**
 You gain the following two abilities:
