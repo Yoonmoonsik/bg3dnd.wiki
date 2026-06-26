@@ -85,7 +85,7 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 
 ### Subclasses
 
-| CLASS | SUBCLASSES |
+| [[CLASS]] | SUBCLASSES |
 | :--- | :--- |
 | **Barbarian** | Berserker, Wildheart, Wild Magic, Zealot, Giant, World Tree |
 | **Bard** | Lore, Valour, Swords, Glamour, Moon |
@@ -106,15 +106,15 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 
 ---
 
-##  New Classes
+##  [[New Classes]]
 
-###  Gunslinger
+###  [[Gunslinger]]
 
 A full martial class built around firearms, the **Risk** resource, and high-reward combat decisions. Gains Weapon Mastery at Level 1 with access to firearms.
 
 Subclasses: **High Roller**, **Spellslinger**, **White Hat**
 
-###  Illrigger
+###  [[Illrigger]]
 
 Place **Seals** on enemies and detonate them for infernal effects. Each subclass serves a different archdevil patron with a distinct combat identity.
 
