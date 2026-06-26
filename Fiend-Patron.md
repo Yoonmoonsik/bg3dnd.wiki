@@ -1,3 +1,5 @@
+# Fiend Patron
+
 ![Fiend Patron Banner](banners/fiend-patron-banner.svg)
 
 <div align="center">
@@ -125,4 +127,4 @@ The Fiend Patron is a **sustain-through-combat Warlock** that grows tankier the 
 *For other Warlock Patrons, see [[Warlock]].*
 *For the full class list, see [[Classes]].*
 
-← [[Archfey]] · [[Great Old One]] →
+← [[Archfey-Patron]] · [[Great-Old-One-Patron]] →

@@ -1,3 +1,5 @@
+# Hexblade Patron
+
 ![Hexblade Banner](banners/hexblade-banner.svg)
 
 <div align="center">
@@ -186,4 +188,4 @@ The Hexblade is a **Charisma-first melee striker** with strong curse-based debuf
 *For other Warlock subclasses, see [[Warlock]].*
 *For the full Warlock class breakdown, see [[Classes]].*
 
-← [[Warlock]] · [[Undead]] →
+← [[Warlock]] · [[Undead-Patron]] →

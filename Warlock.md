@@ -133,12 +133,12 @@ Your Patron is chosen at **Level 3** and defines everything about your Warlock's
 
 | PATRON | IDENTITY | PAGE |
 |---|---|---|
-| **Archfey Patron** | Fey magic · Charm · Fear · Twinkling Steps | [[Archfey]] |
-| **Celestial Patron** | Sacred flame · Healing light · Radiant power | [[Celestial]] |
-| **Fiend Patron** | Dark One's Blessing · Hellish power · Fire and darkness | [[Fiend]] |
-| **Great Old One Patron** | Eldritch Hex · Entropic Ward · Thought Shield | [[Great Old One]] |
-| **Hexblade Patron** | Shadow pact · Cursed blade · Void Manifest | [[Hexblade]] |
-| **Undead Patron** | Form of Dread · Grave Touched · Necrotic Husk | [[Undead]] |
+| **Archfey Patron** | Fey magic · Charm · Fear · Twinkling Steps | [[Archfey-Patron]] |
+| **Celestial Patron** | Sacred flame · Healing light · Radiant power | [[Celestial-Patron]] |
+| **Fiend Patron** | Dark One's Blessing · Hellish power · Fire and darkness | [[Fiend-Patron]] |
+| **Great Old One Patron** | Eldritch Hex · Entropic Ward · Thought Shield | [[Great-Old-One-Patron]] |
+| **Hexblade Patron** | Shadow pact · Cursed blade · Void Manifest | [[Hexblade-Patron]] |
+| **Undead Patron** | Form of Dread · Grave Touched · Necrotic Husk | [[Undead-Patron]] |
 
 ![Warlock Divider](banners/warlock-divider.svg)
 
