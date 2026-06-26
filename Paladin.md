@@ -1,4 +1,4 @@
-﻿![Paladin Banner](banners/paladin-banner.svg)
+![Paladin Banner](banners/paladin-banner.svg)
 
 <div align="center">
 
@@ -18,8 +18,6 @@ Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 - [[Oath of Vengeance]] — Vow of Enmity, Relentless Avenger
 - [[Oathbreaker]] — Control Undead, Dreadful Aspect, Aura of Hate
 
-![Paladin Divider](banners/paladin-divider.svg)
-
 ## Core Paladin Traits
 
 | TRAIT | DETAIL |
@@ -30,8 +28,6 @@ Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 | **Skill Proficiencies** | *Choose 2:* Athletics, Insight, Intimidation, Medicine, Persuasion, or Religion |
 | **Weapon Proficiencies** | Simple and Martial weapons |
 | **Armor Training** | Light, Medium, and Heavy armor and Shields |
-
-![Paladin Divider](banners/paladin-divider.svg)
 
 ## Class Features
 
@@ -105,8 +101,6 @@ You radiate a courageous Aura in a 10-foot Emanation. You and creatures in the A
 **Radiant Strikes**
 Your strikes now carry supernatural power. When you hit a target with an attack roll using a Melee weapon or an Unarmed Strike, the target takes an extra 1d8 Radiant damage.
 
-![Paladin Divider](banners/paladin-divider.svg)
-
 ## Playstyle Notes
 
 The Paladin's defining feature is **Aura of Protection at Level 6**. Adding Charisma modifier (+5 at 20 Cha) to all saving throws for every ally within 10 feet is one of the strongest passive effects in the game. In a party that clusters together, this aura raises the effective save DC floor against Wisdom and Charisma saves (which many high-level spells target) by 5 points.
@@ -121,6 +115,5 @@ Channel Oath at Level 3 (Short Rest recovery) and the subclass oath features def
 - **Noble Genies** — four elemental smite options tied to genie types; Cha-based AC and all-element resistance aura
 - **Crown** — loyalty and defense-focused, Turn the Tide heals
 - **Oathbreaker** — necromantic inversion; Aura of Hate adds Charisma to undead and fiend damage
-
 
 **[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
