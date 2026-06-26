@@ -19,7 +19,7 @@ The Bladesinger is a **Wizard subclass** that combines elven melee martial arts 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Bladesong , Training in War and Song |
+| 3 | Bladesong, Training in War and Song |
 | 6 | Extra Attack |
 | 10 | Song of Defense |
 
@@ -70,4 +70,4 @@ Song of Defense at Level 10 converts spell slots into damage reduction: a Level 
 
 ---
 
-**[[Wizard]]** , [[Abjurer]] , [[Bladesinger]] , [[Conjurer]] , [[Diviner]] , [[Enchanter]] , [[Evoker]] , [[Illusionist]] , [[Necromancer]] , [[Transmuter]]
+**[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

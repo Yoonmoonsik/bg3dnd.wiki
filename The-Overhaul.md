@@ -87,22 +87,22 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 
 | CLASS | SUBCLASSES |
 | :--- | :--- |
-| **[[Barbarian]]** | [[Berserker]] , [[Shadow Gnawer]] , [[World Tree]] , [[Zealot]] |
-| **[[Bard]]** | [[College of Dance]] , [[College of Glamour]] , [[College of Lore]] , [[College of Moon]] , [[College of Swords]] , [[College of Valor]] |
-| **[[Cleric]]** | [[Apocalypse Domain]] , [[Astral Domain]] , [[Death Domain]] , [[Grave Domain]] , [[Knowledge Domain]] , [[Life Domain]] , [[Light Domain]] , [[Mind Domain]] , [[Nature Domain]] , [[Tempest Domain]] , [[Trickery Domain]] , [[War Domain]] |
-| **[[Druid]]** | [[Circle of Dragons]] , [[Circle of Dreams]] , [[Circle of the Land]] , [[Circle of the Moon]] , [[Circle of the Sea]] , [[Circle of the Spores]] , [[Circle of the Stars]] , [[Circle of the Unbroken]] |
-| **[[Fighter]]** | [[Arcane Archer]] , [[Banneret]] , [[Battle Master]] , [[Cavalier]] , [[Champion]] , [[Eldritch Knight]] , [[Psi Warrior]] , [[Rune Knight]] , [[Viking]] |
-| **[[Monk]]** | [[Way of the Open Hand]] , [[Way of Mercy]] , [[Way of the Four Elements]] , [[Way of the Kensei]] |
-| **[[Paladin]]** | [[Oath of the Ancients]] , [[Oath of the Crown]] , [[Oath of Devotion]] , [[Oath of Glory]] , [[Oath of the Noble Genies]] , [[Oath of Vengeance]] , [[Oathbreaker]] |
-| **[[Ranger]]** | [[Beast Master]] , [[Fey Wanderer]] , [[Gloom Stalker]] , [[Hollow Warden]] , [[Hunter]] , [[Swarm Keeper]] , [[Winter Walker]] |
-| **[[Rogue]]** | [[Arcane Trickster]] , [[Assassin]] , [[Highway Rider]] , [[Scion of the Three]] , [[Soulknife]] , [[Swashbuckler]] , [[Thief]] |
-| **[[Sorcerer]]** | [[Aberrant Sorcery]] , [[Clockwork Sorcery]] , [[Draconic Sorcery]] , [[Frost Sorcery]] , [[Shadow Magic]] , [[Spellfire Sorcery]] , [[Storm Sorcery]] , [[Wild Magic Sorcery]] |
-| **[[Warlock]]** | [[Archfey Patron]] , [[Celestial Patron]] , [[Fiend Patron]] , [[Great Old One Patron]] , [[Hexblade Patron]] , [[Undead Patron]] |
-| **[[Wizard]]** | [[Abjurer]] , [[Bladesinger]] , [[Conjurer]] , [[Diviner]] , [[Enchanter]] , [[Evoker]] , [[Illusionist]] , [[Necromancer]] , [[Transmuter]] |
-| **[[Gunslinger]]** *(NEW)* | [[High Roller]] , [[Spellslinger]] , [[White Hat]] |
-| **[[Illrigger]]** *(NEW)* | [[Hellspeaker]] , [[Painkiller]] , [[Sanguine Knight]] , [[Shadowmaster]] |
-| **[[Artificer]]** *(NEW)* | [[Alchemist]] , [[Armorer]] , [[Artillerist]] , [[Battle Smith]] |
-| **[[Monster Hunter]]** *(NEW)* | [[Carver Guild]] , [[Devourer Guild]] , [[Occultist Guild]] |
+| **[[Barbarian]]** | [[Berserker]], [[Shadow Gnawer]], [[World Tree]], [[Zealot]] |
+| **[[Bard]]** | [[College of Dance]], [[College of Glamour]], [[College of Lore]], [[College of Moon]], [[College of Swords]], [[College of Valor]] |
+| **[[Cleric]]** | [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]] |
+| **[[Druid]]** | [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]] |
+| **[[Fighter]]** | [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]] |
+| **[[Monk]]** | [[Way of the Open Hand]], [[Way of Mercy]], [[Way of the Four Elements]], [[Way of the Kensei]] |
+| **[[Paladin]]** | [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]] |
+| **[[Ranger]]** | [[Beast Master]], [[Fey Wanderer]], [[Gloom Stalker]], [[Hollow Warden]], [[Hunter]], [[Swarm Keeper]], [[Winter Walker]] |
+| **[[Rogue]]** | [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]] |
+| **[[Sorcerer]]** | [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]] |
+| **[[Warlock]]** | [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]] |
+| **[[Wizard]]** | [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]] |
+| **[[Gunslinger]]** *(NEW)* | [[High Roller]], [[Spellslinger]], [[White Hat]] |
+| **[[Illrigger]]** *(NEW)* | [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]] |
+| **[[Artificer]]** *(NEW)* | [[Alchemist]], [[Armorer]], [[Artillerist]], [[Battle Smith]] |
+| **[[Monster Hunter]]** *(NEW)* | [[Carver Guild]], [[Devourer Guild]], [[Occultist Guild]] |
 
 ---
 
@@ -194,7 +194,7 @@ Concentration removed from several spells: Barkskin, Wrathful Smite, Searing Smi
 
 **Divine Smite** is now a prepared spell.
 
-New items with specific locations: **Moon Sickle** at the Idol of Silvanus , **Holy Avenger** at Rosymorn Monastery , **True Name** from He Who Was. New firearms for the Gunslinger. Unique armor, weapons, and loot scattered across the world.
+New items with specific locations: **Moon Sickle** at the Idol of Silvanus, **Holy Avenger** at Rosymorn Monastery, **True Name** from He Who Was. New firearms for the Gunslinger. Unique armor, weapons, and loot scattered across the world.
 
 ### [[Spell Scroll Restrictions]]
 

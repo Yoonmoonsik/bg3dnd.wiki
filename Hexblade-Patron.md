@@ -30,8 +30,8 @@ This is no longer a subclass that frontloads one good feature. It has a full pro
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Hexblade Spells , Hexblade Manifest , Draining Slash , Harrowing Blade , Stymying Mark |
-| 6 | Life Stealer , Hungering Hex |
+| 3 | Hexblade Spells, Hexblade Manifest, Draining Slash, Harrowing Blade, Stymying Mark |
+| 6 | Life Stealer, Hungering Hex |
 | 10 | Armor of Hexes |
 
 ![Hexblade Divider](banners/hexblade-divider.svg)
@@ -44,9 +44,9 @@ Your pact grants you a permanently expanding spell list. These spells are always
 
 | WARLOCK LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Hex , Shield , Arcane Vigor , Wrathful Smite |
-| 5 | Bestow Curse , Conjure Barrage |
-| 7 | Freedom of Movement , Staggering Smite |
+| 3 | Hex, Shield, Arcane Vigor, Wrathful Smite |
+| 5 | Bestow Curse, Conjure Barrage |
+| 7 | Freedom of Movement, Staggering Smite |
 | 9 | Steel Wind Strike |
 
 > **Key change:** Hex can now be cast by consuming a **Hexblade Manifest** charge instead of a spell slot. If you have a Manifest charge available, Hex costs nothing from your Pact Magic.
@@ -158,4 +158,4 @@ The Hexblade is a **Charisma-first melee striker** with strong curse-based debuf
 
 ---
 
-**[[Warlock]]** , [[Archfey Patron]] , [[Celestial Patron]] , [[Fiend Patron]] , [[Great Old One Patron]] , [[Hexblade Patron]] , [[Undead Patron]]
+**[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

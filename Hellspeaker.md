@@ -20,7 +20,7 @@ Backed by Moloch's divine mandate, the Hellspeaker's Interdict becomes a tool of
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Moloch's Blessing , Charm Enemy , Honey-Sweet Blades |
+| 3 | Moloch's Blessing, Charm Enemy, Honey-Sweet Blades |
 | 7 | Intransigent |
 | 11 | Incontrovertible |
 
@@ -88,4 +88,4 @@ The Hellspeaker is a **social-combat hybrid** that wins fights before they fully
 
 ---
 
-**[[Illrigger]]** , [[Hellspeaker]] , [[Painkiller]] , [[Sanguine Knight]] , [[Shadowmaster]]
+**[[Illrigger]]**, [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]

@@ -25,7 +25,7 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Otherworldly Patron , Pact Magic , Eldritch Invocations |
+| 1 | Otherworldly Patron, Pact Magic, Eldritch Invocations |
 | 2 | Magical Cunning |
 | 5 | Eldritch Invocations (expanded) |
 | 11 | Mystic Arcanum |
@@ -104,12 +104,12 @@ Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or
 
 Your Patron is chosen at **Level 3** and defines everything about your Warlock's identity — your expanded spell list, your unique features, and the nature of your pact.
 
-- [[Archfey Patron]] — Fey magic , Charm , Fear , Steps of the Fey
-- [[Celestial Patron]] — Sacred flame , Healing light , Radiant power
-- [[Fiend Patron]] — Dark One's Blessing , Hellish power , Fire and darkness
-- [[Great Old One Patron]] — Eldritch Hex , Entropic Ward , Thought Shield
-- [[Hexblade Patron]] — Shadow pact , Cursed blade , Void Manifest
-- [[Undead Patron]] — Form of Dread , Grave Touched , Necrotic Husk
+- [[Archfey Patron]] — Fey magic, Charm, Fear, Steps of the Fey
+- [[Celestial Patron]] — Sacred flame, Healing light, Radiant power
+- [[Fiend Patron]] — Dark One's Blessing, Hellish power, Fire and darkness
+- [[Great Old One Patron]] — Eldritch Hex, Entropic Ward, Thought Shield
+- [[Hexblade Patron]] — Shadow pact, Cursed blade, Void Manifest
+- [[Undead Patron]] — Form of Dread, Grave Touched, Necrotic Husk
 
 ![Warlock Divider](banners/warlock-divider.svg)
 
@@ -120,4 +120,4 @@ The Warlock's ceiling is set by **Invocation selection**, not level. Agonizing B
 Pact Magic's Short Rest recovery changes encounter math. Two slots sounds constrained until you count the rests: two Short Rests per Long Rest means six high-level spell casts in a typical day — matching a full caster's non-nova output at the same level. At Level 11, three slots plus Mystic Arcanum adds a free 6th-level spell per Long Rest on top.
 
 
-**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]
+**[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

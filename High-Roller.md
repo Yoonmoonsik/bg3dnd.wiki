@@ -21,7 +21,7 @@ This archetype takes the base class's **Risk** mechanic and pushes it further â€
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Poker Face , Liar's Dice |
+| 3 | Poker Face, Liar's Dice |
 | 6 | Risky Business |
 | 10 | Risk Taker |
 
@@ -82,4 +82,4 @@ The High Roller is a **variance-embracing striker** that turns the base Gunsling
 
 ---
 
-**[[Gunslinger]]** , [[High Roller]] , [[Spellslinger]] , [[White Hat]]
+**[[Gunslinger]]**, [[High Roller]], [[Spellslinger]], [[White Hat]]

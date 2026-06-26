@@ -26,7 +26,7 @@
 | LEVEL | FEATURE |
 |---|---|
 | 1 | Weapon Mastery |
-| 2 | Fighting Style , Studied Response |
+| 2 | Fighting Style, Studied Response |
 | 3 | Hunter's Guild |
 | 4 | Ability Score Improvement |
 | 5 | Expert Strike |
@@ -77,9 +77,9 @@ You can attack twice, instead of once, whenever you take the Attack action on yo
 
 Your Guild is chosen at **Level 3** and defines your Monster Hunter's professional specialization.
 
-- [[Carver Guild]] — Heavy Armor , Close Quarters , Frightened immunity , Terrorize the Terrors
-- [[Devourer Guild]] — Monster consumption , Transmuting Metabolism , Synchronized Response , Gnawing Hunger
-- [[Occultist Guild]] — Arcane knowledge , Spellcasting , Arcane Interference , Mage Hunter
+- [[Carver Guild]] — Heavy Armor, Close Quarters, Frightened immunity, Terrorize the Terrors
+- [[Devourer Guild]] — Monster consumption, Transmuting Metabolism, Synchronized Response, Gnawing Hunger
+- [[Occultist Guild]] — Arcane knowledge, Spellcasting, Arcane Interference, Mage Hunter
 
 ![Monster Hunter Divider](banners/monster-hunter-divider.svg)
 
@@ -96,4 +96,4 @@ Subclass defines the combat identity:
 
 ---
 
-**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]
+**[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

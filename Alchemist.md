@@ -18,7 +18,7 @@ The Alchemist is an **Artificer Specialist** that approaches magic through chemi
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Alchemist Spells , Experimental Elixir |
+| 3 | Alchemist Spells, Experimental Elixir |
 | 5 | Alchemical Savant |
 | 9 | Restorative Reagents |
 
@@ -31,9 +31,9 @@ When you reach certain Artificer levels, you thereafter always have specific spe
 
 | ARTIFICER LEVEL | SPELLS |
 |---|---|
-| 3 | Healing Word , Ray of Sickness |
-| 5 | Flaming Sphere , Melf's Acid Arrow |
-| 9 | Gaseous Form , Mass Healing Word |
+| 3 | Healing Word, Ray of Sickness |
+| 5 | Flaming Sphere, Melf's Acid Arrow |
+| 9 | Gaseous Form, Mass Healing Word |
 
 **Experimental Elixir**
 Whenever you finish a Long Rest while holding Alchemist's Supplies, you can use that tool to magically produce two elixirs.
@@ -69,4 +69,4 @@ What defines the Alchemist:
 
 ---
 
-**[[Artificer]]** , [[Alchemist]] , [[Armorer]] , [[Artillerist]] , [[Battle Smith]]
+**[[Artificer]]**, [[Alchemist]], [[Armorer]], [[Artillerist]], [[Battle Smith]]

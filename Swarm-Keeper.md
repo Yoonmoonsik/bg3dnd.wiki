@@ -18,7 +18,7 @@ The Swarm Keeper is a **Ranger subclass** built around a magical swarm of creatu
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Gathered Swarm , Swarm Keeper Spells |
+| 3 | Gathered Swarm, Swarm Keeper Spells |
 | 7 | Writhing Tide |
 | 11 | Mighty Swarm |
 
@@ -72,4 +72,4 @@ Mighty Swarm at Level 11 upgrades all three options: more damage, auto-Prone on 
 
 ---
 
-**[[Ranger]]** , [[Beast Master]] , [[Fey Wanderer]] , [[Gloom Stalker]] , [[Hollow Warden]] , [[Hunter]] , [[Swarm Keeper]] , [[Winter Walker]]
+**[[Ranger]]**, [[Beast Master]], [[Fey Wanderer]], [[Gloom Stalker]], [[Hollow Warden]], [[Hunter]], [[Swarm Keeper]], [[Winter Walker]]

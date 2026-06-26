@@ -25,7 +25,7 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Spellcasting , Divine Order |
+| 1 | Spellcasting, Divine Order |
 | 2 | Channel Divinity |
 | 5 | Sear Undead |
 | 7 | Blessed Strikes |
@@ -72,18 +72,18 @@ Choose one option that enhances your attacks with divine power:
 
 Your Domain is chosen at **Level 3** and defines everything about your Cleric's identity — your expanded spell list, your Channel Divinity options, and your higher-level features.
 
-- [[Apocalypse Domain]] — Destruction , Doom , Annihilation
-- [[Astral Domain]] — Planes , Void , Spatial Magic
-- [[Death Domain]] — Necromancy , Undeath , Dark Power
-- [[Grave Domain]] — Balance , Death's Edge , Protection
-- [[Knowledge Domain]] — Lore , Mind Magic , Insight
-- [[Life Domain]] — Healing , Restoration , Preservation
-- [[Light Domain]] — Radiance , Dawn , Sacred Fire
-- [[Mind Domain]] — Psionic Power , Mental Dominance , Psychic Force
-- [[Nature Domain]] — Wilderness , Beasts , Natural Order
-- [[Tempest Domain]] — Storm , Thunder , Lightning
-- [[Trickery Domain]] — Deception , Stealth , Illusion
-- [[War Domain]] — Combat , Strength , Victory
+- [[Apocalypse Domain]] — Destruction, Doom, Annihilation
+- [[Astral Domain]] — Planes, Void, Spatial Magic
+- [[Death Domain]] — Necromancy, Undeath, Dark Power
+- [[Grave Domain]] — Balance, Death's Edge, Protection
+- [[Knowledge Domain]] — Lore, Mind Magic, Insight
+- [[Life Domain]] — Healing, Restoration, Preservation
+- [[Light Domain]] — Radiance, Dawn, Sacred Fire
+- [[Mind Domain]] — Psionic Power, Mental Dominance, Psychic Force
+- [[Nature Domain]] — Wilderness, Beasts, Natural Order
+- [[Tempest Domain]] — Storm, Thunder, Lightning
+- [[Trickery Domain]] — Deception, Stealth, Illusion
+- [[War Domain]] — Combat, Strength, Victory
 
 ![Cleric Divider](banners/cleric-divider.svg)
 
@@ -94,4 +94,4 @@ The Cleric's core advantage is **spell preparation flexibility** layered on top 
 Divine Order at Level 1 creates a second fork before the Domain enters play. Protector (Martial weapons + Heavy Armor) and Thaumaturge (extra cantrip + Religion Expertise) produce fundamentally different Clerics from the same Domain — a Protector Life Cleric is a frontline anchor; a Thaumaturge Life Cleric is a pure support caster.
 
 
-**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]
+**[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

@@ -30,9 +30,9 @@ This is the most **mind-focused, debilitation-oriented** Warlock subclass in the
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Great Old One Spells , Mortal Reminder |
+| 3 | Great Old One Spells, Mortal Reminder |
 | 6 | Entropic Ward |
-| 10 | Thought Shield , Eldritch Hex , Hex (always prepared) |
+| 10 | Thought Shield, Eldritch Hex, Hex (always prepared) |
 
 ![Great Old One Divider](banners/great-old-one-divider.svg)
 
@@ -44,9 +44,9 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 | WARLOCK LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Dissonant Whispers , Hideous Laughter , Detect Thoughts , Phantasmal Force |
-| 5 | Fear , Hunger of Hadar |
-| 7 | Confusion , Death Ward |
+| 3 | Dissonant Whispers, Hideous Laughter, Detect Thoughts, Phantasmal Force |
+| 5 | Fear, Hunger of Hadar |
+| 7 | Confusion, Death Ward |
 | 9 | Telekinesis |
 
 ---
@@ -153,4 +153,4 @@ The Great Old One Patron is a **psychic debilitator** that wins by making enemie
 
 ---
 
-**[[Warlock]]** , [[Archfey Patron]] , [[Celestial Patron]] , [[Fiend Patron]] , [[Great Old One Patron]] , [[Hexblade Patron]] , [[Undead Patron]]
+**[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

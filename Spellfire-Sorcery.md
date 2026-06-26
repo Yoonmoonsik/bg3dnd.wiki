@@ -19,7 +19,7 @@ The Spellfire Sorcery is a **Sorcerer subclass** built around Metamagic synergy 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Spellfire Burst , Spellfire Spells |
+| 3 | Spellfire Burst, Spellfire Spells |
 | 6 | Absorb Spells |
 
 ---
@@ -34,10 +34,10 @@ When you spend at least 1 Sorcery Point as part of a Magic action or a Bonus Act
 **Spellfire Spells**
 When you reach certain Sorcerer levels, you always have the listed spells prepared.
 
-*Level 3:* Cure Wounds , Guiding Bolt , Lesser Restoration , Scorching Ray  
-*Level 5:* Aura of Vitality , Counterspell  
-*Level 7:* Fire Shield , Wall of Fire  
-*Level 9:* Greater Restoration , Flame Strike
+*Level 3:* Cure Wounds, Guiding Bolt, Lesser Restoration, Scorching Ray  
+*Level 5:* Aura of Vitality, Counterspell  
+*Level 7:* Fire Shield, Wall of Fire  
+*Level 9:* Greater Restoration, Flame Strike
 
 ---
 
@@ -60,4 +60,4 @@ The Spellfire Spells list is hybrid offensive-support: Guiding Bolt (2d6 Radiant
 
 ---
 
-**[[Sorcerer]]** , [[Aberrant Sorcery]] , [[Clockwork Sorcery]] , [[Draconic Sorcery]] , [[Frost Sorcery]] , [[Shadow Magic]] , [[Spellfire Sorcery]] , [[Storm Sorcery]] , [[Wild Magic Sorcery]]
+**[[Sorcerer]]**, [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]]

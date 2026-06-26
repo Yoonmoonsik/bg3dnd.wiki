@@ -66,4 +66,4 @@ The Third Eye at Level 10 is a permanent always-on benefit. See Invisibility is 
 
 ---
 
-**[[Wizard]]** , [[Abjurer]] , [[Bladesinger]] , [[Conjurer]] , [[Diviner]] , [[Enchanter]] , [[Evoker]] , [[Illusionist]] , [[Necromancer]] , [[Transmuter]]
+**[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

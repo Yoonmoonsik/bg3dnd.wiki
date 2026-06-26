@@ -19,7 +19,7 @@ The College of Dance is a **Bard subclass** that channels music into movement â€
 | LEVEL | FEATURE |
 |---|---|
 | 3 | Dazzling Footwork |
-| 6 | Extra Attack , Inspiring Movement , Tandem Footwork |
+| 6 | Extra Attack, Inspiring Movement, Tandem Footwork |
 
 ---
 
@@ -59,4 +59,4 @@ Extra Attack at Level 6 gives the Dance Bard two attacks plus Agile Strikes, cre
 
 ---
 
-**[[Bard]]** , [[College of Dance]] , [[College of Glamour]] , [[College of Lore]] , [[College of Moon]] , [[College of Swords]] , [[College of Valor]]
+**[[Bard]]**, [[College of Dance]], [[College of Glamour]], [[College of Lore]], [[College of Moon]], [[College of Swords]], [[College of Valor]]

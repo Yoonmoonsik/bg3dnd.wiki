@@ -18,8 +18,8 @@ The Arcane Archer is a **Fighter subclass** that infuses physical ranged attacks
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Arcane Archer Lore , Arcane Shot |
-| 7 | Magic Arrow , Curving Shot |
+| 3 | Arcane Archer Lore, Arcane Shot |
+| 7 | Magic Arrow, Curving Shot |
 | 10 | Ever-Ready Shot |
 
 ---
@@ -74,4 +74,4 @@ Magic Arrow ensures that at Level 7, every arrow bypasses nonmagical resistance 
 
 ---
 
-**[[Fighter]]** , [[Arcane Archer]] , [[Banneret]] , [[Battle Master]] , [[Cavalier]] , [[Champion]] , [[Eldritch Knight]] , [[Psi Warrior]] , [[Rune Knight]] , [[Viking]]
+**[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

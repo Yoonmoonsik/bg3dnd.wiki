@@ -18,7 +18,7 @@ The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spel
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Mage Hand Legerdemain , Spellcasting |
+| 3 | Mage Hand Legerdemain, Spellcasting |
 | 9 | Magical Ambush |
 
 ---
@@ -59,4 +59,4 @@ Enchantment spells like Charm Person and Hold Person pair well with Sneak Attack
 
 ---
 
-**[[Rogue]]** , [[Arcane Trickster]] , [[Assassin]] , [[Highway Rider]] , [[Scion of the Three]] , [[Soulknife]] , [[Swashbuckler]] , [[Thief]]
+**[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

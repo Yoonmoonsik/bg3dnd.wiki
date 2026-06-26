@@ -58,4 +58,4 @@ Branches of the Tree at Level 6 adds Reaction-based positioning — pull an enem
 
 ---
 
-**[[Barbarian]]** , [[Berserker]] , [[Shadow Gnawer]] , [[World Tree]] , [[Zealot]]
+**[[Barbarian]]**, [[Berserker]], [[Shadow Gnawer]], [[World Tree]], [[Zealot]]

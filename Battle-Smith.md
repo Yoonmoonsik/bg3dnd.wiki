@@ -18,7 +18,7 @@ The Battle Smith is an **Artificer Specialist** that combines frontline combat w
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Battle Smith Spells , Battle Ready , Steel Defender |
+| 3 | Battle Smith Spells, Battle Ready, Steel Defender |
 | 5 | Extra Attack |
 | 9 | Arcane Jolt |
 
@@ -31,9 +31,9 @@ When you reach certain Artificer levels, you always have specific spells prepare
 
 | ARTIFICER LEVEL | SPELLS |
 |---|---|
-| 3 | Heroism , Shield |
-| 5 | Branding Smite , Warding Bond |
-| 9 | Aura of Vitality , Conjure Barrage |
+| 3 | Heroism, Shield |
+| 5 | Branding Smite, Warding Bond |
+| 9 | Aura of Vitality, Conjure Barrage |
 
 **Battle Ready**
 Your combat training and your experiments with magic have paid off in two ways.
@@ -79,4 +79,4 @@ What defines the Battle Smith:
 
 ---
 
-**[[Artificer]]** , [[Alchemist]] , [[Armorer]] , [[Artillerist]] , [[Battle Smith]]
+**[[Artificer]]**, [[Alchemist]], [[Armorer]], [[Artillerist]], [[Battle Smith]]

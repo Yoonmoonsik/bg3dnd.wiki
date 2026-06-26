@@ -28,7 +28,7 @@ This subclass centers on **Dark One's Blessing** — a passive that grants Tempo
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Fiend Spells , Dark One's Blessing |
+| 3 | Fiend Spells, Dark One's Blessing |
 | 6 | Dark One's Own Luck |
 | 10 | Fiendish Resilience |
 
@@ -42,9 +42,9 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 | WARLOCK LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Burning Hands , Command , Hold Person , Scorching Ray |
-| 5 | Fireball , Stinking Cloud |
-| 7 | Fire Shield , Wall of Fire |
+| 3 | Burning Hands, Command, Hold Person, Scorching Ray |
+| 5 | Fireball, Stinking Cloud |
+| 7 | Fire Shield, Wall of Fire |
 | 9 | Insect Plague |
 
 ---
@@ -103,4 +103,4 @@ The Fiend Patron is a **sustain-through-combat Warlock** that grows tankier the 
 
 ---
 
-**[[Warlock]]** , [[Archfey Patron]] , [[Celestial Patron]] , [[Fiend Patron]] , [[Great Old One Patron]] , [[Hexblade Patron]] , [[Undead Patron]]
+**[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

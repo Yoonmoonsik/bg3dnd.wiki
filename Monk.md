@@ -25,14 +25,14 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Martial Arts , Unarmored Defense , Unarmored Movement I |
-| 2 | Ki , Flurry of Blows , Patient Defense , Step of the Wind |
+| 1 | Martial Arts, Unarmored Defense, Unarmored Movement I |
+| 2 | Ki, Flurry of Blows, Patient Defense, Step of the Wind |
 | 3 | Deflect Missiles |
 | 4 | Slow Fall |
-| 5 | Stunning Strike , Extra Attack , Ki-Empowered Strikes |
-| 7 | Evasion , Stillness of Mind |
-| 9 | Acrobatic Movement , Unarmored Movement II |
-| 10 | Heightened Focus , Purity of Body , Self-Restoration , Unarmored Movement III |
+| 5 | Stunning Strike, Extra Attack, Ki-Empowered Strikes |
+| 7 | Evasion, Stillness of Mind |
+| 9 | Acrobatic Movement, Unarmored Movement II |
+| 10 | Heightened Focus, Purity of Body, Self-Restoration, Unarmored Movement III |
 
 ###  Martial Arts
 
@@ -100,10 +100,10 @@ Gained at Level 5. Your unarmed strikes count as magical for the purpose of over
 
 Your Tradition is chosen at **Level 3** and defines your Monk's combat identity — how you use Ki, what additional features you gain, and what role you fill in a party.
 
-- [[Way of the Open Hand]] — Control , Battlefield Dominance , Wholeness
-- [[Way of Mercy]] — Harm and Heal , Ki as Medicine and Poison
-- [[Way of the Four Elements]] — Elemental Attunement , Aura Combat
-- [[Way of the Kensei]] — Weapon Mastery , Precision , Sword Saint
+- [[Way of the Open Hand]] — Control, Battlefield Dominance, Wholeness
+- [[Way of Mercy]] — Harm and Heal, Ki as Medicine and Poison
+- [[Way of the Four Elements]] — Elemental Attunement, Aura Combat
+- [[Way of the Kensei]] — Weapon Mastery, Precision, Sword Saint
 
 ![Monk Divider](banners/monk-divider.svg)
 
@@ -120,4 +120,4 @@ Subclass defines the combat identity:
 - **Kensei** — weapon-based Monk with attack and damage bonuses on chosen weapons
 
 
-**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]
+**[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

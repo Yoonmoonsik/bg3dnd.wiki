@@ -19,7 +19,7 @@ The Rune Knight is a **Fighter subclass** that channels giant magic through carv
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Rune Carver , Giant's Might |
+| 3 | Rune Carver, Giant's Might |
 | 7 | Runic Shield |
 | 10 | Great Stature |
 
@@ -68,4 +68,4 @@ Great Stature at Level 10 bumps the Giant's Might bonus from 1d6 to 1d8. Combine
 
 ---
 
-**[[Fighter]]** , [[Arcane Archer]] , [[Banneret]] , [[Battle Master]] , [[Cavalier]] , [[Champion]] , [[Eldritch Knight]] , [[Psi Warrior]] , [[Rune Knight]] , [[Viking]]
+**[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

@@ -63,4 +63,4 @@ The Necromancer builds best with party compositions that can protect the Wizard 
 
 ---
 
-**[[Wizard]]** , [[Abjurer]] , [[Bladesinger]] , [[Conjurer]] , [[Diviner]] , [[Enchanter]] , [[Evoker]] , [[Illusionist]] , [[Necromancer]] , [[Transmuter]]
+**[[Wizard]]**, [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]]

@@ -65,4 +65,4 @@ Dragon Wings at Level 11 is the subclass capstone: 10 minutes of flight that rec
 
 ---
 
-**[[Sorcerer]]** , [[Aberrant Sorcery]] , [[Clockwork Sorcery]] , [[Draconic Sorcery]] , [[Frost Sorcery]] , [[Shadow Magic]] , [[Spellfire Sorcery]] , [[Storm Sorcery]] , [[Wild Magic Sorcery]]
+**[[Sorcerer]]**, [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]]

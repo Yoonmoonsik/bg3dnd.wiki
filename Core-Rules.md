@@ -120,4 +120,4 @@ Heavy weapons now require minimum ability scores to wield effectively.
 
 ---
 
-← [[Home]] , [[Spell Scroll Restrictions]] →
+← [[Home]], [[Spell Scroll Restrictions]] →

@@ -38,90 +38,90 @@ These subclasses access the Wizard scroll list at **Level 3+**, representing the
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Chain Lightning | [[Sorcerer]] , [[Wizard]] |
-| Disintegrate | [[Sorcerer]] , [[Wizard]] |
-| Fireball | [[Sorcerer]] , [[Wizard]] |
-| Lightning Bolt | [[Sorcerer]] , [[Wizard]] |
-| Cone of Cold | [[Druid]] , [[Sorcerer]] , [[Wizard]] |
-| Wall of Fire | [[Druid]] , [[Sorcerer]] , [[Wizard]] |
+| Chain Lightning | [[Sorcerer]], [[Wizard]] |
+| Disintegrate | [[Sorcerer]], [[Wizard]] |
+| Fireball | [[Sorcerer]], [[Wizard]] |
+| Lightning Bolt | [[Sorcerer]], [[Wizard]] |
+| Cone of Cold | [[Druid]], [[Sorcerer]], [[Wizard]] |
+| Wall of Fire | [[Druid]], [[Sorcerer]], [[Wizard]] |
 | Wall of Ice | [[Wizard]] |
-| Wall of Stone | [[Druid]] , [[Sorcerer]] , [[Wizard]] , [[Artificer]] |
+| Wall of Stone | [[Druid]], [[Sorcerer]], [[Wizard]], [[Artificer]] |
 
 ### Abjuration & Protection
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Globe of Invulnerability | [[Sorcerer]] , [[Wizard]] |
-| Protection from Energy | [[Cleric]] , [[Druid]] , [[Ranger]] , [[Sorcerer]] , [[Wizard]] , [[Artificer]] |
-| Resilient Sphere | [[Wizard]] , [[Artificer]] |
-| Stoneskin | [[Druid]] , [[Ranger]] , [[Sorcerer]] , [[Wizard]] , [[Artificer]] |
-| Glyph of Warding | [[Bard]] , [[Cleric]] , [[Wizard]] , [[Artificer]] |
+| Globe of Invulnerability | [[Sorcerer]], [[Wizard]] |
+| Protection from Energy | [[Cleric]], [[Druid]], [[Ranger]], [[Sorcerer]], [[Wizard]], [[Artificer]] |
+| Resilient Sphere | [[Wizard]], [[Artificer]] |
+| Stoneskin | [[Druid]], [[Ranger]], [[Sorcerer]], [[Wizard]], [[Artificer]] |
+| Glyph of Warding | [[Bard]], [[Cleric]], [[Wizard]], [[Artificer]] |
 
 ### Transmutation & Utility
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Blink | [[Sorcerer]] , [[Wizard]] , [[Artificer]] |
-| Dimension Door | [[Bard]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]] |
-| Fly | [[Sorcerer]] , [[Warlock]] , [[Wizard]] , [[Artificer]] |
-| Gaseous Form | [[Sorcerer]] , [[Warlock]] , [[Wizard]] |
-| Haste | [[Sorcerer]] , [[Wizard]] , [[Artificer]] |
-| Slow | [[Bard]] , [[Sorcerer]] , [[Wizard]] |
-| Telekinesis | [[Sorcerer]] , [[Wizard]] |
+| Blink | [[Sorcerer]], [[Wizard]], [[Artificer]] |
+| Dimension Door | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]] |
+| Fly | [[Sorcerer]], [[Warlock]], [[Wizard]], [[Artificer]] |
+| Gaseous Form | [[Sorcerer]], [[Warlock]], [[Wizard]] |
+| Haste | [[Sorcerer]], [[Wizard]], [[Artificer]] |
+| Slow | [[Bard]], [[Sorcerer]], [[Wizard]] |
+| Telekinesis | [[Sorcerer]], [[Wizard]] |
 
 ### Illusion & Enchantment
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Mirror Image | [[Bard]] , [[Sorcerer]] , [[Wizard]] |
-| Hypnotic Pattern | [[Bard]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]] |
-| Greater Invisibility | [[Bard]] , [[Sorcerer]] , [[Wizard]] |
-| Irresistible Dance | [[Bard]] , [[Wizard]] |
-| Phantasmal Killer | [[Bard]] , [[Wizard]] |
-| Dominate Person | [[Bard]] , [[Sorcerer]] , [[Wizard]] |
-| Seeming | [[Bard]] , [[Sorcerer]] , [[Wizard]] |
+| Mirror Image | [[Bard]], [[Sorcerer]], [[Wizard]] |
+| Hypnotic Pattern | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]] |
+| Greater Invisibility | [[Bard]], [[Sorcerer]], [[Wizard]] |
+| Irresistible Dance | [[Bard]], [[Wizard]] |
+| Phantasmal Killer | [[Bard]], [[Wizard]] |
+| Dominate Person | [[Bard]], [[Sorcerer]], [[Wizard]] |
+| Seeming | [[Bard]], [[Sorcerer]], [[Wizard]] |
 
 ### Necromancy
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Blight | [[Druid]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]] |
-| Circle of Death | [[Sorcerer]] , [[Warlock]] , [[Wizard]] |
-| Vampiric Touch | [[Sorcerer]] , [[Warlock]] , [[Wizard]] |
-| Eyebite | [[Bard]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]] |
+| Blight | [[Druid]], [[Sorcerer]], [[Warlock]], [[Wizard]] |
+| Circle of Death | [[Sorcerer]], [[Warlock]], [[Wizard]] |
+| Vampiric Touch | [[Sorcerer]], [[Warlock]], [[Wizard]] |
+| Eyebite | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]] |
 
 ### Conjuration
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Cloudkill | [[Sorcerer]] , [[Wizard]] |
-| Conjure Elemental | [[Druid]] , [[Wizard]] |
-| Conjure Minor Elemental | [[Druid]] , [[Wizard]] |
-| Stinking Cloud | [[Bard]] , [[Sorcerer]] , [[Wizard]] |
+| Cloudkill | [[Sorcerer]], [[Wizard]] |
+| Conjure Elemental | [[Druid]], [[Wizard]] |
+| Conjure Minor Elemental | [[Druid]], [[Wizard]] |
+| Stinking Cloud | [[Bard]], [[Sorcerer]], [[Wizard]] |
 
 ### Divination & Other
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Confusion | [[Bard]] , [[Druid]] , [[Sorcerer]] , [[Wizard]] |
-| Fear | [[Bard]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]] |
-| Flesh to Stone | [[Druid]] , [[Sorcerer]] , [[Wizard]] |
-| Feign Death | [[Bard]] , [[Cleric]] , [[Druid]] , [[Wizard]] |
-| Frenzy (Hold Monster) | [[Bard]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]] |
-| Ice Storm | [[Druid]] , [[Sorcerer]] , [[Wizard]] |
-| Planar Binding | [[Bard]] , [[Cleric]] , [[Druid]] , [[Warlock]] , [[Wizard]] |
-| Polymorph | [[Bard]] , [[Druid]] , [[Sorcerer]] , [[Wizard]] |
-| Sleet Storm | [[Druid]] , [[Sorcerer]] , [[Wizard]] |
-| Sunbeam | [[Cleric]] , [[Druid]] , [[Sorcerer]] , [[Wizard]] |
+| Confusion | [[Bard]], [[Druid]], [[Sorcerer]], [[Wizard]] |
+| Fear | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]] |
+| Flesh to Stone | [[Druid]], [[Sorcerer]], [[Wizard]] |
+| Feign Death | [[Bard]], [[Cleric]], [[Druid]], [[Wizard]] |
+| Frenzy (Hold Monster) | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]] |
+| Ice Storm | [[Druid]], [[Sorcerer]], [[Wizard]] |
+| Planar Binding | [[Bard]], [[Cleric]], [[Druid]], [[Warlock]], [[Wizard]] |
+| Polymorph | [[Bard]], [[Druid]], [[Sorcerer]], [[Wizard]] |
+| Sleet Storm | [[Druid]], [[Sorcerer]], [[Wizard]] |
+| Sunbeam | [[Cleric]], [[Druid]], [[Sorcerer]], [[Wizard]] |
 
 ### Fire Shield
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Fire Shield | [[Druid]] , [[Sorcerer]] , [[Wizard]] |
-| Fire Shield (Warm) | [[Druid]] , [[Sorcerer]] , [[Wizard]] |
-| Fire Shield (Chill) | [[Druid]] , [[Sorcerer]] , [[Wizard]] |
-| Flame Blade | [[Druid]] , [[Sorcerer]] |
+| Fire Shield | [[Druid]], [[Sorcerer]], [[Wizard]] |
+| Fire Shield (Warm) | [[Druid]], [[Sorcerer]], [[Wizard]] |
+| Fire Shield (Chill) | [[Druid]], [[Sorcerer]], [[Wizard]] |
+| Flame Blade | [[Druid]], [[Sorcerer]] |
 
 ---
 
@@ -154,4 +154,4 @@ Scrolls have weight again. Plan accordingly.
 
 *For related mechanics, see [[Core Rules]] and [[Spells and Items]].*
 
-← [[Core Rules]] , [[Classes]] →
+← [[Core Rules]], [[Classes]] →

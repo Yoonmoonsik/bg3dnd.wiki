@@ -19,7 +19,7 @@ The Banneret is a **Fighter subclass** built around leadership and shared recove
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Knightly Envoy , Group Recovery |
+| 3 | Knightly Envoy, Group Recovery |
 | 7 | Team Tactics |
 | 10 | Rallying Surge |
 
@@ -63,4 +63,4 @@ The Banneret rewards Strength + Charisma builds — two stats it would use simul
 
 ---
 
-**[[Fighter]]** , [[Arcane Archer]] , [[Banneret]] , [[Battle Master]] , [[Cavalier]] , [[Champion]] , [[Eldritch Knight]] , [[Psi Warrior]] , [[Rune Knight]] , [[Viking]]
+**[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

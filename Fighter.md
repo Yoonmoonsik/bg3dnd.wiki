@@ -25,11 +25,11 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Fighting Style , Second Wind , Weapon Mastery |
-| 2 | Action Surge , Tactical Mind |
+| 1 | Fighting Style, Second Wind, Weapon Mastery |
+| 2 | Action Surge, Tactical Mind |
 | 3 | Martial Archetype |
-| 5 | Extra Attack , Tactical Shift |
-| 9 | Indomitable , Tactical Master |
+| 5 | Extra Attack, Tactical Shift |
+| 9 | Indomitable, Tactical Master |
 | 11 | Two Extra Attacks |
 
 ### Level 1
@@ -85,15 +85,15 @@ You can attack three times, instead of once, whenever you take the Attack action
 
 Your Archetype is chosen at **Level 3** and defines what approach to combat you've mastered.
 
-- [[Arcane Archer]] — Arcane Shot , Magic Arrow , Ever-Ready Shot
-- [[Banneret]] — Knightly Envoy , Group Recovery , Team Tactics , Rallying Surge
-- [[Battle Master]] — Combat Superiority , Maneuvers , Improved Combat Superiority
-- [[Cavalier]] — Born to the Saddle , Unwavering Mark , Warding Maneuver , Hold the Line
-- [[Champion]] — Improved Critical , Remarkable Athlete , Additional Fighting Style , Heroic Warrior
-- [[Eldritch Knight]] — Spellcasting , War Bond , War Magic , Eldritch Strike
-- [[Psi Warrior]] — Psionic Power , Psi-Powered Leap , Telekinetic Thrust , Guarded Mind
-- [[Rune Knight]] — Rune Carver , Giant's Might , Runic Shield , Great Stature
-- [[Viking]] — Seaborne , Viking Weapon Mastery , Savage Charge , Call of the Northlands
+- [[Arcane Archer]] — Arcane Shot, Magic Arrow, Ever-Ready Shot
+- [[Banneret]] — Knightly Envoy, Group Recovery, Team Tactics, Rallying Surge
+- [[Battle Master]] — Combat Superiority, Maneuvers, Improved Combat Superiority
+- [[Cavalier]] — Born to the Saddle, Unwavering Mark, Warding Maneuver, Hold the Line
+- [[Champion]] — Improved Critical, Remarkable Athlete, Additional Fighting Style, Heroic Warrior
+- [[Eldritch Knight]] — Spellcasting, War Bond, War Magic, Eldritch Strike
+- [[Psi Warrior]] — Psionic Power, Psi-Powered Leap, Telekinetic Thrust, Guarded Mind
+- [[Rune Knight]] — Rune Carver, Giant's Might, Runic Shield, Great Stature
+- [[Viking]] — Seaborne, Viking Weapon Mastery, Savage Charge, Call of the Northlands
 
 ![Fighter Divider](banners/fighter-divider.svg)
 
@@ -117,4 +117,4 @@ Subclass defines the secondary identity:
 - **Arcane Archer** — magical arrow effects attached to physical ranged attacks
 
 
-**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]
+**[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

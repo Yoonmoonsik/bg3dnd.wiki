@@ -28,7 +28,7 @@ This is a **support and control hybrid** with a unique mechanic: **Path to the G
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Grave Domain Spells , Circle of Mortality , Path to the Grave , Pull of Death |
+| 3 | Grave Domain Spells, Circle of Mortality, Path to the Grave, Pull of Death |
 | 5 | Grave Domain Spells (expanded) |
 | 6 | Sentinel at Death's Door |
 | 7 | Grave Domain Spells (expanded) |
@@ -44,10 +44,10 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Protection from Evil and Good , False Life , Lesser Restoration , Ray of Enfeeblement , Spare the Dying |
-| 5 | Revivify , Vampiric Touch |
-| 7 | Blight , Death Ward |
-| 9 | Dispel Evil and Good , Mass Cure Wounds |
+| 3 | Protection from Evil and Good, False Life, Lesser Restoration, Ray of Enfeeblement, Spare the Dying |
+| 5 | Revivify, Vampiric Touch |
+| 7 | Blight, Death Ward |
+| 9 | Dispel Evil and Good, Mass Cure Wounds |
 
 > **10 spells total** — a toolkit that spans healing, protection, debuffing, and resurrection. Every level brings something useful.
 
@@ -131,4 +131,4 @@ The Grave Domain rewards players who **read the battlefield** — who to mark, w
 
 ---
 
-**[[Cleric]]** , [[Apocalypse Domain]] , [[Astral Domain]] , [[Death Domain]] , [[Grave Domain]] , [[Knowledge Domain]] , [[Life Domain]] , [[Light Domain]] , [[Mind Domain]] , [[Nature Domain]] , [[Tempest Domain]] , [[Trickery Domain]] , [[War Domain]]
+**[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

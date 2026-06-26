@@ -19,7 +19,7 @@ The Frost Sorcery is a **Sorcerer subclass** with Cold as its elemental identity
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Create Ice , Frost Spells , Frozen Body |
+| 3 | Create Ice, Frost Spells, Frozen Body |
 | 6 | Cold-Hearted |
 
 ---
@@ -32,10 +32,10 @@ You can take a Bonus Action to magically create icy terrain on up to five spaces
 **Frost Spells**
 When you reach certain Sorcerer levels, you always have the listed spells prepared.
 
-*Level 3:* Blindness/Deafness , Ice Knife , Misty Step , Sleep  
-*Level 5:* Sleet Storm , Slow  
-*Level 7:* Fire Shield , Ice Storm  
-*Level 9:* Cone of Cold , Conjure Elemental
+*Level 3:* Blindness/Deafness, Ice Knife, Misty Step, Sleep  
+*Level 5:* Sleet Storm, Slow  
+*Level 7:* Fire Shield, Ice Storm  
+*Level 9:* Cone of Cold, Conjure Elemental
 
 **Frozen Body**
 Your skin takes on a faintly ice-like, crystalline glow. Your Hit Point maximum increases by 3, and it increases by 1 whenever you gain another Sorcerer level. In addition, Difficult Terrain composed of ice or snow doesn't cost you extra movement, and when you walk on ice, you only spend 1 foot of movement for every 2 feet you move.
@@ -65,4 +65,4 @@ The Frost Spells list covers multiple roles:
 
 ---
 
-**[[Sorcerer]]** , [[Aberrant Sorcery]] , [[Clockwork Sorcery]] , [[Draconic Sorcery]] , [[Frost Sorcery]] , [[Shadow Magic]] , [[Spellfire Sorcery]] , [[Storm Sorcery]] , [[Wild Magic Sorcery]]
+**[[Sorcerer]]**, [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]]

@@ -19,7 +19,7 @@ The Circle of the Stars is a **Druid subclass** built around **Starry Form** —
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Star Map , Starry Form |
+| 3 | Star Map, Starry Form |
 | 6 | Cosmic Omen |
 | 10 | Twinkling Constellations |
 
@@ -77,4 +77,4 @@ Twinkling Constellations at Level 10 upgrades Archer and Chalice from 1d8 to 2d8
 
 ---
 
-**[[Druid]]** , [[Circle of Dragons]] , [[Circle of Dreams]] , [[Circle of the Land]] , [[Circle of the Moon]] , [[Circle of the Sea]] , [[Circle of the Spores]] , [[Circle of the Stars]] , [[Circle of the Unbroken]]
+**[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

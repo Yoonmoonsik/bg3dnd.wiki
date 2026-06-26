@@ -19,7 +19,7 @@ The Oath of Glory is a **Paladin subclass** built around inspiring physical exce
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Inspiring Glory , Oath of Glory Spells , Peerless Athlete |
+| 3 | Inspiring Glory, Oath of Glory Spells, Peerless Athlete |
 | 7 | Aura of Alacrity |
 
 ---
@@ -32,9 +32,9 @@ You can expend one use of your Channel Oath and distribute Temporary Hit Points 
 **Oath of Glory Spells**
 The magic of your oath ensures that you always have certain spells ready.
 
-*Level 3:* Guiding Bolt , Heroism  
-*Level 5:* Enhance Ability , Magic Weapon  
-*Level 9:* Haste , Protection from Energy
+*Level 3:* Guiding Bolt, Heroism  
+*Level 5:* Enhance Ability, Magic Weapon  
+*Level 9:* Haste, Protection from Energy
 
 **Peerless Athlete**
 You have Advantage on Strength (Athletics) and Dexterity (Acrobatics) checks, and the distance of your Long and High Jumps increases by 10 feet (this extra distance costs movement as normal).
@@ -62,4 +62,4 @@ Aura of Alacrity at Level 7 provides a flat speed increase to every ally in rang
 
 ---
 
-**[[Paladin]]** , [[Oath of the Ancients]] , [[Oath of the Crown]] , [[Oath of Devotion]] , [[Oath of Glory]] , [[Oath of the Noble Genies]] , [[Oath of Vengeance]] , [[Oathbreaker]]
+**[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

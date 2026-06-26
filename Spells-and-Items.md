@@ -121,4 +121,4 @@ Firearms are **exclusive to the Gunslinger class** and cannot be used effectivel
 
 ---
 
-← [[Backgrounds]] , [[Localization and Compatibility]] →
+← [[Backgrounds]], [[Localization and Compatibility]] →

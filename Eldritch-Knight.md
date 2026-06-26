@@ -19,7 +19,7 @@ The Eldritch Knight is a **Fighter subclass** that combines martial combat with 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Spellcasting , War Bond |
+| 3 | Spellcasting, War Bond |
 | 7 | War Magic |
 | 10 | Eldritch Strike |
 
@@ -65,4 +65,4 @@ Eldritch Strike at Level 10 creates a setup sequence: hit with a weapon, then ca
 
 ---
 
-**[[Fighter]]** , [[Arcane Archer]] , [[Banneret]] , [[Battle Master]] , [[Cavalier]] , [[Champion]] , [[Eldritch Knight]] , [[Psi Warrior]] , [[Rune Knight]] , [[Viking]]
+**[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

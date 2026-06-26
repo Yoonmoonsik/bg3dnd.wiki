@@ -26,14 +26,14 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Rage , Unarmored Defense , Weapon Mastery |
-| 2 | Danger Sense , Reckless Attack |
-| 3 | Primal Knowledge , Primal Path |
-| 4 | Ability Score Improvement , Weapon Mastery |
-| 5 | Extra Attack , Fast Movement |
-| 7 | Feral Instinct , Instinctive Pounce |
+| 1 | Rage, Unarmored Defense, Weapon Mastery |
+| 2 | Danger Sense, Reckless Attack |
+| 3 | Primal Knowledge, Primal Path |
+| 4 | Ability Score Improvement, Weapon Mastery |
+| 5 | Extra Attack, Fast Movement |
+| 7 | Feral Instinct, Instinctive Pounce |
 | 9 | Brutal Strike |
-| 10 | Ability Score Improvement , Weapon Mastery |
+| 10 | Ability Score Improvement, Weapon Mastery |
 | 11 | Relentless Rage |
 
 ---
@@ -109,10 +109,10 @@ Once per Short Rest, when you would drop to 0 hit points while Enraged, you inst
 
 Your Path is chosen at **Level 3** and defines what your Rage draws from.
 
-- [[Berserker]] — Frenzy , Mindless Rage , Retaliation
-- [[Shadow Gnawer]] — Shadow Smoke , Creeping Fog , Consume Darkness
-- [[World Tree]] — Vitality of the Tree , Branches of the Tree , Battering Roots
-- [[Zealot]] — Divine Fury , Warrior of the Gods , Fanatical Focus , Zealous Presence
+- [[Berserker]] — Frenzy, Mindless Rage, Retaliation
+- [[Shadow Gnawer]] — Shadow Smoke, Creeping Fog, Consume Darkness
+- [[World Tree]] — Vitality of the Tree, Branches of the Tree, Battering Roots
+- [[Zealot]] — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
 
 ![Barbarian Divider](banners/barbarian-divider.svg)
 
@@ -128,4 +128,4 @@ Subclass choice defines the secondary identity:
 
 ---
 
-**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]
+**[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

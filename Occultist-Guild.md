@@ -19,7 +19,7 @@ The Occultist Guild is a **Monster Hunter subclass** that specializes in hunting
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Acolyte of the Occult , Spellcasting , Arcane Interference |
+| 3 | Acolyte of the Occult, Spellcasting, Arcane Interference |
 | 7 | Mage Hunter |
 | 10 | Occult Knowledge |
 
@@ -62,4 +62,4 @@ Mage Hunter at Level 7 also gives personal resilience: Advantage on all spell sa
 
 ---
 
-**[[Monster Hunter]]** , [[Carver Guild]] , [[Devourer Guild]] , [[Occultist Guild]]
+**[[Monster Hunter]]**, [[Carver Guild]], [[Devourer Guild]], [[Occultist Guild]]

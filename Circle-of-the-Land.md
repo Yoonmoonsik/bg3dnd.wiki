@@ -19,7 +19,7 @@ The Circle of the Land is a **Druid subclass** built around an expanded, terrain
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Circle of the Land Spells , Land's Aid , Natural Recovery |
+| 3 | Circle of the Land Spells, Land's Aid, Natural Recovery |
 | 10 | Nature's Ward |
 
 ---
@@ -31,10 +31,10 @@ Whenever you finish a Long Rest, you choose one type of land: arid, polar, tempe
 
 | LAND | LEVEL 3 | LEVEL 5 | LEVEL 7 | LEVEL 9 |
 |---|---|---|---|---|
-| **Arid** | Burning Hands , Blur | Fireball | Blight | Wall of Stone |
-| **Polar** | Fog Cloud , Hold Person | Sleet Storm | Ice Storm | Cone of Cold |
-| **Temperate** | Sleep , Misty Step | Lightning Bolt | Freedom of Movement | Greater Restoration |
-| **Tropical** | Ray of Sickness , Web | Stinking Cloud | Polymorph | Insect Plague |
+| **Arid** | Burning Hands, Blur | Fireball | Blight | Wall of Stone |
+| **Polar** | Fog Cloud, Hold Person | Sleet Storm | Ice Storm | Cone of Cold |
+| **Temperate** | Sleep, Misty Step | Lightning Bolt | Freedom of Movement | Greater Restoration |
+| **Tropical** | Ray of Sickness, Web | Stinking Cloud | Polymorph | Insect Plague |
 
 Each land type also grants a bonus cantrip:
 - **Arid** — Fire Bolt
@@ -69,4 +69,4 @@ Nature's Ward at Level 10 provides both defensive immunity (Poison) and a resist
 
 ---
 
-**[[Druid]]** , [[Circle of Dragons]] , [[Circle of Dreams]] , [[Circle of the Land]] , [[Circle of the Moon]] , [[Circle of the Sea]] , [[Circle of the Spores]] , [[Circle of the Stars]] , [[Circle of the Unbroken]]
+**[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

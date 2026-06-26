@@ -19,7 +19,7 @@ The Oathbreaker is a **Paladin subclass** for Paladins who have abandoned their 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Oathbreaker Spells , Control Undead , Dreadful Aspect |
+| 3 | Oathbreaker Spells, Control Undead, Dreadful Aspect |
 | 7 | Aura of Hate |
 
 ---
@@ -29,10 +29,10 @@ The Oathbreaker is a **Paladin subclass** for Paladins who have abandoned their 
 **Oathbreaker Spells**
 Your corruption ensures you always have certain spells ready.
 
-*Level 3:* Hellish Rebuke , Inflict Wounds  
-*Level 5:* Crown of Madness , Darkness  
-*Level 7:* Animate Dead , Bestow Curse  
-*Level 9:* Blight , Confusion
+*Level 3:* Hellish Rebuke, Inflict Wounds  
+*Level 5:* Crown of Madness, Darkness  
+*Level 7:* Animate Dead, Bestow Curse  
+*Level 9:* Blight, Confusion
 
 **Control Undead**
 As an Action, you can expend one use of your Channel Oath to target one undead creature you can see within 30 feet of you. The target must make a Wisdom saving throw. On a failed save, the target must obey your commands for the next 24 hours, or until you use this Channel Oath again. An undead whose challenge rating is equal to or greater than your Paladin level is immune to this effect.
@@ -63,4 +63,4 @@ Control Undead allows you to convert enemy undead into allies mid-combat — usi
 
 ---
 
-**[[Paladin]]** , [[Oath of the Ancients]] , [[Oath of the Crown]] , [[Oath of Devotion]] , [[Oath of Glory]] , [[Oath of the Noble Genies]] , [[Oath of Vengeance]] , [[Oathbreaker]]
+**[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

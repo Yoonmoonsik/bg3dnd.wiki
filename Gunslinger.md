@@ -19,11 +19,11 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Firearm Expert , Quick Draw , Fighting Style , Weapon Mastery |
-| 2 | Critical Shot , Risk |
+| 1 | Firearm Expert, Quick Draw, Fighting Style, Weapon Mastery |
+| 2 | Critical Shot, Risk |
 | 3 | Gunslinger Subclass |
 | 4 | Ability Score Improvement |
-| 5 | Extra Attack , Gut Shot |
+| 5 | Extra Attack, Gut Shot |
 | 7 | Evasion |
 | 9 | Critical Shot (18–20) |
 | 11 | Overkill |
@@ -107,7 +107,7 @@ Your archetype is chosen at **Level 3** and defines your Gunslinger's identity b
 
 ### [[High Roller]]
 
-*Fortune , Bluff , Calculated Chaos*
+*Fortune, Bluff, Calculated Chaos*
 
 | LEVEL | FEATURE | DESCRIPTION |
 |---|---|---|
@@ -118,7 +118,7 @@ Your archetype is chosen at **Level 3** and defines your Gunslinger's identity b
 
 ### [[Spellslinger]]
 
-*Arcane Fusion , Spell & Shot , Counter-Mage*
+*Arcane Fusion, Spell & Shot, Counter-Mage*
 
 | LEVEL | FEATURE | DESCRIPTION |
 |---|---|---|
@@ -129,7 +129,7 @@ Your archetype is chosen at **Level 3** and defines your Gunslinger's identity b
 
 ### [[White Hat]]
 
-*The Law , No Fear , Long Arm of Justice*
+*The Law, No Fear, Long Arm of Justice*
 
 | LEVEL | FEATURE | DESCRIPTION |
 |---|---|---|
@@ -153,4 +153,4 @@ Subclass defines the secondary identity:
 
 ---
 
-**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]
+**[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

@@ -19,7 +19,7 @@ The Viking is a **Fighter subclass** built around northern resilience, momentum,
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Seaborne , Viking Weapon Mastery |
+| 3 | Seaborne, Viking Weapon Mastery |
 | 7 | Savage Charge |
 | 10 | Call of the Northlands |
 
@@ -61,4 +61,4 @@ Call of the Northlands at Level 10 is the defining combat specialty: Advantage a
 
 ---
 
-**[[Fighter]]** , [[Arcane Archer]] , [[Banneret]] , [[Battle Master]] , [[Cavalier]] , [[Champion]] , [[Eldritch Knight]] , [[Psi Warrior]] , [[Rune Knight]] , [[Viking]]
+**[[Fighter]]**, [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]]

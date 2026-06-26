@@ -74,10 +74,10 @@ Choose one damage type: Cold, Fire, Necrotic, or Poison.
 
 Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.
 
-- [[Hellspeaker]] — Words , Charm , Moloch's Authority
-- [[Painkiller]] — Precision , Devastation , Dispater's Strategy
-- [[Sanguine Knight]] — Blood , Sacrifice , Sutekh's Power
-- [[Shadowmaster]] — Stealth , Assassination , Shadow Mark
+- [[Hellspeaker]] — Words, Charm, Moloch's Authority
+- [[Painkiller]] — Precision, Devastation, Dispater's Strategy
+- [[Sanguine Knight]] — Blood, Sacrifice, Sutekh's Power
+- [[Shadowmaster]] — Stealth, Assassination, Shadow Mark
 
 ---
 
@@ -97,4 +97,4 @@ Blood Price at Level 10 is most powerful on Inexorable builds already stacking +
 
 ---
 
-**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]
+**[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

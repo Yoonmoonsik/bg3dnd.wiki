@@ -18,7 +18,7 @@ The Oath of Vengeance is a **Paladin subclass** built around relentless single-t
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Oath of Vengeance Spells , Vow of Enmity |
+| 3 | Oath of Vengeance Spells, Vow of Enmity |
 | 7 | Relentless Avenger |
 
 ---
@@ -28,10 +28,10 @@ The Oath of Vengeance is a **Paladin subclass** built around relentless single-t
 **Oath of Vengeance Spells**
 Your connection to this divine oath ensures you always have certain spells ready.
 
-*Level 3:* Bane , Hunter's Mark  
-*Level 5:* Hold Person , Misty Step  
-*Level 7:* Haste , Protection from Poison  
-*Level 9:* Banishment , Dimension Door
+*Level 3:* Bane, Hunter's Mark  
+*Level 5:* Hold Person, Misty Step  
+*Level 7:* Haste, Protection from Poison  
+*Level 9:* Banishment, Dimension Door
 
 **Vow of Enmity**
 As a Bonus Action, you can expend one use of your Channel Oath to make a vow of enmity against a creature you can see within 10 feet of you. You gain Advantage on attack rolls against the creature for 1 minute or until it drops to 0 Hit Points or falls Unconscious.
@@ -57,4 +57,4 @@ Relentless Avenger at Level 7 adds zone control to the Opportunity Attack: hit t
 
 ---
 
-**[[Paladin]]** , [[Oath of the Ancients]] , [[Oath of the Crown]] , [[Oath of Devotion]] , [[Oath of Glory]] , [[Oath of the Noble Genies]] , [[Oath of Vengeance]] , [[Oathbreaker]]
+**[[Paladin]]**, [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]]

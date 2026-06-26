@@ -19,7 +19,7 @@ The Thief is the **simplest and most action-efficient Rogue subclass** — it mu
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Fast Hands , Second-Story Work |
+| 3 | Fast Hands, Second-Story Work |
 | 9 | Supreme Sneak |
 
 ---
@@ -55,4 +55,4 @@ Supreme Sneak at Level 9 gives the Thief the best stealth re-entry: Hide as a Bo
 
 ---
 
-**[[Rogue]]** , [[Arcane Trickster]] , [[Assassin]] , [[Highway Rider]] , [[Scion of the Three]] , [[Soulknife]] , [[Swashbuckler]] , [[Thief]]
+**[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

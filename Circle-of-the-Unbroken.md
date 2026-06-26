@@ -19,7 +19,7 @@ The Circle of the Unbroken is a **Druid subclass** built around the Shillelagh c
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Improved Shillelagh , Circle of the Unbroken Spells , Wild Recovery |
+| 3 | Improved Shillelagh, Circle of the Unbroken Spells, Wild Recovery |
 | 6 | Shillelagh Mastery |
 | 10 | War Druid |
 
@@ -33,7 +33,7 @@ When you cast Shillelagh, you can cause any Melee weapon you are holding to be i
 **Circle of the Unbroken Spells**
 Your connection to the Unbroken Circle ensures that you always have certain spells prepared.
 
-*Level 3:* Ensnaring Strike , Branding Smite , True Strike  
+*Level 3:* Ensnaring Strike, Branding Smite, True Strike  
 *Level 5:* Haste  
 *Level 7:* Fire Shield  
 *Level 9:* Flame Strike
@@ -71,4 +71,4 @@ War Druid at Level 10 adds the cantrip-replacement attack from the War Magic tra
 
 ---
 
-**[[Druid]]** , [[Circle of Dragons]] , [[Circle of Dreams]] , [[Circle of the Land]] , [[Circle of the Moon]] , [[Circle of the Sea]] , [[Circle of the Spores]] , [[Circle of the Stars]] , [[Circle of the Unbroken]]
+**[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]

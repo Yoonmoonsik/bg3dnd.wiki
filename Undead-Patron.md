@@ -30,7 +30,7 @@ This is a **full progression subclass** with features at Levels 3, 6, and 10, an
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Form of Dread , Undead Spells |
+| 3 | Form of Dread, Undead Spells |
 | 5 | Undead Spells (expanded) |
 | 6 | Grave Touched |
 | 7 | Undead Spells (expanded) |
@@ -60,10 +60,10 @@ Your pact grants you a permanently expanded spell list that grows as you level. 
 
 | WARLOCK LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Bane , Blindness/Deafness , Phantasmal Force , Ray of Sickness |
-| 5 | Speak with Dead , Summon Undead |
-| 7 | Greater Invisibility , Phantasmal Killer |
-| 9 | Danse Macabre , Cloudkill |
+| 3 | Bane, Blindness/Deafness, Phantasmal Force, Ray of Sickness |
+| 5 | Speak with Dead, Summon Undead |
+| 7 | Greater Invisibility, Phantasmal Killer |
+| 9 | Danse Macabre, Cloudkill |
 
 > **10 spells total** added to your list across the full progression — a toolkit built for fear, death, and control.
 
@@ -115,4 +115,4 @@ The Undead Patron is a **Charisma-based control and necrotic striker** that beco
 
 ---
 
-**[[Warlock]]** , [[Archfey Patron]] , [[Celestial Patron]] , [[Fiend Patron]] , [[Great Old One Patron]] , [[Hexblade Patron]] , [[Undead Patron]]
+**[[Warlock]]**, [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]]

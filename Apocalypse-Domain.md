@@ -30,7 +30,7 @@ This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Apocalypse Domain Spells , Visions of Annihilation , Doom Song |
+| 3 | Apocalypse Domain Spells, Visions of Annihilation, Doom Song |
 | 5 | Apocalypse Domain Spells (expanded) |
 | 6 | All Will Be Dust |
 | 7 | Apocalypse Domain Spells (expanded) |
@@ -46,10 +46,10 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Darkness , Hellish Rebuke , Phantasmal Force , Thunderwave |
-| 5 | Hunger of Hadar , Fear |
-| 7 | Blight , Ice Storm |
-| 9 | Cloudkill , Insect Plague |
+| 3 | Darkness, Hellish Rebuke, Phantasmal Force, Thunderwave |
+| 5 | Hunger of Hadar, Fear |
+| 7 | Blight, Ice Storm |
+| 9 | Cloudkill, Insect Plague |
 
 > **10 spells of pure destruction** — darkness, terror, poison, ice, and plague. From Level 3, you have tools that most Clerics never see. From Level 9, you're dropping Cloudkill and Insect Plague as always-prepared options.
 
@@ -114,4 +114,4 @@ The Apocalypse Domain is a **pure offense Cleric** with a chain-reaction passive
 
 ---
 
-**[[Cleric]]** , [[Apocalypse Domain]] , [[Astral Domain]] , [[Death Domain]] , [[Grave Domain]] , [[Knowledge Domain]] , [[Life Domain]] , [[Light Domain]] , [[Mind Domain]] , [[Nature Domain]] , [[Tempest Domain]] , [[Trickery Domain]] , [[War Domain]]
+**[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

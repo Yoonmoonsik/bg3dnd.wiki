@@ -18,7 +18,7 @@ The College of Glamour is a **Bard subclass** that draws power from the Feywild 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Beguiling Magic , Mantle of Inspiration |
+| 3 | Beguiling Magic, Mantle of Inspiration |
 | 6 | Mantle of Majesty |
 
 ---
@@ -54,4 +54,4 @@ Mantle of Majesty at Level 6 converts *Command* into a sustained Bonus Action lo
 
 ---
 
-**[[Bard]]** , [[College of Dance]] , [[College of Glamour]] , [[College of Lore]] , [[College of Moon]] , [[College of Swords]] , [[College of Valor]]
+**[[Bard]]**, [[College of Dance]], [[College of Glamour]], [[College of Lore]], [[College of Moon]], [[College of Swords]], [[College of Valor]]

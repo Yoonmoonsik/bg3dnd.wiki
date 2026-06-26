@@ -18,7 +18,7 @@ The College of Swords is a **Bard subclass** that trades the usual Bard support 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Blade Flourish , Fighting Style , Weapon Proficiencies |
+| 3 | Blade Flourish, Fighting Style, Weapon Proficiencies |
 | 6 | Extra Attack |
 
 ---
@@ -55,4 +55,4 @@ With Font of Inspiration at Level 5 recovering uses on Short Rest, Blade Flouris
 
 ---
 
-**[[Bard]]** , [[College of Dance]] , [[College of Glamour]] , [[College of Lore]] , [[College of Moon]] , [[College of Swords]] , [[College of Valor]]
+**[[Bard]]**, [[College of Dance]], [[College of Glamour]], [[College of Lore]], [[College of Moon]], [[College of Swords]], [[College of Valor]]

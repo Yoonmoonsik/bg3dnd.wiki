@@ -102,4 +102,4 @@ The Way of the Four Elements is an **elemental striker** that fights in melee wh
 
 ---
 
-**[[Monk]]** , [[Way of Mercy]] , [[Way of the Four Elements]] , [[Way of the Kensei]] , [[Way of the Open Hand]]
+**[[Monk]]**, [[Way of Mercy]], [[Way of the Four Elements]], [[Way of the Kensei]], [[Way of the Open Hand]]

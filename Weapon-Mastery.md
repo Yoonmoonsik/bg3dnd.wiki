@@ -51,4 +51,4 @@ This adds a layer of **pre-combat decision making** — do you want Cleave for c
 
 ---
 
-← [[Classes]] , [[Feats]] →
+← [[Classes]], [[Feats]] →

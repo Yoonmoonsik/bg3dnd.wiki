@@ -18,7 +18,7 @@ The Nature Domain is a **Cleric subclass** that draws divine power from the natu
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Nature Domain Spells , Acolyte of Nature |
+| 3 | Nature Domain Spells, Acolyte of Nature |
 | 6 | Dampen Elements |
 
 ---
@@ -28,10 +28,10 @@ The Nature Domain is a **Cleric subclass** that draws divine power from the natu
 **Nature Domain Spells**
 Your connection to this divine domain ensures you always have certain spells ready.
 
-*Level 3:* Animal Friendship , Speak with Animals  
-*Level 5:* Barkskin , Spike Growth  
-*Level 7:* Plant Growth , Wind Wall  
-*Level 9:* Dominate Beast , Grasping Vine
+*Level 3:* Animal Friendship, Speak with Animals  
+*Level 5:* Barkskin, Spike Growth  
+*Level 7:* Plant Growth, Wind Wall  
+*Level 9:* Dominate Beast, Grasping Vine
 
 **Acolyte of Nature**
 You learn one cantrip of your choice from the Druid spell list. It counts as a Cleric spell for you.
@@ -57,4 +57,4 @@ The nature spell list gives access to control options outside the core Cleric li
 
 ---
 
-**[[Cleric]]** , [[Apocalypse Domain]] , [[Astral Domain]] , [[Death Domain]] , [[Grave Domain]] , [[Knowledge Domain]] , [[Life Domain]] , [[Light Domain]] , [[Mind Domain]] , [[Nature Domain]] , [[Tempest Domain]] , [[Trickery Domain]] , [[War Domain]]
+**[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

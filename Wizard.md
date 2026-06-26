@@ -25,8 +25,8 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Arcane Recovery , Spellcasting |
-| 2 | Ritual Adept , Scholar |
+| 1 | Arcane Recovery, Spellcasting |
+| 2 | Ritual Adept, Scholar |
 | 3 | Arcane Tradition |
 
 ### Level 1
@@ -51,15 +51,15 @@ While studying magic, you also specialized in another field of study. Choose one
 
 Your Tradition is chosen at **Level 3** and defines your school of magical specialization.
 
-- [[Abjurer]] — Arcane Ward , Projected Ward , Improved Abjuration
-- [[Bladesinger]] — Bladesong , Training in War and Song , Extra Attack , Song of Defense
-- [[Conjurer]] — Minor Conjuration , Benign Transposition , Focused Conjuration
-- [[Diviner]] — Portent , Expert Divination , The Third Eye
-- [[Enchanter]] — Hypnotic Gaze , Instinctive Charm , Split Enchantment
-- [[Evoker]] — Potent Cantrip , Sculpt Spells , Empowered Evocation
-- [[Illusionist]] — Improved Illusions , Phantasmal Creatures , Illusory Self
-- [[Necromancer]] — Grim Harvest , Undead Thralls , Inured to Undeath
-- [[Transmuter]] — Minor Alchemy , Transmuter's Stone , Master Transmuter
+- [[Abjurer]] — Arcane Ward, Projected Ward, Improved Abjuration
+- [[Bladesinger]] — Bladesong, Training in War and Song, Extra Attack, Song of Defense
+- [[Conjurer]] — Minor Conjuration, Benign Transposition, Focused Conjuration
+- [[Diviner]] — Portent, Expert Divination, The Third Eye
+- [[Enchanter]] — Hypnotic Gaze, Instinctive Charm, Split Enchantment
+- [[Evoker]] — Potent Cantrip, Sculpt Spells, Empowered Evocation
+- [[Illusionist]] — Improved Illusions, Phantasmal Creatures, Illusory Self
+- [[Necromancer]] — Grim Harvest, Undead Thralls, Inured to Undeath
+- [[Transmuter]] — Minor Alchemy, Transmuter's Stone, Master Transmuter
 
 ![Wizard Divider](banners/wizard-divider.svg)
 
@@ -83,4 +83,4 @@ Subclass defines the secondary identity:
 - **Transmuter** — Adaptive combat buffs via Transmuter's Stone
 
 
-**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]
+**[[Classes]]**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]

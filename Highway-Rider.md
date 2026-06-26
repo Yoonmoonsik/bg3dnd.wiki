@@ -19,7 +19,7 @@ The Highway Rider is a **Rogue subclass** built around firearms, mounted combat,
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Firearm Expert , Hair Trigger , Ride Them Down , Trusty Mount |
+| 3 | Firearm Expert, Hair Trigger, Ride Them Down, Trusty Mount |
 | 9 | Horse Lord |
 
 ---
@@ -61,4 +61,4 @@ Horse Lord at Level 9 provides out-of-combat mount sustainability: 2 × Rogue le
 
 ---
 
-**[[Rogue]]** , [[Arcane Trickster]] , [[Assassin]] , [[Highway Rider]] , [[Scion of the Three]] , [[Soulknife]] , [[Swashbuckler]] , [[Thief]]
+**[[Rogue]]**, [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]]

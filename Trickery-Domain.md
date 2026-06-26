@@ -30,9 +30,9 @@ The Trickery Domain is the only Cleric subclass that rewards **moving around the
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Trickery Domain Spells , Blessing of the Trickster , Invoke Duplicity |
+| 3 | Trickery Domain Spells, Blessing of the Trickster, Invoke Duplicity |
 | 5 | Trickery Domain Spells (expanded) |
-| 6 | Trickster's Transposition , Cloak of Shadows |
+| 6 | Trickster's Transposition, Cloak of Shadows |
 | 7 | Trickery Domain Spells (expanded) |
 | 9 | Trickery Domain Spells (expanded) |
 
@@ -46,10 +46,10 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Invisibility , Pass Without Trace , Charm Person , Disguise Self |
-| 5 | Fear , Hypnotic Pattern |
-| 7 | Confusion , Dimension Door |
-| 9 | Dominate Person , Seeming |
+| 3 | Invisibility, Pass Without Trace, Charm Person, Disguise Self |
+| 5 | Fear, Hypnotic Pattern |
+| 7 | Confusion, Dimension Door |
+| 9 | Dominate Person, Seeming |
 
 > **10 spells total** — a toolkit built entirely around deception and control. **Pass Without Trace** at Level 3 gives your whole party +10 to Stealth checks. **Hypnotic Pattern** at Level 5 is one of the strongest crowd control spells in the game. At Level 9, **Seeming** lets your entire party change appearance, and **Dominate Person** turns any humanoid into a temporary asset.
 
@@ -145,4 +145,4 @@ The Trickery Domain is a **mobile illusionist** that wins fights by controlling 
 
 ---
 
-**[[Cleric]]** , [[Apocalypse Domain]] , [[Astral Domain]] , [[Death Domain]] , [[Grave Domain]] , [[Knowledge Domain]] , [[Life Domain]] , [[Light Domain]] , [[Mind Domain]] , [[Nature Domain]] , [[Tempest Domain]] , [[Trickery Domain]] , [[War Domain]]
+**[[Cleric]]**, [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]]

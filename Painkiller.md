@@ -20,7 +20,7 @@ Where other Illriggers curse their enemies or drain their life force, the Painki
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Dispater's Blessing , Devastator , Grand Strategist |
+| 3 | Dispater's Blessing, Devastator, Grand Strategist |
 | 7 | Dispater's Supremacy |
 | 11 | You Die on My Command! |
 
@@ -88,4 +88,4 @@ The Painkiller is a **precision striker and party accelerator** that maximizes s
 
 ---
 
-**[[Illrigger]]** , [[Hellspeaker]] , [[Painkiller]] , [[Sanguine Knight]] , [[Shadowmaster]]
+**[[Illrigger]]**, [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]

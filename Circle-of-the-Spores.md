@@ -19,7 +19,7 @@ The Circle of the Spores is a **Druid subclass** that embraces the necromantic s
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Halo of Spores , Symbiotic Entity |
+| 3 | Halo of Spores, Symbiotic Entity |
 | 6 | Fungal Infestation |
 | 10 | Spreading Spores |
 
@@ -71,4 +71,4 @@ Spreading Spores at Level 10 converts the single-target Halo reaction into a per
 
 ---
 
-**[[Druid]]** , [[Circle of Dragons]] , [[Circle of Dreams]] , [[Circle of the Land]] , [[Circle of the Moon]] , [[Circle of the Sea]] , [[Circle of the Spores]] , [[Circle of the Stars]] , [[Circle of the Unbroken]]
+**[[Druid]]**, [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]]
