@@ -98,19 +98,17 @@ Choose one option that enhances your attacks with divine power:
 
 Your Domain is chosen at **Level 3** and defines everything about your Cleric's identity — your expanded spell list, your Channel Divinity options, and your higher-level features.
 
-| DOMAIN | IDENTITY | PAGE |
-|---|---|---|
-| **Apocalypse Domain** | Destruction · Doom · Annihilation | [[Apocalypse-Domain]] |
-| **Astral Domain** | Planes · Void · Spatial Magic | [[Astral-Domain]] |
-| **Death Domain** | Necromancy · Undeath · Dark Power | — |
-| **Grave Domain** | Balance · Death's Edge · Protection | [[Grave-Domain]] |
-| **Knowledge Domain** | Lore · Mind Magic · Insight | [[Knowledge-Domain]] |
-| **Life Domain** | Healing · Restoration · Preservation | [[Life-Domain]] |
-| **Light Domain** | Radiance · Dawn · Sacred Fire | [[Light-Domain]] |
-| **Nature Domain** | Wilderness · Beasts · Natural Order | — |
-| **Tempest Domain** | Storm · Thunder · Lightning | — |
-| **Trickery Domain** | Deception · Stealth · Illusion | [[Trickery-Domain]] |
-| **War Domain** | Combat · Strength · Victory | [[War-Domain]] |
+- [[Apocalypse-Domain]] — Destruction · Doom · Annihilation
+- [[Astral-Domain]] — Planes · Void · Spatial Magic
+- Death Domain — Necromancy · Undeath · Dark Power
+- [[Grave-Domain]] — Balance · Death's Edge · Protection
+- [[Knowledge-Domain]] — Lore · Mind Magic · Insight
+- [[Life-Domain]] — Healing · Restoration · Preservation
+- [[Light-Domain]] — Radiance · Dawn · Sacred Fire
+- Nature Domain — Wilderness · Beasts · Natural Order
+- Tempest Domain — Storm · Thunder · Lightning
+- [[Trickery-Domain]] — Deception · Stealth · Illusion
+- [[War-Domain]] — Combat · Strength · Victory
 
 ![Cleric Divider](banners/cleric-divider.svg)
 
