@@ -1,4 +1,4 @@
-![Celestial Patron Banner](banners/celestial-patron-banner.svg)
+﻿![Celestial Patron Banner](banners/celestial-patron-banner.svg)
 
 <div align="center">
 
@@ -163,4 +163,4 @@ The Celestial Patron is a **radiant support Warlock** that brings healing and pr
 *For other Warlock Patrons, see [[Warlock]].*
 *For the full class list, see [[Classes]].*
 
-← [[Warlock]] · [[Archfey-Patron]] →
+← [[Warlock]] · [[Archfey Patron]] →

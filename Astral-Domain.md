@@ -1,4 +1,4 @@
-![Astral Domain Banner](banners/astral-domain-banner.svg)
+﻿![Astral Domain Banner](banners/astral-domain-banner.svg)
 
 <div align="center">
 
@@ -168,4 +168,4 @@ The Astral Domain is a **spatial controller** that treats the battlefield as a r
 *For other Cleric Domains, see [[Cleric]].*
 *For the full class list, see [[Classes]].*
 
-← [[Cleric]] · [[Apocalypse-Domain]] →
+← [[Cleric]] · [[Apocalypse Domain]] →

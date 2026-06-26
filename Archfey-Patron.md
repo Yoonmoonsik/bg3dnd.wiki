@@ -1,4 +1,4 @@
-![Archfey Patron Banner](banners/archfey-patron-banner.svg)
+﻿![Archfey Patron Banner](banners/archfey-patron-banner.svg)
 
 <div align="center">
 
@@ -215,4 +215,4 @@ The Archfey Patron is a **mobile controller** that fights through positioning, c
 *For other Warlock Patrons, see [[Warlock]].*
 *For the full class list, see [[Classes]].*
 
-← [[Celestial-Patron]] · [[Warlock]] →
+← [[Celestial Patron]] · [[Warlock]] →

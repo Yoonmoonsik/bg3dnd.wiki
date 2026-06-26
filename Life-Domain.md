@@ -1,4 +1,4 @@
-![Life Domain Banner](banners/life-domain-banner.svg)
+﻿![Life Domain Banner](banners/life-domain-banner.svg)
 
 <div align="center">
 
@@ -161,4 +161,4 @@ The Life Domain is a **dedicated healer** that makes every healing action return
 *For other Cleric Domains, see [[Cleric]].*
 *For the full class list, see [[Classes]].*
 
-← [[Cleric]] · [[Light-Domain]] →
+← [[Cleric]] · [[Light Domain]] →

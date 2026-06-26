@@ -1,4 +1,4 @@
-![Light Domain Banner](banners/light-domain-banner.svg)
+﻿![Light Domain Banner](banners/light-domain-banner.svg)
 
 <div align="center">
 
@@ -156,4 +156,4 @@ The Light Domain is a **radiant damage dealer with a reaction-based defensive sy
 *For other Cleric Domains, see [[Cleric]].*
 *For the full class list, see [[Classes]].*
 
-← [[Life-Domain]] · [[Cleric]] →
+← [[Life Domain]] · [[Cleric]] →

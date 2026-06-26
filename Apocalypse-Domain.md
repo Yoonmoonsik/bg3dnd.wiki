@@ -1,4 +1,4 @@
-![Apocalypse Domain Banner](banners/apocalypse-domain-banner.svg)
+﻿![Apocalypse Domain Banner](banners/apocalypse-domain-banner.svg)
 
 <div align="center">
 
@@ -139,4 +139,4 @@ The Apocalypse Domain is a **pure offense Cleric** with a chain-reaction passive
 *For other Cleric Domains, see [[Cleric]].*
 *For the full class list, see [[Classes]].*
 
-← [[Cleric]] · [[Grave-Domain]] →
+← [[Cleric]] · [[Grave Domain]] →

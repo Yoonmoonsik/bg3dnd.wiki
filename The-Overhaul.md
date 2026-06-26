@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 ![01_header](banners/01_header.svg)
 
@@ -89,7 +89,7 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 | :--- | :--- |
 | **Barbarian** | Berserker, Wildheart, Wild Magic, Zealot, Giant, World Tree |
 | **Bard** | Lore, Valour, Swords, Glamour, Moon |
-| **[[Cleric]]** | [[Life-Domain]], [[Apocalypse-Domain]], [[Astral-Domain]], Death, [[Grave-Domain]], [[Knowledge-Domain]], [[Light-Domain]], Nature, Tempest, [[Trickery-Domain]], [[War-Domain]] |
+| **[[Cleric]]** | [[Life Domain]], [[Apocalypse Domain]], [[Astral Domain]], Death, [[Grave Domain]], [[Knowledge Domain]], [[Light Domain]], Nature, Tempest, [[Trickery Domain]], [[War Domain]] |
 | **Druid** | Land, Moon, Spore, Stars, Sea |
 | **Fighter** | Battle Master, Eldritch Knight, Champion, Arcane Archer |
 | **[[Monk]]** | [[Way of the Open Hand]], Way of the Shadow, [[Way of the Four Elements]], [[Way of the Kensei]], [[Way of Mercy]] |
@@ -97,7 +97,7 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 | **Ranger** | Hunter, Beast Master, Gloom Stalker, Swarmkeeper, Drakewarden |
 | **Rogue** | Thief, Arcane Trickster, Assassin, Soulknife |
 | **Sorcerer** | Wild Magic, Draconic, Storm, Shadow, Divine Soul |
-| **[[Warlock]]** | [[Archfey-Patron]], [[Celestial-Patron]], [[Fiend-Patron]], [[Great-Old-One-Patron]], [[Hexblade-Patron]], [[Undead-Patron]] |
+| **[[Warlock]]** | [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]] |
 | **Wizard** | Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Necromancy, Transmutation, Bladesinging |
 | **[[Gunslinger]]** *(NEW)* | High Roller, Spellslinger, White Hat |
 | **[[Illrigger]]** *(NEW)* | Hellspeaker, Painkiller, Sanguine Knight, Shadowmaster |

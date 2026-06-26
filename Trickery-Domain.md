@@ -1,4 +1,4 @@
-![Trickery Domain Banner](banners/trickery-domain-banner.svg)
+﻿![Trickery Domain Banner](banners/trickery-domain-banner.svg)
 
 <div align="center">
 
@@ -170,4 +170,4 @@ The Trickery Domain is a **mobile illusionist** that wins fights by controlling 
 *For other Cleric Domains, see [[Cleric]].*
 *For the full class list, see [[Classes]].*
 
-← [[Cleric]] · [[War-Domain]] →
+← [[Cleric]] · [[War Domain]] →

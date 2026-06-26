@@ -1,4 +1,4 @@
-![War Domain Banner](banners/war-domain-banner.svg)
+﻿![War Domain Banner](banners/war-domain-banner.svg)
 
 <div align="center">
 
@@ -173,4 +173,4 @@ The War Domain is a **frontline martial Cleric** that fights alongside its party
 *For other Cleric Domains, see [[Cleric]].*
 *For the full class list, see [[Classes]].*
 
-← [[Cleric]] · [[Trickery-Domain]] →
+← [[Cleric]] · [[Trickery Domain]] →
