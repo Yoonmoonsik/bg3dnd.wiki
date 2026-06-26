@@ -31,8 +31,6 @@ This archetype takes the base class's **Risk** mechanic and pushes it further �
 
 ###  Poker Face
 
-*You've learned to read people the way others read books.*
-
 You gain proficiency with all **Gaming Sets** and in **one skill of your choice**: Deception, Insight, or Perception.
 
 > *Poker Face rounds out the High Roller's out-of-combat identity — a gambler who is equally at home reading a room and winning at cards. Pick Deception to lean into the bluffer, Insight to read your opponents, or Perception to never miss a tell.*
@@ -40,8 +38,6 @@ You gain proficiency with all **Gaming Sets** and in **one skill of your choice*
 ---
 
 ###  Liar's Dice
-
-*Confidence is a weapon. You've sharpened yours.*
 
 By expending a **Risk Die**, you roll a **d20**.
 
@@ -56,8 +52,6 @@ By expending a **Risk Die**, you roll a **d20**.
 
 ###  Risky Business
 
-*The rules of the house just changed. You wrote the new ones.*
-
 Once per turn when you make an attack roll against an enemy **without Disadvantage**, you can choose to make the roll **with Disadvantage**. When you do, you **regain one expended Risk Die**.
 
 > *Risky Business lets you convert a reliable attack into Risk Die economy. Voluntarily take Disadvantage on a turn where you have Advantage or a confident hit to recoup a spent die. Pairs well with the base class's Maverick Spirit and Skin of Your Teeth — the more Risk Dice you cycle, the more often you can use all your maneuvers.*
@@ -67,8 +61,6 @@ Once per turn when you make an attack roll against an enemy **without Disadvanta
 ## Level 10 Features
 
 ###  Risk Taker
-
-*The moment the odds flip in your favor — that's the moment you live for.*
 
 You can use your **Maverick Spirit** and **Skin of Your Teeth** maneuvers without expending a Risk Die. When you do, roll a **d6** instead of a Risk Die.
 

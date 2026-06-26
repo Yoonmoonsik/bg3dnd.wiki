@@ -53,8 +53,6 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 ###  Mortal Reminder
 
-*Something dies near you. Those who watched feel wrong about it.*
-
 `ClarifiedMortality` — when you reduce an enemy to 0 HP, creatures within 30 feet that witnessed the kill must succeed on a **Wisdom saving throw** (DC = your spell save DC) or become **Frightened** of you until the end of your next turn.
 
 > *Mortal Reminder turns each kill into a crowd-control event. In fights against groups, landing a kill can cascade — enemies nearby fail their Wisdom saves and spend their next turn unable to approach you, granting your party time and space. The effect scales naturally with your spell save DC.*
@@ -64,8 +62,6 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 ## Level 6 Features
 
 ###  Entropic Ward
-
-*They aimed at you. The cosmos disagreed.*
 
 `EntropicWard` — a **reaction interrupt** with three variants, each costing a Warlock Spell Slot of the corresponding level:
 
@@ -100,8 +96,6 @@ Boosts: UnlockInterrupt(Interrupt_EntropicWard);
 
 ###  Thought Shield
 
-*They tried to reach your mind. They found something else in there.*
-
 `Thought_Shield_Psychic_Resistance` — a permanent passive with two distinct effects:
 
 ```
@@ -118,8 +112,6 @@ Boosts: Resistance(Psychic,Resistant);
 ---
 
 ###  Eldritch Hex
-
-*You look into their mind and pick which part to break.*
 
 `GreatOldOne_10_EldritchHex` — the defining Level 10 feature. When you apply **Hex** to a target, you choose one of six **Eldritch Hex variants** to inflict alongside it:
 

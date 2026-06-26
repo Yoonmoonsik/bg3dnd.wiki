@@ -62,8 +62,6 @@ Your Patron grants an expanding spell list that is **always prepared** and doesn
 
 ###  Healing Light
 
-*Your patron's radiance flows through you. Spend it wisely.*
-
 A new action resource — `HealingLight` — that starts at **4 charges** at Level 3 and gains **1 additional charge per Warlock level** thereafter, reaching a maximum of **12 charges** at Level 12.
 
 As a **Bonus Action**, spend **1+ Healing Light charges** to restore HP to a creature you can see within 60 feet:
@@ -87,8 +85,6 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 
 ###  Radiant Soul
 
-*You've spent enough time in your patron's light that some of it stuck.*
-
 `Celestial_6_RadiantSoul` — a passive that adds your **Charisma modifier** to the damage of:
 - Radiant spells
 - Fire spells
@@ -101,8 +97,6 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 ## Level 10 Features
 
 ###  Celestial Resilience
-
-*Your patron wraps your allies in starlight. It doesn't ask permission.*
 
 `Celestial_10_CelestialResilience` — usable once per **Short Rest** as an Action. Applies `CELESTIAL_RESILIENCE` status to all allies within **9 meters**.
 

@@ -55,8 +55,6 @@ Your pact grants you a permanently expanding spell list. These spells are always
 
 ###  Hexblade Manifest
 
-*The shadow of your patron flows through you, sharpening your curse into something tangible.*
-
 A new action resource that regenerates on rest. The number of charges you receive scales directly with your **Charisma modifier**:
 
 | CHARISMA SCORE | MANIFEST CHARGES |
@@ -81,8 +79,6 @@ At Level 3, you gain access to three **toggleable passive effects** that all tri
 When you hit a Hexed target, force a **Constitution saving throw** against your Spell Save DC.
 - **Failure:** The target is inflicted with `DRAINING_SLASH` — a debilitating status that reduces their effectiveness.
 
-*Use this when you need to lock down a dangerous enemy quickly. Constitution saves are generally strong, which makes landing this feel earned.*
-
 ---
 
 #### Harrowing Blade
@@ -90,22 +86,16 @@ When you hit a Hexed target, force a **Wisdom saving throw** against your Spell 
 - **Failure:** The target is inflicted with `HARROWING_BLADE`.
 - **Additionally:** If you attack a target that does **not** have Hex on them, you still deal **1d6 necrotic damage** as your blade hungers.
 
-*The backup damage on non-Hexed targets makes Harrowing Blade excellent in multi-target fights where your Hex hasn't reached everyone yet.*
-
 ---
 
 #### Stymying Mark
 When you hit a Hexed target, apply `STYMYING_MARK` — a status that impairs their ability to act effectively.
-
-*More control-focused than the other two. Use this when battlefield control matters more than raw punishment.*
 
 ![Hexblade Divider](banners/hexblade-divider.svg)
 
 ## Level 6 Features
 
 ###  Life Stealer
-
-*Your weapon doesn't just wound. It takes.*
 
 When you miss an attack against a **Hexed target**, the miss is not wasted — your blade still draws from the shadow bond.
 
@@ -118,8 +108,6 @@ When you miss an attack against a **Hexed target**, the miss is not wasted — y
 
 ###  Hungering Hex *(Hidden Passive)*
 
-*When a Hexed enemy falls, the shadow feeds you.*
-
 - Trigger: When a **Hexed character** is reduced to 0 HP by your damage
 - Effect: Regain **1d8 + Charisma modifier** hit points instantly
 
@@ -130,8 +118,6 @@ This passive is hidden — it works automatically in the background without clut
 ## Level 10 Features
 
 ###  Armor of Hexes
-
-*The same shadow that curses your enemies now shields you.*
 
 Armor of Hexes introduces a **second Charisma-scaled resource** — the `ArmorOfHexes` pool — and a powerful **reaction interrupt**:
 

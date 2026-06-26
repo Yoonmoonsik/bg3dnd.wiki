@@ -30,8 +30,6 @@ Every wound dealt and received becomes fuel. Every kill restores. Every ally's s
 
 ### Sutekh's Blessing
 
-*Blood feeds your infernal power.*
-
 Whenever you deal damage that **reduces a creature below half its maximum hit points** for the first time, you gain **temporary HP** equal to your Charisma modifier + your Illrigger level.
 
 > *Sutekh's Blessing is a passive that fires once per creature per fight — the moment you crack the halfway threshold. At higher levels, this is a meaningful HP pool: your Charisma modifier (likely 4–5) plus your Illrigger level means up to 17 temporary HP from a single proc. Against multiple enemies in a fight, Sutekh's Blessing makes you increasingly durable as the encounter escalates.*
@@ -40,8 +38,6 @@ Whenever you deal damage that **reduces a creature below half its maximum hit po
 
 ### Exsanguinate
 
-*Drain their vitality. Heal yourself. Once per turn.*
-
 When you hit an **Interdicted creature**, you can drain their vitality — dealing extra **necrotic damage** and **healing yourself** for half the amount. Once per turn.
 
 > *Exsanguinate is a sustain engine. Every turn, one hit against your Interdicted target deals bonus necrotic damage and heals you for half. Combined with Sutekh's Blessing, the Sanguine Knight is one of the most self-sufficient martial classes in the game — it generates its own healing from the act of attacking. Long fights are not a resource drain. They're an advantage.*
@@ -49,8 +45,6 @@ When you hit an **Interdicted creature**, you can drain their vitality — deali
 ---
 
 ### Embolden Allies
-
-*Blood spent for allies returns threefold in Hell's ledger.*
 
 As a **Bonus Action**, you can sacrifice **HP equal to your level** to grant one ally **temporary HP equal to twice the amount sacrificed**.
 
@@ -62,8 +56,6 @@ As a **Bonus Action**, you can sacrifice **HP equal to your level** to grant one
 
 ### Blood for Blood
 
-*Retaliation is automatic.*
-
 When you are hit by an attack, you can use your **Reaction** to mark the attacker with your **Interdict** and immediately make one **weapon attack** against them.
 
 > *Blood for Blood is a reactive Interdict application — instead of spending your action to apply the Interdict, an enemy's attack does it for you. The immediate weapon attack means the hit also procs Exsanguinate if you choose to drain. At Level 7, your reaction is doing triple duty: applying a powerful debuff, making a free attack, and generating sustain from a single trigger.*
@@ -73,8 +65,6 @@ When you are hit by an attack, you can use your **Reaction** to mark the attacke
 ## Level 11 Features
 
 ### Bloodstroke
-
-*Once per Long Rest, the blood sacrifice completes. Hell acknowledges you.*
 
 When you **reduce a creature to 0 HP**, you erupt in infernal energy — every creature within 15 feet must make a **Constitution saving throw** or take **necrotic damage** equal to your level + Charisma modifier, and be **Stunned** until the end of their next turn.
 

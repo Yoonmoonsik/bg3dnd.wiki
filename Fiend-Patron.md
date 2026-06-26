@@ -51,8 +51,6 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 ###  Dark One's Blessing
 
-*Something dies nearby. You feel stronger. Don't think about why too hard.*
-
 Your signature Level 3 feature — a **reaction interrupt** that triggers automatically:
 
 ```
@@ -73,8 +71,6 @@ Temporary HP: Charisma modifier + Warlock level
 
 ###  Dark One's Own Luck
 
-*The void tilts in your favor. Don't ask why.*
-
 Once per rest, when you make an ability check or saving throw, you can add **1d10** to the roll **after seeing the initial result**.
 
 > *Dark One's Own Luck is a guaranteed safety net — declared after the dice lands, so you only use it when you know it's needed. A failed Concentration save becomes a success. A narrow miss on a Death saving throw becomes a stabilization. One use per rest means it has to count.*
@@ -84,8 +80,6 @@ Once per rest, when you make an ability check or saving throw, you can add **1d1
 ## Level 10 Features
 
 ###  Fiendish Resilience
-
-*Something from beyond is watching over you. The sensation is unsettling.*
 
 Choose one damage type after completing a rest. You gain **Resistance to that damage type** until your next rest.
 

@@ -38,8 +38,6 @@ This is the most **visually dramatic** Monk subclass in the mod, and one of the 
 
 ###  Elemental Attunement
 
-*Pick your element. Become it.*
-
 At Level 3, choose one of five elemental attunements. Your choice grants a persistent **elemental aura** with unique VFX and adds elemental damage to your unarmed strikes and monk weapon attacks.
 
 Each attunement has been given completely new visual effects in the VFX update commit — distinct particle systems, color palettes, and animation timings for each element.
@@ -61,8 +59,6 @@ Each attunement adds the corresponding damage type to your unarmed strikes — s
 ## Level 6 Features
 
 ###  Elemental Burst
-
-*You've been holding it in. Time to let it out.*
 
 Spend **2 Ki Points** as an Action to release a burst of your attuned element in an area centered on you.
 

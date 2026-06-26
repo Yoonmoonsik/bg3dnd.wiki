@@ -53,8 +53,6 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 ###  Steps of the Fey
 
-*Where you were. Where you are now. The space between is none of your concern.*
-
 Your defining Level 3 feature. You gain charges of the `MistyStep` action resource, powering a choice of four teleportation variants as a **Bonus Action**. Each variant teleports you to a target location and applies an additional effect.
 
 **Steps of the Fey charges scale with Charisma:**
@@ -72,7 +70,6 @@ Your defining Level 3 feature. You gain charges of the `MistyStep` action resour
 ---
 
 ####  Taunting Step
-*You arrive somewhere new and make your presence immediately known.*
 
 ```
 UseCosts: BonusActionPoint:1;MistyStep:1
@@ -90,7 +87,6 @@ SpellFlags: HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold
 ---
 
 ####  Dreadful Step
-*You arrive. Something behind you arrives worse.*
 
 ```
 Using: TauntingStep (base class)
@@ -105,7 +101,6 @@ OriginSpellProperties: GROUND:CreateExplosion(Projectile_DreadfulStep)
 ---
 
 ####  Refreshing Step
-*You arrive somewhere new. Your allies feel better about it.*
 
 ```
 SpellProperties: GROUND:TeleportSource();ApplyStatus(REFRESHING_STEP,100,-1);ApplyStatus(SELF,REFRESHING_STEP,100,-1)
@@ -122,7 +117,6 @@ AoEConditions: Ally()
 ---
 
 ####  Disappearing Step
-*You arrive. Then you don't.*
 
 ```
 Using: RefreshingStep (base class)
@@ -141,8 +135,6 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 
 ###  Misty Escape
 
-*They hit you. You're somewhere else now. The timeline is confused.*
-
 `Archfey_6_MistyEscape` — a **reaction interrupt** that triggers when you take damage.
 
 - **Trigger:** You take damage from any source
@@ -156,8 +148,6 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 ## Level 10 Features
 
 ###  Beguiling Defenses
-
-*They tried to charm you. Quaint.*
 
 `Archfey_10_BeguilingDefenses` with hidden resource `BeguilingDefenses` (MaxValue: 1, Rest replenishment).
 

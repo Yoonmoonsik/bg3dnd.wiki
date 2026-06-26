@@ -30,8 +30,6 @@ The Shadowmaster's Interdict becomes a Shadow Mark — a designation that strips
 
 ### Marked for Death
 
-*The Interdict becomes a death sentence.*
-
 When you apply your **Interdict**, you also **Shadow-Mark** the target. Shadow-Marked creatures:
 - Cannot benefit from **invisibility** or **Hiding**
 - Allies who attack them deal **additional damage** equal to your Charisma modifier
@@ -42,8 +40,6 @@ When you apply your **Interdict**, you also **Shadow-Mark** the target. Shadow-M
 
 ### Strike from the Dark
 
-*Darkness is a weapon.*
-
 When you attack a creature that **cannot see you**, or that is **Frightened**, you deal extra **necrotic damage** equal to **2d6 + your Charisma modifier**.
 
 > *Strike from the Dark rewards attacking from stealth or exploiting the Frightened condition. Given that the Shadowmaster can go invisible via Hell's Assassin at Level 7, this bonus becomes consistently available in the endgame — every attack from invisibility triggers 2d6 + Charisma in bonus necrotic damage. Against Frightened targets (from other party effects), it activates without requiring stealth.*
@@ -51,8 +47,6 @@ When you attack a creature that **cannot see you**, or that is **Frightened**, y
 ---
 
 ### No Escape
-
-*The mark runs. The mark fails.*
 
 Shadow-Marked creatures:
 - Cannot use the **Dash** or **Disengage** action
@@ -66,8 +60,6 @@ Shadow-Marked creatures:
 
 ### Hell's Assassin
 
-*Invisibility. As a Bonus Action. As many times as your Charisma modifier.*
-
 You can cast **Invisibility** on yourself as a **Bonus Action**, without expending a spell slot, a number of times equal to your **Charisma modifier**. The invisibility lasts until you attack or cast a spell.
 
 > *Hell's Assassin gives the Shadowmaster repeatable, cost-free invisibility that fires from a Bonus Action — meaning you can go invisible mid-turn and attack from stealth on the same turn. This activates Strike from the Dark on every subsequent attack. At a Charisma modifier of 4–5, you can go invisible four or five times per rest.*
@@ -77,8 +69,6 @@ You can cast **Invisibility** on yourself as a **Bonus Action**, without expendi
 ## Level 11 Features
 
 ### Umbral Killer
-
-*Once per Long Rest, the sentence is final.*
 
 You can designate a **Shadow-Marked target** as **Condemned**. For the next minute:
 - Your attacks against them **automatically score a Critical Hit** if they hit

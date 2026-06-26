@@ -31,8 +31,6 @@ This archetype trades variance and trickery for **reliability and control** — 
 
 ###  Lay Down the Law
 
-*Your reputation precedes you.*
-
 You can take a **Reaction** when an ally you can see within **60 feet** is hit by an attack. Expend one **Risk Die** to make a **ranged weapon attack** against the attacker. On use, the ally gains **Temporary Hit Points** equal to the number rolled on the Risk Die.
 
 > *Lay Down the Law is a reactive covering fire that does double duty — you threaten the attacker with return fire and simultaneously shield your ally. The THP scales with the Risk Die roll, so a high result means both a solid hit and meaningful protection. At 60 feet range, almost no battle position is out of reach.*
@@ -40,8 +38,6 @@ You can take a **Reaction** when an ally you can see within **60 feet** is hit b
 ---
 
 ###  Steely-Eyed
-
-*Fear doesn't reach you. Charm doesn't either, not for long.*
 
 You gain a stoic confidence that bolsters your resolve. You are **immune to the Frightened condition**. This benefit is inactive while you have the Incapacitated condition.
 
@@ -53,8 +49,6 @@ You gain a stoic confidence that bolsters your resolve. You are **immune to the 
 
 ###  Reach for the Skies
 
-*A lawful warning. Compliance is optional. The consequences aren't.*
-
 When you score a **Critical Hit** against a creature, you can call for the target to surrender. The target must succeed on a **Wisdom saving throw** against your **Maneuver save DC** or gain the **Frightened condition for 1 minute**. The creature can repeat the Wisdom saving throw at the end of each of its turns, ending the condition on a success.
 
 > *Reach for the Skies converts every critical hit into a potential fear proc — no action cost, no resource spend, it just happens on a crit. With Critical Shot reducing the threshold to 19-20 (18-20 at Level 9), crits become common enough that the Frightened condition becomes a reliable battlefield tool. Against bosses and powerful single targets, this is consistent soft control that stacks with Gut Shot's Disadvantage.*
@@ -64,8 +58,6 @@ When you score a **Critical Hit** against a creature, you can call for the targe
 ## Level 10 Features
 
 ###  Long Arm of the Law
-
-*There is no hiding from justice.*
 
 Once per turn when you **hit** a creature with a ranged weapon attack, you can force the target to make a **Strength saving throw**. On a failed save, the target has the **Restrained condition for 2 turns**.
 

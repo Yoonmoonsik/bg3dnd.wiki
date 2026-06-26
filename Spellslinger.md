@@ -31,8 +31,6 @@ This is the only Gunslinger archetype with real **spellcasting**, and the only o
 
 ###  Spellcasting
 
-*Your firearm doesn't replace your spellbook. It is your spellbook.*
-
 You gain the ability to cast spells using the **Wizard spell list**.
 
 > *Spellcasting is the foundation that makes the rest of the archetype work. The Spellslinger is the only Gunslinger who can prepare and cast Wizard spells, giving them access to cantrips and levelled spells that interact directly with the class's attack sequence from Level 6 onward.*
@@ -40,8 +38,6 @@ You gain the ability to cast spells using the **Wizard spell list**.
 ---
 
 ###  Bang, You're Dead!
-
-*The spell and the bullet arrive at the same time. That's the whole point.*
 
 You can use magic in place of guns:
 
@@ -56,8 +52,6 @@ You can use magic in place of guns:
 
 ###  Spellshot
 
-*The magic and the metal are one.*
-
 When you take the **Attack action** on your turn, you can replace one of the attacks with a casting of one of your **Wizard cantrips** that has a casting time of an action.
 
 > *Spellshot is the Spellslinger's version of War Magic — a direct cantrip-for-attack substitution within the Extra Attack sequence. Unlike most classes, the Spellslinger doesn't need the War Caster feat or a specific subclass feature to mix spells and attacks. From Level 6, every Attack action can include a Wizard cantrip in place of one shot.*
@@ -67,8 +61,6 @@ When you take the **Attack action** on your turn, you can replace one of the att
 ## Level 10 Features
 
 ###  Counter-Mage
-
-*You don't counterspell. You just shoot the caster before the spell finishes forming.*
 
 Your experience in combating spellcasters grants you the following benefits:
 

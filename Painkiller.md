@@ -30,8 +30,6 @@ Where other Illriggers curse their enemies or drain their life force, the Painki
 
 ### Dispater's Blessing
 
-*Dispater's iron will fortifies your tactics.*
-
 You gain proficiency with all **martial weapons** and ignore the **two-handed property** of weapons when you have a free hand.
 
 > *Dispater's Blessing is a proficiency and versatility upgrade. Ignoring the two-handed property with a free hand means you can wield a two-handed weapon and still carry a shield, use a reaction, or hold an object without losing the weapon's damage potential. It's an unusual mechanical benefit that rewards players who think about positioning and equipment loadout.*
@@ -40,8 +38,6 @@ You gain proficiency with all **martial weapons** and ignore the **two-handed pr
 
 ### Devastator
 
-*When the math says now — maximum damage, no argument.*
-
 When you hit an **Interdicted creature**, you can choose to **Devastate** them — dealing **maximum damage** instead of rolling. Once you use this, you cannot use it again until the start of your next turn.
 
 > *Devastator is the Painkiller's signature damage tool. Maximum damage instead of a roll means no variance on your most important attack each turn. Combined with Dispater's Supremacy at Level 7 (expanded crit range), every guaranteed hit against the Interdicted target deals the worst possible damage — turn after turn.*
@@ -49,8 +45,6 @@ When you hit an **Interdicted creature**, you can choose to **Devastate** them �
 ---
 
 ### Grand Strategist
-
-*The Help action as a Bonus Action. Plus damage. Plus your Charisma modifier.*
 
 You can take the **Help action** as a **Bonus Action**. When you Help an ally, they also gain a bonus to their **damage roll** equal to your **Charisma modifier**.
 
@@ -62,8 +56,6 @@ You can take the **Help action** as a **Bonus Action**. When you Help an ally, t
 
 ### Dispater's Supremacy
 
-*Your Interdict tightens. Your aim perfects.*
-
 Your Interdict now causes the target to have **disadvantage on Constitution saving throws**. Additionally, your **critical hit range** with weapons expands by 1 (crits on 19–20).
 
 > *Dispater's Supremacy is two upgrades in one. Disadvantage on Constitution saves means concentration spells on the Interdicted target are more likely to stick, and any Con-based abilities become unreliable. The expanded crit range means Devastator fires more often on natural crits — at Level 11, the combination of maximum damage and crit multipliers produces consistent peak output.*
@@ -73,8 +65,6 @@ Your Interdict now causes the target to have **disadvantage on Constitution savi
 ## Level 11 Features
 
 ### You Die on My Command!
-
-*Once per Short Rest, death itself is a weapon.*
 
 When a creature under your Interdict is **reduced to 0 HP**, you can use your **Reaction** to have them make one final action — a single attack against a target of your choice — before falling. Even in death, they serve.
 

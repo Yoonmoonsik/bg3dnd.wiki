@@ -30,8 +30,6 @@ Backed by Moloch's divine mandate, the Hellspeaker's Interdict becomes a tool of
 
 ### Moloch's Blessing
 
-*Moloch's patron power flows through your voice.*
-
 You gain proficiency in **Persuasion** and **Deception**, and can add your Charisma modifier to **Intimidation** checks.
 
 > *Three social skills, all fueled by the same stat. Moloch's Blessing makes every out-of-combat interaction — negotiation, interrogation, intimidation — an extension of your combat identity. You don't need to choose between threatening and charming. You can do both, simultaneously, better than anyone else in the party.*
@@ -40,8 +38,6 @@ You gain proficiency in **Persuasion** and **Deception**, and can add your Chari
 
 ### Charm Enemy
 
-*As an Action, the creature under your Interdict stops fighting — and starts serving.*
-
 Force a creature under your **Interdict** to make a **Wisdom saving throw** against your spell save DC. On a failure, they are **Charmed** by you until the Interdict ends or they take damage from your allies.
 
 > *Charm Enemy is the Hellspeaker's defining combat tool. Your Interdict is normally a damage amplifier — but on a Hellspeaker, it's also a Charm setup. A Charmed creature can't attack you and treats you as a trusted ally, meaning they may redirect aggression toward your enemies. Combine with Honey-Sweet Blades to turn every attack against a Charmed target into bonus damage.*
@@ -49,8 +45,6 @@ Force a creature under your **Interdict** to make a **Wisdom saving throw** agai
 ---
 
 ### Honey-Sweet Blades
-
-*Betrayal is the sharpest blade.*
 
 When you attack a creature **Charmed** by you, you deal extra **psychic damage** equal to your **Charisma modifier**.
 
@@ -62,8 +56,6 @@ When you attack a creature **Charmed** by you, you deal extra **psychic damage**
 
 ### Intransigent
 
-*Your will cannot be bent.*
-
 You are **immune to the Charmed condition** and have **advantage on saving throws** against mind-affecting magic.
 
 > *The Hellspeaker dishes out Charm — and becomes immune to it. Intransigent is both a defensive tool and a statement: the caster of infernal authority is not subject to lesser compulsions. Mind-affecting spells are among the most common combat disablers in the game. Advantage on all of them dramatically raises your effective save floor.*
@@ -73,8 +65,6 @@ You are **immune to the Charmed condition** and have **advantage on saving throw
 ## Level 11 Features
 
 ### Incontrovertible
-
-*Once per Long Rest, you speak a single sentence of absolute infernal authority.*
 
 Every creature that hears it and fails a **Charisma saving throw** must obey the command as if affected by *Dominate Monster* for **1 minute**.
 

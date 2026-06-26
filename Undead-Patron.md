@@ -43,8 +43,6 @@ This is a **full progression subclass** with features at Levels 3, 6, and 10, an
 
 ###  Form of Dread
 
-*The presence of your patron manifests through you — and it terrifies.*
-
 Form of Dread grants two distinct benefits that work together:
 
 **Fearless Form** — You have full **Immunity to the Frightened condition**. Whatever your patron might project outward, it cannot touch you inward.
@@ -75,8 +73,6 @@ Your pact grants you a permanently expanded spell list that grows as you level. 
 
 ###  Grave Touched
 
-*Your patron's powers have a profound effect on your body and magic.*
-
 Grave Touched is a three-part passive that fundamentally changes how your necrotic damage works:
 
 **Arcane Necrosis** — Necrotic damage from your attacks, Warlock spells, and Warlock features **ignores Resistance** to Necrotic damage. Creatures that would normally take half damage from necrotic sources take full damage from you.
@@ -92,8 +88,6 @@ Grave Touched is a three-part passive that fundamentally changes how your necrot
 ## Level 10 Features
 
 ###  Necrotic Husk
-
-*Your connection to undeath saturates your body.*
 
 **Necrotic Resilience** — You have full **Immunity to Necrotic damage**.
 
