@@ -106,26 +106,6 @@ This is the natural endpoint of the progression:
 
 ![Undead Patron Divider](banners/undead-patron-divider.svg)
 
-##  Technical Notes
-
-This commit introduced **9 files** and **291 lines** of new implementation:
-
-- `ClassDescriptions` — Full subclass description registered as `UndeadPatron` with Charisma as primary and spellcasting ability
-- `Progressions` — Feature delivery at Levels 3, 5, 6, 7, 9, and 10 + UUID registered in the Warlock subclass selector
-- `Passive.stats` — 4 new passives: `FormOfDread`, `UndeadSpells`, `GraveTouched`, `NecroticHusk`
-- `english.xml` — Complete localization for all features including full description of the patron lore
-- `meta.lsx` — Version bump to `144678146619211779`
-
-Key implementation detail on **Grave Touched**:
-```
-Boosts: StatusImmunity(SG_Sleeping);
-        IF(MainDamageTypeIs(DamageType.Necrotic)):MinimumRollResult(Damage,2);
-        IgnoreResistance(Necrotic,Resistant);
-```
-The `MinimumRollResult(Damage,2)` ensures no damage die for necrotic spells can land on 1 — every die has a floor of 2. This applies only when the main damage type is Necrotic, so it doesn't bleed into hybrid damage spells unexpectedly.
-
-![Undead Patron Divider](banners/undead-patron-divider.svg)
-
 ##  Playstyle Notes
 
 The Undead Patron is a **Charisma-based control and necrotic striker** that becomes increasingly resilient to its own damage type while making enemies more vulnerable to it.

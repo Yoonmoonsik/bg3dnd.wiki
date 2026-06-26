@@ -93,26 +93,6 @@ Choose one damage type after completing a rest. You gain **Resistance to that da
 
 ![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
-##  Technical Notes
-
-The Dark One's Blessing fix (commit `a490212`) is a clean example of targeting precision in status application:
-
-**Before the fix:**
-```
-OnDeath trigger → ApplyStatus(SELF, DARK_ONES_BLESSING, 100, -1)
-```
-`SELF` in an `OnDeath` interrupt context refers to the **dying entity**, not the observer. This meant the buff was applied to a corpse — functionally wasted.
-
-**After the fix:**
-```
-OnDeath trigger → ApplyStatus(OBSERVER_OBSERVER, DARK_ONES_BLESSING, 100, -1)
-```
-`OBSERVER_OBSERVER` correctly targets the entity that is observing the death event — the Warlock with the Dark One's Blessing passive. The fix required understanding the distinction between the event's "self" (the dying creature) and the "observer" (the Warlock watching it die) within the interrupt's context scope.
-
-This fix (along with whitespace corrections to two related `OnApplyFunctors` blocks) was bundled into the same commit that also added the **Eldritch Hex** system to the Great Old One Patron — both changes touched the same `Status_BOOST.stats` file.
-
-![Fiend Patron Divider](banners/fiend-patron-divider.svg)
-
 ##  Playstyle Notes
 
 The Fiend Patron is a **sustain-through-combat Warlock** that grows tankier the longer a fight against multiple enemies continues.

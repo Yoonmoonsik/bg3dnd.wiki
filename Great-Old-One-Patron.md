@@ -144,30 +144,6 @@ Additionally at Level 10, **Hex** is added to your always-prepared spell list vi
 
 ![Great Old One Divider](banners/great-old-one-divider.svg)
 
-##  Technical Notes
-
-This commit (b337c55) introduced **14 files** and **349 additions, 62 modifications**:
-
-- `SpellLists.tbl` — New entry: "Warlock The Great Old One Level 10" — adds `Target_Hex` to always-prepared list
-- `Progressions.tbl` — Level 10 updated: replaced `Thought_Shield_Psychic_Reflection` with `GreatOldOne_10_EldritchHex` + `AddSpells` selector for Hex spell list
-- `Interrupt.stats` — 3 new interrupts: `Interrupt_EntropicWard_3/4/5` (extending base EntropicWard, each with different slot cost)
-- `Passive.stats` — 4 new GOO passives: `ClarifiedMortality` · `EntropicWard` · `GreatOldOne_10_EldritchHex` · `Thought_Shield_Psychic_Resistance`
-- `Status_BOOST.stats` — 6 new status effects: `ELDRITCH_HEX_STRENGTH/DEXTERITY/CONSTITUTION/INTELLIGENCE/WISDOM/CHARISMA`
-- `Status_BOOST.stats` — 2 bug fixes: removed leading whitespace from `OnApplyFunctors` in Dark One's Blessing statuses
-- `english.xml` — Complete localization
-
-Key implementation detail — **Eldritch Hex status structure:**
-```
-ELDRITCH_HEX_STRENGTH:
-  Boosts: Disadvantage(Ability, Strength);Disadvantage(SavingThrow, Strength)
-
-ELDRITCH_HEX_CONSTITUTION:
-  Boosts: Disadvantage(Ability, Constitution);Disadvantage(SavingThrow, Constitution)
-```
-Each variant applies **two separate Disadvantage boosts** — one for ability checks, one for saving throws. This means the debilitation is complete: no roll using that ability score is exempt.
-
-![Great Old One Divider](banners/great-old-one-divider.svg)
-
 ##  Playstyle Notes
 
 The Great Old One Patron is a **psychic debilitator** that wins by making enemies less capable rather than by dealing direct damage.

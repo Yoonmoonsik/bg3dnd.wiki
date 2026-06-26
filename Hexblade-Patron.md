@@ -156,22 +156,6 @@ The number of `ArmorOfHexes` charges scales identically to Hexblade Manifest:
 
 ![Hexblade Divider](banners/hexblade-divider.svg)
 
-##  Technical Notes
-
-This rework introduced **16 new files** and **447 lines** of implementation across:
-
-- `ActionResourceDefinitions` — Two new action resources: `HexbladeManifest` and `ArmorOfHexes`
-- `Progressions` — Features assigned at Level 3, 6, and 10
-- `Passive.stats` — 8 new passives implementing the full feature set
-- `Interrupt.stats` — New reaction interrupt for Armor of Hexes
-- `SpellLists` — Removed `HexbladesCurse` from Level 2 spell list (replaced by the new system)
-- `Status_BOOST.stats` — Status effects for DRAINING_SLASH, HARROWING_BLADE, STYMYING_MARK
-- `Warlock.khn` — Script-level integration
-
-> The toggle system (`ToggleGroup: Hexblade_3_DrainingSlash`) ensures only one Mark Effect is active at a time — this is enforced at the engine level, not through UI tricks.
-
-![Hexblade Divider](banners/hexblade-divider.svg)
-
 ##  Playstyle Notes
 
 The Hexblade is a **Charisma-first melee striker** with strong curse-based debuffs and surprising survivability at later levels.

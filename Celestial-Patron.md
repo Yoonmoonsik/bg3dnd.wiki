@@ -117,31 +117,6 @@ SpellProperties: ApplyStatus(CELESTIAL_RESILIENCE,100,-1)
 
 ![Celestial Patron Divider](banners/celestial-patron-divider.svg)
 
-##  Technical Notes
-
-This commit introduced **14 files** and **439 lines** of implementation:
-
-- `ActionResourceDefinitions` — New resource: `HealingLight` (`NameFS: HealingLight`, `ReplenishType: Rest`, `ShowOnActionResourcePanel: True`)
-- `ClassDescriptions` — UUID `1e077f6b` registered as `Celestial` subclass, Charisma primary/spellcasting, `LearningStrategy: AllChildren`
-- `SpellLists` — 4 spell lists (SLevel 2–5) with Celestial spells at Levels 3, 5, 7, 9
-- `Progressions` — Full progression Levels 3–12 with `HealingLight` charge increments at every level. UUID `1e077f6b` added to Warlock Level 2 SubClasses list
-- `Target.stats` — `CelestialResilience` spell implementation (AoE Shout-type, `OncePerShortRest`)
-- `Passive.stats` — `Celestial_3_CelestialSpells` · `Celestial_3_HealingLight` · `Celestial_6_RadiantSoul` · `Celestial_10_CelestialResilience`
-- `Status_BOOST.stats` — `CELESTIAL_RESILIENCE` status effect definition
-- `Warlock.khn` — Script integration for Healing Light usage logic
-- `english.xml` — Complete localization
-
-Key implementation detail — **Healing Light charge scaling**:
-```
-Level 3:  ActionResource(HealingLight,4,0)
-Level 4:  ActionResource(HealingLight,1,0)
-Level 5:  ActionResource(HealingLight,1,0)
-...continuing +1 per level through Level 12
-```
-Each level adds exactly 1 charge via a separate `Boosts` entry — clean and explicit scaling that makes the resource predictable at every level.
-
-![Celestial Patron Divider](banners/celestial-patron-divider.svg)
-
 ##  Playstyle Notes
 
 The Celestial Patron is a **radiant support Warlock** that brings healing and protective utility without abandoning offensive capability.

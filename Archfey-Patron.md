@@ -175,31 +175,6 @@ IsHidden: True
 
 ![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
-##  Technical Notes
-
-This commit (21f51d5) introduced **16 files and 434 lines**:
-
-- `ActionResourceDefinitions` — `__WARLOCK__` separator marker + `BeguilingDefenses` resource (UUID `cf7ca2a2`, hidden, MaxValue 1, Rest)
-- `Progressions` — Level 3 passives: `Archfey_3_ArchfeySpells;Archfey_3_StepsOfTheFey;Archfey_3_StepsOfTheFey_Resource` / Level 6: `Archfey_6_MistyEscape` / Level 10: `Archfey_10_BeguilingDefenses`
-- `Projectile.stats` — `TauntingStep` + `DreadfulStep` projectiles (launched from origin point via `CreateExplosion`)
-- `Target.stats` — `RefreshingStep` + `DisappearingStep` target spells
-- `Teleportation.stats` — `TauntingStep` + `DreadfulStep` teleportation spells (full implementations)
-- `Interrupt.stats` — `Archfey_6_MistyEscape` reaction interrupt
-- `Passive.stats` — All Archfey passives
-- `Status_INVISIBLE.stats` — Invisibility status variant for Disappearing Step
-- `english.xml` — Complete localization
-
-Key implementation detail — **four-variant structure:**
-
-The Steps of the Fey system uses two inheritance chains:
-```
-TauntingStep (Teleportation) → DreadfulStep (extends, adds 2d10 Psychic)
-RefreshingStep (Target) → DisappearingStep (extends, removes AoE, adds Invisibility to self)
-```
-This means only two full spell implementations are needed — the other two extend them with minimal overrides. Clean and maintainable.
-
-![Archfey Patron Divider](banners/archfey-patron-divider.svg)
-
 ##  Playstyle Notes
 
 The Archfey Patron is a **mobile controller** that fights through positioning, charm immunity, and the constant threat of disappearing.
