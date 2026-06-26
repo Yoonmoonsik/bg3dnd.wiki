@@ -18,7 +18,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Thunderclap** | All casters | Thunder damage to all creatures within 5 ft |
 | **True Strike** *(redesigned)* | All casters | Now a melee spell attack with Charisma |
 | **Word of Radiance** | [[Cleric]] | Radiant damage to all creatures within 5 ft |
-| **Finger Guns** | [[Gunslinger]] | Unique to the Gunslinger class |
+| **Finger Guns** | [[Gunslinger]] | Unique to the [[Gunslinger]] class |
 | **Hellfire** | [[Illrigger]] | Unique to the [[Illrigger]] class |
 
 ---
@@ -67,7 +67,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 
 ##  New Items & Equipment
 
-###  Firearms *(Gunslinger class weapons)*
+###  Firearms *([[Gunslinger]] class weapons)*
 
 | ITEM | NOTES |
 | :--- | :--- |
