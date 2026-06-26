@@ -148,7 +148,7 @@ Every martial character — Barbarian, Fighter, Paladin, Ranger, Rogue, Monk, an
 
 ---
 
-##  Feats
+##  [[Feats]]
 
 **PHB 2024** — All Origin Feats revised. New additions: Healer, Crusher, Fey Touched, Shadow Touched, Inspiring Leader, Poisoner, Skulker, Slasher, Skill Expert, Mounted Combatant, Piercer.
 
@@ -162,7 +162,7 @@ Every martial character — Barbarian, Fighter, Paladin, Ranger, Rogue, Monk, an
 
 ---
 
-##  Races
+##  [[Races]]
 
 All base races rebuilt with updated traits and level-based spell progression. Picking **Human** unlocks a Level 1 Passive to play as one of four additional races:
 
@@ -176,7 +176,7 @@ All base races rebuilt with updated traits and level-based spell progression. Pi
 
 ---
 
-##  Backgrounds
+##  [[Backgrounds]]
 
 **19 from the PHB** — Acolyte to Wayfarer. Each grants an Origin Feat at character creation.
 
