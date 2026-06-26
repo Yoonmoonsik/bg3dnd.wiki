@@ -6,6 +6,20 @@
 
 </div>
 
+## Roguish Archetypes
+
+Your Archetype is chosen at **Level 3** and defines your criminal specialty.
+
+- [[Arcane Trickster]] — Mage Hand Legerdemain, Magical Ambush
+- [[Assassin]] — Assassinate, Assassin's Tools, Roving Aim
+- [[Highway Rider]] — Hair Trigger, Trusty Mount, Ride Them Down, Horse Lord
+- [[Scion of the Three]] — Bloodthirst, Dread Allegiance, Strike Fear
+- [[Soulknife]] — Psionic Power, Psychic Blades, Soul Blades
+- [[Swashbuckler]] — Fancy Footwork, Rakish Audacity, Panache
+- [[Thief]] — Fast Hands, Second-Story Work, Supreme Sneak
+
+![Rogue Divider](banners/rogue-divider.svg)
+
 ## Core Rogue Traits
 
 | TRAIT | DETAIL |
@@ -81,20 +95,6 @@ By Level 7, your skill expertise has become reliable. Whenever you make an abili
 
 **Improved Sneak Attack**
 Your Sneak Attack's damage dice increase by an additional 2d6. You can also apply two Cunning Strike effects on the same attack.
-
-![Rogue Divider](banners/rogue-divider.svg)
-
-## Roguish Archetypes
-
-Your Archetype is chosen at **Level 3** and defines your criminal specialty.
-
-- [[Arcane Trickster]] — Mage Hand Legerdemain, Magical Ambush
-- [[Assassin]] — Assassinate, Assassin's Tools, Roving Aim
-- [[Highway Rider]] — Hair Trigger, Trusty Mount, Ride Them Down, Horse Lord
-- [[Scion of the Three]] — Bloodthirst, Dread Allegiance, Strike Fear
-- [[Soulknife]] — Psionic Power, Psychic Blades, Soul Blades
-- [[Swashbuckler]] — Fancy Footwork, Rakish Audacity, Panache
-- [[Thief]] — Fast Hands, Second-Story Work, Supreme Sneak
 
 ![Rogue Divider](banners/rogue-divider.svg)
 
