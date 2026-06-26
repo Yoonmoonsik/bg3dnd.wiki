@@ -64,9 +64,15 @@ The Bard is a full spellcaster built around Charisma and Bardic Inspiration — 
 
 ##  Cleric
 
+> Full Class See: [[Cleric]]
+
 **Divine Order** — Chosen at Level 1. Either *Protector* (armor & martial weapons) or *Thaumaturge* (extra cantrip & Religion expertise).  
 **Sear Undead** — Gained at Level 5. Channel Divinity can deal radiant damage to undead when using Turn Undead.  
 **Blessed Strikes** — Gained at Level 7. Add a die of radiant damage to weapon or cantrip attacks.
+
+### Subclasses
+
+- **[[Apocalypse Domain]]** · **[[Astral Domain]]** · **[[Death Domain]]** · **[[Grave Domain]]** · **[[Knowledge Domain]]** · **[[Life Domain]]** · **[[Light Domain]]** · **[[Mind Domain]]** · **[[Nature Domain]]** · **[[Tempest Domain]]** · **[[Trickery Domain]]** · **[[War Domain]]**
 
 ---
 
