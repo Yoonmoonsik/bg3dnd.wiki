@@ -1,4 +1,4 @@
-![Zealot Banner](banners/zealot-banner.svg)
+﻿![Zealot Banner](banners/zealot-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Zealot is a **Barbarian subclass** that channels divine energy through Rage.
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Divine Fury · Warrior of the Gods |
+| 3 | Divine Fury , Warrior of the Gods |
 | 6 | Fanatical Focus |
 | 10 | Zealous Presence |
 
@@ -59,4 +59,4 @@ Divine Fury's damage scales with Barbarian level — half your level as a flat b
 
 ---
 
-**[[Barbarian]]** · [[Berserker]] · [[Shadow Gnawer]] · [[World Tree]] · [[Zealot]]
+**[[Barbarian]]** , [[Berserker]] , [[Shadow Gnawer]] , [[World Tree]] , [[Zealot]]

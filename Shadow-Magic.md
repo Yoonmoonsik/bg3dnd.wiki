@@ -1,4 +1,4 @@
-![Shadow Magic Banner](banners/shadow-magic-banner.svg)
+﻿![Shadow Magic Banner](banners/shadow-magic-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Shadow Magic Sorcerer is a **Sorcerer subclass** whose powers were born in t
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Shadow Spells · Power of Shadow |
+| 3 | Shadow Spells , Power of Shadow |
 | 6 | Beasts of Ill Omen |
 
 ---
@@ -32,10 +32,10 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 
 | LEVEL | SPELL |
 |---|---|
-| 3 | Bane · Darkness · Inflict Wounds · Pass Without Trace  
-| 5 | Hunger of Hadar · Fear  
-| 7 | Greater Invisibility · Phantasmal Killer  
-| 9 |  Contagion · Cloudkill
+| 3 | Bane , Darkness , Inflict Wounds , Pass Without Trace  
+| 5 | Hunger of Hadar , Fear  
+| 7 | Greater Invisibility , Phantasmal Killer  
+| 9 |  Contagion , Cloudkill
 
 ---
 
@@ -94,4 +94,4 @@ Eyes of the Dark's 2-Sorcery-Point Darkness spell creates obscured zones that th
 
 ---
 
-**[[Sorcerer]]** · [[Aberrant Sorcery]] · [[Clockwork Sorcery]] · [[Draconic Sorcery]] · [[Frost Sorcery]] · [[Shadow Magic]] · [[Spellfire Sorcery]] · [[Storm Sorcery]] · [[Wild Magic Sorcery]]
+**[[Sorcerer]]** , [[Aberrant Sorcery]] , [[Clockwork Sorcery]] , [[Draconic Sorcery]] , [[Frost Sorcery]] , [[Shadow Magic]] , [[Spellfire Sorcery]] , [[Storm Sorcery]] , [[Wild Magic Sorcery]]

@@ -1,4 +1,4 @@
-![Illusionist Banner](banners/illusionist-banner.svg)
+﻿![Illusionist Banner](banners/illusionist-banner.svg)
 
 ---
 
@@ -59,4 +59,4 @@ Illusory Self at Level 10 is the subclass's defensive centerpiece: automatic mis
 
 ---
 
-**[[Wizard]]** · [[Abjurer]] · [[Bladesinger]] · [[Conjurer]] · [[Diviner]] · [[Enchanter]] · [[Evoker]] · [[Illusionist]] · [[Necromancer]] · [[Transmuter]]
+**[[Wizard]]** , [[Abjurer]] , [[Bladesinger]] , [[Conjurer]] , [[Diviner]] , [[Enchanter]] , [[Evoker]] , [[Illusionist]] , [[Necromancer]] , [[Transmuter]]

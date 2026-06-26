@@ -25,11 +25,11 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Expertise · Sneak Attack · Weapon Mastery |
+| 1 | Expertise , Sneak Attack , Weapon Mastery |
 | 2 | Cunning Action |
-| 3 | Steady Aim · Roguish Archetype |
-| 5 | Cunning Strike · Uncanny Dodge |
-| 7 | Evasion · Reliable Talent |
+| 3 | Steady Aim , Roguish Archetype |
+| 5 | Cunning Strike , Uncanny Dodge |
+| 7 | Evasion , Reliable Talent |
 | 11 | Improved Sneak Attack |
 
 ### Level 1
@@ -88,13 +88,13 @@ Your Sneak Attack's damage dice increase by an additional 2d6. You can also appl
 
 Your Archetype is chosen at **Level 3** and defines your criminal specialty.
 
-- [[Arcane Trickster]] — Mage Hand Legerdemain · Magical Ambush
-- [[Assassin]] — Assassinate · Assassin's Tools · Roving Aim
-- [[Highway Rider]] — Hair Trigger · Trusty Mount · Ride Them Down · Horse Lord
-- [[Scion of the Three]] — Bloodthirst · Dread Allegiance · Strike Fear
-- [[Soulknife]] — Psionic Power · Psychic Blades · Soul Blades
-- [[Swashbuckler]] — Fancy Footwork · Rakish Audacity · Panache
-- [[Thief]] — Fast Hands · Second-Story Work · Supreme Sneak
+- [[Arcane Trickster]] — Mage Hand Legerdemain , Magical Ambush
+- [[Assassin]] — Assassinate , Assassin's Tools , Roving Aim
+- [[Highway Rider]] — Hair Trigger , Trusty Mount , Ride Them Down , Horse Lord
+- [[Scion of the Three]] — Bloodthirst , Dread Allegiance , Strike Fear
+- [[Soulknife]] — Psionic Power , Psychic Blades , Soul Blades
+- [[Swashbuckler]] — Fancy Footwork , Rakish Audacity , Panache
+- [[Thief]] — Fast Hands , Second-Story Work , Supreme Sneak
 
 ![Rogue Divider](banners/rogue-divider.svg)
 
@@ -114,4 +114,4 @@ Subclass defines the secondary identity:
 - **Highway Rider** — Firearms + mounted combat; Intelligence-based steed and ranged dominance
 
 
-**[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]
+**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]

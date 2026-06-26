@@ -25,8 +25,8 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Favored Enemy · Weapon Mastery |
-| 2 | Deft Explorer · Spellcasting |
+| 1 | Favored Enemy , Weapon Mastery |
+| 2 | Deft Explorer , Spellcasting |
 | 5 | Extra Attack |
 | 6 | Roving |
 | 9 | Expertise |
@@ -76,13 +76,13 @@ Primal forces now help fuel you on your journeys. As a Magic action, you can giv
 
 Your Conclave is chosen at **Level 3** and defines your hunting specialization.
 
-- [[Beast Master]] — Primal Companion · Exceptional Training · Bestial Fury
-- [[Fey Wanderer]] — Dreadful Strikes · Otherworldly Glamour · Beguiling Twist · Misty Wanderer
-- [[Gloom Stalker]] — Dread Ambusher · Umbral Sight · Iron Mind · Stalker's Flurry
-- [[Hollow Warden]] — Wrath of the Wild · Hungering Might · Rot and Violence
-- [[Hunter]] — Hunter's Prey · Defensive Tactics · Superior Hunter's Prey
-- [[Swarm Keeper]] — Gathered Swarm · Writhing Tide · Mighty Swarm
-- [[Winter Walker]] — Frigid Explorer · Hunter's Rime · Fortifying Soul · Chilling Retribution
+- [[Beast Master]] — Primal Companion , Exceptional Training , Bestial Fury
+- [[Fey Wanderer]] — Dreadful Strikes , Otherworldly Glamour , Beguiling Twist , Misty Wanderer
+- [[Gloom Stalker]] — Dread Ambusher , Umbral Sight , Iron Mind , Stalker's Flurry
+- [[Hollow Warden]] — Wrath of the Wild , Hungering Might , Rot and Violence
+- [[Hunter]] — Hunter's Prey , Defensive Tactics , Superior Hunter's Prey
+- [[Swarm Keeper]] — Gathered Swarm , Writhing Tide , Mighty Swarm
+- [[Winter Walker]] — Frigid Explorer , Hunter's Rime , Fortifying Soul , Chilling Retribution
 
 ![Ranger Divider](banners/ranger-divider.svg)
 
@@ -102,4 +102,4 @@ Subclass defines the secondary identity:
 - **Swarm Keeper** — Swarm-based forced movement and flying speed
 
 
-**[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]
+**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]

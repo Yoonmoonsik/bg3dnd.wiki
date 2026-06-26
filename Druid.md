@@ -25,8 +25,8 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Spellcasting · Druidic · Primal Order |
-| 2 | Wild Shape · Wild Companion |
+| 1 | Spellcasting , Druidic , Primal Order |
+| 2 | Wild Shape , Wild Companion |
 | 3 | Subclass |
 | 5 | Wild Resurgence |
 | 7 | Elemental Fury |
@@ -81,14 +81,14 @@ You channel elemental energy into your attacks. Choose one of the following opti
 
 Your Circle is chosen at **Level 3** and defines what natural force you draw power from.
 
-- [[Circle of Dragons]] — Draconic Lore · Dragon Shape · Improved Dragon Shape · Draconic Magic
-- [[Circle of Dreams]] — Balm of the Summer Court · Hearth of Moonlight and Shadow · Hidden Paths
-- [[Circle of the Land]] — Circle of the Land Spells · Natural Recovery · Nature's Ward
-- [[Circle of the Moon]] — Circle Forms · Improved Circle Forms · Moonlight Step
-- [[Circle of the Sea]] — Circle of the Sea Spells · Wrath of the Sea · Aquatic Affinity · Stormborn
-- [[Circle of the Spores]] — Symbiotic Entity · Fungal Infestation · Spreading Spores
-- [[Circle of the Stars]] — Starry Form · Cosmic Omen · Twinkling Constellations
-- [[Circle of the Unbroken]] — Improved Shillelagh · Wild Recovery · Shillelagh Mastery · War Druid
+- [[Circle of Dragons]] — Draconic Lore , Dragon Shape , Improved Dragon Shape , Draconic Magic
+- [[Circle of Dreams]] — Balm of the Summer Court , Hearth of Moonlight and Shadow , Hidden Paths
+- [[Circle of the Land]] — Circle of the Land Spells , Natural Recovery , Nature's Ward
+- [[Circle of the Moon]] — Circle Forms , Improved Circle Forms , Moonlight Step
+- [[Circle of the Sea]] — Circle of the Sea Spells , Wrath of the Sea , Aquatic Affinity , Stormborn
+- [[Circle of the Spores]] — Symbiotic Entity , Fungal Infestation , Spreading Spores
+- [[Circle of the Stars]] — Starry Form , Cosmic Omen , Twinkling Constellations
+- [[Circle of the Unbroken]] — Improved Shillelagh , Wild Recovery , Shillelagh Mastery , War Druid
 
 ![Druid Divider](banners/druid-divider.svg)
 
@@ -111,4 +111,4 @@ Subclass defines the secondary role:
 - **Circle of the Unbroken** — melee caster using Shillelagh as spellcasting focus; Extra Attack at Level 6, War Magic at Level 10
 
 
-**[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]
+**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]

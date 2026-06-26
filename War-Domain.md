@@ -30,7 +30,7 @@ The War Domain Cleric is the answer to "what if the Cleric just hit things?" It 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | War Domain Spells · War Priest · Guided Strike |
+| 3 | War Domain Spells , War Priest , Guided Strike |
 | 5 | War Domain Spells (expanded) |
 | 6 | War God's Blessing |
 | 7 | War Domain Spells (expanded) |
@@ -47,10 +47,10 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Magic Weapon · Spiritual Weapon · Guiding Bolt · Shield of Faith · War Priest |
-| 5 | Crusader's Mantle · Spirit Guardians |
-| 7 | Fire Shield · Freedom of Movement |
-| 9 | Hold Monster · Steel Wind Strike |
+| 3 | Magic Weapon , Spiritual Weapon , Guiding Bolt , Shield of Faith , War Priest |
+| 5 | Crusader's Mantle , Spirit Guardians |
+| 7 | Fire Shield , Freedom of Movement |
+| 9 | Hold Monster , Steel Wind Strike |
 
 > **10 spells total** — a mix of buffs, summons, and control. **Spirit Guardians** at Level 5 and **Steel Wind Strike** at Level 9 are two of the strongest spells available to any martial caster. The War Domain Cleric has both always prepared.
 
@@ -147,4 +147,4 @@ The War Domain is a **frontline martial Cleric** that fights alongside its party
 
 ---
 
-**[[Cleric]]** · [[Apocalypse Domain]] · [[Astral Domain]] · [[Death Domain]] · [[Grave Domain]] · [[Knowledge Domain]] · [[Life Domain]] · [[Light Domain]] · [[Mind Domain]] · [[Nature Domain]] · [[Tempest Domain]] · [[Trickery Domain]] · [[War Domain]]
+**[[Cleric]]** , [[Apocalypse Domain]] , [[Astral Domain]] , [[Death Domain]] , [[Grave Domain]] , [[Knowledge Domain]] , [[Life Domain]] , [[Light Domain]] , [[Mind Domain]] , [[Nature Domain]] , [[Tempest Domain]] , [[Trickery Domain]] , [[War Domain]]

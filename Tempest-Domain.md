@@ -1,4 +1,4 @@
-![Tempest Domain Banner](banners/tempest-domain-banner.svg)
+﻿![Tempest Domain Banner](banners/tempest-domain-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Tempest Domain is a **Cleric subclass** that channels storm power into both 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Tempest Domain Spells · Wrath of the Storm · Destructive Wrath · Heavy Armor · Martial Weapons |
+| 3 | Tempest Domain Spells , Wrath of the Storm , Destructive Wrath , Heavy Armor , Martial Weapons |
 | 6 | Thunderbolt Strike |
 
 ---
@@ -29,10 +29,10 @@ The Tempest Domain is a **Cleric subclass** that channels storm power into both 
 **Tempest Domain Spells**
 Your connection to this divine domain ensures you always have certain spells ready.
 
-*Level 3:* Thunderwave · Fog Cloud  
-*Level 5:* Shatter · Gust of Wind  
-*Level 7:* Call Lightning · Sleet Storm  
-*Level 9:* Control Water · Ice Storm
+*Level 3:* Thunderwave , Fog Cloud  
+*Level 5:* Shatter , Gust of Wind  
+*Level 7:* Call Lightning , Sleet Storm  
+*Level 9:* Control Water , Ice Storm
 
 **Bonus Proficiencies**
 You gain proficiency with Martial Weapons and Heavy Armor.
@@ -64,4 +64,4 @@ The Domain Spell list covers fog, thunder zones, and weather control: *Fog Cloud
 
 ---
 
-**[[Cleric]]** · [[Apocalypse Domain]] · [[Astral Domain]] · [[Death Domain]] · [[Grave Domain]] · [[Knowledge Domain]] · [[Life Domain]] · [[Light Domain]] · [[Mind Domain]] · [[Nature Domain]] · [[Tempest Domain]] · [[Trickery Domain]] · [[War Domain]]
+**[[Cleric]]** , [[Apocalypse Domain]] , [[Astral Domain]] , [[Death Domain]] , [[Grave Domain]] , [[Knowledge Domain]] , [[Life Domain]] , [[Light Domain]] , [[Mind Domain]] , [[Nature Domain]] , [[Tempest Domain]] , [[Trickery Domain]] , [[War Domain]]

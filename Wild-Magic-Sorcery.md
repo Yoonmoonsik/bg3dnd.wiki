@@ -1,4 +1,4 @@
-![Wild Magic Sorcery Banner](banners/wild-magic-sorcery-banner.svg)
+﻿![Wild Magic Sorcery Banner](banners/wild-magic-sorcery-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Wild Magic Sorcery is a **Sorcerer subclass** where casting spells risks tri
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Wild Magic Surge · Tides of Chaos |
+| 3 | Wild Magic Surge , Tides of Chaos |
 | 6 | Bend Luck |
 | 11 | Controlled Chaos |
 
@@ -65,4 +65,4 @@ Controlled Chaos at Level 11 removes the worst Wild Magic Surge outcomes — rol
 
 ---
 
-**[[Sorcerer]]** · [[Aberrant Sorcery]] · [[Clockwork Sorcery]] · [[Draconic Sorcery]] · [[Frost Sorcery]] · [[Shadow Magic]] · [[Spellfire Sorcery]] · [[Storm Sorcery]] · [[Wild Magic Sorcery]]
+**[[Sorcerer]]** , [[Aberrant Sorcery]] , [[Clockwork Sorcery]] , [[Draconic Sorcery]] , [[Frost Sorcery]] , [[Shadow Magic]] , [[Spellfire Sorcery]] , [[Storm Sorcery]] , [[Wild Magic Sorcery]]

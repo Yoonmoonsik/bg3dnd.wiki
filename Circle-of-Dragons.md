@@ -1,4 +1,4 @@
-![Circle of Dragons Banner](banners/circle-of-dragons-banner.svg)
+﻿![Circle of Dragons Banner](banners/circle-of-dragons-banner.svg)
 
 ---
 
@@ -20,7 +20,7 @@ The Circle of Dragons is a **Druid subclass** that replaces the standard Beast W
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Draconic Lore · Dragon Shape |
+| 3 | Draconic Lore , Dragon Shape |
 | 6 | Improved Dragon Shape |
 | 10 | Draconic Magic |
 
@@ -62,4 +62,4 @@ Draconic Magic at Level 10 is the defining upgrade: you can now cast spells whil
 
 ---
 
-**[[Druid]]** · [[Circle of Dragons]] · [[Circle of Dreams]] · [[Circle of the Land]] · [[Circle of the Moon]] · [[Circle of the Sea]] · [[Circle of the Spores]] · [[Circle of the Stars]] · [[Circle of the Unbroken]]
+**[[Druid]]** , [[Circle of Dragons]] , [[Circle of Dreams]] , [[Circle of the Land]] , [[Circle of the Moon]] , [[Circle of the Sea]] , [[Circle of the Spores]] , [[Circle of the Stars]] , [[Circle of the Unbroken]]

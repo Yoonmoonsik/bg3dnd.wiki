@@ -1,4 +1,4 @@
-![Gloom Stalker Banner](banners/gloom-stalker-banner.svg)
+﻿![Gloom Stalker Banner](banners/gloom-stalker-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Gloom Stalker is a **Ranger subclass** built around ambush, Initiative contr
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Dread Ambusher · Gloom Stalker Spells · Umbral Sight |
+| 3 | Dread Ambusher , Gloom Stalker Spells , Umbral Sight |
 | 7 | Iron Mind |
 | 11 | Stalker's Flurry |
 
@@ -71,4 +71,4 @@ Stalker's Flurry at Level 11 makes the Dreadful Strike a consistent fear tool: 2
 
 ---
 
-**[[Ranger]]** · [[Beast Master]] · [[Fey Wanderer]] · [[Gloom Stalker]] · [[Hollow Warden]] · [[Hunter]] · [[Swarm Keeper]] · [[Winter Walker]]
+**[[Ranger]]** , [[Beast Master]] , [[Fey Wanderer]] , [[Gloom Stalker]] , [[Hollow Warden]] , [[Hunter]] , [[Swarm Keeper]] , [[Winter Walker]]

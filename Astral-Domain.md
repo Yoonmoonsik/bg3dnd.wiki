@@ -30,7 +30,7 @@ This is the most **tactically unique** Cleric subclass in the mod, and one of th
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Astral Domain Spells · Create Void · Planar Reach |
+| 3 | Astral Domain Spells , Create Void , Planar Reach |
 | 5 | Astral Domain Spells (expanded) |
 | 6 | Spatial Exchange |
 | 7 | Astral Domain Spells (expanded) |
@@ -46,10 +46,10 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Blur · Guiding Bolt · Invisibility · Longstrider · Starry Wisp |
-| 5 | Blink · Slow |
-| 7 | Banishment · Dimension Door |
-| 9 | Dispel Evil and Good · Wall of Stone |
+| 3 | Blur , Guiding Bolt , Invisibility , Longstrider , Starry Wisp |
+| 5 | Blink , Slow |
+| 7 | Banishment , Dimension Door |
+| 9 | Dispel Evil and Good , Wall of Stone |
 
 > **9 spells total** — a toolkit built around speed, evasion, and spatial control. **Blink** at Level 5 lets you phase in and out of the Ethereal Plane. **Slow** at the same level reduces up to six creatures' speed, AC, and actions. **Dimension Door** at Level 7 lets you teleport yourself and one ally up to 500 feet. **Wall of Stone** at Level 9 creates a permanent barrier that reshapes the physical environment.
 
@@ -142,4 +142,4 @@ The Astral Domain is a **spatial controller** that treats the battlefield as a r
 
 ---
 
-**[[Cleric]]** · [[Apocalypse Domain]] · [[Astral Domain]] · [[Death Domain]] · [[Grave Domain]] · [[Knowledge Domain]] · [[Life Domain]] · [[Light Domain]] · [[Mind Domain]] · [[Nature Domain]] · [[Tempest Domain]] · [[Trickery Domain]] · [[War Domain]]
+**[[Cleric]]** , [[Apocalypse Domain]] , [[Astral Domain]] , [[Death Domain]] , [[Grave Domain]] , [[Knowledge Domain]] , [[Life Domain]] , [[Light Domain]] , [[Mind Domain]] , [[Nature Domain]] , [[Tempest Domain]] , [[Trickery Domain]] , [[War Domain]]

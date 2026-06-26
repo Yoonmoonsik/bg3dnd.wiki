@@ -1,4 +1,4 @@
-![Death Domain Banner](banners/death-domain-banner.svg)
+﻿![Death Domain Banner](banners/death-domain-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Death Domain is a **Cleric subclass** dedicated to the power and inevitabili
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Death Domain Spells · Reaper · Touch of Death |
+| 3 | Death Domain Spells , Reaper , Touch of Death |
 | 6 | Inescapable Destruction |
 
 ---
@@ -29,10 +29,10 @@ The Death Domain is a **Cleric subclass** dedicated to the power and inevitabili
 **Death Domain Spells**
 Your connection to this divine domain ensures you always have certain spells ready.
 
-*Level 3:* False Life · Ray of Sickness  
-*Level 5:* Blindness/Deafness · Ray of Enfeeblement  
-*Level 7:* Animate Dead · Vampiric Touch  
-*Level 9:* Blight · Death Ward
+*Level 3:* False Life , Ray of Sickness  
+*Level 5:* Blindness/Deafness , Ray of Enfeeblement  
+*Level 7:* Animate Dead , Vampiric Touch  
+*Level 9:* Blight , Death Ward
 
 **Reaper**
 You can use Necromancy cantrips that normally target only one creature to target two creatures within range. You make a separate attack roll or saving throw for each target, as appropriate.
@@ -57,4 +57,4 @@ Inescapable Destruction at Level 6 removes the ceiling on Necrotic damage agains
 
 ---
 
-**[[Cleric]]** · [[Apocalypse Domain]] · [[Astral Domain]] · [[Death Domain]] · [[Grave Domain]] · [[Knowledge Domain]] · [[Life Domain]] · [[Light Domain]] · [[Mind Domain]] · [[Nature Domain]] · [[Tempest Domain]] · [[Trickery Domain]] · [[War Domain]]
+**[[Cleric]]** , [[Apocalypse Domain]] , [[Astral Domain]] , [[Death Domain]] , [[Grave Domain]] , [[Knowledge Domain]] , [[Life Domain]] , [[Light Domain]] , [[Mind Domain]] , [[Nature Domain]] , [[Tempest Domain]] , [[Trickery Domain]] , [[War Domain]]

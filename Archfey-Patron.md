@@ -30,7 +30,7 @@ The Archfey is the most **mobile** Warlock subclass and the most **fey** in iden
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Archfey Spells · Steps of the Fey |
+| 3 | Archfey Spells , Steps of the Fey |
 | 6 | Misty Escape |
 | 10 | Beguiling Defenses |
 
@@ -44,9 +44,9 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 | WARLOCK LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Faerie Fire · Sleep · Calm Emotions · Misty Step · Phantasmal Force |
-| 5 | Blink · Plant Growth |
-| 7 | Dominate Beast · Greater Invisibility |
+| 3 | Faerie Fire , Sleep , Calm Emotions , Misty Step , Phantasmal Force |
+| 5 | Blink , Plant Growth |
+| 7 | Dominate Beast , Greater Invisibility |
 | 9 | Dominate Person |
 
 ---
@@ -184,4 +184,4 @@ The Archfey Patron is a **mobile controller** that fights through positioning, c
 
 ---
 
-**[[Warlock]]** · [[Archfey Patron]] · [[Celestial Patron]] · [[Fiend Patron]] · [[Great Old One Patron]] · [[Hexblade Patron]] · [[Undead Patron]]
+**[[Warlock]]** , [[Archfey Patron]] , [[Celestial Patron]] , [[Fiend Patron]] , [[Great Old One Patron]] , [[Hexblade Patron]] , [[Undead Patron]]

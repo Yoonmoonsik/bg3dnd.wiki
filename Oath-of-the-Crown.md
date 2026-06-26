@@ -1,4 +1,4 @@
-![Oath of the Crown Banner](banners/oath-of-the-crown-banner.svg)
+﻿![Oath of the Crown Banner](banners/oath-of-the-crown-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Oath of the Crown is a **Paladin subclass** dedicated to civilization, law, 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Oath of the Crown Spells · Champion Challenge · Turn the Tide |
+| 3 | Oath of the Crown Spells , Champion Challenge , Turn the Tide |
 | 7 | Divine Allegiance |
 
 ---
@@ -29,10 +29,10 @@ The Oath of the Crown is a **Paladin subclass** dedicated to civilization, law, 
 **Oath of the Crown Spells**
 Your connection to this divine oath ensures you always have certain spells ready.
 
-*Level 3:* Command · Compelled Duel  
-*Level 5:* Warding Bond · Zone of Truth  
-*Level 7:* Aura of Life · Control Water  
-*Level 9:* Banishment · Geas
+*Level 3:* Command , Compelled Duel  
+*Level 5:* Warding Bond , Zone of Truth  
+*Level 7:* Aura of Life , Control Water  
+*Level 9:* Banishment , Geas
 
 **Champion Challenge**
 As a Bonus Action, you can expend one use of your Channel Oath to force creatures to contend with you. Each creature of your choice that you can see within 30 feet of you must make a Wisdom saving throw. On a failed save, a creature can't willingly move to a space that is more than 30 feet away from you. This effect ends on the creature if you are incapacitated or die, or if the creature is more than 30 feet away from you.
@@ -61,4 +61,4 @@ Divine Allegiance at Level 7 is a high-risk defensive reaction: redirect any dam
 
 ---
 
-**[[Paladin]]** · [[Oath of the Ancients]] · [[Oath of the Crown]] · [[Oath of Devotion]] · [[Oath of Glory]] · [[Oath of the Noble Genies]] · [[Oath of Vengeance]] · [[Oathbreaker]]
+**[[Paladin]]** , [[Oath of the Ancients]] , [[Oath of the Crown]] , [[Oath of Devotion]] , [[Oath of Glory]] , [[Oath of the Noble Genies]] , [[Oath of Vengeance]] , [[Oathbreaker]]

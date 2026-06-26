@@ -1,4 +1,4 @@
-![Clockwork Sorcery Banner](banners/clockwork-sorcery-banner.svg)
+﻿![Clockwork Sorcery Banner](banners/clockwork-sorcery-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Clockwork Sorcery is a **Sorcerer subclass** attuned to Mechanus — the pla
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Clockwork Spells · Restore Balance |
+| 3 | Clockwork Spells , Restore Balance |
 | 6 | Bastion of Law |
 
 ---
@@ -29,8 +29,8 @@ The Clockwork Sorcery is a **Sorcerer subclass** attuned to Mechanus — the pla
 **Clockwork Spells**
 When you reach certain Sorcerer levels, you always have the listed spells prepared.
 
-*Level 3:* Aid · Cure Wounds · Lesser Restoration · Protection from Evil and Good  
-*Level 5:* Dispel Magic · Protection from Energy  
+*Level 3:* Aid , Cure Wounds , Lesser Restoration , Protection from Evil and Good  
+*Level 5:* Dispel Magic , Protection from Energy  
 *Level 7:* Freedom of Movement  
 *Level 9:* Greater Restoration
 
@@ -62,4 +62,4 @@ Restore Balance works offensively too: cancel an enemy's Advantage on their savi
 
 ---
 
-**[[Sorcerer]]** · [[Aberrant Sorcery]] · [[Clockwork Sorcery]] · [[Draconic Sorcery]] · [[Frost Sorcery]] · [[Shadow Magic]] · [[Spellfire Sorcery]] · [[Storm Sorcery]] · [[Wild Magic Sorcery]]
+**[[Sorcerer]]** , [[Aberrant Sorcery]] , [[Clockwork Sorcery]] , [[Draconic Sorcery]] , [[Frost Sorcery]] , [[Shadow Magic]] , [[Spellfire Sorcery]] , [[Storm Sorcery]] , [[Wild Magic Sorcery]]

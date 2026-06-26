@@ -31,7 +31,7 @@ This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 
 | LEVEL | FEATURE |
 |---|---|
 | 1 | Blessings of Knowledge |
-| 3 | Knowledge Domain Spells · Mind Magic · Skills Expertise |
+| 3 | Knowledge Domain Spells , Mind Magic , Skills Expertise |
 | 5 | Knowledge Domain Spells (expanded) |
 | 6 | Unfettered Mind |
 | 7 | Knowledge Domain Spells (expanded) |
@@ -45,7 +45,7 @@ This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 
 
 *Your god's first gift is understanding. Everything else follows from there.*
 
-At Level 1, before you even choose spells, you gain proficiency in two languages and proficiency in two of the following skills: **Arcana · History · Nature · Religion**.
+At Level 1, before you even choose spells, you gain proficiency in two languages and proficiency in two of the following skills: **Arcana , History , Nature , Religion**.
 
 More importantly, you gain **Expertise** in those same two skills — doubling your proficiency bonus on those checks.
 
@@ -61,10 +61,10 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Calm Emotions · Detect Thoughts · Mind Spike · Command · Sleep |
-| 5 | Counterspell · Blink · Speak with Dead |
-| 7 | Banishment · Confusion |
-| 9 | Dominate Person · Synaptic Static |
+| 3 | Calm Emotions , Detect Thoughts , Mind Spike , Command , Sleep |
+| 5 | Counterspell , Blink , Speak with Dead |
+| 7 | Banishment , Confusion |
+| 9 | Dominate Person , Synaptic Static |
 
 > **12 spells total** — and two of them, **Mind Spike** and **Synaptic Static**, are exclusive to this Domain. No other Cleric subclass gets access to them as Domain spells.
 
@@ -124,4 +124,4 @@ The Knowledge Domain is a **psychic controller and skill powerhouse** that rewar
 
 ---
 
-**[[Cleric]]** · [[Apocalypse Domain]] · [[Astral Domain]] · [[Death Domain]] · [[Grave Domain]] · [[Knowledge Domain]] · [[Life Domain]] · [[Light Domain]] · [[Mind Domain]] · [[Nature Domain]] · [[Tempest Domain]] · [[Trickery Domain]] · [[War Domain]]
+**[[Cleric]]** , [[Apocalypse Domain]] , [[Astral Domain]] , [[Death Domain]] , [[Grave Domain]] , [[Knowledge Domain]] , [[Life Domain]] , [[Light Domain]] , [[Mind Domain]] , [[Nature Domain]] , [[Tempest Domain]] , [[Trickery Domain]] , [[War Domain]]

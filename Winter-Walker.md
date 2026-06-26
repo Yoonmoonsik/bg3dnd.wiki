@@ -1,4 +1,4 @@
-![Winter Walker Banner](banners/winter-walker-banner.svg)
+﻿![Winter Walker Banner](banners/winter-walker-banner.svg)
 
 ---
 
@@ -18,7 +18,7 @@ The Winter Walker is a **Ranger subclass** built around Cold damage identity and
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Frigid Explorer · Hunter's Rime · Winter Walker Spells |
+| 3 | Frigid Explorer , Hunter's Rime , Winter Walker Spells |
 | 7 | Fortifying Soul |
 | 11 | Chilling Retribution |
 
@@ -69,4 +69,4 @@ Chilling Retribution at Level 11 is the subclass's premium defensive tool: a Rea
 
 ---
 
-**[[Ranger]]** · [[Beast Master]] · [[Fey Wanderer]] · [[Gloom Stalker]] · [[Hollow Warden]] · [[Hunter]] · [[Swarm Keeper]] · [[Winter Walker]]
+**[[Ranger]]** , [[Beast Master]] , [[Fey Wanderer]] , [[Gloom Stalker]] , [[Hollow Warden]] , [[Hunter]] , [[Swarm Keeper]] , [[Winter Walker]]

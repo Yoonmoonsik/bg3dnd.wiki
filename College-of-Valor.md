@@ -1,4 +1,4 @@
-![College of Valor Banner](banners/college-of-valor-banner.svg)
+﻿![College of Valor Banner](banners/college-of-valor-banner.svg)
 
 ---
 
@@ -18,8 +18,8 @@ The College of Valor is a **Bard subclass** that turns the Bard into a martial s
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Combat Inspiration · Martial Training |
-| 6 | Extra Attack · War Magic |
+| 3 | Combat Inspiration , Martial Training |
+| 6 | Extra Attack , War Magic |
 
 ---
 
@@ -54,4 +54,4 @@ War Magic at Level 6 creates an attack-and-cantrip turn: when you take the Attac
 
 ---
 
-**[[Bard]]** · [[College of Dance]] · [[College of Glamour]] · [[College of Lore]] · [[College of Moon]] · [[College of Swords]] · [[College of Valor]]
+**[[Bard]]** , [[College of Dance]] , [[College of Glamour]] , [[College of Lore]] , [[College of Moon]] , [[College of Swords]] , [[College of Valor]]

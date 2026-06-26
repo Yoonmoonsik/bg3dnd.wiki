@@ -1,4 +1,4 @@
-![Devourer Guild Banner](banners/devourer-guild-banner.svg)
+﻿![Devourer Guild Banner](banners/devourer-guild-banner.svg)
 
 ---
 
@@ -54,4 +54,4 @@ Gnawing Hunger at Level 10 turns every successful melee attack into 6 Temporary 
 
 ---
 
-**[[Monster Hunter]]** · [[Carver Guild]] · [[Devourer Guild]] · [[Occultist Guild]]
+**[[Monster Hunter]]** , [[Carver Guild]] , [[Devourer Guild]] , [[Occultist Guild]]

@@ -1,4 +1,4 @@
-![Beast Master Banner](banners/beast-master-banner.svg)
+﻿![Beast Master Banner](banners/beast-master-banner.svg)
 
 ---
 
@@ -60,4 +60,4 @@ Exceptional Training at Level 7 removes the need to spend a Bonus Action command
 
 ---
 
-**[[Ranger]]** · [[Beast Master]] · [[Fey Wanderer]] · [[Gloom Stalker]] · [[Hollow Warden]] · [[Hunter]] · [[Swarm Keeper]] · [[Winter Walker]]
+**[[Ranger]]** , [[Beast Master]] , [[Fey Wanderer]] , [[Gloom Stalker]] , [[Hollow Warden]] , [[Hunter]] , [[Swarm Keeper]] , [[Winter Walker]]

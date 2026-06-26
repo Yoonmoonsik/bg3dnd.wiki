@@ -1,4 +1,4 @@
-![Aberrant Sorcery Banner](banners/aberrant-sorcery-banner.svg)
+﻿![Aberrant Sorcery Banner](banners/aberrant-sorcery-banner.svg)
 
 ---
 
@@ -20,7 +20,7 @@ The Aberrant Sorcery is a **Sorcerer subclass** born from exposure to Far Realm 
 | LEVEL | FEATURE |
 |---|---|
 | 3 | Psionic Spells |
-| 6 | Psionic Sorcery · Psychic Defenses |
+| 6 | Psionic Sorcery , Psychic Defenses |
 
 ---
 
@@ -31,7 +31,7 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 
 | SORCERER LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Mind Sliver · Arms of Hadar · Dissonant Whispers · Calm Emotions · Detect Thoughts |
+| 3 | Mind Sliver , Arms of Hadar , Dissonant Whispers , Calm Emotions , Detect Thoughts |
 | 5 | Hunger of Hadar |
 | 7 | Evard's Black Tentacles |
 | 9 | Telekinesis |
@@ -60,4 +60,4 @@ The silent casting mechanic has particular value in BG3's social and stealth enc
 
 ---
 
-**[[Sorcerer]]** · [[Aberrant Sorcery]] · [[Clockwork Sorcery]] · [[Draconic Sorcery]] · [[Frost Sorcery]] · [[Shadow Magic]] · [[Spellfire Sorcery]] · [[Storm Sorcery]] · [[Wild Magic Sorcery]]
+**[[Sorcerer]]** , [[Aberrant Sorcery]] , [[Clockwork Sorcery]] , [[Draconic Sorcery]] , [[Frost Sorcery]] , [[Shadow Magic]] , [[Spellfire Sorcery]] , [[Storm Sorcery]] , [[Wild Magic Sorcery]]

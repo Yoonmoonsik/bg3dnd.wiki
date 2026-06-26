@@ -1,4 +1,4 @@
-![Fey Wanderer Banner](banners/fey-wanderer-banner.svg)
+﻿![Fey Wanderer Banner](banners/fey-wanderer-banner.svg)
 
 ---
 
@@ -18,7 +18,7 @@ The Fey Wanderer is a **Ranger subclass** that channels Feywild magic into weapo
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Dreadful Strikes · Fey Wanderer Spells · Otherworldly Glamour |
+| 3 | Dreadful Strikes , Fey Wanderer Spells , Otherworldly Glamour |
 | 7 | Beguiling Twist |
 | 11 | Misty Wanderer |
 
@@ -39,7 +39,7 @@ Your connection to the Feywild ensures you always have certain spells prepared.
 **Otherworldly Glamour**
 Whenever you make a Charisma check, you gain a bonus to the check equal to your Wisdom modifier.
 
-*Applies to: Deception · Intimidation · Performance · Persuasion*
+*Applies to: Deception , Intimidation , Performance , Persuasion*
 
 ---
 
@@ -69,4 +69,4 @@ Misty Wanderer at Level 11 gives free teleportation equal to Wisdom modifier —
 
 ---
 
-**[[Ranger]]** · [[Beast Master]] · [[Fey Wanderer]] · [[Gloom Stalker]] · [[Hollow Warden]] · [[Hunter]] · [[Swarm Keeper]] · [[Winter Walker]]
+**[[Ranger]]** , [[Beast Master]] , [[Fey Wanderer]] , [[Gloom Stalker]] , [[Hollow Warden]] , [[Hunter]] , [[Swarm Keeper]] , [[Winter Walker]]

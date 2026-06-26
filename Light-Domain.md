@@ -28,7 +28,7 @@ The 5.5e rework gives the Light Domain a fixed Warding Flare scaling system that
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Light Domain Spells · Warding Flare · Radiance of the Dawn |
+| 3 | Light Domain Spells , Warding Flare , Radiance of the Dawn |
 | 5 | Light Domain Spells (expanded) |
 | 6 | Improved Warding Flare |
 | 7 | Light Domain Spells (expanded) |
@@ -44,10 +44,10 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Scorching Ray · See Invisibility · Burning Hands · Faerie Fire · Radiance of the Dawn |
-| 5 | Daylight · Fireball |
-| 7 | Guardian of Faith · Wall of Fire |
-| 9 | Flame Strike · Destructive Wave |
+| 3 | Scorching Ray , See Invisibility , Burning Hands , Faerie Fire , Radiance of the Dawn |
+| 5 | Daylight , Fireball |
+| 7 | Guardian of Faith , Wall of Fire |
+| 9 | Flame Strike , Destructive Wave |
 
 > **10 spells total** — the most damage-focused Domain spell list in the mod. At Level 9, **Flame Strike** and **Destructive Wave** are always prepared. The Light Domain Cleric has more fire and radiant damage options than any other Cleric subclass.
 
@@ -126,4 +126,4 @@ The Light Domain is a **radiant damage dealer with a reaction-based defensive sy
 
 ---
 
-**[[Cleric]]** · [[Apocalypse Domain]] · [[Astral Domain]] · [[Death Domain]] · [[Grave Domain]] · [[Knowledge Domain]] · [[Life Domain]] · [[Light Domain]] · [[Mind Domain]] · [[Nature Domain]] · [[Tempest Domain]] · [[Trickery Domain]] · [[War Domain]]
+**[[Cleric]]** , [[Apocalypse Domain]] , [[Astral Domain]] , [[Death Domain]] , [[Grave Domain]] , [[Knowledge Domain]] , [[Life Domain]] , [[Light Domain]] , [[Mind Domain]] , [[Nature Domain]] , [[Tempest Domain]] , [[Trickery Domain]] , [[War Domain]]

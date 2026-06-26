@@ -1,4 +1,4 @@
-![College of Moon Banner](banners/college-of-moon-banner.svg)
+﻿![College of Moon Banner](banners/college-of-moon-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The College of Moon is a **Bard subclass** that channels primal lunar energy —
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Moon's Inspiration · Primal Lore |
+| 3 | Moon's Inspiration , Primal Lore |
 | 6 | Blessings of Moonlight |
 
 ---
@@ -59,4 +59,4 @@ Lunar Vitality amplifies healing spells — spend a Bardic Inspiration die when 
 
 ---
 
-**[[Bard]]** · [[College of Dance]] · [[College of Glamour]] · [[College of Lore]] · [[College of Moon]] · [[College of Swords]] · [[College of Valor]]
+**[[Bard]]** , [[College of Dance]] , [[College of Glamour]] , [[College of Lore]] , [[College of Moon]] , [[College of Swords]] , [[College of Valor]]

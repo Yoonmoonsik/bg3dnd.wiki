@@ -1,4 +1,4 @@
-![Carver Guild Banner](banners/carver-guild-banner.svg)
+﻿![Carver Guild Banner](banners/carver-guild-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Carver Guild is a **Monster Hunter subclass** representing the oldest tradit
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Equipped for Battle · Close Quarters |
+| 3 | Equipped for Battle , Close Quarters |
 | 7 | True Grit |
 | 10 | Terrorize the Terrors |
 
@@ -57,4 +57,4 @@ True Grit at Level 7 pairs naturally with the base class's Studied Response: you
 
 ---
 
-**[[Monster Hunter]]** · [[Carver Guild]] · [[Devourer Guild]] · [[Occultist Guild]]
+**[[Monster Hunter]]** , [[Carver Guild]] , [[Devourer Guild]] , [[Occultist Guild]]

@@ -1,4 +1,4 @@
-![Cavalier Banner](banners/cavalier-banner.svg)
+﻿![Cavalier Banner](banners/cavalier-banner.svg)
 
 ---
 
@@ -18,7 +18,7 @@ The Cavalier is a **Fighter subclass** built around mounted combat and martial m
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Bonus Proficiency · Born to the Saddle · Unwavering Mark |
+| 3 | Bonus Proficiency , Born to the Saddle , Unwavering Mark |
 | 7 | Warding Maneuver |
 | 10 | Hold the Line |
 
@@ -65,4 +65,4 @@ Warding Maneuver at Level 7 is a reliable reaction: a 1d8 AC roll averages 4.5, 
 
 ---
 
-**[[Fighter]]** · [[Arcane Archer]] · [[Banneret]] · [[Battle Master]] · [[Cavalier]] · [[Champion]] · [[Eldritch Knight]] · [[Psi Warrior]] · [[Rune Knight]] · [[Viking]]
+**[[Fighter]]** , [[Arcane Archer]] , [[Banneret]] , [[Battle Master]] , [[Cavalier]] , [[Champion]] , [[Eldritch Knight]] , [[Psi Warrior]] , [[Rune Knight]] , [[Viking]]

@@ -1,4 +1,4 @@
-# ![12_spells_items](banners/12_spells_items.svg)
+﻿# ![12_spells_items](banners/12_spells_items.svg)
 
 Over **60 new and revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
@@ -121,4 +121,4 @@ Firearms are **exclusive to the Gunslinger class** and cannot be used effectivel
 
 ---
 
-← [[Backgrounds]] · [[Localization and Compatibility]] →
+← [[Backgrounds]] , [[Localization and Compatibility]] →

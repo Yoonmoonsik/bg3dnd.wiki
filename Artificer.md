@@ -25,7 +25,7 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 2 | Spellcasting · Replicate Magic Item |
+| 2 | Spellcasting , Replicate Magic Item |
 | 3 | Artificer Specialist |
 | 4 | Ability Score Improvement |
 | 6 | Magic Item Tinker |
@@ -85,10 +85,10 @@ Your growing mastery over infusions and arcane craftsmanship deepens your well o
 
 Your Specialist is chosen at **Level 3** and defines your Artificer's approach to magical invention.
 
-- [[Alchemist]] — Experimental Elixir · Alchemical Savant · Restorative Reagents
-- [[Armorer]] — Arcane Armor · Armor Model · Extra Attack (Level 5) · Improved Armorer
-- [[Artillerist]] — Eldritch Cannon · Arcane Firearm · Explosive Cannon
-- [[Battle Smith]] — Battle Ready · Steel Defender · Extra Attack (Level 5) · Arcane Jolt
+- [[Alchemist]] — Experimental Elixir , Alchemical Savant , Restorative Reagents
+- [[Armorer]] — Arcane Armor , Armor Model , Extra Attack (Level 5) , Improved Armorer
+- [[Artillerist]] — Eldritch Cannon , Arcane Firearm , Explosive Cannon
+- [[Battle Smith]] — Battle Ready , Steel Defender , Extra Attack (Level 5) , Arcane Jolt
 
 ![Artificer Divider](banners/artificer-divider.svg)
 
@@ -106,4 +106,4 @@ Subclass defines the combat identity:
 
 ---
 
-**[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]
+**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]

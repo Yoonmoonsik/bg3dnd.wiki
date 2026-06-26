@@ -1,4 +1,4 @@
-![Shadowmaster Banner](banners/illrigger-subclass.svg)
+﻿![Shadowmaster Banner](banners/illrigger-subclass.svg)
 
 ---
 
@@ -20,7 +20,7 @@ The Shadowmaster's Interdict becomes a Shadow Mark — a designation that strips
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Marked for Death · Strike from the Dark · No Escape |
+| 3 | Marked for Death , Strike from the Dark , No Escape |
 | 7 | Hell's Assassin |
 | 11 | Umbral Killer |
 
@@ -94,4 +94,4 @@ The Shadowmaster is a **single-target elimination specialist** that locks down i
 
 ---
 
-**[[Illrigger]]** · [[Hellspeaker]] · [[Painkiller]] · [[Sanguine Knight]] · [[Shadowmaster]]
+**[[Illrigger]]** , [[Hellspeaker]] , [[Painkiller]] , [[Sanguine Knight]] , [[Shadowmaster]]

@@ -30,8 +30,8 @@ The Kensei is the Monk subclass for players who want to fight with a blade and s
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Kensei Weapons · Agile Parry · Kensei's Shot |
-| 6 | Magic Kensei Weapons · Deft Strike |
+| 3 | Kensei Weapons , Agile Parry , Kensei's Shot |
+| 6 | Magic Kensei Weapons , Deft Strike |
 | 11 | Sharpen the Blade |
 
 ![Kensei Divider](banners/kensei-divider.svg)
@@ -48,7 +48,7 @@ At Level 3, you designate specific weapons as your **Kensei weapons**. These wea
 - They benefit from Kensei-specific abilities unavailable to other weapons
 
 Compatible weapon types for Kensei designation:
-`Dagger · Longsword · Rapier · Scimitar · Shortsword · Sickle`
+`Dagger , Longsword , Rapier , Scimitar , Shortsword , Sickle`
 
 > *The Kensei weapon list covers the primary one-handed precision weapons. A Rapier Kensei and a Longsword Kensei have meaningfully different damage profiles — d8 vs d8, but with different reach and mastery properties.*
 
@@ -120,7 +120,7 @@ As a **Bonus Action**, spend **1-3 Ki Points** to apply `SHARPEN_THE_BLADE` to y
 UseCosts: BonusActionPoint:1;KiPoint:1 (up to 3)
 Duration: 10 turns
 Target: Must be wielding a valid Kensei weapon
-Valid weapons: Dagger · Longsword · Rapier · Scimitar · Shortsword · Sickle
+Valid weapons: Dagger , Longsword , Rapier , Scimitar , Shortsword , Sickle
 ```
 
 The number of Ki Points spent determines the bonus:
@@ -151,4 +151,4 @@ The Way of the Kensei is a **precision weapon striker** that combines the Monk's
 
 ---
 
-**[[Monk]]** · [[Way of Mercy]] · [[Way of the Four Elements]] · [[Way of the Kensei]] · [[Way of the Open Hand]]
+**[[Monk]]** , [[Way of Mercy]] , [[Way of the Four Elements]] , [[Way of the Kensei]] , [[Way of the Open Hand]]

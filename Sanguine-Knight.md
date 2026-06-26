@@ -1,4 +1,4 @@
-![Sanguine Knight Banner](banners/illrigger-subclass.svg)
+﻿![Sanguine Knight Banner](banners/illrigger-subclass.svg)
 
 ---
 
@@ -20,7 +20,7 @@ Every wound dealt and received becomes fuel. Every kill restores. Every ally's s
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Sutekh's Blessing · Exsanguinate · Embolden Allies |
+| 3 | Sutekh's Blessing , Exsanguinate , Embolden Allies |
 | 7 | Blood for Blood |
 | 11 | Bloodstroke |
 
@@ -89,4 +89,4 @@ The Sanguine Knight is a **self-sustaining frontliner** that becomes progressive
 
 ---
 
-**[[Illrigger]]** · [[Hellspeaker]] · [[Painkiller]] · [[Sanguine Knight]] · [[Shadowmaster]]
+**[[Illrigger]]** , [[Hellspeaker]] , [[Painkiller]] , [[Sanguine Knight]] , [[Shadowmaster]]

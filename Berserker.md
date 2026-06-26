@@ -1,4 +1,4 @@
-![Berserker Banner](banners/berserker-banner.svg)
+﻿![Berserker Banner](banners/berserker-banner.svg)
 
 ---
 
@@ -53,4 +53,4 @@ Mindless Rage at Level 6 closes a key Barbarian vulnerability — mind control a
 
 ---
 
-**[[Barbarian]]** · [[Berserker]] · [[Shadow Gnawer]] · [[World Tree]] · [[Zealot]]
+**[[Barbarian]]** , [[Berserker]] , [[Shadow Gnawer]] , [[World Tree]] , [[Zealot]]

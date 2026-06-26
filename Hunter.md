@@ -1,4 +1,4 @@
-![Hunter Banner](banners/hunter-banner.svg)
+﻿![Hunter Banner](banners/hunter-banner.svg)
 
 ---
 
@@ -75,4 +75,4 @@ Superior Hunter's Prey at Level 11 turns Hunter's Mark into a chain: hit the mar
 
 ---
 
-**[[Ranger]]** · [[Beast Master]] · [[Fey Wanderer]] · [[Gloom Stalker]] · [[Hollow Warden]] · [[Hunter]] · [[Swarm Keeper]] · [[Winter Walker]]
+**[[Ranger]]** , [[Beast Master]] , [[Fey Wanderer]] , [[Gloom Stalker]] , [[Hollow Warden]] , [[Hunter]] , [[Swarm Keeper]] , [[Winter Walker]]

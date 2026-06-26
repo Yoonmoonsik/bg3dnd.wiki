@@ -1,4 +1,4 @@
-![Swashbuckler Banner](banners/swashbuckler-banner.svg)
+﻿![Swashbuckler Banner](banners/swashbuckler-banner.svg)
 
 ---
 
@@ -18,7 +18,7 @@ The Swashbuckler is a **Rogue subclass** built around Charisma, solo combat, and
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Fancy Footwork · Rakish Audacity |
+| 3 | Fancy Footwork , Rakish Audacity |
 | 9 | Panache |
 
 ---
@@ -58,4 +58,4 @@ Panache at Level 9 converts Charisma into a battlefield control tool. Against a 
 
 ---
 
-**[[Rogue]]** · [[Arcane Trickster]] · [[Assassin]] · [[Highway Rider]] · [[Scion of the Three]] · [[Soulknife]] · [[Swashbuckler]] · [[Thief]]
+**[[Rogue]]** , [[Arcane Trickster]] , [[Assassin]] , [[Highway Rider]] , [[Scion of the Three]] , [[Soulknife]] , [[Swashbuckler]] , [[Thief]]

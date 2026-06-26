@@ -1,4 +1,4 @@
-![Circle of the Sea Banner](banners/circle-of-the-sea-banner.svg)
+﻿![Circle of the Sea Banner](banners/circle-of-the-sea-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Circle of the Sea is a **Druid subclass** that channels ocean storms as a co
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Circle of the Sea Spells · Wrath of the Sea |
+| 3 | Circle of the Sea Spells , Wrath of the Sea |
 | 6 | Aquatic Affinity |
 | 10 | Stormborn |
 
@@ -30,7 +30,7 @@ The Circle of the Sea is a **Druid subclass** that channels ocean storms as a co
 **Circle of the Sea Spells**
 Your connection to the sea ensures you always have certain spells prepared.
 
-*Level 3:* Ray of Frost (cantrip) · Fog Cloud · Thunderwave · Gust of Wind · Shatter  
+*Level 3:* Ray of Frost (cantrip) , Fog Cloud , Thunderwave , Gust of Wind , Shatter  
 *Level 5:* Lightning Bolt  
 *Level 7:* Ice Storm  
 *Level 9:* Hold Monster
@@ -66,4 +66,4 @@ This subclass pairs well with Potent Spellcasting from Elemental Fury at Level 7
 
 ---
 
-**[[Druid]]** · [[Circle of Dragons]] · [[Circle of Dreams]] · [[Circle of the Land]] · [[Circle of the Moon]] · [[Circle of the Sea]] · [[Circle of the Spores]] · [[Circle of the Stars]] · [[Circle of the Unbroken]]
+**[[Druid]]** , [[Circle of Dragons]] , [[Circle of Dreams]] , [[Circle of the Land]] , [[Circle of the Moon]] , [[Circle of the Sea]] , [[Circle of the Spores]] , [[Circle of the Stars]] , [[Circle of the Unbroken]]

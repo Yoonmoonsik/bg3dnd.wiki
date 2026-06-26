@@ -1,4 +1,4 @@
-![Artillerist Banner](banners/artillerist-banner.svg)
+﻿![Artillerist Banner](banners/artillerist-banner.svg)
 
 ---
 
@@ -18,7 +18,7 @@ The Artillerist is an **Artificer Specialist** that deploys magical artillery �
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Artillerist Spells · Eldritch Cannon |
+| 3 | Artillerist Spells , Eldritch Cannon |
 | 5 | Arcane Firearm |
 | 9 | Explosive Cannon |
 
@@ -31,9 +31,9 @@ When you reach certain Artificer levels, you always have specific spells prepare
 
 | ARTIFICER LEVEL | SPELLS |
 |---|---|
-| 3 | Shield · Thunderwave |
-| 5 | Scorching Ray · Shatter |
-| 9 | Fireball · Conjure Barrage |
+| 3 | Shield , Thunderwave |
+| 5 | Scorching Ray , Shatter |
+| 9 | Fireball , Conjure Barrage |
 
 You also gain proficiency with **Hand Crossbows**, **Heavy Crossbows**, and the **Firearm Expert** passive.
 
@@ -68,4 +68,4 @@ What defines the Artillerist:
 
 ---
 
-**[[Artificer]]** · [[Alchemist]] · [[Armorer]] · [[Artillerist]] · [[Battle Smith]]
+**[[Artificer]]** , [[Alchemist]] , [[Armorer]] , [[Artillerist]] , [[Battle Smith]]

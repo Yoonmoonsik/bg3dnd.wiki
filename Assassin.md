@@ -1,4 +1,4 @@
-![Assassin Banner](banners/assassin-banner.svg)
+﻿![Assassin Banner](banners/assassin-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Assassin is a **Rogue subclass** built around Initiative, ambush, and disgui
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Assassinate · Assassin's Tools |
+| 3 | Assassinate , Assassin's Tools |
 | 9 | Roving Aim |
 
 ---
@@ -58,4 +58,4 @@ Assassin's Tools supports non-combat applications: Disguise Self for infiltratio
 
 ---
 
-**[[Rogue]]** · [[Arcane Trickster]] · [[Assassin]] · [[Highway Rider]] · [[Scion of the Three]] · [[Soulknife]] · [[Swashbuckler]] · [[Thief]]
+**[[Rogue]]** , [[Arcane Trickster]] , [[Assassin]] , [[Highway Rider]] , [[Scion of the Three]] , [[Soulknife]] , [[Swashbuckler]] , [[Thief]]

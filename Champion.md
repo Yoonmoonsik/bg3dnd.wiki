@@ -1,4 +1,4 @@
-![Champion Banner](banners/champion-banner.svg)
+﻿![Champion Banner](banners/champion-banner.svg)
 
 ---
 
@@ -18,7 +18,7 @@ The Champion is a **Fighter subclass** built around critical hits and athletic e
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Improved Critical · Remarkable Athlete |
+| 3 | Improved Critical , Remarkable Athlete |
 | 7 | Additional Fighting Style |
 | 10 | Heroic Warrior |
 
@@ -64,4 +64,4 @@ Additional Fighting Style at Level 7 doubles the passive bonuses from the Fighti
 
 ---
 
-**[[Fighter]]** · [[Arcane Archer]] · [[Banneret]] · [[Battle Master]] · [[Cavalier]] · [[Champion]] · [[Eldritch Knight]] · [[Psi Warrior]] · [[Rune Knight]] · [[Viking]]
+**[[Fighter]]** , [[Arcane Archer]] , [[Banneret]] , [[Battle Master]] , [[Cavalier]] , [[Champion]] , [[Eldritch Knight]] , [[Psi Warrior]] , [[Rune Knight]] , [[Viking]]

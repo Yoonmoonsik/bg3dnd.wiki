@@ -1,4 +1,4 @@
-![Hollow Warden Banner](banners/hollow-warden-banner.svg)
+﻿![Hollow Warden Banner](banners/hollow-warden-banner.svg)
 
 ---
 
@@ -18,7 +18,7 @@ The Hollow Warden is a **Ranger subclass** that draws power from ancient eldritc
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Hollow Warden Spells · Wrath of the Wild |
+| 3 | Hollow Warden Spells , Wrath of the Wild |
 | 7 | Hungering Might |
 | 11 | Rot and Violence |
 
@@ -66,4 +66,4 @@ Rot and Violence at Level 11 creates a Frightened damage synergy: apply Frighten
 
 ---
 
-**[[Ranger]]** · [[Beast Master]] · [[Fey Wanderer]] · [[Gloom Stalker]] · [[Hollow Warden]] · [[Hunter]] · [[Swarm Keeper]] · [[Winter Walker]]
+**[[Ranger]]** , [[Beast Master]] , [[Fey Wanderer]] , [[Gloom Stalker]] , [[Hollow Warden]] , [[Hunter]] , [[Swarm Keeper]] , [[Winter Walker]]

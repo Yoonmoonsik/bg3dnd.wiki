@@ -25,8 +25,8 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Innate Sorcery · Spellcasting |
-| 2 | Font of Magic · Metamagic |
+| 1 | Innate Sorcery , Spellcasting |
+| 2 | Font of Magic , Metamagic |
 | 3 | Sorcerous Origin |
 | 5 | Sorcerous Restoration |
 | 7 | Sorcery Incarnate |
@@ -83,14 +83,14 @@ If you have no uses of Innate Sorcery left, you can use it if you spend 2 Sorcer
 
 Your Origin is chosen at **Level 3** and defines the magical heritage that shaped your power.
 
-- [[Aberrant Sorcery]] — Psionic Spells · Psionic Sorcery · Psychic Defenses
-- [[Clockwork Sorcery]] — Clockwork Spells · Restore Balance · Bastion of Law
-- [[Draconic Sorcery]] — Draconic Resilience · Elemental Affinity · Dragon Wings
-- [[Frost Sorcery]] — Create Ice · Frozen Body · Cold-Hearted
-- [[Shadow Magic]] — Shadow Spells · Power of Shadow · Beasts of Ill Omen
-- [[Spellfire Sorcery]] — Spellfire Burst · Spellfire Spells · Absorb Spells
-- [[Storm Sorcery]] — Tempestuous Magic · Heart of the Storm · Storm's Fury
-- [[Wild Magic Sorcery]] — Wild Magic Surge · Tides of Chaos · Bend Luck · Controlled Chaos
+- [[Aberrant Sorcery]] — Psionic Spells , Psionic Sorcery , Psychic Defenses
+- [[Clockwork Sorcery]] — Clockwork Spells , Restore Balance , Bastion of Law
+- [[Draconic Sorcery]] — Draconic Resilience , Elemental Affinity , Dragon Wings
+- [[Frost Sorcery]] — Create Ice , Frozen Body , Cold-Hearted
+- [[Shadow Magic]] — Shadow Spells , Power of Shadow , Beasts of Ill Omen
+- [[Spellfire Sorcery]] — Spellfire Burst , Spellfire Spells , Absorb Spells
+- [[Storm Sorcery]] — Tempestuous Magic , Heart of the Storm , Storm's Fury
+- [[Wild Magic Sorcery]] — Wild Magic Surge , Tides of Chaos , Bend Luck , Controlled Chaos
 
 ![Sorcerer Divider](banners/sorcerer-divider.svg)
 
@@ -111,4 +111,4 @@ Subclass defines the secondary identity:
 - **Storm** — Lightning/Thunder identity with mobility and reactive damage
 
 
-**[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]
+**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]

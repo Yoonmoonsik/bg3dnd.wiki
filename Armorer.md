@@ -1,4 +1,4 @@
-![Armorer Banner](banners/armorer-banner.svg)
+﻿![Armorer Banner](banners/armorer-banner.svg)
 
 ---
 
@@ -18,7 +18,7 @@ The Armorer is an **Artificer Specialist** that integrates arcane power into hea
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Armorer Spells · Arcane Armor · Armor Model |
+| 3 | Armorer Spells , Arcane Armor , Armor Model |
 | 5 | Extra Attack |
 | 9 | Improved Armorer |
 
@@ -31,9 +31,9 @@ When you reach certain Artificer levels, you always have specific spells prepare
 
 | ARTIFICER LEVEL | SPELLS |
 |---|---|
-| 3 | Magic Missile · Thunderwave |
-| 5 | Mirror Image · Shatter |
-| 9 | Hypnotic Pattern · Lightning Bolt |
+| 3 | Magic Missile , Thunderwave |
+| 5 | Mirror Image , Shatter |
+| 9 | Hypnotic Pattern , Lightning Bolt |
 
 **Arcane Armor**
 If the armor normally has a Strength requirement, the Arcane Armor lacks this requirement for you.
@@ -71,4 +71,4 @@ What defines the Armorer:
 
 ---
 
-**[[Artificer]]** · [[Alchemist]] · [[Armorer]] · [[Artillerist]] · [[Battle Smith]]
+**[[Artificer]]** , [[Alchemist]] , [[Armorer]] , [[Artillerist]] , [[Battle Smith]]

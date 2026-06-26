@@ -1,4 +1,4 @@
-![Evoker Banner](banners/evoker-banner.svg)
+﻿![Evoker Banner](banners/evoker-banner.svg)
 
 ---
 
@@ -58,4 +58,4 @@ Empowered Evocation at Level 10 adds Intelligence modifier to one Evocation dama
 
 ---
 
-**[[Wizard]]** · [[Abjurer]] · [[Bladesinger]] · [[Conjurer]] · [[Diviner]] · [[Enchanter]] · [[Evoker]] · [[Illusionist]] · [[Necromancer]] · [[Transmuter]]
+**[[Wizard]]** , [[Abjurer]] , [[Bladesinger]] , [[Conjurer]] , [[Diviner]] , [[Enchanter]] , [[Evoker]] , [[Illusionist]] , [[Necromancer]] , [[Transmuter]]

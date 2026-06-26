@@ -1,4 +1,4 @@
-![Transmuter Banner](banners/transmuter-banner.svg)
+﻿![Transmuter Banner](banners/transmuter-banner.svg)
 
 ---
 
@@ -70,4 +70,4 @@ The tradeoff is that you destroy your Transmuter's Stone on use, resetting to a 
 
 ---
 
-**[[Wizard]]** · [[Abjurer]] · [[Bladesinger]] · [[Conjurer]] · [[Diviner]] · [[Enchanter]] · [[Evoker]] · [[Illusionist]] · [[Necromancer]] · [[Transmuter]]
+**[[Wizard]]** , [[Abjurer]] , [[Bladesinger]] , [[Conjurer]] , [[Diviner]] , [[Enchanter]] , [[Evoker]] , [[Illusionist]] , [[Necromancer]] , [[Transmuter]]

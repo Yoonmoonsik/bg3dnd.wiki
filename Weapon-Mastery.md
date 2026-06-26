@@ -1,4 +1,4 @@
-## ![08_weapon_mastery](banners/08_weapon_mastery.svg)
+﻿## ![08_weapon_mastery](banners/08_weapon_mastery.svg)
 
 Every martial character now has access to **Weapon Mastery** — a set of special properties tied to specific weapon types that add a new layer of tactical decision-making to every encounter.
 
@@ -51,4 +51,4 @@ This adds a layer of **pre-combat decision making** — do you want Cleave for c
 
 ---
 
-← [[Classes]] · [[Feats]] →
+← [[Classes]] , [[Feats]] →

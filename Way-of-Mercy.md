@@ -29,7 +29,7 @@ This is the only Monk subclass in the mod that **actively supports allies** with
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Hand of Harm · Hand of Healing · Implements of Mercy |
+| 3 | Hand of Harm , Hand of Healing , Implements of Mercy |
 | 6 | Physician's Touch |
 | 11 | Flurry of Healing and Harm |
 
@@ -124,4 +124,4 @@ The Way of Mercy is a **Ki-economy hybrid** that gives you genuine flexibility e
 
 ---
 
-**[[Monk]]** · [[Way of Mercy]] · [[Way of the Four Elements]] · [[Way of the Kensei]] · [[Way of the Open Hand]]
+**[[Monk]]** , [[Way of Mercy]] , [[Way of the Four Elements]] , [[Way of the Kensei]] , [[Way of the Open Hand]]

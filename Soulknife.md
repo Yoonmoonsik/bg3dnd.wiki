@@ -1,4 +1,4 @@
-![Soulknife Banner](banners/soulknife-banner.svg)
+﻿![Soulknife Banner](banners/soulknife-banner.svg)
 
 ---
 
@@ -18,8 +18,8 @@ The Soulknife is a **Rogue subclass** built around Psionic Energy Dice — a res
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Psionic Power · Psi-Bolstered Knack · Homing Strikes · Psychic Blades |
-| 9 | Soul Blades: Psychic Teleportation · Soul Blades: Psychic Veil |
+| 3 | Psionic Power , Psi-Bolstered Knack , Homing Strikes , Psychic Blades |
+| 9 | Soul Blades: Psychic Teleportation , Soul Blades: Psychic Veil |
 
 ---
 
@@ -74,4 +74,4 @@ Psychic Teleportation costs a Psionic Die but provides on-demand teleportation a
 
 ---
 
-**[[Rogue]]** · [[Arcane Trickster]] · [[Assassin]] · [[Highway Rider]] · [[Scion of the Three]] · [[Soulknife]] · [[Swashbuckler]] · [[Thief]]
+**[[Rogue]]** , [[Arcane Trickster]] , [[Assassin]] , [[Highway Rider]] , [[Scion of the Three]] , [[Soulknife]] , [[Swashbuckler]] , [[Thief]]

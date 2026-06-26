@@ -1,4 +1,4 @@
-![Abjurer Banner](banners/abjurer-banner.svg)
+﻿![Abjurer Banner](banners/abjurer-banner.svg)
 
 ---
 
@@ -64,4 +64,4 @@ Improved Abjuration at Level 10 makes the Short Rest ward restoration automatic 
 
 ---
 
-**[[Wizard]]** · [[Abjurer]] · [[Bladesinger]] · [[Conjurer]] · [[Diviner]] · [[Enchanter]] · [[Evoker]] · [[Illusionist]] · [[Necromancer]] · [[Transmuter]]
+**[[Wizard]]** , [[Abjurer]] , [[Bladesinger]] , [[Conjurer]] , [[Diviner]] , [[Enchanter]] , [[Evoker]] , [[Illusionist]] , [[Necromancer]] , [[Transmuter]]

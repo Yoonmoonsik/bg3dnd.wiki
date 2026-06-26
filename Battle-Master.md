@@ -1,4 +1,4 @@
-![Battle Master Banner](banners/battle-master-banner.svg)
+﻿![Battle Master Banner](banners/battle-master-banner.svg)
 
 ---
 
@@ -18,7 +18,7 @@ The Battle Master is a **Fighter subclass** built around a library of **Maneuver
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Combat Superiority · Student of War · Know Your Enemy |
+| 3 | Combat Superiority , Student of War , Know Your Enemy |
 | 7 | Improved Combat Superiority (d8 → d8 with 5 dice) |
 | 10 | Improved Combat Superiority (d10) |
 
@@ -83,4 +83,4 @@ At higher levels, Know Your Enemy provides information that informs which maneuv
 
 ---
 
-**[[Fighter]]** · [[Arcane Archer]] · [[Banneret]] · [[Battle Master]] · [[Cavalier]] · [[Champion]] · [[Eldritch Knight]] · [[Psi Warrior]] · [[Rune Knight]] · [[Viking]]
+**[[Fighter]]** , [[Arcane Archer]] , [[Banneret]] , [[Battle Master]] , [[Cavalier]] , [[Champion]] , [[Eldritch Knight]] , [[Psi Warrior]] , [[Rune Knight]] , [[Viking]]

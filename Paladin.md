@@ -25,10 +25,10 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Lay on Hands · Weapon Mastery |
-| 2 | Fighting Style · Paladin's Smite · Spellcasting |
-| 3 | Channel Oath · Sacred Oath |
-| 5 | Extra Attack · Faithful Steed |
+| 1 | Lay on Hands , Weapon Mastery |
+| 2 | Fighting Style , Paladin's Smite , Spellcasting |
+| 3 | Channel Oath , Sacred Oath |
+| 5 | Extra Attack , Faithful Steed |
 | 6 | Aura of Protection |
 | 9 | Abjure Foes |
 | 10 | Aura of Courage |
@@ -97,13 +97,13 @@ Your strikes now carry supernatural power. When you hit a target with an attack 
 
 Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 
-- [[Oath of the Ancients]] — Nature's Wrath · Aura of Warding
-- [[Oath of the Crown]] — Champion Challenge · Turn the Tide
-- [[Oath of Devotion]] — Sacred Weapon · Aura of Devotion
-- [[Oath of Glory]] — Inspiring Glory · Peerless Athlete · Aura of Alacrity
-- [[Oath of the Noble Genies]] — Elemental Smite · Genie Spells · Aura of Elemental Shielding
-- [[Oath of Vengeance]] — Vow of Enmity · Relentless Avenger
-- [[Oathbreaker]] — Control Undead · Dreadful Aspect · Aura of Hate
+- [[Oath of the Ancients]] — Nature's Wrath , Aura of Warding
+- [[Oath of the Crown]] — Champion Challenge , Turn the Tide
+- [[Oath of Devotion]] — Sacred Weapon , Aura of Devotion
+- [[Oath of Glory]] — Inspiring Glory , Peerless Athlete , Aura of Alacrity
+- [[Oath of the Noble Genies]] — Elemental Smite , Genie Spells , Aura of Elemental Shielding
+- [[Oath of Vengeance]] — Vow of Enmity , Relentless Avenger
+- [[Oathbreaker]] — Control Undead , Dreadful Aspect , Aura of Hate
 
 ![Paladin Divider](banners/paladin-divider.svg)
 
@@ -123,4 +123,4 @@ Channel Oath at Level 3 (Short Rest recovery) and the subclass oath features def
 - **Oathbreaker** — necromantic inversion; Aura of Hate adds Charisma to undead and fiend damage
 
 
-**[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]
+**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]

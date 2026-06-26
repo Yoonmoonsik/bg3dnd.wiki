@@ -1,4 +1,4 @@
-![White Hat Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/white-hat-banner.svg)
+﻿![White Hat Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/white-hat-banner.svg)
 
 ---
 
@@ -21,7 +21,7 @@ This archetype trades variance and trickery for **reliability and control** — 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Lay Down the Law · Steely-Eyed |
+| 3 | Lay Down the Law , Steely-Eyed |
 | 6 | Reach for the Skies |
 | 10 | Long Arm of the Law |
 
@@ -79,4 +79,4 @@ The White Hat is a **control-oriented enforcer** that protects allies reactively
 
 ---
 
-**[[Gunslinger]]** · [[High Roller]] · [[Spellslinger]] · [[White Hat]]
+**[[Gunslinger]]** , [[High Roller]] , [[Spellslinger]] , [[White Hat]]

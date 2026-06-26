@@ -1,4 +1,4 @@
-![Oath of the Ancients Banner](banners/oath-of-the-ancients-banner.svg)
+﻿![Oath of the Ancients Banner](banners/oath-of-the-ancients-banner.svg)
 
 ---
 
@@ -18,7 +18,7 @@ The Oath of the Ancients is a **Paladin subclass** that channels ancient nature 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Oath of the Ancients Spells · Nature's Wrath |
+| 3 | Oath of the Ancients Spells , Nature's Wrath |
 | 7 | Aura of Warding |
 
 ---
@@ -28,10 +28,10 @@ The Oath of the Ancients is a **Paladin subclass** that channels ancient nature 
 **Oath of the Ancients Spells**
 Your connection to this divine oath ensures you always have certain spells ready.
 
-*Level 3:* Ensnaring Strike · Speak with Animals  
-*Level 5:* Moonbeam · Misty Step  
-*Level 7:* Plant Growth · Protection from Energy  
-*Level 9:* Ice Storm · Stoneskin
+*Level 3:* Ensnaring Strike , Speak with Animals  
+*Level 5:* Moonbeam , Misty Step  
+*Level 7:* Plant Growth , Protection from Energy  
+*Level 9:* Ice Storm , Stoneskin
 
 **Nature's Wrath**
 As an Action, you can expend one use of your Channel Oath to cause spectral vines to spring up and reach for a creature within 10 feet of you that you can see. The creature must succeed on a Strength or Dexterity saving throw (its choice) or have the Restrained condition for 1 minute. While Restrained by the vines, the creature repeats the saving throw at the end of each of its turns, ending the condition on itself on a success.
@@ -57,4 +57,4 @@ The main tradeoff is that Nature's Wrath requires proximity (10 feet) and target
 
 ---
 
-**[[Paladin]]** · [[Oath of the Ancients]] · [[Oath of the Crown]] · [[Oath of Devotion]] · [[Oath of Glory]] · [[Oath of the Noble Genies]] · [[Oath of Vengeance]] · [[Oathbreaker]]
+**[[Paladin]]** , [[Oath of the Ancients]] , [[Oath of the Crown]] , [[Oath of Devotion]] , [[Oath of Glory]] , [[Oath of the Noble Genies]] , [[Oath of Vengeance]] , [[Oathbreaker]]

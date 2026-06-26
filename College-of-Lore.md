@@ -1,4 +1,4 @@
-![College of Lore Banner](banners/college-of-lore-banner.svg)
+﻿![College of Lore Banner](banners/college-of-lore-banner.svg)
 
 ---
 
@@ -18,7 +18,7 @@ The College of Lore is a **Bard subclass** built around knowledge, versatility, 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Cutting Words · Bonus Proficiencies |
+| 3 | Cutting Words , Bonus Proficiencies |
 | 6 | Magical Discoveries |
 
 ---
@@ -50,4 +50,4 @@ The real payoff is Magical Discoveries at Level 6, which mirrors Magical Secrets
 
 ---
 
-**[[Bard]]** · [[College of Dance]] · [[College of Glamour]] · [[College of Lore]] · [[College of Moon]] · [[College of Swords]] · [[College of Valor]]
+**[[Bard]]** , [[College of Dance]] , [[College of Glamour]] , [[College of Lore]] , [[College of Moon]] , [[College of Swords]] , [[College of Valor]]

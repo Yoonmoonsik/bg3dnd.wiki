@@ -1,4 +1,4 @@
-![Spellslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/spellslinger-banner.svg)
+﻿![Spellslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/spellslinger-banner.svg)
 
 ---
 
@@ -21,7 +21,7 @@ This is the only Gunslinger archetype with real **spellcasting**, and the only o
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Spellcasting · Bang, You're Dead! |
+| 3 | Spellcasting , Bang, You're Dead! |
 | 6 | Spellshot |
 | 10 | Counter-Mage |
 
@@ -86,4 +86,4 @@ The Spellslinger is a **hybrid caster-marksman** that uses Wizard cantrips as bo
 
 ---
 
-**[[Gunslinger]]** · [[High Roller]] · [[Spellslinger]] · [[White Hat]]
+**[[Gunslinger]]** , [[High Roller]] , [[Spellslinger]] , [[White Hat]]

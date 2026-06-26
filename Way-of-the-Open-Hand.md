@@ -108,4 +108,4 @@ The Way of the Open Hand is a **battlefield controller** that turns every Flurry
 
 ---
 
-**[[Monk]]** · [[Way of Mercy]] · [[Way of the Four Elements]] · [[Way of the Kensei]] · [[Way of the Open Hand]]
+**[[Monk]]** , [[Way of Mercy]] , [[Way of the Four Elements]] , [[Way of the Kensei]] , [[Way of the Open Hand]]

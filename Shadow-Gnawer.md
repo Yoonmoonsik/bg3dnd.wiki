@@ -1,4 +1,4 @@
-![Shadow Gnawer Banner](banners/shadow-gnawer-banner.svg)
+﻿![Shadow Gnawer Banner](banners/shadow-gnawer-banner.svg)
 
 ---
 
@@ -57,4 +57,4 @@ Creeping Fog at Level 6 gives the Barbarian something they usually lack: mobilit
 
 ---
 
-**[[Barbarian]]** · [[Berserker]] · [[Shadow Gnawer]] · [[World Tree]] · [[Zealot]]
+**[[Barbarian]]** , [[Berserker]] , [[Shadow Gnawer]] , [[World Tree]] , [[Zealot]]

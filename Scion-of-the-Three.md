@@ -1,4 +1,4 @@
-![Scion of the Three Banner](banners/scion-of-the-three-banner.svg)
+﻿![Scion of the Three Banner](banners/scion-of-the-three-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Scion of the Three is a **Rogue subclass** dedicated to one of the Dead Thre
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Bloodthirst · Dread Allegiance |
+| 3 | Bloodthirst , Dread Allegiance |
 | 9 | Strike Fear |
 
 ---
@@ -61,4 +61,4 @@ Strike Fear at Level 9 creates a persistent Frightened control loop. Apply Terri
 
 ---
 
-**[[Rogue]]** · [[Arcane Trickster]] · [[Assassin]] · [[Highway Rider]] · [[Scion of the Three]] · [[Soulknife]] · [[Swashbuckler]] · [[Thief]]
+**[[Rogue]]** , [[Arcane Trickster]] , [[Assassin]] , [[Highway Rider]] , [[Scion of the Three]] , [[Soulknife]] , [[Swashbuckler]] , [[Thief]]

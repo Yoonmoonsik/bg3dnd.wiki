@@ -25,14 +25,14 @@
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Bardic Inspiration (d6) · Spellcasting |
-| 2 | Expertise · Jack of All Trades |
+| 1 | Bardic Inspiration (d6) , Spellcasting |
+| 2 | Expertise , Jack of All Trades |
 | 3 | Bard College |
 | 4 | Ability Score Improvement |
-| 5 | Font of Inspiration · Bardic Inspiration (d8) |
+| 5 | Font of Inspiration , Bardic Inspiration (d8) |
 | 7 | Countercharm |
 | 9 | Expertise (2 more) |
-| 10 | Magical Secrets · Bardic Inspiration (d10) |
+| 10 | Magical Secrets , Bardic Inspiration (d10) |
 
 ### Level 1
 
@@ -92,12 +92,12 @@ Your Bardic Inspiration die increases to a d10.
 
 Your College is chosen at **Level 3** and defines how your Bardic Inspiration works and what secondary role you fill.
 
-- [[College of Dance]] — Dazzling Footwork · Extra Attack · Inspiring Movement · Tandem Footwork
-- [[College of Glamour]] — Beguiling Magic · Mantle of Inspiration · Mantle of Majesty
-- [[College of Lore]] — Cutting Words · Bonus Proficiencies · Magical Discoveries
-- [[College of Moon]] — Moon's Inspiration · Primal Lore · Blessings of Moonlight
-- [[College of Swords]] — Blade Flourish · Fighting Style · Extra Attack
-- [[College of Valor]] — Combat Inspiration · Martial Training · Extra Attack · War Magic
+- [[College of Dance]] — Dazzling Footwork , Extra Attack , Inspiring Movement , Tandem Footwork
+- [[College of Glamour]] — Beguiling Magic , Mantle of Inspiration , Mantle of Majesty
+- [[College of Lore]] — Cutting Words , Bonus Proficiencies , Magical Discoveries
+- [[College of Moon]] — Moon's Inspiration , Primal Lore , Blessings of Moonlight
+- [[College of Swords]] — Blade Flourish , Fighting Style , Extra Attack
+- [[College of Valor]] — Combat Inspiration , Martial Training , Extra Attack , War Magic
 
 ![Bard Divider](banners/bard-divider.svg)
 
@@ -116,4 +116,4 @@ College selection defines the secondary identity:
 - **Valor** — martial Bard with full weapon and armor access; War Magic swaps attacks for cantrips
 
 
-**[[Classes]]** · [[Artificer]] · [[Barbarian]] · [[Bard]] · [[Cleric]] · [[Druid]] · [[Fighter]] · [[Gunslinger]] · [[Illrigger]] · [[Monk]] · [[Monster Hunter]] · [[Paladin]] · [[Ranger]] · [[Rogue]] · [[Sorcerer]] · [[Warlock]] · [[Wizard]]
+**[[Classes]]** , [[Artificer]] , [[Barbarian]] , [[Bard]] , [[Cleric]] , [[Druid]] , [[Fighter]] , [[Gunslinger]] , [[Illrigger]] , [[Monk]] , [[Monster Hunter]] , [[Paladin]] , [[Ranger]] , [[Rogue]] , [[Sorcerer]] , [[Warlock]] , [[Wizard]]

@@ -28,8 +28,8 @@ This rework gives the Life Domain two new passives — **Disciple of Life** and 
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Life Domain Spells (Bless · Cure Wounds) |
-| 3 | Life Domain Spells (expanded) · Disciple of Life · Preserve Life |
+| 1 | Life Domain Spells (Bless , Cure Wounds) |
+| 3 | Life Domain Spells (expanded) , Disciple of Life , Preserve Life |
 | 5 | Life Domain Spells (expanded) |
 | 6 | Blessed Healer |
 | 7 | Life Domain Spells (expanded) |
@@ -56,11 +56,11 @@ The Life Domain is unique among Domains in that it grants Domain spells **from L
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
-| 1 | Bless · Cure Wounds |
-| 3 | Aid · Lesser Restoration · Preserve Life |
-| 5 | Mass Healing Word · Revivify |
-| 7 | Death Ward · Guardian of Faith |
-| 9 | Greater Restoration · Mass Cure Wounds |
+| 1 | Bless , Cure Wounds |
+| 3 | Aid , Lesser Restoration , Preserve Life |
+| 5 | Mass Healing Word , Revivify |
+| 7 | Death Ward , Guardian of Faith |
+| 9 | Greater Restoration , Mass Cure Wounds |
 
 **9 spells total** — the most healing-focused Domain spell list in the mod. At Level 9, **Greater Restoration** and **Mass Cure Wounds** are always prepared, meaning you can dedicate your prepared spell slots to damage and control without sacrificing your party's survivability.
 
@@ -137,4 +137,4 @@ The Life Domain is a **dedicated healer** that makes every healing action return
 
 ---
 
-**[[Cleric]]** · [[Apocalypse Domain]] · [[Astral Domain]] · [[Death Domain]] · [[Grave Domain]] · [[Knowledge Domain]] · [[Life Domain]] · [[Light Domain]] · [[Mind Domain]] · [[Nature Domain]] · [[Tempest Domain]] · [[Trickery Domain]] · [[War Domain]]
+**[[Cleric]]** , [[Apocalypse Domain]] , [[Astral Domain]] , [[Death Domain]] , [[Grave Domain]] , [[Knowledge Domain]] , [[Life Domain]] , [[Light Domain]] , [[Mind Domain]] , [[Nature Domain]] , [[Tempest Domain]] , [[Trickery Domain]] , [[War Domain]]

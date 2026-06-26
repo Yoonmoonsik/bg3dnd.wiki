@@ -1,4 +1,4 @@
-# ![10_races](banners/10_races.svg)
+﻿# ![10_races](banners/10_races.svg)
 
 All base races have been reworked with updated traits and spell progression by level. Four additional races are accessible by selecting a **Level 1 Passive as Human**.
 
@@ -8,20 +8,20 @@ All base races have been reworked with updated traits and spell progression by l
 
 | RACE | AVAILABILITY | NOTABLE TRAITS |
 | :--- | :--- | :--- |
-| **Aasimar** | Via Human passive | Celestial Resistance · Healing Hands · Celestial Revelation |
-| **Dhampir** | Via Human passive | Speed 35 ft · Trace of Undeath · Vampiric Bite |
-| **Dragonborn** | Standard | Draconic Ancestry · Breath Weapon · Darkvision · Draconic Flight |
-| **Dwarf** | Standard | Darkvision · Dwarven Resilience |
-| **Elf** | Standard | Fey Ancestry · Keen Senses |
-| **Githyanki** | Standard | Astral Knowledge · Githyanki Psionics · Psychic Resilience |
-| **Gnome** | Standard | Darkvision · Gnomish Cunning |
-| **Goliath** | Via Human passive | Speed 35 ft · Giant Ancestry (6 options) · Large Form |
-| **Half-Elf** | Standard | Fey Ancestry · Resourceful |
-| **Halfling** | Standard | Brave · Luck |
-| **Human** | Standard | Resourceful · Skillful · Versatile |
-| **Kalashtar** | Via Human passive | Dual Mind · Mental Discipline · Severed from Dreams |
-| **Orc** | Standard | Adrenaline Rush · Darkvision · Relentless Endurance |
-| **Tiefling** | Standard | Darkvision · Thaumaturgy |
+| **Aasimar** | Via Human passive | Celestial Resistance , Healing Hands , Celestial Revelation |
+| **Dhampir** | Via Human passive | Speed 35 ft , Trace of Undeath , Vampiric Bite |
+| **Dragonborn** | Standard | Draconic Ancestry , Breath Weapon , Darkvision , Draconic Flight |
+| **Dwarf** | Standard | Darkvision , Dwarven Resilience |
+| **Elf** | Standard | Fey Ancestry , Keen Senses |
+| **Githyanki** | Standard | Astral Knowledge , Githyanki Psionics , Psychic Resilience |
+| **Gnome** | Standard | Darkvision , Gnomish Cunning |
+| **Goliath** | Via Human passive | Speed 35 ft , Giant Ancestry (6 options) , Large Form |
+| **Half-Elf** | Standard | Fey Ancestry , Resourceful |
+| **Halfling** | Standard | Brave , Luck |
+| **Human** | Standard | Resourceful , Skillful , Versatile |
+| **Kalashtar** | Via Human passive | Dual Mind , Mental Discipline , Severed from Dreams |
+| **Orc** | Standard | Adrenaline Rush , Darkvision , Relentless Endurance |
+| **Tiefling** | Standard | Darkvision , Thaumaturgy |
 
 ---
 
@@ -38,14 +38,14 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Darkvision** — See in darkness up to 60 ft
 - **Dwarven Resilience** — Advantage on saving throws against poison; resistance to poison damage
 
-*Subraces:* Hill Dwarf · Mountain Dwarf · Duergar
+*Subraces:* Hill Dwarf , Mountain Dwarf , Duergar
 
 ###  Elf
 - **Fey Ancestry** — Advantage on saves against being Charmed; immune to magical sleep
 - **Keen Senses** — Proficiency in Perception
 - **Trance** — Only need 4 hours of rest
 
-*Subraces:* Drow · High Elf · Wood Elf
+*Subraces:* Drow , High Elf , Wood Elf
 
 ###  Githyanki
 - **Astral Knowledge** — Gain proficiency in any skill temporarily
@@ -56,19 +56,19 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Darkvision** — See in darkness up to 60 ft
 - **Gnomish Cunning** — Advantage on Intelligence, Wisdom, and Charisma saving throws against magic
 
-*Subraces:* Forest Gnome · Rock Gnome · Deep Gnome
+*Subraces:* Forest Gnome , Rock Gnome , Deep Gnome
 
 ###  Half-Elf
 - **Fey Ancestry** — Advantage on saves against being Charmed
 - **Resourceful** — Gain Heroic Inspiration after a Long Rest
 
-*Subraces:* Drow Half-Elf · High Half-Elf · Wood Half-Elf
+*Subraces:* Drow Half-Elf , High Half-Elf , Wood Half-Elf
 
 ###  Halfling
 - **Brave** — Advantage on saving throws against being Frightened
 - **Luck** — Reroll 1s on attack rolls, ability checks, and saving throws
 
-*Subraces:* Lightfoot · Strongheart
+*Subraces:* Lightfoot , Strongheart
 
 ###  Human
 - **Resourceful** — Gain Heroic Inspiration after a Long Rest
@@ -86,7 +86,7 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Thaumaturgy** — Minor magical effects cantrip
 - Gain additional spells by level based on subrace
 
-*Subraces:* Asmodeus · Mephistopheles · Zariel
+*Subraces:* Asmodeus , Mephistopheles , Zariel
 
 ---
 
@@ -124,4 +124,4 @@ These four races are not selectable directly at character creation. Instead, cho
 
 ---
 
-← [[Feats]] · [[Backgrounds]] →
+← [[Feats]] , [[Backgrounds]] →

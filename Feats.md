@@ -1,4 +1,4 @@
-#
+﻿#
 ![09_feats](banners/09_feats.svg)
 
 Over 80 feats are available, spanning multiple sourcebooks.
@@ -127,4 +127,4 @@ Over 80 feats are available, spanning multiple sourcebooks.
 
 ---
 
-← [[Weapon Mastery]] · [[Races]] →
+← [[Weapon Mastery]] , [[Races]] →

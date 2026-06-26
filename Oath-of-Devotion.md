@@ -1,4 +1,4 @@
-![Oath of Devotion Banner](banners/oath-of-devotion-banner.svg)
+﻿![Oath of Devotion Banner](banners/oath-of-devotion-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Oath of Devotion is the **archetypal Paladin subclass** — the lawful good 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Oath of Devotion Spells · Sacred Weapon |
+| 3 | Oath of Devotion Spells , Sacred Weapon |
 | 7 | Aura of Devotion |
 
 ---
@@ -29,10 +29,10 @@ The Oath of Devotion is the **archetypal Paladin subclass** — the lawful good 
 **Oath of Devotion Spells**
 Your connection to this divine oath ensures you always have certain spells ready.
 
-*Level 3:* Protection from Evil and Good · Shield of Faith  
-*Level 5:* Aid · Zone of Truth  
-*Level 7:* Beacon of Hope · Dispel Magic  
-*Level 9:* Freedom of Movement · Guardian of Faith
+*Level 3:* Protection from Evil and Good , Shield of Faith  
+*Level 5:* Aid , Zone of Truth  
+*Level 7:* Beacon of Hope , Dispel Magic  
+*Level 9:* Freedom of Movement , Guardian of Faith
 
 **Sacred Weapon**
 As a Bonus Action, you can expend one use of your Channel Oath to imbue one Simple or Martial weapon that you are holding with positive energy. For 1 minute, you add your Charisma modifier to attack rolls you make with that weapon (with a minimum bonus of +1). The weapon also emits Bright Light in a 20-foot radius and Dim Light 20 feet beyond that. If the weapon is not already magical, it becomes magical for the duration.
@@ -60,4 +60,4 @@ The Oath Spells cover utility and protection: *Shield of Faith* (+2 AC Concentra
 
 ---
 
-**[[Paladin]]** · [[Oath of the Ancients]] · [[Oath of the Crown]] · [[Oath of Devotion]] · [[Oath of Glory]] · [[Oath of the Noble Genies]] · [[Oath of Vengeance]] · [[Oathbreaker]]
+**[[Paladin]]** , [[Oath of the Ancients]] , [[Oath of the Crown]] , [[Oath of Devotion]] , [[Oath of Glory]] , [[Oath of the Noble Genies]] , [[Oath of Vengeance]] , [[Oathbreaker]]

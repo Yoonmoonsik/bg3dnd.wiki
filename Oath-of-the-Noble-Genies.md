@@ -1,4 +1,4 @@
-![Oath of the Noble Genies Banner](banners/oath-of-the-noble-genies-banner.svg)
+﻿![Oath of the Noble Genies Banner](banners/oath-of-the-noble-genies-banner.svg)
 
 ---
 
@@ -19,7 +19,7 @@ The Oath of the Noble Genies is a **Paladin subclass** built around genie magic 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Elemental Smite · Genie Spells · Genie's Splendor |
+| 3 | Elemental Smite , Genie Spells , Genie's Splendor |
 | 7 | Aura of Elemental Shielding |
 
 ---
@@ -37,9 +37,9 @@ Immediately after you cast a Smite Spell, you can expend one use of your Channel
 **Genie Spells**
 When you reach the Paladin levels specified, the magic of the genie ensures you always have specific spells prepared:
 
-*Level 3:* Chromatic Orb · Thunderous Smite  
-*Level 5:* Mirror Image · Phantasmal Force  
-*Level 9:* Fly · Gaseous Form
+*Level 3:* Chromatic Orb , Thunderous Smite  
+*Level 5:* Mirror Image , Phantasmal Force  
+*Level 9:* Fly , Gaseous Form
 
 **Genie's Splendor**
 When you aren't wearing any armor, your base Armor Class equals 10 plus your Dexterity and Charisma modifiers. You can use a Shield and still gain this benefit.
@@ -65,4 +65,4 @@ Aura of Elemental Shielding at Level 7 is an exceptional party defensive feature
 
 ---
 
-**[[Paladin]]** · [[Oath of the Ancients]] · [[Oath of the Crown]] · [[Oath of Devotion]] · [[Oath of Glory]] · [[Oath of the Noble Genies]] · [[Oath of Vengeance]] · [[Oathbreaker]]
+**[[Paladin]]** , [[Oath of the Ancients]] , [[Oath of the Crown]] , [[Oath of Devotion]] , [[Oath of Glory]] , [[Oath of the Noble Genies]] , [[Oath of Vengeance]] , [[Oathbreaker]]
