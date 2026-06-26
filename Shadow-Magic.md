@@ -32,10 +32,10 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 
 | LEVEL | SPELL |
 |---|---|
-| *Level 3:* | Bane · Darkness · Inflict Wounds · Pass Without Trace  
-| *Level 5:* | Hunger of Hadar · Fear  
-| *Level 7:* | Greater Invisibility · Phantasmal Killer  
-| *Level 9:*|  Contagion · Cloudkill
+| 3 | Bane · Darkness · Inflict Wounds · Pass Without Trace  
+| 5 | Hunger of Hadar · Fear  
+| 7 | Greater Invisibility · Phantasmal Killer  
+| 9 |  Contagion · Cloudkill
 
 ---
 
