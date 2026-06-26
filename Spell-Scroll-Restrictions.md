@@ -28,7 +28,7 @@ These subclasses access the Wizard scroll list at **Level 3+**, representing the
 | **Eldritch Knight** | [[Fighter]] | Level 3+ |
 | **Spellslinger** | [[Gunslinger]] | Level 3+ |
 | **Architect of Ruin** | [[Illrigger]] | Level 3+ |
-| **[[Monster Hunter]]** | — | Level 3+ |
+| **Carver Guild** | [[Monster Hunter]] | Level 3+ |
 
 ---
 
