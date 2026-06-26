@@ -124,7 +124,7 @@ Your speed increases progressively as you level:
 
 ###  Ki-Empowered Strikes
 
-Gained at Level 6. Your unarmed strikes count as magical for the purpose of overcoming resistance. Specifically: your barehanded, unarmored strikes **ignore Bludgeoning resistance**.
+Gained at Level 5. Your unarmed strikes count as magical for the purpose of overcoming resistance. Specifically: your barehanded, unarmored strikes **ignore Bludgeoning resistance**.
 
 ![Monk Divider](banners/monk-divider.svg)
 

@@ -126,7 +126,7 @@ The `MinimumRollResult(Damage,2)` ensures no damage die for necrotic spells can 
 
 ![Undead Patron Divider](banners/undead-patron-divider.svg)
 
-##  Playstyle Summary
+##  Playstyle Notes
 
 The Undead Patron is a **Charisma-based control and necrotic striker** that becomes increasingly resilient to its own damage type while making enemies more vulnerable to it.
 

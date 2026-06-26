@@ -2,7 +2,7 @@
 
 Every martial character now has access to **Weapon Mastery** — a set of special properties tied to specific weapon types that add a new layer of tactical decision-making to every encounter.
 
-Fighters, Barbarians, Paladins, Rangers, Rogues, Monks, and all three new classes gain Weapon Mastery at **Level 1**.
+Fighters, Barbarians, Paladins, Rangers, Rogues, Monks, Monster Hunters, and all four new classes gain Weapon Mastery at **Level 1**.
 
 ---
 
@@ -35,6 +35,7 @@ Fighters, Barbarians, Paladins, Rangers, Rogues, Monks, and all three new classe
 | **Gunslinger** *(new)* | Level 1 |
 | **Illrigger** *(new)* | Level 1 |
 | **Artificer** *(new)* | Level 1 |
+| **Monster Hunter** *(new)* | Level 1 |
 
 ---
 

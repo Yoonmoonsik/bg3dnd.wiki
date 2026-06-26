@@ -101,14 +101,14 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 
 - [[Apocalypse Domain]] — Destruction · Doom · Annihilation
 - [[Astral Domain]] — Planes · Void · Spatial Magic
-- Death Domain — Necromancy · Undeath · Dark Power
+- [[Death Domain]] — Necromancy · Undeath · Dark Power
 - [[Grave Domain]] — Balance · Death's Edge · Protection
 - [[Knowledge Domain]] — Lore · Mind Magic · Insight
 - [[Life Domain]] — Healing · Restoration · Preservation
 - [[Light Domain]] — Radiance · Dawn · Sacred Fire
 - [[Mind Domain]] — Psionic Power · Mental Dominance · Psychic Force
-- Nature Domain — Wilderness · Beasts · Natural Order
-- Tempest Domain — Storm · Thunder · Lightning
+- [[Nature Domain]] — Wilderness · Beasts · Natural Order
+- [[Tempest Domain]] — Storm · Thunder · Lightning
 - [[Trickery Domain]] — Deception · Stealth · Illusion
 - [[War Domain]] — Combat · Strength · Victory
 

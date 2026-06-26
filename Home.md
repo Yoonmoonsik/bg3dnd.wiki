@@ -20,7 +20,7 @@ This mod updates Baldur's Gate 3's ruleset to match the 2024 Player's Handbook (
 | :--- | :--- |
 | [[The Overhaul]] | Full breakdown of every change — classes, feats, races, and more |
 | [[Core Rules]] | The foundational mechanics rebuilt for 5.5e |
-| [[Classes]] | All 12 base classes and their 5.5e changes, plus 3 new classes ([[Gunslinger]], [[Illrigger]], [[Artificer]]) |
+| [[Classes]] | All 12 base classes and their 5.5e changes, plus 4 new classes ([[Gunslinger]], [[Illrigger]], [[Artificer]], [[Monster Hunter]]) |
 | [[Weapon Mastery]] | The new combat layer for all martial characters |
 | [[Feats]] | All 80+ feats organized by sourcebook |
 | [[Races]] | All reworked races and the 4 new ones |

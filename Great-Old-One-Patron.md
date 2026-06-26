@@ -171,7 +171,7 @@ Each variant applies **two separate Disadvantage boosts** — one for ability ch
 
 ![Great Old One Divider](banners/great-old-one-divider.svg)
 
-##  Playstyle Summary
+##  Playstyle Notes
 
 The Great Old One Patron is a **psychic debilitator** that wins by making enemies less capable rather than by dealing direct damage.
 

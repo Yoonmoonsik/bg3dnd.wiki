@@ -106,7 +106,7 @@ This fix (along with whitespace corrections to two related `OnApplyFunctors` blo
 
 ![Fiend Patron Divider](banners/fiend-patron-divider.svg)
 
-##  Playstyle Summary
+##  Playstyle Notes
 
 The Fiend Patron is a **sustain-through-combat Warlock** that grows tankier the longer a fight against multiple enemies continues.
 

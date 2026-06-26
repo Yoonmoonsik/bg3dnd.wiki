@@ -81,7 +81,7 @@ The Cleric is a full spellcaster that channels divine power through Wisdom. Divi
 
 - **[[Apocalypse Domain]]** — Doom Song · Visions of Annihilation · Entropic Cascade
 - **[[Astral Domain]]** — Create Void · Planar Reach · Astral Domain Spells
-- **[[Death Domain]]** — Reaper · Inescapable Destruction · Improved Reaper
+- **[[Death Domain]]** — Reaper · Touch of Death · Inescapable Destruction
 - **[[Grave Domain]]** — Circle of Mortality · Path to the Grave · Sentinel at Death's Door
 - **[[Knowledge Domain]]** — Blessings of Knowledge · Read Thoughts · Visions of the Past
 - **[[Life Domain]]** — Disciple of Life · Preserve Life · Blessed Healer
@@ -307,15 +307,16 @@ The Warlock is a Charisma-based spellcaster powered by a pact with an otherworld
 
 - **Lvl 1** — Pact Magic · Eldritch Invocations
 - **Lvl 2** — Magical Cunning
+- **Lvl 5** — Eldritch Invocations (expanded)
 - **Lvl 11** — Mystic Arcanum
 
 ### Subclasses
 
-- **[[Archfey Patron]]** — Fey magic · Charm · Fear · Twinkling Steps
-- **[[Celestial Patron]]** — Sacred flame · Healing light · Radiant power
-- **[[Fiend Patron]]** — Dark One's Blessing · Hellish power · Fire and darkness
+- **[[Archfey Patron]]** — Steps of the Fey · Misty Escape · Beguiling Defenses
+- **[[Celestial Patron]]** — Healing Light · Radiant Soul · Celestial Resilience
+- **[[Fiend Patron]]** — Dark One's Blessing · Dark One's Own Luck · Fiendish Resilience
 - **[[Great Old One Patron]]** — Eldritch Hex · Entropic Ward · Thought Shield
-- **[[Hexblade Patron]]** — Shadow pact · Cursed blade · Void Manifest
+- **[[Hexblade Patron]]** — Hexblade Manifest · Life Stealer · Armor of Hexes
 - **[[Undead Patron]]** — Form of Dread · Grave Touched · Necrotic Husk
 
 ---
@@ -366,9 +367,9 @@ Gunslingers are a full martial class built around **firearms**, the **Risk** res
 
 ### Subclasses
 
-- **[[High Roller]]** — Push your luck — Poker Face, Liar's Dice, Risky Business. Live big or die trying.
-- **[[Spellslinger]]** — Combine magic and gunfire. Bang, You're Dead! + Spellshot + Counter-Mage.
-- **[[White Hat]]** — The lawful gunslinger. Lay Down the Law, Steely-Eyed, Long Arm of the Law.
+- **[[High Roller]]** — Poker Face · Liar's Dice · Risky Business
+- **[[Spellslinger]]** — Bang, You're Dead! · Spellshot · Counter-Mage
+- **[[White Hat]]** — Lay Down the Law · Steely-Eyed · Long Arm of the Law
 
 ---
 
@@ -390,10 +391,10 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 
 ### Subclasses
 
-- **[[Hellspeaker]]** *(Moloch)* — Manipulation and charm. Honey-Sweet Blades, Charm Enemy, Expertise in Persuasion & Deception.
-- **[[Painkiller]]** *(Dispater)* — Grand Strategist and pure destruction. *"You Die on My Command!"*
-- **[[Sanguine Knight]]** *(Sutekh)* — Blood magic and healing. Exsanguinate, Embolden Allies, Blood for Blood.
-- **[[Shadowmaster]]** — Assassination and stealth. Marked for Death, Strike from the Dark, Umbral Killer.
+- **[[Hellspeaker]]** *(Moloch)* — Moloch's Blessing · Charm Enemy · Honey-Sweet Blades
+- **[[Painkiller]]** *(Dispater)* — Dispater's Blessing · Grand Strategist · Dispater's Supremacy
+- **[[Sanguine Knight]]** *(Sutekh)* — Exsanguinate · Embolden Allies · Blood for Blood
+- **[[Shadowmaster]]** — Marked for Death · Strike from the Dark · Hell's Assassin
 
 ---
 

@@ -193,7 +193,7 @@ This means only two full spell implementations are needed — the other two exte
 
 ![Archfey Patron Divider](banners/archfey-patron-divider.svg)
 
-##  Playstyle Summary
+##  Playstyle Notes
 
 The Archfey Patron is a **mobile controller** that fights through positioning, charm immunity, and the constant threat of disappearing.
 

@@ -114,7 +114,7 @@ Your Bardic Inspiration die increases to a d10.
 
 Your College is chosen at **Level 3** and defines how your Bardic Inspiration works and what secondary role you fill.
 
-- [[College of Dance]] — Dazzling Footwork · Unarmored AC · Agile Strikes · Inspiring Movement · Tandem Footwork
+- [[College of Dance]] — Dazzling Footwork · Extra Attack · Inspiring Movement · Tandem Footwork
 - [[College of Glamour]] — Beguiling Magic · Mantle of Inspiration · Mantle of Majesty
 - [[College of Lore]] — Cutting Words · Bonus Proficiencies · Magical Discoveries
 - [[College of Moon]] — Moon's Inspiration · Primal Lore · Blessings of Moonlight

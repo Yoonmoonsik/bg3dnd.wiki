@@ -142,7 +142,7 @@ Each level adds exactly 1 charge via a separate `Boosts` entry — clean and exp
 
 ![Celestial Patron Divider](banners/celestial-patron-divider.svg)
 
-##  Playstyle Summary
+##  Playstyle Notes
 
 The Celestial Patron is a **radiant support Warlock** that brings healing and protective utility without abandoning offensive capability.
 

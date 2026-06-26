@@ -167,7 +167,7 @@ This rework introduced **16 new files** and **447 lines** of implementation acro
 
 ![Hexblade Divider](banners/hexblade-divider.svg)
 
-##  Playstyle Summary
+##  Playstyle Notes
 
 The Hexblade is a **Charisma-first melee striker** with strong curse-based debuffs and surprising survivability at later levels.
 
