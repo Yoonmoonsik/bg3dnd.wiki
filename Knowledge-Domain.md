@@ -1,3 +1,5 @@
+# Knowledge Domain
+
 ![Knowledge Domain Banner](banners/knowledge-domain-banner.svg)
 
 <div align="center">
@@ -148,4 +150,4 @@ The Knowledge Domain is a **psychic controller and skill powerhouse** that rewar
 *For other Cleric Domains, see [[Cleric]].*
 *For the full class list, see [[Classes]].*
 
-← [[Grave]] · [[Cleric]] →
+← [[Grave-Domain]] · [[Cleric]] →

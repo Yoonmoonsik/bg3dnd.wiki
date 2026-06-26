@@ -89,7 +89,7 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 | :--- | :--- |
 | **Barbarian** | Berserker, Wildheart, Wild Magic, Zealot, Giant, World Tree |
 | **Bard** | Lore, Valour, Swords, Glamour, Moon |
-| **[[Cleric]]** | [[Life]], [[Apocalypse]], [[Astral]], Death, [[Grave]], [[Knowledge]], [[Light]], Nature, Tempest, [[Trickery]], [[War]] |
+| **[[Cleric]]** | [[Life-Domain]], [[Apocalypse-Domain]], [[Astral-Domain]], Death, [[Grave-Domain]], [[Knowledge-Domain]], [[Light-Domain]], Nature, Tempest, [[Trickery-Domain]], [[War-Domain]] |
 | **Druid** | Land, Moon, Spore, Stars, Sea |
 | **Fighter** | Battle Master, Eldritch Knight, Champion, Arcane Archer |
 | **[[Monk]]** | [[Way of the Open Hand]], Way of the Shadow, [[Way of the Four Elements]], [[Way of the Kensei]], [[Way of Mercy]] |

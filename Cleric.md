@@ -100,17 +100,17 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 
 | DOMAIN | IDENTITY | PAGE |
 |---|---|---|
-| **Apocalypse Domain** | Destruction · Doom · Annihilation | [[Apocalypse]] |
-| **Astral Domain** | Planes · Void · Spatial Magic | [[Astral]] |
+| **Apocalypse Domain** | Destruction · Doom · Annihilation | [[Apocalypse-Domain]] |
+| **Astral Domain** | Planes · Void · Spatial Magic | [[Astral-Domain]] |
 | **Death Domain** | Necromancy · Undeath · Dark Power | — |
-| **Grave Domain** | Balance · Death's Edge · Protection | [[Grave]] |
-| **Knowledge Domain** | Lore · Mind Magic · Insight | [[Knowledge]] |
-| **Life Domain** | Healing · Restoration · Preservation | [[Life]] |
-| **Light Domain** | Radiance · Dawn · Sacred Fire | [[Light]] |
+| **Grave Domain** | Balance · Death's Edge · Protection | [[Grave-Domain]] |
+| **Knowledge Domain** | Lore · Mind Magic · Insight | [[Knowledge-Domain]] |
+| **Life Domain** | Healing · Restoration · Preservation | [[Life-Domain]] |
+| **Light Domain** | Radiance · Dawn · Sacred Fire | [[Light-Domain]] |
 | **Nature Domain** | Wilderness · Beasts · Natural Order | — |
 | **Tempest Domain** | Storm · Thunder · Lightning | — |
-| **Trickery Domain** | Deception · Stealth · Illusion | [[Trickery]] |
-| **War Domain** | Combat · Strength · Victory | [[War]] |
+| **Trickery Domain** | Deception · Stealth · Illusion | [[Trickery-Domain]] |
+| **War Domain** | Combat · Strength · Victory | [[War-Domain]] |
 
 ![Cleric Divider](banners/cleric-divider.svg)
 
@@ -133,4 +133,4 @@ What makes a Cleric dangerous is the combination of **spell preparation flexibil
 *For individual Domain breakdowns, click any Domain in the table above.*
 *For the full class list, see [[Classes]].*
 
-← [[Home]] · [[Grave]] →
+← [[Home]] · [[Grave-Domain]] →

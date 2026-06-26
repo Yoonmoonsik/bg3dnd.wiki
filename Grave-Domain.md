@@ -1,3 +1,5 @@
+# Grave Domain
+
 ![Grave Domain Banner](banners/grave-domain-banner.svg)
 
 <div align="center">
@@ -156,4 +158,4 @@ The Grave Domain rewards players who **read the battlefield** — who to mark, w
 *For other Cleric Domains, see [[Cleric]].*
 *For the full class list, see [[Classes]].*
 
-← [[Cleric]] · [[Knowledge]] →
+← [[Cleric]] · [[Knowledge-Domain]] →
