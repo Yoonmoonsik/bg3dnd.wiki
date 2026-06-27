@@ -24,7 +24,7 @@ This is the most **visually dramatic** Monk subclass in the mod, and one of the 
 
 ## Level 3 Features
 
-###  Elemental Attunement
+### Elemental Attunement
 
 At Level 3, choose one of five elemental attunements. Your choice grants a persistent **elemental aura** with unique VFX and adds elemental damage to your unarmed strikes and monk weapon attacks.
 
@@ -44,7 +44,7 @@ Each attunement adds the corresponding damage type to your unarmed strikes — s
 
 ## Level 6 Features
 
-###  Elemental Burst
+### Elemental Burst
 
 Spend **2 Ki Points** as an Action to release a burst of your attuned element in an area centered on you.
 
@@ -57,13 +57,13 @@ Spend **2 Ki Points** as an Action to release a burst of your attuned element in
 
 ## Level 11 Features
 
-###  Elemental Disciplines (Expanded)
+### Elemental Disciplines (Expanded)
 
 At Level 11, your elemental mastery expands with new disciplines that apply your element in broader ways — area effects, sustained auras, and interactions with the environment.
 
 > *The specific disciplines available depend on your chosen attunement. Each element gains unique Level 11 options that no other attunement shares.*
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The Way of the Four Elements is an **elemental striker** that fights in melee while projecting elemental energy outward.
 

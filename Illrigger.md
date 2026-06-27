@@ -4,7 +4,7 @@
 
 </div>
 
-##  Infernal Covenants
+## Infernal Covenants
 
 Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.
 
@@ -25,7 +25,7 @@ Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to 
 | **Weapon Proficiencies** | Simple and Martial weapons |
 | **Armor Training** | Light and Medium armor and Shields |
 
-##  Class Features
+## Class Features
 
 ### Level 1
 

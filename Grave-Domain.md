@@ -26,7 +26,7 @@ This is a **support and control hybrid** with a unique mechanic: **Path to the G
 
 ## Level 3 Features
 
-###  Grave Domain Spells
+### Grave Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit. Spells are added at Cleric levels 3, 5, 7, and 9:
 
@@ -39,7 +39,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 > **10 spells total** — a toolkit that spans healing, protection, debuffing, and resurrection. Every level brings something useful.
 
-###  Circle of Mortality
+### Circle of Mortality
 
 When you cast a healing spell to restore HP to a creature at **0 hit points**, you can treat any dice rolled as if they had rolled their **maximum value**.
 
@@ -49,7 +49,7 @@ When you cast a healing spell to restore HP to a creature at **0 hit points**, y
 
 > *Stabilizing a downed ally is now maximally efficient. Every healing word, every cure wounds, every spell that brings someone back from 0 hits at full power. The margin between alive and dead just got wider.*
 
-###  Path to the Grave
+### Path to the Grave
 
 Channel Divinity option. As an action, you curse a creature you can see within 30 feet. Until the end of your next turn, the next hit that creature takes is treated as a **critical hit**, regardless of the actual roll.
 
@@ -59,7 +59,7 @@ Channel Divinity option. As an action, you curse a creature you can see within 3
 
 > *Path to the Grave turns any ally's attack into a guaranteed critical. A Rogue's Sneak Attack. A Fighter's Action Surge. A Paladin's Divine Smite. You don't deal the damage — you make sure someone else's damage counts double.*
 
-###  Pull of Death
+### Pull of Death
 
 A passive that scales with level:
 
@@ -72,7 +72,7 @@ When you hit a creature with a weapon attack or spell, you can trigger Pull of D
 
 ## Level 6 Features
 
-###  Sentinel at Death's Door
+### Sentinel at Death's Door
 
 A new **action resource**: `SentinelAtDeathsDoor` — replenishes on rest, scaling with Wisdom modifier.
 
@@ -85,7 +85,7 @@ A new **action resource**: `SentinelAtDeathsDoor` — replenishes on rest, scali
 
 The number of charges scales with your **Wisdom modifier**, rewarding investment in your primary stat.
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The Grave Domain is a **battlefield controller disguised as a support Cleric**. Your core loop:
 

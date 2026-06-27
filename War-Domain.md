@@ -29,7 +29,7 @@ The War Domain Cleric is the answer to "what if the Cleric just hit things?" It 
 
 ## Level 3 Features
 
-###  War Domain Spells
+### War Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit:
 
@@ -42,7 +42,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 > **10 spells total** — a mix of buffs, summons, and control. **Spirit Guardians** at Level 5 and **Steel Wind Strike** at Level 9 are two of the strongest spells available to any martial caster. The War Domain Cleric has both always prepared.
 
-###  War Priest
+### War Priest
 
 A new **Bonus Action attack** powered by the `WarPriestActionPoint` resource — a dedicated action economy resource that replenishes on **Short Rest**.
 
@@ -70,7 +70,7 @@ Conditions: not HasPassive('ExtraAttack')
 | 22–23 | 6 |
 | 24+ | 7 |
 
-###  Guided Strike — Channel Divinity
+### Guided Strike — Channel Divinity
 
 Your Channel Divinity option at Level 3. When you make an attack roll, you can use your reaction to add **+10 to the roll** — turning a near-miss into a hit.
 
@@ -82,7 +82,7 @@ Your Channel Divinity option at Level 3. When you make an attack roll, you can u
 
 ## Level 6 Features
 
-###  War God's Blessing
+### War God's Blessing
 
 `War_6_WarGodsBlessing` — a passive that extends your Guided Strike to **allies within 30 feet**.
 
@@ -92,13 +92,13 @@ When an ally within range makes an attack roll, you can use your **Reaction** to
 
 ## Level 8 Features
 
-###  Divine Strike
+### Divine Strike
 
 At Level 8, your weapon attacks deal an extra **1d8 damage** of your deity's damage type once per turn. This is the War Domain's version of Blessed Strikes — delivered one level later but with the same core benefit.
 
 > *Divine Strike at Level 8 means your weapon attacks permanently deal bonus damage. Combined with War Priest Bonus Action attacks and Spirit Guardians, the War Domain Cleric puts out consistent damage every round.*
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The War Domain is a **frontline martial Cleric** that fights alongside its party rather than behind it.
 

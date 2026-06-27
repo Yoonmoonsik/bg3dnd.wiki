@@ -4,7 +4,7 @@ Every martial character now has access to **Weapon Mastery** — a set of specia
 
 Fighters, Barbarians, Paladins, Rangers, Rogues, Monks, Monster Hunters, and all four new classes gain Weapon Mastery at **Level 1**.
 
-##  Mastery Properties
+## Mastery Properties
 
 | PROPERTY | EFFECT |
 | :--- | :--- |
@@ -18,7 +18,7 @@ Fighters, Barbarians, Paladins, Rangers, Rogues, Monks, Monster Hunters, and all
 |  **Sap** | On a hit, the target has Disadvantage on its next attack roll. |
 |  **Flex** | Use this weapon one-handed or two-handed for different damage dice. |
 
-##  Which Classes Get Weapon Mastery
+## Which Classes Get Weapon Mastery
 
 | CLASS | LEVEL GAINED |
 | :--- | :--- |
@@ -33,7 +33,7 @@ Fighters, Barbarians, Paladins, Rangers, Rogues, Monks, Monster Hunters, and all
 | **[[Artificer]]** *(new)* | Level 1 |
 | **[[Monster Hunter]]** *(new)* | Level 1 |
 
-##  How It Works
+## How It Works
 
 Each weapon type in the game has one or more Mastery properties assigned to it. When your class grants Weapon Mastery, you choose which property to activate for each weapon you're proficient with.
 

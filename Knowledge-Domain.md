@@ -29,7 +29,7 @@ This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 
 
 ## Level 1 Features
 
-###  Blessings of Knowledge
+### Blessings of Knowledge
 
 At Level 1, before you even choose spells, you gain proficiency in two languages and proficiency in two of the following skills: **Arcana, History, Nature, Religion**.
 
@@ -39,7 +39,7 @@ More importantly, you gain **Expertise** in those same two skills — doubling y
 
 ## Level 3 Features
 
-###  Knowledge Domain Spells
+### Knowledge Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit:
 
@@ -54,11 +54,11 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 **Mind Spike** (Level 2) deals psychic damage and reveals the target's location — it cuts through invisibility and hiding. **Synaptic Static** (Level 5) is a psychic explosion that impairs concentration and forces a penalty die on all subsequent ability checks. These are among the best psychic spells in the game, and the Knowledge Domain Cleric is the only Cleric who has them always prepared.
 
-###  Mind Magic
+### Mind Magic
 
 A passive gained at Level 3 that enhances your psychic and enchantment spells. Mind Magic gives your mind-affecting spells additional potency — targets that fail their saves against your psychic effects suffer compounded consequences beyond the initial effect.
 
-###  Skills Expertise
+### Skills Expertise
 
 At Level 3, in addition to the skills from Blessings of Knowledge, you choose **2 additional skills** from any list and gain **Expertise** in them as well.
 
@@ -66,7 +66,7 @@ At Level 3, in addition to the skills from Blessings of Knowledge, you choose **
 
 ## Level 6 Features
 
-###  Unfettered Mind
+### Unfettered Mind
 
 `Knowledge_6_UnfetteredMind` — the defining Level 6 feature of the Domain.
 
@@ -79,7 +79,7 @@ Unfettered Mind enhances your Channel Divinity and psychic spells with a persist
 
 > *Unfettered Mind turns information gathering into battlefield control. A Charmed creature doesn't attack you. It answers your questions. In the right encounter, this feature ends a fight without a single spell slot spent.*
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The Knowledge Domain is a **psychic controller and skill powerhouse** that rewards preparation, positioning, and reading the encounter before it starts.
 

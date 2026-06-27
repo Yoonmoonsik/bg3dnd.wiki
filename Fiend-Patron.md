@@ -24,7 +24,7 @@ This subclass centers on **Dark One's Blessing** — a passive that grants Tempo
 
 ## Level 3 Features
 
-###  Fiend Spells
+### Fiend Spells
 
 Your Patron grants an always-prepared spell list that doesn't count against your Pact Magic limit — themed around fire, darkness, and infernal destruction:
 
@@ -35,7 +35,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 | 7 | Fire Shield, Wall of Fire |
 | 9 | Insect Plague |
 
-###  Dark One's Blessing
+### Dark One's Blessing
 
 Your signature Level 3 feature — a **reaction interrupt** that triggers automatically:
 
@@ -53,7 +53,7 @@ Temporary HP: Charisma modifier + Warlock level
 
 ## Level 6 Features
 
-###  Dark One's Own Luck
+### Dark One's Own Luck
 
 Once per rest, when you make an ability check or saving throw, you can add **1d10** to the roll **after seeing the initial result**.
 
@@ -61,13 +61,13 @@ Once per rest, when you make an ability check or saving throw, you can add **1d1
 
 ## Level 10 Features
 
-###  Fiendish Resilience
+### Fiendish Resilience
 
 Choose one damage type after completing a rest. You gain **Resistance to that damage type** until your next rest.
 
 > *Fiendish Resilience is adaptive armor based on prediction. Walking into a dragon's lair? Choose its breath damage type. Heading into an undead crypt? Choose Necrotic. The Fiend Patron rewards scouting and planning — choose correctly and an entire encounter becomes half as dangerous.*
 
-##  Playstyle Notes
+## Playstyle Notes
 
 The Fiend Patron is a **sustain-through-combat Warlock** that grows tankier the longer a fight against multiple enemies continues.
 

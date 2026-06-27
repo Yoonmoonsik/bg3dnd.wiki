@@ -26,7 +26,7 @@ This is no longer a subclass that frontloads one good feature. It has a full pro
 
 ## Level 3 Features
 
-###  Hexblade Spells
+### Hexblade Spells
 
 Your pact grants you a permanently expanding spell list. These spells are always prepared and do not count against your Prepared Spells limit:
 
@@ -39,7 +39,7 @@ Your pact grants you a permanently expanding spell list. These spells are always
 
 > **Key change:** Hex can now be cast by consuming a **Hexblade Manifest** charge instead of a spell slot. If you have a Manifest charge available, Hex costs nothing from your Pact Magic.
 
-###  Hexblade Manifest
+### Hexblade Manifest
 
 A new action resource that regenerates on rest. The number of charges you receive scales directly with your **Charisma modifier**:
 
@@ -55,7 +55,7 @@ A new action resource that regenerates on rest. The number of charges you receiv
 
 This makes **Charisma investment directly rewarding** — not just for spell DCs and attack rolls, but for the frequency of your core class loop.
 
-###  Hexblade's Mark Effects — Choose Your Style
+### Hexblade's Mark Effects — Choose Your Style
 
 At Level 3, you gain access to three **toggleable passive effects** that all trigger on attack against a **Hexed target**. Only one can be active at a time — this is a combat decision, not a passive bonus.
 
@@ -73,7 +73,7 @@ When you hit a Hexed target, apply `STYMYING_MARK` — a status that impairs the
 
 ## Level 6 Features
 
-###  Life Stealer
+### Life Stealer
 
 When you miss an attack against a **Hexed target**, the miss is not wasted — your blade still draws from the shadow bond.
 
@@ -82,7 +82,7 @@ When you miss an attack against a **Hexed target**, the miss is not wasted — y
 
 > *Missing stopped being a dead turn. The Hex persists. The drain continues.*
 
-###  Hungering Hex *(Hidden Passive)*
+### Hungering Hex *(Hidden Passive)*
 
 - Trigger: When a **Hexed character** is reduced to 0 HP by your damage
 - Effect: Regain **1d8 + Charisma modifier** hit points instantly
@@ -91,7 +91,7 @@ This passive is hidden — it works automatically in the background without clut
 
 ## Level 10 Features
 
-###  Armor of Hexes
+### Armor of Hexes
 
 Armor of Hexes introduces a **second Charisma-scaled resource** — the `ArmorOfHexes` pool — and a powerful **reaction interrupt**:
 
@@ -114,7 +114,7 @@ The number of `ArmorOfHexes` charges scales identically to Hexblade Manifest:
 
 > *At high Charisma, Armor of Hexes can absorb enormous amounts of damage over the course of a long fight. This is a melee subclass that can now survive being in melee.*
 
-##  Playstyle Notes
+## Playstyle Notes
 
 The Hexblade is a **Charisma-first melee striker** with strong curse-based debuffs and surprising survivability at later levels.
 

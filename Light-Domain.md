@@ -26,7 +26,7 @@ The 5.5e rework gives the Light Domain a fixed Warding Flare scaling system that
 
 ## Level 3 Features
 
-###  Light Domain Spells
+### Light Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit:
 
@@ -39,7 +39,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 > **10 spells total** — the most damage-focused Domain spell list in the mod. At Level 9, **Flame Strike** and **Destructive Wave** are always prepared. The Light Domain Cleric has more fire and radiant damage options than any other Cleric subclass.
 
-###  Warding Flare
+### Warding Flare
 
 A **reaction interrupt** that fires when a creature you can see within 30 feet attacks you or an ally. When triggered, you impose **Disadvantage** on that attack roll — the attacker is momentarily blinded by a burst of divine radiance.
 
@@ -59,7 +59,7 @@ A **reaction interrupt** that fires when a creature you can see within 30 feet a
 
 **Bug fix note:** Prior to patch `5d588ca`, Warding Flare charges were not being correctly generated from the passive — the interrupt unlocked but the `ActionResource(WardingFlare)` entries were missing. This has been corrected and Wisdom scaling now works as intended.
 
-###  Radiance of the Dawn — Channel Divinity
+### Radiance of the Dawn — Channel Divinity
 
 Your Channel Divinity option at Level 3. Radiance of the Dawn is both a **Turn Undead effect and an area damage spell** in one action:
 
@@ -71,7 +71,7 @@ Your Channel Divinity option at Level 3. Radiance of the Dawn is both a **Turn U
 
 ## Level 6 Features
 
-###  Improved Warding Flare
+### Improved Warding Flare
 
 At Level 6, Warding Flare upgrades to `WardingFlare_Improved` — the same reaction now applies an additional effect beyond Disadvantage:
 
@@ -82,7 +82,7 @@ At Level 6, Warding Flare upgrades to `WardingFlare_Improved` — the same react
 
 The interrupt system unlocks both `Interrupt_WardingFlare` and `Interrupt_WardingFlare_Improved` simultaneously at Level 6 — you choose which version fires based on your current charges and the situation.
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The Light Domain is a **radiant damage dealer with a reaction-based defensive system** that rewards Wisdom investment at every level.
 

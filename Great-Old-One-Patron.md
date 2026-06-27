@@ -26,7 +26,7 @@ This is the most **mind-focused, debilitation-oriented** Warlock subclass in the
 
 ## Level 3 Features
 
-###  Great Old One Spells
+### Great Old One Spells
 
 Your Patron grants an always-prepared spell list that doesn't count against your Pact Magic limit:
 
@@ -37,7 +37,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 | 7 | Confusion, Death Ward |
 | 9 | Telekinesis |
 
-###  Mortal Reminder
+### Mortal Reminder
 
 `ClarifiedMortality` — when you reduce an enemy to 0 HP, creatures within 30 feet that witnessed the kill must succeed on a **Wisdom saving throw** (DC = your spell save DC) or become **Frightened** of you until the end of your next turn.
 
@@ -45,7 +45,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 ## Level 6 Features
 
-###  Entropic Ward
+### Entropic Ward
 
 `EntropicWard` — a **reaction interrupt** with three variants, each costing a Warlock Spell Slot of the corresponding level:
 
@@ -76,7 +76,7 @@ Boosts: UnlockInterrupt(Interrupt_EntropicWard);
 
 ## Level 10 Features
 
-###  Thought Shield
+### Thought Shield
 
 `Thought_Shield_Psychic_Resistance` — a permanent passive with two distinct effects:
 
@@ -91,7 +91,7 @@ Boosts: Resistance(Psychic,Resistant);
 
 > *Thought Shield makes the Great Old One Patron Warlock the hardest target for psychic attacks in the game. Mindflayers, Intellect Devourers, psionic enemies — all deal halved damage and take reflected damage in return. The reflection is 1 point per hit, not per session — meaningful in fights with many psychic hits.*
 
-###  Eldritch Hex
+### Eldritch Hex
 
 `GreatOldOne_10_EldritchHex` — the defining Level 10 feature. When you apply **Hex** to a target, you choose one of six **Eldritch Hex variants** to inflict alongside it:
 
@@ -114,7 +114,7 @@ Additionally at Level 10, **Hex** is added to your always-prepared spell list vi
 >
 > *Choose based on the enemy. Every fight has a right answer.*
 
-##  Playstyle Notes
+## Playstyle Notes
 
 The Great Old One Patron is a **psychic debilitator** that wins by making enemies less capable rather than by dealing direct damage.
 

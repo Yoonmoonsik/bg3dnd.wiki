@@ -26,7 +26,7 @@ The Kensei is the Monk subclass for players who want to fight with a blade and s
 
 ## Level 3 Features
 
-###  Kensei Weapons
+### Kensei Weapons
 
 At Level 3, you designate specific weapons as your **Kensei weapons**. These weapons gain the following benefits:
 - You can use **Dexterity** instead of Strength for attack and damage rolls
@@ -38,13 +38,13 @@ Compatible weapon types for Kensei designation:
 
 > *The Kensei weapon list covers the primary one-handed precision weapons. A Rapier Kensei and a Longsword Kensei have meaningfully different damage profiles — d8 vs d8, but with different reach and mastery properties.*
 
-###  Agile Parry
+### Agile Parry
 
 When you make an **unarmed strike** as part of the Attack action while holding a Kensei weapon, you gain **+2 AC** until the start of your next turn.
 
 > *Agile Parry rewards mixing unarmed strikes and weapon attacks — a natural part of the Kensei's combat style. Every turn you mix both, you get the AC bonus. It is passive and automatic as long as you play to the subclass's identity.*
 
-###  Kensei's Shot
+### Kensei's Shot
 
 As a **Bonus Action** while holding a **bow**, you can add your **Martial Arts die** to the next ranged weapon attack you make this turn.
 
@@ -58,13 +58,13 @@ ApplyStatus: KENSEIS_SHOT
 
 ## Level 6 Features
 
-###  Magic Kensei Weapons
+### Magic Kensei Weapons
 
 Your Kensei weapons are now treated as **magical** for the purpose of overcoming resistance and immunity to non-magical damage. This is the Kensei equivalent of Ki-Empowered Strikes — applied specifically to your designated weapons.
 
 > *At Level 6, your Kensei weapon bypasses the resistances that non-magical weapons cannot. Combined with Ki-Empowered Strikes (which covers unarmed), a Level 6+ Kensei is fully equipped against resistant enemies regardless of which attack type they use.*
 
-###  Deft Strike
+### Deft Strike
 
 An **interrupt** that triggers `OnCastHit` — when you hit with your Kensei weapon:
 
@@ -80,7 +80,7 @@ Spend **1 Ki Point** when you hit to deal **additional damage equal to your Mart
 
 ## Level 11 Features
 
-###  Sharpen the Blade
+### Sharpen the Blade
 
 As a **Bonus Action**, spend **1-3 Ki Points** to apply `SHARPEN_THE_BLADE` to your Kensei weapon for **10 turns**.
 
@@ -100,7 +100,7 @@ The number of Ki Points spent determines the bonus:
 >
 > *10 turns covers most combat encounters entirely. Use it at the start of a boss fight and forget about it until it expires.*
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The Way of the Kensei is a **precision weapon striker** that combines the Monk's action economy with weapon-enhanced accuracy and damage.
 

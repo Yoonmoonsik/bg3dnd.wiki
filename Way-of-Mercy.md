@@ -24,7 +24,7 @@ This is the only Monk subclass in the mod that **actively supports allies** with
 
 ## Level 3 Features
 
-###  Hand of Harm
+### Hand of Harm
 
 When you hit a creature with an **unarmed strike**, you can spend **1 Ki Point** to deal additional **Necrotic damage** equal to `Martial Arts die + Wisdom modifier`.
 
@@ -32,13 +32,13 @@ Additionally, on a **critical hit**, Hand of Harm automatically applies the **PO
 
 > *Hand of Harm turns every unarmed strike into a necrotic drain. The Wisdom scaling means that Wisdom investment — already valuable for Ki save DC and AC — also increases your damage output. At 20 Wisdom, every Hand of Harm adds +5 necrotic on top of the Martial Arts die.*
 
-###  Hand of Healing
+### Hand of Healing
 
 When you use the **Help action** or touch a willing creature, you can spend **1 Ki Point** to restore HP equal to `Martial Arts die + Wisdom modifier`.
 
 > *Hand of Healing costs the same as Hand of Harm — 1 Ki Point — and returns the same amount: Martial Arts die + Wisdom modifier. The Mercy Monk's core identity is that this cost is identical. You choose every Ki point: harm or heal.*
 
-###  Implements of Mercy
+### Implements of Mercy
 
 Gain proficiency in **Insight** and **Medicine** skills. Additionally gain proficiency with the **Herbalism Kit**.
 
@@ -46,7 +46,7 @@ Gain proficiency in **Insight** and **Medicine** skills. Additionally gain profi
 
 ## Level 6 Features
 
-###  Physician's Touch
+### Physician's Touch
 
 Physician's Touch expands both Hand of Harm and Hand of Healing:
 
@@ -62,7 +62,7 @@ Physician's Touch expands both Hand of Harm and Hand of Healing:
 
 ## Level 11 Features
 
-###  Flurry of Healing and Harm
+### Flurry of Healing and Harm
 
 Once per **Long Rest**, as a Bonus Action, you can use one of two options:
 
@@ -76,7 +76,7 @@ Once per **Long Rest**, as a Bonus Action, you can use one of two options:
 >
 > *The once-per-Long-Rest limitation makes it a meaningful choice rather than a passive bonus. When you use it, it matters.*
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The Way of Mercy is a **Ki-economy hybrid** that gives you genuine flexibility every combat turn.
 

@@ -24,7 +24,7 @@ This rework gives the Open Hand three distinct Flurry variants at Level 3, a Wis
 
 ## Level 3 Features
 
-###  Open Hand Technique
+### Open Hand Technique
 
 When you use **Flurry of Blows**, each hit can apply one of three effects. You choose which variant to use before the Flurry:
 
@@ -45,7 +45,7 @@ The target is inflicted with `OPEN_HAND_NO_REACTIONS` — they **cannot use reac
 
 ## Level 6 Features
 
-###  Wholeness of Body
+### Wholeness of Body
 
 Once per **Short Rest**, as a Bonus Action, restore HP equal to:
 `Martial Arts die + Wisdom modifier`
@@ -63,13 +63,13 @@ The heal scales with Wisdom — the same scaling pattern as Warding Flare charge
 
 ## Level 11 Features
 
-###  Fleet Step
+### Fleet Step
 
 At Level 11, **Step of the Wind no longer costs a Bonus Action**. You can Disengage or Dash as part of your movement without spending your Bonus Action — freeing it for Flurry of Blows, Patient Defense, or class features.
 
 > *Fleet Step fundamentally changes your action economy at Level 11. You used to choose between movement and Flurry. Now you have both. Every turn.*
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The Way of the Open Hand is a **battlefield controller** that turns every Flurry of Blows into a positioning tool.
 

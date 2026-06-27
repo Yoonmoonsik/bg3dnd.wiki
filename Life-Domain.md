@@ -27,7 +27,7 @@ This rework gives the Life Domain two new passives — **Disciple of Life** and 
 
 ## Level 1 Features
 
-###  Life Domain Spells (Level 1)
+### Life Domain Spells (Level 1)
 
 The Life Domain is unique among Domains in that it grants Domain spells **from Level 1**, not Level 3:
 
@@ -38,7 +38,7 @@ The Life Domain is unique among Domains in that it grants Domain spells **from L
 
 ## Level 3 Features
 
-###  Life Domain Spells (Expanded)
+### Life Domain Spells (Expanded)
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
@@ -50,7 +50,7 @@ The Life Domain is unique among Domains in that it grants Domain spells **from L
 
 **9 spells total** — the most healing-focused Domain spell list in the mod. At Level 9, **Greater Restoration** and **Mass Cure Wounds** are always prepared, meaning you can dedicate your prepared spell slots to damage and control without sacrificing your party's survivability.
 
-###  Disciple of Life
+### Disciple of Life
 
 A passive gained at Level 3 that enhances all healing spells and cantrips — and notably, **Aura of Vitality**:
 
@@ -63,7 +63,7 @@ When you cast a healing spell, Disciple of Life adds bonus healing on top of the
 
 > *Disciple of Life doesn't just make your heals bigger. It makes every healing spell feel like it was worth the slot. A Cure Wounds that heals for 12 now heals for more. A Mass Cure Wounds at Level 9 becomes a full party restoration.*
 
-###  Preserve Life — Channel Divinity
+### Preserve Life — Channel Divinity
 
 **Preserve Life** is a completely new Channel Divinity implementation with **6 variants**, each distributing a fixed healing pool across a different number of targets. The total healing pool is `5 × Cleric Level`, split mathematically:
 
@@ -84,7 +84,7 @@ The action costs **1 ActionPoint + 1 ChannelDivinity charge** — meaning it com
 
 ## Level 6 Features
 
-###  Blessed Healer
+### Blessed Healer
 
 When you cast a healing spell that restores HP to another creature, you also **regain HP yourself**.
 
@@ -92,7 +92,7 @@ When you cast a healing spell that restores HP to another creature, you also **r
 
 > *Blessed Healer changes the math of playing a healer. You no longer drain yourself to keep others alive. The act of healing others sustains you. At higher levels, in long fights, this can be the difference between staying in the battle and going down.*
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The Life Domain is a **dedicated healer** that makes every healing action return more value than any other Cleric subclass. Your core loop:
 

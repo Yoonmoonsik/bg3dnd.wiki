@@ -1,4 +1,4 @@
-﻿![Bard Banner](banners/bard-banner.svg)
+![Bard Banner](banners/bard-banner.svg)
 
 <div align="center">
 
@@ -97,7 +97,7 @@ Your Bardic Inspiration die increases to a d10.
 
 ## Playstyle Notes
 
-The Bard's core resource is Bardic Inspiration — a die that compounds in value based on how your College applies it. Short Rest recovery at Level 5 removes conservation pressure — allocate freely and restock between encounters rather than hoarding for guaranteed moments.
+The Bard's core resource is Bardic Inspiration — a die that compounds in value based on how your Subclass applies it. Short Rest recovery at Level 5 removes conservation pressure — allocate freely and restock between encounters rather than hoarding for guaranteed moments.
 
 Magical Secrets at Level 10 is the Bard's most powerful long-term tool. By opening the prepared spell list to Cleric, Druid, and Wizard spells, you can fill any gap in your build — healing, utility, damage types, or concentration tools — without multiclassing.
 

@@ -31,7 +31,7 @@ Every Warlock selects **1 Invocation at Level 1**, then gains additional choices
 
 > *The key change from the base game: at Level 1, you already choose a Pact Boon AND an Invocation. By Level 2, you have three choices active. The Warlock's full identity is present from the very first session.*
 
-##  Level 1 Invocations
+## Level 1 Invocations
 
 *Available from character creation. The foundation of your Warlock.*
 
@@ -60,7 +60,7 @@ Gain proficiency in **Deception** and **Persuasion**. Your patron's influence ma
 **Eldritch Mind** (`EldritchMind`)
 Gain **Advantage on Concentration saving throws**. Essential for any Warlock who relies on concentration spells in melee range.
 
-##  Level 2 Invocations
+## Level 2 Invocations
 
 *Available from Level 2. These define your combat style.*
 
@@ -87,7 +87,7 @@ When Eldritch Blast hits, push the target **10 feet** away from you. With multip
 **Thief of Five Fates** (`ThiefOfFiveFates`)
 Cast *Bane* once per rest without expending a spell slot. Three targets roll saving throws with a -1d4 penalty on all future rolls for 1 minute.
 
-##  Level 5 Invocations
+## Level 5 Invocations
 
 *Requires Warlock Level 5. These are the power-defining picks.*
 
@@ -117,7 +117,7 @@ When in **dim light or darkness**, become **Invisible** as an Action. The invisi
 **Sign of Ill Omen** (`SignOfIllOmen`)
 Cast *Bestow Curse* once per rest using a Warlock spell slot. A powerful debuff that imposes Disadvantage or deals extra necrotic damage for up to 1 minute.
 
-##  Level 7 Invocations
+## Level 7 Invocations
 
 *Requires Warlock Level 7.*
 
@@ -130,7 +130,7 @@ Cast *Polymorph* once per rest using a spell slot. Transform a creature into a h
 **Whispers of the Grave** (`WhispersOfTheGrave`)
 Cast *Speak with Dead* at will — no spell slot required. Unlimited conversations with corpses for information gathering.
 
-##  Level 9 Invocations
+## Level 9 Invocations
 
 *Requires Warlock Level 9.*
 
@@ -143,14 +143,14 @@ When an ally drops to 0 HP, they instead drop to **1 HP** — once per rest. Pas
 **Minions of Chaos** (`MinionsOfChaos`)
 Cast *Conjure Elemental* once per rest using a spell slot. Summon a powerful elemental to fight alongside you for 1 hour.
 
-##  Level 12 Invocations
+## Level 12 Invocations
 
 *Requires Warlock Level 12. The final tier.*
 
 **Devouring Blade** (`DevouringBlade`)
 The pinnacle Blade Warlock Invocation. Enhances your Pact weapon attacks with additional effects — the weapon literally consumes what it strikes, dealing enhanced damage and applying debilitating conditions.
 
-##  Build Recommendations
+## Build Recommendations
 
 **Eldritch Blast Builds:**
 - `Agonizing Blast` + `Repelling Blast` — the classic combination. Every beam pushes and deals Charisma-scaled bonus damage.

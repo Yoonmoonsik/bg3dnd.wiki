@@ -26,7 +26,7 @@ The Archfey is the most **mobile** Warlock subclass and the most **fey** in iden
 
 ## Level 3 Features
 
-###  Archfey Spells
+### Archfey Spells
 
 Your Patron grants an always-prepared spell list that doesn't count against your Pact Magic limit:
 
@@ -37,7 +37,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 | 7 | Dominate Beast, Greater Invisibility |
 | 9 | Dominate Person |
 
-###  Steps of the Fey
+### Steps of the Fey
 
 Your defining Level 3 feature. You gain charges of the `MistyStep` action resource, powering a choice of four teleportation variants as a **Bonus Action**. Each variant teleports you to a target location and applies an additional effect.
 
@@ -53,7 +53,7 @@ Your defining Level 3 feature. You gain charges of the `MistyStep` action resour
 | 22–23 | 6 |
 | 24+ | 7 |
 
-####  Taunting Step
+#### Taunting Step
 
 ```
 UseCosts: BonusActionPoint:1;MistyStep:1
@@ -68,7 +68,7 @@ SpellFlags: HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold
 
 > *Taunting Step is a hit-and-run control tool. Teleport away from a melee threat, apply Goading Attack from your origin point to lock them onto you, then deal with them on your terms.*
 
-####  Dreadful Step
+#### Dreadful Step
 
 ```
 Using: TauntingStep (base class)
@@ -80,7 +80,7 @@ OriginSpellProperties: GROUND:CreateExplosion(Projectile_DreadfulStep)
 
 > *Dreadful Step is the damage variant of Taunting Step. Same teleport, same Wisdom save — but failure now costs 2d10 Psychic as well as the Goading condition. Use this when the taunt isn't enough by itself.*
 
-####  Refreshing Step
+#### Refreshing Step
 
 ```
 SpellProperties: GROUND:TeleportSource();ApplyStatus(REFRESHING_STEP,100,-1);ApplyStatus(SELF,REFRESHING_STEP,100,-1)
@@ -94,7 +94,7 @@ AoEConditions: Ally()
 
 > *Refreshing Step is a support-oriented teleport. Position yourself near your party and apply a beneficial status to everyone in range as part of the movement. No action cost beyond the Bonus Action and one MistyStep charge.*
 
-####  Disappearing Step
+#### Disappearing Step
 
 ```
 Using: RefreshingStep (base class)
@@ -109,7 +109,7 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 
 ## Level 6 Features
 
-###  Misty Escape
+### Misty Escape
 
 `Archfey_6_MistyEscape` — a **reaction interrupt** that triggers when you take damage.
 
@@ -121,7 +121,7 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 
 ## Level 10 Features
 
-###  Beguiling Defenses
+### Beguiling Defenses
 
 `Archfey_10_BeguilingDefenses` with hidden resource `BeguilingDefenses` (MaxValue: 1, Rest replenishment).
 
@@ -137,7 +137,7 @@ IsHidden: True
 
 > *Beguiling Defenses gives you complete immunity to the condition your patron is most associated with — and once per rest, turns a failed charm attempt into a weapon. An enemy Enchantment Wizard who tries to charm you just accidentally gave you control of them for the rest of the encounter.*
 
-##  Playstyle Notes
+## Playstyle Notes
 
 The Archfey Patron is a **mobile controller** that fights through positioning, charm immunity, and the constant threat of disappearing.
 

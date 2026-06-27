@@ -2,7 +2,7 @@
 
 ## What Is the White Hat?
 
-The White Hat is a **Gunslinger archetype** that embodies the law itself — a relentless, principled gunfighter who has appointed themselves enforcer of order in a chaotic world. Where the High Roller bluffs and the Spellslinger fuses magic with bullets, the White Hat brings something neither offers: unshakable resolve and zero tolerance.
+The White Hat is a **Gunslinger subclass** that embodies the law itself — a relentless, principled gunfighter who has appointed themselves enforcer of order in a chaotic world. Where the High Roller bluffs and the Spellslinger fuses magic with bullets, the White Hat brings something neither offers: unshakable resolve and zero tolerance.
 
 This archetype trades variance and trickery for **reliability and control** — protecting allies with reactive fire, fear immunity, on-demand Frightened conditions through crits, and a capstone that Restrains targets with every hit.
 
@@ -18,13 +18,13 @@ This archetype trades variance and trickery for **reliability and control** — 
 
 ## Level 3 Features
 
-###  Lay Down the Law
+### Lay Down the Law
 
 You can take a **Reaction** when an ally you can see within **60 feet** is hit by an attack. Expend one **Risk Die** to make a **ranged weapon attack** against the attacker. On use, the ally gains **Temporary Hit Points** equal to the number rolled on the Risk Die.
 
 > *Lay Down the Law is a reactive covering fire that does double duty — you threaten the attacker with return fire and simultaneously shield your ally. The THP scales with the Risk Die roll, so a high result means both a solid hit and meaningful protection. At 60 feet range, almost no battle position is out of reach.*
 
-###  Steely-Eyed
+### Steely-Eyed
 
 You gain a stoic confidence that bolsters your resolve. You are **immune to the Frightened condition**. This benefit is inactive while you have the Incapacitated condition.
 
@@ -32,7 +32,7 @@ You gain a stoic confidence that bolsters your resolve. You are **immune to the 
 
 ## Level 6 Features
 
-###  Reach for the Skies
+### Reach for the Skies
 
 When you score a **Critical Hit** against a creature, you can call for the target to surrender. The target must succeed on a **Wisdom saving throw** against your **Maneuver save DC** or gain the **Frightened condition for 1 minute**. The creature can repeat the Wisdom saving throw at the end of each of its turns, ending the condition on a success.
 
@@ -40,13 +40,13 @@ When you score a **Critical Hit** against a creature, you can call for the targe
 
 ## Level 10 Features
 
-###  Long Arm of the Law
+### Long Arm of the Law
 
 Once per turn when you **hit** a creature with a ranged weapon attack, you can force the target to make a **Strength saving throw**. On a failed save, the target has the **Restrained condition for 2 turns**.
 
 > *Long Arm of the Law adds a Restrained condition to one hit per turn — no resource cost, just a Strength save. Restrained halves Speed, gives Disadvantage on attack rolls, and grants Advantage to attackers. Combined with Gut Shot (Disadvantage on attacks) and Reach for the Skies (Frightened), the White Hat stacks three separate conditions on critical hits, making them one of the most control-heavy martials in the mod.*
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The White Hat is a **control-oriented enforcer** that protects allies reactively and locks down enemies through conditions rather than raw damage.
 

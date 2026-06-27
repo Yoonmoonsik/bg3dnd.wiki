@@ -2,7 +2,7 @@
 
 Over **60 new and revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
-##  New & Revised Spells
+## New & Revised Spells
 
 ### Cantrips
 
@@ -55,9 +55,9 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Circle of Death** | 6 | Necrotic damage in a massive sphere |
 | **Disintegrate** *(revised)* | 6 | Updated mechanics for the 2024 PHB version |
 
-##  New Items & Equipment
+## New Items & Equipment
 
-###  Firearms *([[Gunslinger]] class weapons)*
+### Firearms *([[Gunslinger]] class weapons)*
 
 | ITEM | NOTES |
 | :--- | :--- |
@@ -70,7 +70,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 
 Firearms are **exclusive to the Gunslinger class** and cannot be used effectively by other classes.
 
-###  Class-Specific Equipment
+### Class-Specific Equipment
 
 | ITEM | CLASS | LOCATION |
 | :--- | :--- | :--- |
@@ -78,7 +78,7 @@ Firearms are **exclusive to the Gunslinger class** and cannot be used effectivel
 | **Holy Avenger** | [[Paladin]] | Rosymorn Monastery |
 | **True Name** | [[Illrigger]] | He Who Was |
 
-###  Notable New Items
+### Notable New Items
 
 | ITEM | NOTES |
 | :--- | :--- |

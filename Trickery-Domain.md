@@ -28,7 +28,7 @@ The Trickery Domain is the only Cleric subclass that rewards **moving around the
 
 ## Level 3 Features
 
-###  Trickery Domain Spells
+### Trickery Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit:
 
@@ -41,7 +41,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 > **10 spells total** — a toolkit built entirely around deception and control. **Pass Without Trace** at Level 3 gives your whole party +10 to Stealth checks. **Hypnotic Pattern** at Level 5 is one of the strongest crowd control spells in the game. At Level 9, **Seeming** lets your entire party change appearance, and **Dominate Person** turns any humanoid into a temporary asset.
 
-###  Blessing of the Trickster
+### Blessing of the Trickster
 
 A buff spell that grants one willing ally **Advantage on Dexterity (Stealth) checks** for 1 hour.
 
@@ -51,7 +51,7 @@ A buff spell that grants one willing ally **Advantage on Dexterity (Stealth) che
 
 > *Blessing of the Trickster is the best stealth buff in the game for a single target. Combined with Pass Without Trace on the whole party, your designated scout becomes effectively undetectable. Reconnaissance, ambushes, bypassing encounters entirely — this is where the Trickery Domain earns its name before a single attack roll is made.*
 
-###  Invoke Duplicity — Channel Divinity
+### Invoke Duplicity — Channel Divinity
 
 Your Channel Divinity option at Level 3. As a Bonus Action, you create a perfect illusory duplicate of yourself at a point you can see within range.
 
@@ -72,7 +72,7 @@ The `MinorIllusion` character definition removes all damage resistances from the
 
 ## Level 6 Features
 
-###  Trickster's Transposition
+### Trickster's Transposition
 
 Once per turn, you can **swap positions** with your Invoke Duplicity duplicate as a Bonus Action.
 
@@ -92,13 +92,13 @@ SpellFlags: Invisible;Temporary
 >
 > *Used correctly, you can place the duplicate in melee with an enemy, take your turn safely at range, then swap to the duplicate's position to flank — all in the same round.*
 
-###  Cloak of Shadows
+### Cloak of Shadows
 
 Gained at Level 6 via a dedicated spell list entry. Cloak of Shadows lets you cast **Invisibility** on yourself as an action without expending a spell slot — once per rest.
 
 > *Cloak of Shadows is your get-out-of-danger tool. When things go wrong, when you're targeted, when the battlefield position is untenable — disappear. The Trickery Domain always has an exit.*
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The Trickery Domain is a **mobile illusionist** that wins fights by controlling information — what the enemy sees, where you are, and what they think they can hit.
 

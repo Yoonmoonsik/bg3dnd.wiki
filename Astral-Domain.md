@@ -28,7 +28,7 @@ This is the most **tactically unique** Cleric subclass in the mod, and one of th
 
 ## Level 3 Features
 
-###  Astral Domain Spells
+### Astral Domain Spells
 
 Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit:
 
@@ -41,7 +41,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 > **9 spells total** — a toolkit built around speed, evasion, and spatial control. **Blink** at Level 5 lets you phase in and out of the Ethereal Plane. **Slow** at the same level reduces up to six creatures' speed, AC, and actions. **Dimension Door** at Level 7 lets you teleport yourself and one ally up to 500 feet. **Wall of Stone** at Level 9 creates a permanent barrier that reshapes the physical environment.
 
-###  Create Void — Channel Divinity
+### Create Void — Channel Divinity
 
 Your Channel Divinity option at Level 3. As a Bonus Action, you create a gravitational void at a target point within range.
 
@@ -64,7 +64,7 @@ DamageType: Force
 
 The void uses `Spiritual Weapon` sound and animation assets — the effect is visually dramatic without requiring custom assets.
 
-###  Planar Reach
+### Planar Reach
 
 A new action resource — `PlanarReach` — that replenishes on rest. This resource powers the Astral Domain's spatial manipulation features and serves as the mechanical foundation for the Domain's identity.
 
@@ -74,7 +74,7 @@ Planar Reach charges appear on your action resource panel, giving you visible fe
 
 ## Level 6 Features
 
-###  Spatial Exchange
+### Spatial Exchange
 
 The defining Level 6 feature of the Astral Domain. As a Bonus Action, you swap positions with **any character** within range — ally or enemy.
 
@@ -95,7 +95,7 @@ Key differences from `Trickster's Transposition` (the Trickery Domain's version)
 >
 > *The applications are limited only by your imagination and the number of ChannelDivinity charges you have.*
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The Astral Domain is a **spatial controller** that treats the battlefield as a resource to be spent rather than a static environment to fight in.
 

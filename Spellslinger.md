@@ -2,9 +2,9 @@
 
 ## What Is the Spellslinger?
 
-The Spellslinger is a **Gunslinger archetype** that fuses arcane spellcasting with firearms. Not all Gunslingers walk the mundane path — the Spellslinger has unlocked a secret most arcane scholars refuse to acknowledge: a firearm can be a spellcasting focus, and a bullet can be a spell delivery system.
+The Spellslinger is a **Gunslinger subclass** that fuses arcane spellcasting with firearms. Not all Gunslingers walk the mundane path — the Spellslinger has unlocked a secret most arcane scholars refuse to acknowledge: a firearm can be a spellcasting focus, and a bullet can be a spell delivery system.
 
-This is the only Gunslinger archetype with real **spellcasting**, and the only one that channels Wizard cantrips directly through the attack sequence — replacing shots with spells and turning Critical Hits into anti-magic weapons.
+This is the only Gunslinger subclass with real **spellcasting**, and the only one that channels Wizard cantrips directly through the attack sequence — replacing shots with spells and turning Critical Hits into anti-magic weapons.
 
 ## Class Features
 
@@ -18,13 +18,13 @@ This is the only Gunslinger archetype with real **spellcasting**, and the only o
 
 ## Level 3 Features
 
-###  Spellcasting
+### Spellcasting
 
 You gain the ability to cast spells using the **Wizard spell list**.
 
 > *Spellcasting is the foundation that makes the rest of the archetype work. The Spellslinger is the only Gunslinger who can prepare and cast Wizard spells, giving them access to cantrips and levelled spells that interact directly with the class's attack sequence from Level 6 onward.*
 
-###  Bang, You're Dead!
+### Bang, You're Dead!
 
 You can use magic in place of guns:
 
@@ -35,7 +35,7 @@ You can use magic in place of guns:
 
 ## Level 6 Features
 
-###  Spellshot
+### Spellshot
 
 When you take the **Attack action** on your turn, you can replace one of the attacks with a casting of one of your **Wizard cantrips** that has a casting time of an action.
 
@@ -43,7 +43,7 @@ When you take the **Attack action** on your turn, you can replace one of the att
 
 ## Level 10 Features
 
-###  Counter-Mage
+### Counter-Mage
 
 Your experience in combating spellcasters grants you the following benefits:
 
@@ -53,7 +53,7 @@ Your experience in combating spellcasters grants you the following benefits:
 
 > *Counter-Mage is three features in one — automatic concentration-breaking on every ranged attack, a silence-on-crit through Gut Shot, and a reactive save-improvement for when enemy magic does land. Against enemy casters, the Spellslinger becomes the single most disruptive presence on the field.*
 
-##  Playstyle Summary
+## Playstyle Summary
 
 The Spellslinger is a **hybrid caster-marksman** that uses Wizard cantrips as both weapons and tactical tools.
 

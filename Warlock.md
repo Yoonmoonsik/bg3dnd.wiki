@@ -1,4 +1,4 @@
-﻿![Warlock Banner](banners/warlock-banner.svg)
+![Warlock Banner](banners/warlock-banner.svg)
 
 <div align="center">
 
@@ -6,7 +6,7 @@
 
 </div>
 
-##  Subclasses
+## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines everything about your Warlock's identity — your expanded spell list, your unique features, and the nature of your pact.
 
@@ -39,7 +39,7 @@ Your Subclass is chosen at **Level 3** and defines everything about your Warlock
 | 5 | Eldritch Invocations (expanded) |
 | 11 | Mystic Arcanum |
 
-###  Pact Magic
+### Pact Magic
 
 The Warlock's spellcasting works differently from every other caster. You have **very few spell slots** — but they are always at your **highest available spell level**, and they recover on a **Short Rest**.
 
@@ -54,7 +54,7 @@ The Warlock's spellcasting works differently from every other caster. You have *
 
 > *Pact Magic rewards Short Rests. A Warlock who rests between encounters fights at full power every time. In an adventuring day with multiple Short Rests, the Warlock's effective spell output matches or exceeds other casters.*
 
-###  Eldritch Invocations — From Level 1
+### Eldritch Invocations — From Level 1
 
 The Warlock gains **Eldritch Invocations** starting at **Level 1** — permanent magical abilities that shape how your Pact Magic and Eldritch Blast work. 20+ Invocations are available.
 
@@ -83,19 +83,19 @@ The Warlock gains **Eldritch Invocations** starting at **Level 1** — permanent
 
 > *Full Invocation list with details available in [[Eldritch Invocations]].*
 
-###  Magical Cunning
+### Magical Cunning
 
 Gained at Level 2. Once per Long Rest, as an Action, you can recover **half your expended Pact Magic slots** (rounded up).
 
 > *Magical Cunning is a middle-ground recovery tool — not as fast as Short Rest recovery, but available when a Short Rest isn't. In a long dungeon push without rest opportunities, Magical Cunning keeps you relevant.*
 
-###  Mystic Arcanum
+### Mystic Arcanum
 
 Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or higher** without expending a spell slot.
 
 > *Mystic Arcanum gives the Warlock access to high-level spell power that Pact Magic normally can't reach. At Level 11, this is a free 6th-level spell once per Long Rest — on top of your regular Pact Magic.*
 
-###  Shadow Blade (New Addition)
+### Shadow Blade (New Addition)
 
 **Shadow Blade** has been added to the Warlock spell list at **Level 2**:
 
@@ -107,7 +107,7 @@ Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or
 
 > *Shadow Blade gives Pact of the Blade Warlocks a powerful alternative weapon that synergizes with the class's darkness-adjacent identity.*
 
-##  Playstyle Notes
+## Playstyle Notes
 
 The Warlock's ceiling is set by **Invocation selection**, not level. Agonizing Blast converts Eldritch Blast into the game's most consistent damage cantrip; Thirsting Blade enables dual attacks on Pact of the Blade builds; Armor of Shadows eliminates armor dependency. First-level Invocation picks shape identity for the entire campaign — choose for your Patron's playstyle.
 

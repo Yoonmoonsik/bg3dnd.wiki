@@ -1,6 +1,6 @@
-﻿![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
+![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
 
-##  Subclasses
+## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity beyond raw marksmanship.
 
@@ -103,7 +103,7 @@ Risk unlocks a set of maneuvers you can spend dice on:
 
 ### Level 3
 
-You choose a **Subclass** that defines your style beyond raw marksmanship. See [[Gunslinger#subclasses|Subclasses]] below.
+You choose a **Subclass** that defines your style beyond raw marksmanship. See Subclasses below.
 
 ### Level 5
 
@@ -128,7 +128,7 @@ Your attack rolls with Ranged weapons now score a Critical Hit on a roll of **18
 **Overkill**
 When you deal damage with a Ranged weapon that doesn't add your ability modifier to the roll, you add your ability modifier nonetheless. If you already add your modifier to the damage roll, the target takes an extra **1d8** damage of the weapon's type.
 
-##  Playstyle Notes
+## Playstyle Notes
 
 The Gunslinger's defining resource is **Risk** — a Short Rest dice pool that fuels maneuvers across multiple encounters per Long Rest cycle. Bite the Bullet (TempHP), Dodge Roll (repositioning), and Grazing Shot (interrupt on hit) distribute value across combats rather than concentrating it in a single high-impact turn.
 

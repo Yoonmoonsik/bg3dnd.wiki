@@ -1,4 +1,4 @@
-﻿![Cleric Banner](banners/cleric-banner.svg)
+![Cleric Banner](banners/cleric-banner.svg)
 
 <div align="center">
 
@@ -6,7 +6,7 @@
 
 </div>
 
-##  Subclasses
+## Subclasses
 
 Your Domain is chosen at **Level 3** and defines everything about your Cleric's identity — your expanded spell list, your Channel Divinity options, and your higher-level features.
 
@@ -45,13 +45,13 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 | 5 | Sear Undead |
 | 7 | Blessed Strikes |
 
-###  Level 1 — Spellcasting
+### Level 1 — Spellcasting
 
 The Cleric is a **full spellcaster** — you prepare spells from the entire Cleric list each Long Rest. Every spell you know is available to prepare. Your spell slots scale normally through Level 20, and your Domain adds spells that are **always prepared** and don't count against your limit.
 
 > Spellcasting ability: **Wisdom**. Every spell DC and attack roll scales with Wisdom.
 
-###  Level 1 — Divine Order
+### Level 1 — Divine Order
 
 Before you choose a Domain, you define what kind of Cleric you are. Choose one:
 
@@ -61,17 +61,17 @@ Before you choose a Domain, you define what kind of Cleric you are. Choose one:
 
 > *This choice is made at Level 1 and defines your combat identity before your Domain does. A Thaumaturge Life Cleric and a Protector Life Cleric are fundamentally different characters.*
 
-###  Level 2 — Channel Divinity
+### Level 2 — Channel Divinity
 
 Once per Short Rest (scaling with level), you channel raw divine energy to fuel powerful effects. Every Domain adds its own Channel Divinity option at Level 3, giving you unique actions that no other class has access to.
 
-###  Level 5 — Sear Undead
+### Level 5 — Sear Undead
 
 When you use Channel Divinity to Turn Undead, you can simultaneously deal **Radiant damage** to every undead creature you affect. The damage scales with your Wisdom modifier.
 
 > *Turn Undead stops being crowd control and starts being damage. At Level 5, you want undead in your radius.*
 
-###  Level 7 — Blessed Strikes
+### Level 7 — Blessed Strikes
 
 Choose one option that enhances your attacks with divine power:
 
@@ -81,7 +81,7 @@ Choose one option that enhances your attacks with divine power:
 
 > *Blessed Strikes is a passive power boost that rewards your primary stat investment. Wisdom is never wasted on a Cleric.*
 
-##  Playstyle Notes
+## Playstyle Notes
 
 The Cleric's core advantage is **spell preparation flexibility** layered on top of a fixed Domain identity. Domain spells are always prepared — they define the floor. Every Long Rest you build around them with the remaining slots: healing into damage, utility into control, or pure redundancy for the toughest encounters.
 

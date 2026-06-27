@@ -33,7 +33,7 @@ The Celestial Patron is the answer to "can a Warlock support a party?" The answe
 
 ## Level 3 Features
 
-###  Celestial Spells
+### Celestial Spells
 
 Your Patron grants an expanding spell list that is **always prepared** and doesn't count against your Pact Magic limit:
 
@@ -46,7 +46,7 @@ Your Patron grants an expanding spell list that is **always prepared** and doesn
 
 > **7 spells total** — a healing and radiant toolkit that no other Warlock Patron provides. **Revivify** at Level 5 means you always have resurrection available. **Greater Restoration** at Level 9 is one of the most powerful condition-clearing spells in the game.
 
-###  Healing Light
+### Healing Light
 
 A new action resource — `HealingLight` — that starts at **4 charges** at Level 3 and gains **1 additional charge per Warlock level** thereafter, reaching a maximum of **12 charges** at Level 12.
 
@@ -67,7 +67,7 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 
 ## Level 6 Features
 
-###  Radiant Soul
+### Radiant Soul
 
 `Celestial_6_RadiantSoul` — a passive that adds your **Charisma modifier** to the damage of:
 - Radiant spells
@@ -78,7 +78,7 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 
 ## Level 10 Features
 
-###  Celestial Resilience
+### Celestial Resilience
 
 `Celestial_10_CelestialResilience` — usable once per **Short Rest** as an Action. Applies `CELESTIAL_RESILIENCE` status to all allies within **9 meters**.
 
@@ -91,7 +91,7 @@ SpellProperties: ApplyStatus(CELESTIAL_RESILIENCE,100,-1)
 
 > *Celestial Resilience is a protective AoE buff that covers your entire nearby party in one action. The status persists until removed — it is not a time-limited effect. Short Rest replenishment means you can use it once between encounters, making it reliable pre-combat preparation for every fight.*
 
-##  Playstyle Notes
+## Playstyle Notes
 
 The Celestial Patron is a **radiant support Warlock** that brings healing and protective utility without abandoning offensive capability.
 
