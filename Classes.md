@@ -25,8 +25,6 @@
 
 > Full Class See: [[Barbarian]]
 
-*You have a vitality and a power that most people can't fathom. That is enough.*
-
 The Barbarian is a full martial class built around Rage — a combat state that grants bonus damage, resistance to physical damage, and unique Primal Path abilities.
 
 ### Core Features
@@ -50,8 +48,6 @@ The Barbarian is a full martial class built around Rage — a combat state that 
 
 > Full Class See: [[Bard]]
 
-*You speak, and people listen. You play, and people feel. That's the power.*
-
 The Bard is a full spellcaster built around Charisma and Bardic Inspiration — a die that scales from d6 to d10 and fuels both support effects and subclass mechanics.
 
 ### Core Features
@@ -74,8 +70,6 @@ The Bard is a full spellcaster built around Charisma and Bardic Inspiration — 
 ##  Cleric
 
 > Full Class See: [[Cleric]]
-
-*The gods speak. You are the word made flesh. Every spell you cast is a prayer answered.*
 
 The Cleric is a full spellcaster that channels divine power through Wisdom. Divine Order at Level 1 defines your combat role — Protector for heavy armor and martial weapons, Thaumaturge for an extra cantrip and Religion Expertise. Channel Divinity at Level 2 fuels subclass-specific Short Rest effects. Blessed Strikes at Level 7 permanently enhances weapons or cantrips with divine damage.
 
@@ -105,8 +99,6 @@ The Cleric is a full spellcaster that channels divine power through Wisdom. Divi
 
 > Full Class See: [[Druid]]
 
-*The land remembers. The beast remembers. You are both at once. That is power enough.*
-
 The Druid is a full spellcaster built around Wisdom, Wild Shape, and the living natural world. Wild Shape at Level 2 converts the Druid into a beast form that maintains Concentration spells, absorbs damage through Temporary Hit Points, and recharges on Short Rest — giving the Druid a second body to cycle through across combat.
 
 ### Core Features
@@ -130,8 +122,6 @@ The Druid is a full spellcaster built around Wisdom, Wild Shape, and the living 
 ##  Fighter
 
 > Full Class See: [[Fighter]]
-
-*You don't need magic to hit harder than anyone in the room. You just need to have done it more times than them.*
 
 The Fighter is the broadest martial class — full armor and weapon proficiency, a self-sustaining Short-Rest heal in Second Wind, and Action Surge for an additional full action once per Short Rest. The 2024 rework adds Tactical Mind (spend Second Wind on ability checks), Tactical Shift (free movement with Second Wind), and Tactical Master (Push/Sap/Slow on any hit at Level 9).
 
@@ -159,8 +149,6 @@ The Fighter is the broadest martial class — full armor and weapon proficiency,
 
 > Full Class See: [[Monk]]
 
-*No armor. No magic. Just discipline — and the conviction that it's enough.*
-
 The Monk is a full martial class built around Ki — pure physical and spiritual discipline. No armor, no spells, no equipment dependency: the Monk uses its own body as the primary weapon. Martial Arts scales the unarmed damage die with level. Uncanny Metabolism at Level 2 can restore all Ki when rolling Initiative. Stunning Strike at Level 5 is the defining debuff: spend 1 Ki on a hit, force a Constitution save, and stun the target for a full round on failure.
 
 ### Core Features
@@ -182,8 +170,6 @@ The Monk is a full martial class built around Ki — pure physical and spiritual
 ##  Paladin
 
 > Full Class See: [[Paladin]]
-
-*You made an Oath. Everything else followed from that.*
 
 The Paladin is a half-caster built around Charisma, divine oaths, and Aura of Protection — one of the strongest party-wide defensive passives in the game. Divine Smite is redesigned as a prepared spell with one free Long-Rest cast, removing the nova-burst incentive. Lay on Hands provides a scalable healing pool. Channel Oath (Short Rest) fuels subclass features.
 
@@ -212,8 +198,6 @@ The Paladin is a half-caster built around Charisma, divine oaths, and Aura of Pr
 
 > Full Class See: [[Ranger]]
 
-*You know the terrain. You know the beast. You know the threat before it knows you. That's the only advantage you need.*
-
 The Ranger is a half-caster martial class built around Wisdom, Hunter's Mark, and environmental mastery. Favored Enemy at Level 1 redesigns Hunter's Mark as a core class resource — always prepared and free to cast 2–4 times per Long Rest. Spellcasting unlocks at Level 2. Extra Attack at Level 5 compounding with Hunter's Mark makes the Ranger one of the most efficient single-target damage dealers in the early to mid game.
 
 ### Core Features
@@ -238,8 +222,6 @@ The Ranger is a half-caster martial class built around Wisdom, Hunter's Mark, an
 ##  Rogue
 
 > Full Class See: [[Rogue]]
-
-*You see the angle before they see you. That's all you've ever needed.*
 
 The Rogue is a precision martial class built around Sneak Attack, Cunning Action, and skill mastery. Cunning Strike at Level 5 redesigns Sneak Attack: sacrifice dice to apply Poison, Trip, or Withdraw conditions. Improved Cunning Strike at Level 11 allows two effects on one hit. Four skills at Level 1 plus double Expertise make the Rogue the most skilled character in the party.
 
@@ -266,8 +248,6 @@ The Rogue is a precision martial class built around Sneak Attack, Cunning Action
 
 > Full Class See: [[Sorcerer]]
 
-*You didn't study it. You didn't earn it. It's yours because it was always yours.*
-
 The Sorcerer is a full spellcaster built around Charisma, Sorcery Points, and Metamagic. Innate Sorcery at Level 1 raises spell save DC and grants Concentration Advantage for 1 minute. Font of Magic converts between spell slots and Sorcery Points. Metamagic reshapes spells — Quicken to Bonus Action, Twin to hit two targets, Heighten to impose Disadvantage on saves. Sorcery Incarnate at Level 7 extends Metamagic access when Innate Sorcery is depleted.
 
 ### Core Features
@@ -292,8 +272,6 @@ The Sorcerer is a full spellcaster built around Charisma, Sorcery Points, and Me
 
 > Full Class See: [[Warlock]]
 
-*You didn't earn this power. You made a deal for it. Know the difference — because your patron does.*
-
 The Warlock is a Charisma-based spellcaster powered by a pact with an otherworldly patron. Pact Magic provides very few spell slots — but they recover on Short Rest and always scale to your highest available level. Eldritch Invocations from Level 1 provide 20+ permanent abilities, including all three Pact Boons (Blade, Chain, Tome). Magical Cunning at Level 2 recovers half your slots mid-day. Mystic Arcanum at Level 11 adds a free 6th-level-or-higher spell once per Long Rest.
 
 ### Core Features
@@ -315,8 +293,6 @@ The Warlock is a Charisma-based spellcaster powered by a pact with an otherworld
 ##  Wizard
 
 > Full Class See: [[Wizard]]
-
-*You studied it until it became part of you. That is the only magic that matters.*
 
 The Wizard is a full spellcaster built around Intelligence, the Spellbook, and the broadest spell list in the game. Arcane Recovery at Level 1 restores spell slots on Short Rest. Ritual Adept at Level 2 adds rotating free ritual spells. Scholar at Level 2 grants Expertise in one academic skill. The Wizard's core advantage is versatility: access to virtually every utility, control, and damage spell in the game.
 
@@ -342,8 +318,6 @@ The Wizard is a full spellcaster built around Intelligence, the Spellbook, and t
 
 > Full Class See: [[Gunslinger]]
 
-*Risk is in a Gunslinger's blood. Bold renegades who forge their own path with dangerous firearms — surviving by wits, split-second timing, and a considerable amount of luck.*
-
 Gunslingers are a full martial class built around **firearms**, the **Risk** resource, and high-reward gambles in combat. They gain Weapon Mastery at Level 1 and access to custom firearms unavailable to other classes.
 
 ### Core Features
@@ -363,8 +337,6 @@ Gunslingers are a full martial class built around **firearms**, the **Risk** res
 ## Illrigger
 
 > Full Class See: [[Illrigger]]
-
-*Knights, assassins, and terror-commandos of Hell. Illriggers carry out their archdevil's infernal will — commanding the battlefield through a unique Seal system.*
 
 The Illrigger is a full martial class built around placing **Seals** on enemies and detonating them for powerful infernal effects. Each subclass serves a different archdevil with a radically different playstyle.
 
@@ -387,8 +359,6 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 
 > Full Class See: [[Artificer]]
 
-*Masters of magical invention. Artificers use their genius to create wonders — and to turn those wonders into weapons.*
-
 The Artificer is a half-caster class that combines spellcasting with magical item creation and mechanical ingenuity.
 
 ### Core Features
@@ -409,8 +379,6 @@ The Artificer is a half-caster class that combines spellcasting with magical ite
 ## Monster Hunter
 
 > Full Class See: [[Monster Hunter]]
-
-*You have studied every monster that has ever tried to kill you. You survived. They didn't. That's the credential.*
 
 The Monster Hunter is a full martial class built around **Intelligence** as a combat stat. Where Fighters rely on strength and Rangers on instinct, the Monster Hunter turns knowledge into damage — Expert Strike adds Intelligence to every attack and damage roll.
 
