@@ -10,13 +10,13 @@ All 12 base classes have been fully redesigned to match the **2024 Player's Hand
 | [[Cleric]] | [[Apocalypse-Domain]], [[Astral-Domain]], [[Death-Domain]], [[Grave-Domain]], [[Knowledge-Domain]], [[Life-Domain]], [[Light-Domain]], [[Mind-Domain]], [[Nature-Domain]], [[Tempest-Domain]], [[Trickery-Domain]], [[War-Domain]] |
 | [[Druid]] | [[Circle-of-Dragons]], [[Circle-of-Dreams]], [[Circle-of-the-Land]], [[Circle-of-the-Moon]], [[Circle-of-the-Sea]], [[Circle-of-the-Spores]], [[Circle-of-the-Stars]], [[Circle-of-the-Unbroken]] |
 | [[Fighter]] | [[Arcane-Archer]], [[Banneret]], [[Battle-Master]], [[Cavalier]], [[Champion]], [[Eldritch-Knight]], [[Psi-Warrior]], [[Rune-Knight]], [[Viking]] |
-| [[Gunslinger]] | [[Hellspeaker]], [[High-Roller]], [[Highway-Rider]], [[Spellslinger]] |
-| [[Illrigger]] | [[Hollow-Warden]], [[Sanguine-Knight]], [[Shadowmaster]] |
+| [[Gunslinger]] | [[High-Roller]], [[Spellslinger]], [[White-Hat]] |
+| [[Illrigger]] | [[Architect-of-Ruin]], [[Hellspeaker]], [[Painkiller]], [[Sanguine-Knight]], [[Shadowmaster]] |
 | [[Monk]] | [[Way-of-Mercy]], [[Way-of-the-Four-Elements]], [[Way-of-the-Kensei]], [[Way-of-the-Open-Hand]] |
 | [[Monster-Hunter]] | [[Carver-Guild]], [[Devourer-Guild]], [[Occultist-Guild]] |
 | [[Paladin]] | [[Oath-of-Devotion]], [[Oath-of-Glory]], [[Oath-of-Vengeance]], [[Oath-of-the-Ancients]], [[Oath-of-the-Crown]], [[Oath-of-the-Noble-Genies]], [[Oathbreaker]] |
-| [[Ranger]] | [[Beast-Master]], [[Gloom-Stalker]], [[Hunter]], [[Monster-Hunter]], [[Swarm-Keeper]] |
-| [[Rogue]] | [[Arcane-Trickster]], [[Assassin]], [[Phantom]], [[Soulknife]], [[Swashbuckler]], [[Thief]] |
+| [[Ranger]] | [[Beast-Master]], [[Fey-Wanderer]], [[Gloom-Stalker]], [[Hollow-Warden]], [[Hunter]], [[Swarm-Keeper]], [[Winter-Walker]] |
+| [[Rogue]] | [[Arcane-Trickster]], [[Assassin]], [[Highway-Rider]], [[Scion-of-the-Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]] |
 | [[Sorcerer]] | [[Aberrant-Sorcery]], [[Clockwork-Sorcery]], [[Draconic-Sorcery]], [[Frost-Sorcery]], [[Shadow-Magic]], [[Spellfire-Sorcery]], [[Storm-Sorcery]], [[Wild-Magic-Sorcery]] |
 | [[Warlock]] | [[Archfey-Patron]], [[Celestial-Patron]], [[Fiend-Patron]], [[Great-Old-One-Patron]], [[Hexblade-Patron]], [[Undead-Patron]] |
 | [[Wizard]] | [[Abjurer]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]] |
@@ -322,6 +322,7 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 
 ### Subclasses
 
+- **[[Architect of Ruin]]** — Spellblade, Axiomatic Seals, War Magic, Submit
 - **[[Hellspeaker]]** *(Moloch)* — Moloch's Blessing, Charm Enemy, Honey-Sweet Blades
 - **[[Painkiller]]** *(Dispater)* — Dispater's Blessing, Grand Strategist, Dispater's Supremacy
 - **[[Sanguine Knight]]** *(Sutekh)* — Exsanguinate, Embolden Allies, Blood for Blood

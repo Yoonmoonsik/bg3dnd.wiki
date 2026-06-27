@@ -8,6 +8,7 @@
 
 Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.
 
+- [[Architect of Ruin]] — Spellblade, Axiomatic Seals, War Magic
 - [[Hellspeaker]] — Words, Charm, Moloch's Authority
 - [[Painkiller]] — Precision, Devastation, Dispater's Strategy
 - [[Sanguine Knight]] — Blood, Sacrifice, Sutekh's Power
