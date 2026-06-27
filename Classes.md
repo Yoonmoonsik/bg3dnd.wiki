@@ -2,7 +2,24 @@
 
  All 12 base classes have been fully redesigned to match the **2024 Player's Handbook** standards. Every subclass now unlocks at **Level 3** for unified progression across all classes.
 
-**Classes**, [[Artificer]], [[Barbarian]], [[Bard]], [[Cleric]], [[Druid]], [[Fighter]], [[Gunslinger]], [[Illrigger]], [[Monk]], [[Monster Hunter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Sorcerer]], [[Warlock]], [[Wizard]]
+| Class | Subclasses |
+|-------|-----------|
+| [[Artificer]] | [[Alchemist]], [[Armorer]], [[Artillerist]], [[Battle-Smith]] |
+| [[Barbarian]] | [[Berserker]], [[Shadow-Gnawer]], [[World-Tree]], [[Zealot]] |
+| [[Bard]] | [[College-of-Dance]], [[College-of-Glamour]], [[College-of-Lore]], [[College-of-Moon]], [[College-of-Swords]], [[College-of-Valor]] |
+| [[Cleric]] | [[Apocalypse-Domain]], [[Astral-Domain]], [[Death-Domain]], [[Grave-Domain]], [[Knowledge-Domain]], [[Life-Domain]], [[Light-Domain]], [[Mind-Domain]], [[Nature-Domain]], [[Tempest-Domain]], [[Trickery-Domain]], [[War-Domain]] |
+| [[Druid]] | [[Circle-of-Dragons]], [[Circle-of-Dreams]], [[Circle-of-the-Land]], [[Circle-of-the-Moon]], [[Circle-of-the-Sea]], [[Circle-of-the-Spores]], [[Circle-of-the-Stars]], [[Circle-of-the-Unbroken]] |
+| [[Fighter]] | [[Arcane-Archer]], [[Banneret]], [[Battle-Master]], [[Cavalier]], [[Champion]], [[Eldritch-Knight]], [[Psi-Warrior]], [[Rune-Knight]], [[Viking]] |
+| [[Gunslinger]] | [[Hellspeaker]], [[High-Roller]], [[Highway-Rider]], [[Spellslinger]] |
+| [[Illrigger]] | [[Hollow-Warden]], [[Sanguine-Knight]], [[Shadowmaster]] |
+| [[Monk]] | [[Way-of-Mercy]], [[Way-of-the-Four-Elements]], [[Way-of-the-Kensei]], [[Way-of-the-Open-Hand]] |
+| [[Monster-Hunter]] | [[Carver-Guild]], [[Devourer-Guild]], [[Occultist-Guild]] |
+| [[Paladin]] | [[Oath-of-Devotion]], [[Oath-of-Glory]], [[Oath-of-Vengeance]], [[Oath-of-the-Ancients]], [[Oath-of-the-Crown]], [[Oath-of-the-Noble-Genies]], [[Oathbreaker]] |
+| [[Ranger]] | [[Beast-Master]], [[Gloom-Stalker]], [[Hunter]], [[Monster-Hunter]], [[Swarm-Keeper]] |
+| [[Rogue]] | [[Arcane-Trickster]], [[Assassin]], [[Phantom]], [[Soulknife]], [[Swashbuckler]], [[Thief]] |
+| [[Sorcerer]] | [[Aberrant-Sorcery]], [[Clockwork-Sorcery]], [[Draconic-Sorcery]], [[Frost-Sorcery]], [[Shadow-Magic]], [[Spellfire-Sorcery]], [[Storm-Sorcery]], [[Wild-Magic-Sorcery]] |
+| [[Warlock]] | [[Archfey-Patron]], [[Celestial-Patron]], [[Fiend-Patron]], [[Great-Old-One-Patron]], [[Hexblade-Patron]], [[Undead-Patron]] |
+| [[Wizard]] | [[Abjurer]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]] |
 
 ##  Barbarian
 
