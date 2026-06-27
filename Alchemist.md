@@ -1,8 +1,8 @@
-![Alchemist Banner](banners/alchemist-banner.svg)
+﻿![Alchemist Banner](banners/alchemist-banner.svg)
 
 ## What Is the Alchemist?
 
-The Alchemist is an **Artificer Specialist** that approaches magic through chemistry — brewing elixirs, amplifying healing and toxic spells through alchemical focus, and keeping the party alive through sustained restorative output. This is the Artificer's dedicated support and healer specialization, built around Alchemist's Supplies as both a tool and a spellcasting focus.
+The Alchemist is an **Subclass** that approaches magic through chemistry — brewing elixirs, amplifying healing and toxic spells through alchemical focus, and keeping the party alive through sustained restorative output. This is the Artificer's dedicated support and healer specialization, built around Alchemist's Supplies as both a tool and a spellcasting focus.
 
 ## Class Features
 
@@ -44,7 +44,7 @@ You can cast Lesser Restoration without expending a spell slot and without prepa
 
 ## Playstyle Notes
 
-The Alchemist is the most **support-oriented** of the four Artificer Specialists. Alchemical Savant at Level 5 adds your Intelligence modifier to every healing roll or Acid/Fire/Poison damage roll cast through your Supplies — making every spell more effective through the same stat that powers your save DC. Restorative Reagents at Level 9 provides free Lesser Restoration uses, removing conditions without consuming spell slots.
+The Alchemist is the most **support-oriented** of the four Subclasses. Alchemical Savant at Level 5 adds your Intelligence modifier to every healing roll or Acid/Fire/Poison damage roll cast through your Supplies — making every spell more effective through the same stat that powers your save DC. Restorative Reagents at Level 9 provides free Lesser Restoration uses, removing conditions without consuming spell slots.
 
 What defines the Alchemist:
 - **Experimental Elixir** provides useful consumables every Long Rest independent of spell slots

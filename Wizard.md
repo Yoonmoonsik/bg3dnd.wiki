@@ -1,4 +1,4 @@
-![Wizard Banner](banners/wizard-banner.svg)
+﻿![Wizard Banner](banners/wizard-banner.svg)
 
 <div align="center">
 
@@ -6,7 +6,7 @@
 
 </div>
 
-## Arcane Traditions
+## Subclasses
 
 Your Tradition is chosen at **Level 3** and defines your school of magical specialization.
 
@@ -39,7 +39,7 @@ Your Tradition is chosen at **Level 3** and defines your school of magical speci
 |---|---|
 | 1 | Arcane Recovery, Spellcasting |
 | 2 | Ritual Adept, Scholar |
-| 3 | Arcane Tradition |
+| 3 | Subclass |
 
 ### Level 1
 

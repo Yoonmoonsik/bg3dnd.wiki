@@ -1,4 +1,4 @@
-![Warlock Banner](banners/warlock-banner.svg)
+﻿![Warlock Banner](banners/warlock-banner.svg)
 
 <div align="center">
 
@@ -6,9 +6,9 @@
 
 </div>
 
-##  Otherworldly Patrons
+##  Subclasses
 
-Your Patron is chosen at **Level 3** and defines everything about your Warlock's identity — your expanded spell list, your unique features, and the nature of your pact.
+Your Subclass is chosen at **Level 3** and defines everything about your Warlock's identity — your expanded spell list, your unique features, and the nature of your pact.
 
 - [[Archfey Patron]] — Fey magic, Charm, Fear, Steps of the Fey
 - [[Celestial Patron]] — Sacred flame, Healing light, Radiant power
@@ -34,7 +34,7 @@ Your Patron is chosen at **Level 3** and defines everything about your Warlock's
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Otherworldly Patron, Pact Magic, Eldritch Invocations |
+| 1 | Subclass, Pact Magic, Eldritch Invocations |
 | 2 | Magical Cunning |
 | 5 | Eldritch Invocations (expanded) |
 | 11 | Mystic Arcanum |

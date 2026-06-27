@@ -1,8 +1,8 @@
-![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
+﻿![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
 
-##  Gunslinger Archetypes
+##  Subclasses
 
-Your archetype is chosen at **Level 3** and defines your Gunslinger's identity beyond raw marksmanship.
+Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity beyond raw marksmanship.
 
 ### [[High Roller]]
 
@@ -103,7 +103,7 @@ Risk unlocks a set of maneuvers you can spend dice on:
 
 ### Level 3
 
-You choose a **Gunslinger Archetype** that defines your style beyond raw marksmanship. See [Gunslinger Archetypes](#gunslinger-archetypes) below.
+You choose a **Subclass** that defines your style beyond raw marksmanship. See [[Gunslinger#subclasses|Subclasses]] below.
 
 ### Level 5
 

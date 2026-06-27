@@ -1,4 +1,4 @@
-![Barbarian Banner](banners/barbarian-banner.svg)
+﻿![Barbarian Banner](banners/barbarian-banner.svg)
 
 <div align="center">
 
@@ -6,7 +6,7 @@
 
 </div>
 
-## Primal Paths
+## Subclasses
 
 Your Path is chosen at **Level 3** and defines what your Rage draws from.
 
@@ -34,7 +34,7 @@ Your Path is chosen at **Level 3** and defines what your Rage draws from.
 |---|---|
 | 1 | Rage, Unarmored Defense, Weapon Mastery |
 | 2 | Danger Sense, Reckless Attack |
-| 3 | Primal Knowledge, Primal Path |
+| 3 | Primal Knowledge, Subclass |
 | 4 | Ability Score Improvement, Weapon Mastery |
 | 5 | Extra Attack, Fast Movement |
 | 7 | Feral Instinct, Instinctive Pounce |
@@ -75,8 +75,8 @@ You gain proficiency in another skill of your choice from the skill list availab
 
 In addition, while your Rage is active, you can channel primal power when you attempt certain tasks; whenever you make an ability check using one of the following skills, you can make it as a Strength check even if it normally uses a different ability: Acrobatics, Intimidation, Perception, Stealth, or Survival. When you use this ability, your Strength represents primal power coursing through you, honing your agility, bearing, and senses.
 
-**Primal Path**
-Choose a subclass. See **Primal Paths** below.
+**Subclass**
+Choose a subclass. See **Subclasses** below.
 
 ### Level 5
 

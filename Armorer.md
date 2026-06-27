@@ -1,8 +1,8 @@
-![Armorer Banner](banners/armorer-banner.svg)
+﻿![Armorer Banner](banners/armorer-banner.svg)
 
 ## What Is the Armorer?
 
-The Armorer is an **Artificer Specialist** that integrates arcane power into heavy armor, transforming it into a weapons platform. You gain Heavy Armor proficiency at Level 3, remove its Strength requirement through Arcane Armor, and choose a specialized Armor Model that defines your combat role. With Extra Attack at Level 5, the Armorer is the most front-line capable of all four Artificer Specialists.
+The Armorer is an **Subclass** that integrates arcane power into heavy armor, transforming it into a weapons platform. You gain Heavy Armor proficiency at Level 3, remove its Strength requirement through Arcane Armor, and choose a specialized Armor Model that defines your combat role. With Extra Attack at Level 5, the Armorer is the most front-line capable of all four Subclasses.
 
 ## Class Features
 
@@ -50,7 +50,7 @@ The Armorer is the **frontline martial Artificer**. Heavy Armor removes the Arti
 What defines the Armorer:
 - **Heavy Armor + no Strength requirement** — durable at any build
 - **Armor Model choice** — picks your combat role at Level 3 with Improved Armorer upgrading it at Level 9
-- **Extra Attack at Level 5** — the only Artificer Specialist that competes with full martials on attack action output
+- **Extra Attack at Level 5** — the only Subclass that competes with full martials on attack action output
 - **Armorer Spells** give control, damage, and evasion without spending prepared slots
 
 ---

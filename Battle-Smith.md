@@ -1,8 +1,8 @@
-![Battle Smith Banner](banners/battle-smith-banner.svg)
+﻿![Battle Smith Banner](banners/battle-smith-banner.svg)
 
 ## What Is the Battle Smith?
 
-The Battle Smith is an **Artificer Specialist** that combines frontline combat with a mechanical companion — the Steel Defender. You gain Martial Weapon proficiency and use your Intelligence modifier for magic weapon attacks through **Battle Ready**, turning the Artificer's primary stat into a combat stat. With Extra Attack at Level 5 and Arcane Jolt at Level 9, the Battle Smith is a self-sufficient attacker that also sustains allies through damage.
+The Battle Smith is an **Subclass** that combines frontline combat with a mechanical companion — the Steel Defender. You gain Martial Weapon proficiency and use your Intelligence modifier for magic weapon attacks through **Battle Ready**, turning the Artificer's primary stat into a combat stat. With Extra Attack at Level 5 and Arcane Jolt at Level 9, the Battle Smith is a self-sufficient attacker that also sustains allies through damage.
 
 ## Class Features
 
@@ -53,7 +53,7 @@ You can use this energy a number of times equal to your Intelligence modifier (m
 
 ## Playstyle Notes
 
-The Battle Smith is the most **self-sufficient and versatile** Artificer Specialist. Battle Ready at Level 3 means you build one stat — Intelligence — and it powers both your spells and your weapon attacks. The Steel Defender acts independently, adding pressure and triggering Arcane Jolt at Level 9. Extra Attack at Level 5 doubles your attack action output, matching the Armorer.
+The Battle Smith is the most **self-sufficient and versatile** Subclass. Battle Ready at Level 3 means you build one stat — Intelligence — and it powers both your spells and your weapon attacks. The Steel Defender acts independently, adding pressure and triggering Arcane Jolt at Level 9. Extra Attack at Level 5 doubles your attack action output, matching the Armorer.
 
 What defines the Battle Smith:
 - **Battle Ready** — Intelligence to all magic weapon attacks; weapon as spellcasting focus means one hand covers both

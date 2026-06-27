@@ -1,4 +1,4 @@
-![Cleric Banner](banners/cleric-banner.svg)
+﻿![Cleric Banner](banners/cleric-banner.svg)
 
 <div align="center">
 
@@ -6,7 +6,7 @@
 
 </div>
 
-##  Divine Domains
+##  Subclasses
 
 Your Domain is chosen at **Level 3** and defines everything about your Cleric's identity — your expanded spell list, your Channel Divinity options, and your higher-level features.
 

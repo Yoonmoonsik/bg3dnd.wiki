@@ -1,4 +1,4 @@
-![Artificer Banner](banners/artificer-banner.svg)
+﻿![Artificer Banner](banners/artificer-banner.svg)
 
 <div align="center">
 
@@ -6,7 +6,7 @@
 
 </div>
 
-## Artificer Specialists
+## Subclasses
 
 Your Specialist is chosen at **Level 3** and defines your Artificer's approach to magical invention.
 
@@ -33,7 +33,7 @@ Your Specialist is chosen at **Level 3** and defines your Artificer's approach t
 | LEVEL | FEATURE |
 |---|---|
 | 2 | Spellcasting, Replicate Magic Item |
-| 3 | Artificer Specialist |
+| 3 | Subclass |
 | 4 | Ability Score Improvement |
 | 6 | Magic Item Tinker |
 | 7 | Flash of Genius |
@@ -62,7 +62,7 @@ When you reach 6th and 10th level in this class, the number of magic items you c
 
 ### Level 3
 
-You choose an **Artificer Specialist** that defines your area of invention. See [Artificer Specialists](#artificer-specialists) below.
+You choose an **Subclass** that defines your area of invention. See [Subclasses](#artificer-specialists) below.
 
 ### Level 6
 

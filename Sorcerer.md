@@ -1,4 +1,4 @@
-![Sorcerer Banner](banners/sorcerer-banner.svg)
+﻿![Sorcerer Banner](banners/sorcerer-banner.svg)
 
 <div align="center">
 
@@ -6,7 +6,7 @@
 
 </div>
 
-## Sorcerous Origins
+## Subclasses
 
 Your Origin is chosen at **Level 3** and defines the magical heritage that shaped your power.
 
@@ -38,7 +38,7 @@ Your Origin is chosen at **Level 3** and defines the magical heritage that shape
 |---|---|
 | 1 | Innate Sorcery, Spellcasting |
 | 2 | Font of Magic, Metamagic |
-| 3 | Sorcerous Origin |
+| 3 | Subclass |
 | 5 | Sorcerous Restoration |
 | 7 | Sorcery Incarnate |
 
@@ -75,8 +75,8 @@ You gain two Metamagic options. You gain additional options as you level.
 
 ### Level 3
 
-**Sorcerous Origin**
-At Level 3, you choose a Sorcerous Origin — the source of the innate magic that runs through you. Your Origin defines your bonus spell list, passive features, and identity. See **Sorcerous Origins** below.
+**Subclass**
+At Level 3, you choose a Subclass — the source of the innate magic that runs through you. Your Origin defines your bonus spell list, passive features, and identity. See **Subclasses** below.
 
 ### Level 5
 

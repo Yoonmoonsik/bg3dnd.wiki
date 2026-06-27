@@ -1,4 +1,4 @@
-![Fighter Banner](banners/fighter-banner.svg)
+﻿![Fighter Banner](banners/fighter-banner.svg)
 
 <div align="center">
 
@@ -6,9 +6,9 @@
 
 </div>
 
-## Martial Archetypes
+## Subclasses
 
-Your Archetype is chosen at **Level 3** and defines what approach to combat you've mastered.
+Your Subclass is chosen at **Level 3** and defines what approach to combat you've mastered.
 
 - [[Arcane Archer]] — Arcane Shot, Magic Arrow, Ever-Ready Shot
 - [[Banneret]] — Knightly Envoy, Group Recovery, Team Tactics, Rallying Surge
@@ -39,7 +39,7 @@ Your Archetype is chosen at **Level 3** and defines what approach to combat you'
 |---|---|
 | 1 | Fighting Style, Second Wind, Weapon Mastery |
 | 2 | Action Surge, Tactical Mind |
-| 3 | Martial Archetype |
+| 3 | Subclass |
 | 5 | Extra Attack, Tactical Shift |
 | 9 | Indomitable, Tactical Master |
 | 11 | Two Extra Attacks |
@@ -67,8 +67,8 @@ You have a mind for tactics on and off the battlefield. You can expend a use of 
 
 ### Level 3
 
-**Martial Archetype**
-Choose a subclass. See **Martial Archetypes** below.
+**Subclass**
+Choose a subclass. See **Subclasses** below.
 
 ### Level 5
 

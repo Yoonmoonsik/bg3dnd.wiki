@@ -1,4 +1,4 @@
-![Druid Banner](banners/druid-banner.svg)
+﻿![Druid Banner](banners/druid-banner.svg)
 
 <div align="center">
 
@@ -8,7 +8,7 @@
 
 ## Druid Circles
 
-Your Circle is chosen at **Level 3** and defines what natural force you draw power from.
+Your Subclass is chosen at **Level 3** and defines what natural force you draw power from.
 
 - [[Circle of Dragons]] — Draconic Lore, Dragon Shape, Improved Dragon Shape, Draconic Magic
 - [[Circle of Dreams]] — Balm of the Summer Court, Hearth of Moonlight and Shadow, Hidden Paths

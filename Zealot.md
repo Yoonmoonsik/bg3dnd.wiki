@@ -1,4 +1,4 @@
-![Zealot Banner](banners/zealot-banner.svg)
+﻿![Zealot Banner](banners/zealot-banner.svg)
 
 ## What Is the Zealot?
 
@@ -36,7 +36,7 @@ Once per Short Rest, as a Bonus Action, you unleash a battle cry infused with di
 
 ## Playstyle Notes
 
-The Zealot is the **most durable** Primal Path. Warrior of the Gods at Level 3 gives you a renewable healing pool (4d12 → 5d12 → 6d12 as you level) that acts as a separate resource from potions and spell healing. Since it's a Bonus Action, you can use it during Rage on any turn you don't need a Bonus Action for something else. Combined with the Barbarian's Rage damage resistance, this makes the Zealot exceptionally hard to kill.
+The Zealot is the **most durable** Subclass. Warrior of the Gods at Level 3 gives you a renewable healing pool (4d12 → 5d12 → 6d12 as you level) that acts as a separate resource from potions and spell healing. Since it's a Bonus Action, you can use it during Rage on any turn you don't need a Bonus Action for something else. Combined with the Barbarian's Rage damage resistance, this makes the Zealot exceptionally hard to kill.
 
 Divine Fury's damage scales with Barbarian level — half your level as a flat bonus on top of 1d6, so at Level 11 that's 1d6+5 Radiant or Necrotic on every Rage turn's first hit. Fanatical Focus at Level 6 adds Rage Damage bonus to all saves while Raging, covering the Barbarian's traditionally weak save profile. Zealous Presence at Level 10 is a powerful party-wide buff that lets the Zealot function as both tank and force multiplier for a round.
 

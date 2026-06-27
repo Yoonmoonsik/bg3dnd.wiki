@@ -1,4 +1,4 @@
-![Paladin Banner](banners/paladin-banner.svg)
+﻿![Paladin Banner](banners/paladin-banner.svg)
 
 <div align="center">
 
@@ -6,7 +6,7 @@
 
 </div>
 
-## Sacred Oaths
+## Subclasses
 
 Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 
@@ -37,7 +37,7 @@ Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 |---|---|
 | 1 | Lay on Hands, Weapon Mastery |
 | 2 | Fighting Style, Paladin's Smite, Spellcasting |
-| 3 | Channel Oath, Sacred Oath |
+| 3 | Channel Oath, Subclass |
 | 5 | Extra Attack, Faithful Steed |
 | 6 | Aura of Protection |
 | 9 | Abjure Foes |
@@ -70,8 +70,8 @@ You cast Paladin spells using Charisma as your spellcasting modifier.
 **Channel Oath**
 You can channel oath energy directly from the Outer Planes, using it to fuel magical effects. You start with Divine Sense and gain more Channel Oath options from your subclass. You regain one expended use when you finish a Short Rest.
 
-**Sacred Oath**
-Choose a subclass. See **Sacred Oaths** below.
+**Subclass**
+Choose a subclass. See **Subclasses** below.
 
 ### Level 5
 

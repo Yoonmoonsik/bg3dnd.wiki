@@ -1,4 +1,4 @@
-![Bard Banner](banners/bard-banner.svg)
+﻿![Bard Banner](banners/bard-banner.svg)
 
 <div align="center">
 
@@ -6,9 +6,9 @@
 
 </div>
 
-## Bard Colleges
+## Subclasses
 
-Your College is chosen at **Level 3** and defines how your Bardic Inspiration works and what secondary role you fill.
+Your Subclass is chosen at **Level 3** and defines how your Bardic Inspiration works and what secondary role you fill.
 
 - [[College of Dance]] — Dazzling Footwork, Extra Attack, Inspiring Movement, Tandem Footwork
 - [[College of Glamour]] — Beguiling Magic, Mantle of Inspiration, Mantle of Majesty
@@ -36,7 +36,7 @@ Your College is chosen at **Level 3** and defines how your Bardic Inspiration wo
 |---|---|
 | 1 | Bardic Inspiration (d6), Spellcasting |
 | 2 | Expertise, Jack of All Trades |
-| 3 | Bard College |
+| 3 | Subclass |
 | 4 | Ability Score Improvement |
 | 5 | Font of Inspiration, Bardic Inspiration (d8) |
 | 7 | Countercharm |
@@ -71,8 +71,8 @@ You can add half your Proficiency Bonus (rounded down) to any ability check you 
 
 ### Level 3
 
-**Bard College**
-At Level 3, you choose a Bard College, which defines your secondary identity and how your Bardic Inspiration interacts with combat. See **Bard Colleges** below.
+**Subclass**
+At Level 3, you choose a Subclass, which defines your secondary identity and how your Bardic Inspiration interacts with combat. See **Subclasses** below.
 
 ### Level 5
 

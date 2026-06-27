@@ -1,4 +1,4 @@
-![Rogue Banner](banners/rogue-banner.svg)
+﻿![Rogue Banner](banners/rogue-banner.svg)
 
 <div align="center">
 
@@ -6,9 +6,9 @@
 
 </div>
 
-## Roguish Archetypes
+## Subclasses
 
-Your Archetype is chosen at **Level 3** and defines your criminal specialty.
+Your Subclass is chosen at **Level 3** and defines your criminal specialty.
 
 - [[Arcane Trickster]] — Mage Hand Legerdemain, Magical Ambush
 - [[Assassin]] — Assassinate, Assassin's Tools, Roving Aim
@@ -37,7 +37,7 @@ Your Archetype is chosen at **Level 3** and defines your criminal specialty.
 |---|---|
 | 1 | Expertise, Sneak Attack, Weapon Mastery |
 | 2 | Cunning Action |
-| 3 | Steady Aim, Roguish Archetype |
+| 3 | Steady Aim, Subclass |
 | 5 | Cunning Strike, Uncanny Dodge |
 | 7 | Evasion, Reliable Talent |
 | 11 | Improved Sneak Attack |

@@ -1,4 +1,4 @@
-![Monk Banner](banners/monk-banner.svg)
+﻿![Monk Banner](banners/monk-banner.svg)
 
 <div align="center">
 
@@ -6,7 +6,7 @@
 
 </div>
 
-##  Monastic Traditions
+##  Subclasses
 
 Your Tradition is chosen at **Level 3** and defines your Monk's combat identity — how you use Ki, what additional features you gain, and what role you fill in a party.
 

@@ -1,4 +1,4 @@
-![Ranger Banner](banners/ranger-banner.svg)
+﻿![Ranger Banner](banners/ranger-banner.svg)
 
 <div align="center">
 
@@ -6,9 +6,9 @@
 
 </div>
 
-## Ranger Conclaves
+## Subclasses
 
-Your Conclave is chosen at **Level 3** and defines your hunting specialization.
+Your Subclass is chosen at **Level 3** and defines your hunting specialization.
 
 - [[Beast Master]] — Primal Companion, Exceptional Training, Bestial Fury
 - [[Fey Wanderer]] — Dreadful Strikes, Otherworldly Glamour, Beguiling Twist, Misty Wanderer

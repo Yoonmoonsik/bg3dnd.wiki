@@ -23,13 +23,13 @@ All 12 base classes have been fully redesigned to match the **2024 Player's Hand
 
 ## [[Barbarian]]
 
-The Barbarian is a full martial class built around Rage — a combat state that grants bonus damage, resistance to physical damage, and unique Primal Path abilities.
+The Barbarian is a full martial class built around Rage — a combat state that grants bonus damage, resistance to physical damage, and unique Subclass abilities.
 
 ### Core Features
 
 - **Level 1** — Rage, Unarmored Defense, Weapon Mastery
 - **Level 2** — Danger Sense, Reckless Attack
-- **Level 3** — Primal Knowledge, Primal Path
+- **Level 3** — Primal Knowledge, Subclass
 - **Level 5** — Extra Attack, Fast Movement
 - **Level 7** — Feral Instinct, Instinctive Pounce
 - **Level 9** — Brutal Strike
@@ -163,7 +163,7 @@ The Paladin is a half-caster built around Charisma, divine oaths, and Aura of Pr
 
 - **Level 1** — Lay on Hands, Weapon Mastery
 - **Level 2** — Fighting Style, Paladin's Smite, Spellcasting
-- **Level 3** — Channel Oath, Sacred Oath
+- **Level 3** — Channel Oath, Subclass
 - **Level 5** — Extra Attack, Faithful Steed
 - **Level 6** — Aura of Protection
 - **Level 9** — Abjure Foes
