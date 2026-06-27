@@ -43,8 +43,6 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ###  Blessing of the Trickster
 
-*The shadows want you. Let them have you — for now.*
-
 A buff spell that grants one willing ally **Advantage on Dexterity (Stealth) checks** for 1 hour.
 
 - Range: 9 meters
@@ -54,8 +52,6 @@ A buff spell that grants one willing ally **Advantage on Dexterity (Stealth) che
 > *Blessing of the Trickster is the best stealth buff in the game for a single target. Combined with Pass Without Trace on the whole party, your designated scout becomes effectively undetectable. Reconnaissance, ambushes, bypassing encounters entirely — this is where the Trickery Domain earns its name before a single attack roll is made.*
 
 ###  Invoke Duplicity — Channel Divinity
-
-*Two of you. One of them is fake. Neither of them is safe.*
 
 Your Channel Divinity option at Level 3. As a Bonus Action, you create a perfect illusory duplicate of yourself at a point you can see within range.
 
@@ -78,8 +74,6 @@ The `MinorIllusion` character definition removes all damage resistances from the
 
 ###  Trickster's Transposition
 
-*Here. Now there. The enemy blinks and you're somewhere else entirely.*
-
 Once per turn, you can **swap positions** with your Invoke Duplicity duplicate as a Bonus Action.
 
 ```
@@ -100,8 +94,6 @@ SpellFlags: Invisible;Temporary
 
 ###  Cloak of Shadows
 
-*Sometimes the best trick is simply not being there.*
-
 Gained at Level 6 via a dedicated spell list entry. Cloak of Shadows lets you cast **Invisibility** on yourself as an action without expending a spell slot — once per rest.
 
 > *Cloak of Shadows is your get-out-of-danger tool. When things go wrong, when you're targeted, when the battlefield position is untenable — disappear. The Trickery Domain always has an exit.*
@@ -117,9 +109,6 @@ The Trickery Domain is a **mobile illusionist** that wins fights by controlling 
 4. **Trickster's Transposition** — once per turn, swap with the duplicate to reposition; escape danger, reach a new angle, or simply confuse the enemy's targeting
 5. **Cloak of Shadows** — when things go wrong, go invisible and reset the position
 6. **Dominate Person** at Level 9 — always prepared; turn the most dangerous humanoid in the room into a temporary ally
-
-> *The Trickery Domain doesn't win fights by being stronger than the enemy.*
-> *It wins by making the enemy fight something that isn't there — until it's too late.*
 
 ---
 

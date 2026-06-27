@@ -89,29 +89,21 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 These four races are not selectable directly at character creation. Instead, choose **Human** and select the corresponding **Level 1 Passive** to play as one of them.
 
 ###  Aasimar
-*Touched by celestial power, Aasimar carry a fragment of divine light within them.*
-
 - **Celestial Resistance** — Resistance to necrotic and radiant damage
 - **Healing Hands** — Touch a creature to heal HP equal to your Proficiency Bonus
 - **Celestial Revelation** — Transform at higher levels: Necrotic Shroud, Radiant Consumption, or Radiant Soul
 
 ###  Dhampir
-*Born of both mortal and undead lineage, Dhampirs walk the line between life and death.*
-
 - **Speed** — 35 ft base movement
 - **Trace of Undeath** — Necrotic resistance and spider climb
 - **Vampiric Bite** — Bite attack that restores HP on a hit
 
 ###  Goliath
-*Descended from giants, Goliaths are massive warriors with stone-hard resilience.*
-
 - **Speed** — 35 ft base movement
 - **Giant Ancestry** — Choose one of 6 ancestry options for unique passive abilities
 - **Large Form** — Grow to Large size at higher levels, increasing reach and carrying capacity
 
 ###  Kalashtar
-*Merged with a quori spirit from the plane of dreams, Kalashtar have unparalleled mental fortitude.*
-
 - **Dual Mind** — Advantage on Wisdom saving throws
 - **Mental Discipline** — Resistance to psychic damage
 - **Severed from Dreams** — Immune to spells that require the target to dream

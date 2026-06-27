@@ -43,8 +43,6 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ###  Create Void — Channel Divinity
 
-*You open a hole in reality. Everything near it gets pulled in.*
-
 Your Channel Divinity option at Level 3. As a Bonus Action, you create a gravitational void at a target point within range.
 
 ```
@@ -68,8 +66,6 @@ The void uses `Spiritual Weapon` sound and animation assets — the effect is vi
 
 ###  Planar Reach
 
-*The astral plane bends to your will. It takes practice.*
-
 A new action resource — `PlanarReach` — that replenishes on rest. This resource powers the Astral Domain's spatial manipulation features and serves as the mechanical foundation for the Domain's identity.
 
 Planar Reach charges appear on your action resource panel, giving you visible feedback on how many spatial manipulations you have available.
@@ -79,8 +75,6 @@ Planar Reach charges appear on your action resource panel, giving you visible fe
 ## Level 6 Features
 
 ###  Spatial Exchange
-
-*Here. There. Instantly. The rules of space don't apply to you.*
 
 The defining Level 6 feature of the Astral Domain. As a Bonus Action, you swap positions with **any character** within range — ally or enemy.
 
@@ -111,10 +105,6 @@ The Astral Domain is a **spatial controller** that treats the battlefield as a r
 3. **Spatial Exchange** at Level 6 — the most flexible repositioning tool in the mod; use it every time a swap would change the fight's dynamics
 4. **Dimension Door** at Level 7 — always prepared; extract yourself and an ally from any situation instantly
 5. **Wall of Stone** at Level 9 — permanently reshape the physical battlefield; create corridors, seal exits, split enemy formations
-
-> *The Astral Domain doesn't ask: "How do I deal more damage?"*
-> *It asks: "Where should everyone be standing right now?"*
-> *And then it moves them there.*
 
 >  **Note:** The Astral Domain is an **original creation** exclusive to this mod — it does not exist in any official D&D sourcebook. It was designed and implemented by Yoonmoonsik as a unique addition to the Cleric class.
 

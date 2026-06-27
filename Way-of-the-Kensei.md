@@ -28,8 +28,6 @@ The Kensei is the Monk subclass for players who want to fight with a blade and s
 
 ###  Kensei Weapons
 
-*These weapons are not separate from your training. They are your training.*
-
 At Level 3, you designate specific weapons as your **Kensei weapons**. These weapons gain the following benefits:
 - You can use **Dexterity** instead of Strength for attack and damage rolls
 - They are considered **Monk weapons** for all class features
@@ -42,15 +40,11 @@ Compatible weapon types for Kensei designation:
 
 ###  Agile Parry
 
-*The weapon is also a shield. You just had to learn to use it that way.*
-
 When you make an **unarmed strike** as part of the Attack action while holding a Kensei weapon, you gain **+2 AC** until the start of your next turn.
 
 > *Agile Parry rewards mixing unarmed strikes and weapon attacks — a natural part of the Kensei's combat style. Every turn you mix both, you get the AC bonus. It is passive and automatic as long as you play to the subclass's identity.*
 
 ###  Kensei's Shot
-
-*Distance is not an obstacle. It's just a longer reach.*
 
 As a **Bonus Action** while holding a **bow**, you can add your **Martial Arts die** to the next ranged weapon attack you make this turn.
 
@@ -72,8 +66,6 @@ Your Kensei weapons are now treated as **magical** for the purpose of overcoming
 
 ###  Deft Strike
 
-*The weapon does more than you let it show.*
-
 An **interrupt** that triggers `OnCastHit` — when you hit with your Kensei weapon:
 
 ```
@@ -89,8 +81,6 @@ Spend **1 Ki Point** when you hit to deal **additional damage equal to your Mart
 ## Level 11 Features
 
 ###  Sharpen the Blade
-
-*The blade remembers every cut. You remind it.*
 
 As a **Bonus Action**, spend **1-3 Ki Points** to apply `SHARPEN_THE_BLADE` to your Kensei weapon for **10 turns**.
 
@@ -121,9 +111,6 @@ The Way of the Kensei is a **precision weapon striker** that combines the Monk's
 4. **Flurry of Blows** — mix unarmed and weapon strikes
 5. **Stunning Strike** — still available and still devastating; save Ki for it
 6. **Kensei's Shot** — when range is needed, Bonus Action to boost next arrow
-
-> *The Kensei is the most equipment-dependent Monk — but also the one that gets the most out of a good weapon.*
-> *Find your weapon. Designate it. Sharpen it. And use it until there's nothing left to cut.*
 
 ---
 

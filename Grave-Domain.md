@@ -41,8 +41,6 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ###  Circle of Mortality
 
-*Life doesn't need to be generous. It just needs to be present.*
-
 When you cast a healing spell to restore HP to a creature at **0 hit points**, you can treat any dice rolled as if they had rolled their **maximum value**.
 
 - Applies to all healing spells
@@ -53,8 +51,6 @@ When you cast a healing spell to restore HP to a creature at **0 hit points**, y
 
 ###  Path to the Grave
 
-*The grave is patient. You are not.*
-
 Channel Divinity option. As an action, you curse a creature you can see within 30 feet. Until the end of your next turn, the next hit that creature takes is treated as a **critical hit**, regardless of the actual roll.
 
 - Trigger: Any hit against the cursed creature before the end of your next turn
@@ -64,8 +60,6 @@ Channel Divinity option. As an action, you curse a creature you can see within 3
 > *Path to the Grave turns any ally's attack into a guaranteed critical. A Rogue's Sneak Attack. A Fighter's Action Surge. A Paladin's Divine Smite. You don't deal the damage — you make sure someone else's damage counts double.*
 
 ###  Pull of Death
-
-*Death pulls at the wounded. You simply give it a hand.*
 
 A passive that scales with level:
 
@@ -79,8 +73,6 @@ When you hit a creature with a weapon attack or spell, you can trigger Pull of D
 ## Level 6 Features
 
 ###  Sentinel at Death's Door
-
-*The line holds. Not one step further.*
 
 A new **action resource**: `SentinelAtDeathsDoor` — replenishes on rest, scaling with Wisdom modifier.
 
@@ -102,8 +94,6 @@ The Grave Domain is a **battlefield controller disguised as a support Cleric**. 
 3. **Circle of Mortality** — when allies drop, your healing brings them back at maximum efficiency
 4. **Sentinel at Death's Door** — when a critical hit threatens to end the fight, spend a charge and negate it
 5. **Pull of Death** — every attack drains a little more from enemies near their end
-
-> *You don't need to be the one dealing damage. You need to be the one deciding who takes it, when they take it, and whether your allies survive it.*
 
 The Grave Domain rewards players who **read the battlefield** — who to mark, when to intervene, when to let death do its work naturally.
 

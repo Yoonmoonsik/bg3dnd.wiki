@@ -44,8 +44,6 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ###  War Priest
 
-*Your god blesses your strikes. The enemy feels it.*
-
 A new **Bonus Action attack** powered by the `WarPriestActionPoint` resource — a dedicated action economy resource that replenishes on **Short Rest**.
 
 - **Cost:** 1 War Priest Action Point + Bonus Action
@@ -74,8 +72,6 @@ Conditions: not HasPassive('ExtraAttack')
 
 ###  Guided Strike — Channel Divinity
 
-*Your god doesn't let you miss what matters.*
-
 Your Channel Divinity option at Level 3. When you make an attack roll, you can use your reaction to add **+10 to the roll** — turning a near-miss into a hit.
 
 - **Cost:** 1 Channel Divinity charge + Reaction
@@ -88,8 +84,6 @@ Your Channel Divinity option at Level 3. When you make an attack roll, you can u
 
 ###  War God's Blessing
 
-*Your god watches every swing. They approve.*
-
 `War_6_WarGodsBlessing` — a passive that extends your Guided Strike to **allies within 30 feet**.
 
 When an ally within range makes an attack roll, you can use your **Reaction** to grant them the +10 bonus from Guided Strike — spending a Channel Divinity charge on their behalf.
@@ -99,8 +93,6 @@ When an ally within range makes an attack roll, you can use your **Reaction** to
 ## Level 8 Features
 
 ###  Divine Strike
-
-*Every hit carries divine weight.*
 
 At Level 8, your weapon attacks deal an extra **1d8 damage** of your deity's damage type once per turn. This is the War Domain's version of Blessed Strikes — delivered one level later but with the same core benefit.
 
@@ -117,11 +109,6 @@ The War Domain is a **frontline martial Cleric** that fights alongside its party
 4. **War God's Blessing** at Level 6 — extend your Channel Divinity to allies; be the party's hit guarantee
 5. **Divine Strike** at Level 8 — every weapon hit deals bonus damage; reward for staying in melee
 6. **Steel Wind Strike** at Level 9 — always prepared; teleport and hit up to 5 targets in one action
-
-> *The War Domain doesn't ask you to choose between fighting and spellcasting.*
-> *It asks you to do both. Your god expects nothing less.*
-> *Short Rest recharges your War Priest points. Long Rest recharges your spells.*
-> *There is no downtime. There is only the next fight.*
 
 ---
 

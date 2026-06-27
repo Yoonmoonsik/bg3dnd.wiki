@@ -26,8 +26,6 @@ This rework gives the Open Hand three distinct Flurry variants at Level 3, a Wis
 
 ###  Open Hand Technique
 
-*Every strike of your Flurry means something. You choose what.*
-
 When you use **Flurry of Blows**, each hit can apply one of three effects. You choose which variant to use before the Flurry:
 
 **Knock** — `OpenHandTechnique_Knock`
@@ -49,8 +47,6 @@ The target is inflicted with `OPEN_HAND_NO_REACTIONS` — they **cannot use reac
 
 ###  Wholeness of Body
 
-*The body heals itself. You just had to learn how to ask.*
-
 Once per **Short Rest**, as a Bonus Action, restore HP equal to:
 `Martial Arts die + Wisdom modifier`
 
@@ -69,8 +65,6 @@ The heal scales with Wisdom — the same scaling pattern as Warding Flare charge
 
 ###  Fleet Step
 
-*Step of the Wind is no longer a choice. It's a given.*
-
 At Level 11, **Step of the Wind no longer costs a Bonus Action**. You can Disengage or Dash as part of your movement without spending your Bonus Action — freeing it for Flurry of Blows, Patient Defense, or class features.
 
 > *Fleet Step fundamentally changes your action economy at Level 11. You used to choose between movement and Flurry. Now you have both. Every turn.*
@@ -84,9 +78,6 @@ The Way of the Open Hand is a **battlefield controller** that turns every Flurry
 2. Flurry of Blows — choose your technique based on the fight: Knock for advantage setup, Push for terrain control, No Reactions before a critical play
 3. Wholeness of Body on Short Rest — sustain through multiple encounters
 4. Fleet Step at Level 11 — move freely, Disengage freely, Flurry freely
-
-> *The Open Hand Monk doesn't ask: "How much damage did I deal?"*
-> *It asks: "How much damage did my positioning enable?"*
 
 ---
 

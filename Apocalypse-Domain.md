@@ -43,13 +43,9 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ###  Visions of Annihilation
 
-*The apocalypse isn't coming. You're showing them what it looks like.*
-
 A new action resource — `VisionsOfAnnihilation` — that replenishes on rest. This resource powers your Channel Divinity and other Apocalypse features, representing the overwhelming psychic weight of the end you've witnessed.
 
 ###  Doom Song
-
-*You open your mouth and what comes out isn't words. It's the sound of everything ending.*
 
 Your **Channel Divinity** option at Level 3. Doom Song projects the apocalyptic visions burned into your mind outward, locking enemies in place with pure terror and dread.
 
@@ -62,8 +58,6 @@ Your **Channel Divinity** option at Level 3. Doom Song projects the apocalyptic 
 ## Level 6 Features
 
 ###  All Will Be Dust
-
-*Every death feeds the next one. That's not a threat. That's cosmology.*
 
 The defining feature of the Apocalypse Domain — and one of the most powerful Level 6 features in the mod.
 
@@ -86,11 +80,6 @@ The Apocalypse Domain is a **pure offense Cleric** with a chain-reaction passive
 3. Land the first kill — **All Will Be Dust** fires and the cascade begins
 4. Control the sequence — position yourself so each death triggers the next
 5. At Level 9, drop **Cloudkill** or **Insect Plague** into a locked-down cluster and watch All Will Be Dust chain through the aftermath
-
-> *Other Clerics ask: "How do I keep my party alive?"*
-> *You ask: "How many of them can I kill before my turn ends?"*
->
-> *The answer is: more than they expected.*
 
 ---
 

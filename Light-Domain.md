@@ -41,8 +41,6 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ###  Warding Flare
 
-*They swing. You blind them. That's the whole plan.*
-
 A **reaction interrupt** that fires when a creature you can see within 30 feet attacks you or an ally. When triggered, you impose **Disadvantage** on that attack roll — the attacker is momentarily blinded by a burst of divine radiance.
 
 **Warding Flare charges scale with Wisdom:**
@@ -63,8 +61,6 @@ A **reaction interrupt** that fires when a creature you can see within 30 feet a
 
 ###  Radiance of the Dawn — Channel Divinity
 
-*The sun rises. Everything undead wishes it hadn't.*
-
 Your Channel Divinity option at Level 3. Radiance of the Dawn is both a **Turn Undead effect and an area damage spell** in one action:
 
 - Dispels magical darkness in a 30-foot radius
@@ -76,8 +72,6 @@ Your Channel Divinity option at Level 3. Radiance of the Dawn is both a **Turn U
 ## Level 6 Features
 
 ###  Improved Warding Flare
-
-*The flash wasn't enough? Let's try again.*
 
 At Level 6, Warding Flare upgrades to `WardingFlare_Improved` — the same reaction now applies an additional effect beyond Disadvantage:
 
@@ -99,10 +93,6 @@ The Light Domain is a **radiant damage dealer with a reaction-based defensive sy
 4. **Improved Warding Flare** at Level 6 — reactions now deal radiant damage; defensive turns offensive
 5. **Wall of Fire** at Level 7 — area denial always prepared; lock down chokepoints for free
 6. **Flame Strike + Destructive Wave** at Level 9 — two of the strongest AoE spells in the game, always available
-
-> *The Light Domain plays offensively. Your reactions protect your party. Your spell list destroys everything else.*
-> *Wisdom isn't just your spellcasting stat. It's your Warding Flare budget, your Spell Save DC, and your damage output.*
-> *Every point of Wisdom you invest returns value on every turn of every fight.*
 
 ---
 

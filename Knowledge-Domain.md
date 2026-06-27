@@ -31,8 +31,6 @@ This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 
 
 ###  Blessings of Knowledge
 
-*Your god's first gift is understanding. Everything else follows from there.*
-
 At Level 1, before you even choose spells, you gain proficiency in two languages and proficiency in two of the following skills: **Arcana, History, Nature, Religion**.
 
 More importantly, you gain **Expertise** in those same two skills — doubling your proficiency bonus on those checks.
@@ -58,8 +56,6 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ###  Mind Magic
 
-*The mind is a weapon. You just learned how to aim it.*
-
 A passive gained at Level 3 that enhances your psychic and enchantment spells. Mind Magic gives your mind-affecting spells additional potency — targets that fail their saves against your psychic effects suffer compounded consequences beyond the initial effect.
 
 ###  Skills Expertise
@@ -71,8 +67,6 @@ At Level 3, in addition to the skills from Blessings of Knowledge, you choose **
 ## Level 6 Features
 
 ###  Unfettered Mind
-
-*You don't just read the battlefield. You read the people on it.*
 
 `Knowledge_6_UnfetteredMind` — the defining Level 6 feature of the Domain.
 
@@ -95,10 +89,6 @@ The Knowledge Domain is a **psychic controller and skill powerhouse** that rewar
 3. **Mid-combat** — Mind Spike to track invisible or hiding targets; Synaptic Static at Level 9 to impair an entire cluster's concentration and action quality
 4. **Channel Divinity** — Unfettered Mind to charm a priority target and extract information or remove them from the fight entirely
 5. **Late game** — Dominate Person as an always-prepared option makes any humanoid a potential asset rather than a threat
-
-> *You don't need to kill everything in the room.*
-> *You need to know which ones to kill, which ones to charm, and which ones to ask nicely.*
-> *With the Knowledge Domain, you know all three before initiative is even rolled.*
 
 ---
 

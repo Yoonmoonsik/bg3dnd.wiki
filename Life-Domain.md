@@ -52,8 +52,6 @@ The Life Domain is unique among Domains in that it grants Domain spells **from L
 
 ###  Disciple of Life
 
-*Every spell you cast to heal costs the same. Now it returns more.*
-
 A passive gained at Level 3 that enhances all healing spells and cantrips — and notably, **Aura of Vitality**:
 
 ```
@@ -66,8 +64,6 @@ When you cast a healing spell, Disciple of Life adds bonus healing on top of the
 > *Disciple of Life doesn't just make your heals bigger. It makes every healing spell feel like it was worth the slot. A Cure Wounds that heals for 12 now heals for more. A Mass Cure Wounds at Level 9 becomes a full party restoration.*
 
 ###  Preserve Life — Channel Divinity
-
-*One action. Multiple allies. All at once.*
 
 **Preserve Life** is a completely new Channel Divinity implementation with **6 variants**, each distributing a fixed healing pool across a different number of targets. The total healing pool is `5 × Cleric Level`, split mathematically:
 
@@ -90,8 +86,6 @@ The action costs **1 ActionPoint + 1 ChannelDivinity charge** — meaning it com
 
 ###  Blessed Healer
 
-*The god of life doesn't let its own servant wither.*
-
 When you cast a healing spell that restores HP to another creature, you also **regain HP yourself**.
 
 `BlessedHealer` is a passive that triggers automatically — no action cost, no decision required. Every time you heal an ally with a spell, you receive healing as well.
@@ -108,10 +102,6 @@ The Life Domain is a **dedicated healer** that makes every healing action return
 4. **Blessed Healer** — stay alive by keeping others alive; the more you heal, the longer you last
 5. **Revivify** at Level 5 — always prepared, always available; no ally needs to stay dead
 6. **Greater Restoration + Mass Cure Wounds** at Level 9 — your entire Domain spell list frees up prepared slots for damage and control
-
-> *The Life Domain doesn't make combat easier. It makes losing impossible to rush.*
-> *Every ally is harder to kill. Every fall is recoverable. Every fight goes longer because you're there.*
-> *That's not passive. That's the most aggressive thing a Cleric can do.*
 
 ---
 

@@ -6,8 +6,6 @@ Your archetype is chosen at **Level 3** and defines your Gunslinger's identity b
 
 ### [[High Roller]]
 
-*Fortune, Bluff, Calculated Chaos*
-
 | LEVEL | FEATURE | DESCRIPTION |
 |---|---|---|
 | 3 | **Poker Face** | Gain proficiency with all Gaming Sets and one skill of your choice: Deception, Insight, or Perception. |
@@ -17,8 +15,6 @@ Your archetype is chosen at **Level 3** and defines your Gunslinger's identity b
 
 ### [[Spellslinger]]
 
-*Arcane Fusion, Spell & Shot, Counter-Mage*
-
 | LEVEL | FEATURE | DESCRIPTION |
 |---|---|---|
 | 3 | **Spellcasting** | You gain the ability to cast spells, using the Wizard spell list. |
@@ -27,8 +23,6 @@ Your archetype is chosen at **Level 3** and defines your Gunslinger's identity b
 | 10 | **Counter-Mage** | **Concentration-Breaker:** Whenever you make a ranged attack roll, you disrupt protective magic and break the target's concentration. **Antimagic Shot:** A Critical Hit against a Gut Shot target also prevents it from casting spells or taking the Magic action while lodged. **Inured to Magic:** When you fail a saving throw against a spell or magical effect, take a Reaction to roll 1d6 and add it to the result. |
 
 ### [[White Hat]]
-
-*The Law, No Fear, Long Arm of Justice*
 
 | LEVEL | FEATURE | DESCRIPTION |
 |---|---|---|

@@ -26,8 +26,6 @@ This is the only Monk subclass in the mod that **actively supports allies** with
 
 ###  Hand of Harm
 
-*You know exactly where it hurts. You use that knowledge.*
-
 When you hit a creature with an **unarmed strike**, you can spend **1 Ki Point** to deal additional **Necrotic damage** equal to `Martial Arts die + Wisdom modifier`.
 
 Additionally, on a **critical hit**, Hand of Harm automatically applies the **POISONED** condition to the target.
@@ -36,15 +34,11 @@ Additionally, on a **critical hit**, Hand of Harm automatically applies the **PO
 
 ###  Hand of Healing
 
-*The body wants to heal. You just remind it how.*
-
 When you use the **Help action** or touch a willing creature, you can spend **1 Ki Point** to restore HP equal to `Martial Arts die + Wisdom modifier`.
 
 > *Hand of Healing costs the same as Hand of Harm — 1 Ki Point — and returns the same amount: Martial Arts die + Wisdom modifier. The Mercy Monk's core identity is that this cost is identical. You choose every Ki point: harm or heal.*
 
 ###  Implements of Mercy
-
-*You know what you're doing. You look like you know what you're doing.*
 
 Gain proficiency in **Insight** and **Medicine** skills. Additionally gain proficiency with the **Herbalism Kit**.
 
@@ -53,8 +47,6 @@ Gain proficiency in **Insight** and **Medicine** skills. Additionally gain profi
 ## Level 6 Features
 
 ###  Physician's Touch
-
-*You've graduated from basic anatomy.*
 
 Physician's Touch expands both Hand of Harm and Hand of Healing:
 
@@ -71,8 +63,6 @@ Physician's Touch expands both Hand of Harm and Hand of Healing:
 ## Level 11 Features
 
 ###  Flurry of Healing and Harm
-
-*Both. At the same time. This is what training looks like.*
 
 Once per **Long Rest**, as a Bonus Action, you can use one of two options:
 
@@ -96,8 +86,6 @@ The Way of Mercy is a **Ki-economy hybrid** that gives you genuine flexibility e
 3. **Flurry of Blows** — 2-3 unarmed strikes as Bonus Action
 4. **Hand of Healing** — when allies need it, spend 1 Ki to heal + cleanse conditions
 5. **Flurry of Healing and Harm** — once per Long Rest, triage multiple allies or devastate clustered enemies
-
-> *The Mercy Monk never has a "wrong" Ki spend. Harm or heal — both are right. Which one is right depends on who needs it most.*
 
 ---
 
