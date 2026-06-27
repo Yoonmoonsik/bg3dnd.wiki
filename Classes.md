@@ -27,13 +27,13 @@ The Barbarian is a full martial class built around Rage — a combat state that 
 
 ### Core Features
 
-- **Lvl 1** — Rage, Unarmored Defense, Weapon Mastery
-- **Lvl 2** — Danger Sense, Reckless Attack
-- **Lvl 3** — Primal Knowledge, Primal Path
-- **Lvl 5** — Extra Attack, Fast Movement
-- **Lvl 7** — Feral Instinct, Instinctive Pounce
-- **Lvl 9** — Brutal Strike
-- **Lvl 11** — Relentless Rage
+- **Level 1** — Rage, Unarmored Defense, Weapon Mastery
+- **Level 2** — Danger Sense, Reckless Attack
+- **Level 3** — Primal Knowledge, Primal Path
+- **Level 5** — Extra Attack, Fast Movement
+- **Level 7** — Feral Instinct, Instinctive Pounce
+- **Level 9** — Brutal Strike
+- **Level 11** — Relentless Rage
 
 ### Subclasses
 
@@ -48,11 +48,11 @@ The Bard is a full spellcaster built around Charisma and Bardic Inspiration — 
 
 ### Core Features
 
-- **Lvl 1** — Bardic Inspiration, Spellcasting
-- **Lvl 2** — Expertise, Jack of All Trades
-- **Lvl 5** — Font of Inspiration
-- **Lvl 7** — Countercharm
-- **Lvl 10** — Magical Secrets
+- **Level 1** — Bardic Inspiration, Spellcasting
+- **Level 2** — Expertise, Jack of All Trades
+- **Level 5** — Font of Inspiration
+- **Level 7** — Countercharm
+- **Level 10** — Magical Secrets
 
 ### Subclasses
 
@@ -69,10 +69,10 @@ The Cleric is a full spellcaster that channels divine power through Wisdom. Divi
 
 ### Core Features
 
-- **Lvl 1** — Spellcasting, Divine Order
-- **Lvl 2** — Channel Divinity
-- **Lvl 5** — Sear Undead
-- **Lvl 7** — Blessed Strikes
+- **Level 1** — Spellcasting, Divine Order
+- **Level 2** — Channel Divinity
+- **Level 5** — Sear Undead
+- **Level 7** — Blessed Strikes
 
 ### Subclasses
 
@@ -95,10 +95,10 @@ The Druid is a full spellcaster built around Wisdom, Wild Shape, and the living 
 
 ### Core Features
 
-- **Lvl 1** — Spellcasting, Druidic, Primal Order
-- **Lvl 2** — Wild Shape, Wild Companion
-- **Lvl 5** — Wild Resurgence
-- **Lvl 7** — Elemental Fury
+- **Level 1** — Spellcasting, Druidic, Primal Order
+- **Level 2** — Wild Shape, Wild Companion
+- **Level 5** — Wild Resurgence
+- **Level 7** — Elemental Fury
 
 ### Subclasses
 
@@ -117,11 +117,11 @@ The Fighter is the broadest martial class — full armor and weapon proficiency,
 
 ### Core Features
 
-- **Lvl 1** — Fighting Style, Second Wind, Weapon Mastery
-- **Lvl 2** — Action Surge, Tactical Mind
-- **Lvl 5** — Extra Attack, Tactical Shift
-- **Lvl 9** — Indomitable, Tactical Master
-- **Lvl 11** — Two Extra Attacks
+- **Level 1** — Fighting Style, Second Wind, Weapon Mastery
+- **Level 2** — Action Surge, Tactical Mind
+- **Level 5** — Extra Attack, Tactical Shift
+- **Level 9** — Indomitable, Tactical Master
+- **Level 11** — Two Extra Attacks
 
 ### Subclasses
 
@@ -141,12 +141,12 @@ The Monk is a full martial class built around Ki — pure physical and spiritual
 
 ### Core Features
 
-- **Lvl 1** — Martial Arts, Unarmored Defense, Unarmored Movement
-- **Lvl 2** — Ki, Flurry of Blows, Uncanny Metabolism
-- **Lvl 3** — Deflect Missiles
-- **Lvl 5** — Extra Attack, Stunning Strike, Ki-Empowered Strikes
-- **Lvl 7** — Evasion, Stillness of Mind
-- **Lvl 10** — Heightened Focus, Self-Restoration
+- **Level 1** — Martial Arts, Unarmored Defense, Unarmored Movement
+- **Level 2** — Ki, Flurry of Blows, Uncanny Metabolism
+- **Level 3** — Deflect Missiles
+- **Level 5** — Extra Attack, Stunning Strike, Ki-Empowered Strikes
+- **Level 7** — Evasion, Stillness of Mind
+- **Level 10** — Heightened Focus, Self-Restoration
 
 ### Subclasses
 
@@ -161,14 +161,14 @@ The Paladin is a half-caster built around Charisma, divine oaths, and Aura of Pr
 
 ### Core Features
 
-- **Lvl 1** — Lay on Hands, Weapon Mastery
-- **Lvl 2** — Fighting Style, Paladin's Smite, Spellcasting
-- **Lvl 3** — Channel Oath, Sacred Oath
-- **Lvl 5** — Extra Attack, Faithful Steed
-- **Lvl 6** — Aura of Protection
-- **Lvl 9** — Abjure Foes
-- **Lvl 10** — Aura of Courage
-- **Lvl 11** — Radiant Strikes
+- **Level 1** — Lay on Hands, Weapon Mastery
+- **Level 2** — Fighting Style, Paladin's Smite, Spellcasting
+- **Level 3** — Channel Oath, Sacred Oath
+- **Level 5** — Extra Attack, Faithful Steed
+- **Level 6** — Aura of Protection
+- **Level 9** — Abjure Foes
+- **Level 10** — Aura of Courage
+- **Level 11** — Radiant Strikes
 
 ### Subclasses
 
@@ -186,12 +186,12 @@ The Ranger is a half-caster martial class built around Wisdom, Hunter's Mark, an
 
 ### Core Features
 
-- **Lvl 1** — Favored Enemy, Weapon Mastery
-- **Lvl 2** — Deft Explorer, Spellcasting
-- **Lvl 5** — Extra Attack
-- **Lvl 6** — Roving
-- **Lvl 9** — Expertise
-- **Lvl 10** — Tireless
+- **Level 1** — Favored Enemy, Weapon Mastery
+- **Level 2** — Deft Explorer, Spellcasting
+- **Level 5** — Extra Attack
+- **Level 6** — Roving
+- **Level 9** — Expertise
+- **Level 10** — Tireless
 
 ### Subclasses
 
@@ -209,12 +209,12 @@ The Rogue is a precision martial class built around Sneak Attack, Cunning Action
 
 ### Core Features
 
-- **Lvl 1** — Expertise, Sneak Attack, Weapon Mastery
-- **Lvl 2** — Cunning Action
-- **Lvl 3** — Steady Aim
-- **Lvl 5** — Cunning Strike, Uncanny Dodge
-- **Lvl 7** — Evasion, Reliable Talent
-- **Lvl 11** — Improved Sneak Attack
+- **Level 1** — Expertise, Sneak Attack, Weapon Mastery
+- **Level 2** — Cunning Action
+- **Level 3** — Steady Aim
+- **Level 5** — Cunning Strike, Uncanny Dodge
+- **Level 7** — Evasion, Reliable Talent
+- **Level 11** — Improved Sneak Attack
 
 ### Subclasses
 
@@ -232,10 +232,10 @@ The Sorcerer is a full spellcaster built around Charisma, Sorcery Points, and Me
 
 ### Core Features
 
-- **Lvl 1** — Innate Sorcery, Spellcasting
-- **Lvl 2** — Font of Magic, Metamagic
-- **Lvl 5** — Sorcerous Restoration
-- **Lvl 7** — Sorcery Incarnate
+- **Level 1** — Innate Sorcery, Spellcasting
+- **Level 2** — Font of Magic, Metamagic
+- **Level 5** — Sorcerous Restoration
+- **Level 7** — Sorcery Incarnate
 
 ### Subclasses
 
@@ -254,10 +254,10 @@ The Warlock is a Charisma-based spellcaster powered by a pact with an otherworld
 
 ### Core Features
 
-- **Lvl 1** — Pact Magic, Eldritch Invocations
-- **Lvl 2** — Magical Cunning
-- **Lvl 5** — Eldritch Invocations (expanded)
-- **Lvl 11** — Mystic Arcanum
+- **Level 1** — Pact Magic, Eldritch Invocations
+- **Level 2** — Magical Cunning
+- **Level 5** — Eldritch Invocations (expanded)
+- **Level 11** — Mystic Arcanum
 
 ### Subclasses
 
@@ -274,9 +274,9 @@ The Wizard is a full spellcaster built around Intelligence, the Spellbook, and t
 
 ### Core Features
 
-- **Lvl 1** — Arcane Recovery, Spellcasting
-- **Lvl 2** — Ritual Adept, Scholar
-- **Lvl 5** — Memorize Spell
+- **Level 1** — Arcane Recovery, Spellcasting
+- **Level 2** — Ritual Adept, Scholar
+- **Level 5** — Memorize Spell
 
 ### Subclasses
 
@@ -296,11 +296,11 @@ Gunslingers are a full martial class built around **firearms**, the **Risk** res
 
 ### Core Features
 
-- **Lvl 1** — Firearm Expert, Quick Draw, Weapon Mastery
-- **Lvl 2** — Critical Shot, Risk
-- **Lvl 5** — Gut Shot, Extra Attack
-- **Lvl 7** — Evasion
-- **Lvl 11** — Overkill
+- **Level 1** — Firearm Expert, Quick Draw, Weapon Mastery
+- **Level 2** — Critical Shot, Risk
+- **Level 5** — Gut Shot, Extra Attack
+- **Level 7** — Evasion
+- **Level 11** — Overkill
 
 ### Subclasses
 
@@ -314,11 +314,11 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 
 ### Core Features
 
-- **Lvl 1** — Baleful Interdict
-- **Lvl 2** — Infernal Discipline
-- **Lvl 6** — Infernal Conduit
-- **Lvl 10** — Blood Price
-- **Lvl 11** — Terrorizing Force
+- **Level 1** — Baleful Interdict
+- **Level 2** — Infernal Discipline
+- **Level 6** — Infernal Conduit
+- **Level 10** — Blood Price
+- **Level 11** — Terrorizing Force
 
 ### Subclasses
 
@@ -333,18 +333,18 @@ The Artificer is a half-caster class that combines spellcasting with magical ite
 
 ### Core Features
 
-- **Lvl 2** — Replicate Magic Item, Spellcasting
-- **Lvl 6** — Magic Item Tinker
-- **Lvl 7** — Flash of Genius
-- **Lvl 10** — Magic Item Adept
-- **Lvl 11** — Spell-Storing Item
+- **Level 2** — Replicate Magic Item, Spellcasting
+- **Level 6** — Magic Item Tinker
+- **Level 7** — Flash of Genius
+- **Level 10** — Magic Item Adept
+- **Level 11** — Spell-Storing Item
 
 ### Subclasses
 
 - **[[Alchemist]]** — Experimental Elixir, Alchemical Savant, Restorative Reagents.
-- **[[Armorer]]** — Arcane Armor, Armor Model, Extra Attack (Lvl 5), Improved Armorer.
+- **[[Armorer]]** — Arcane Armor, Armor Model, Extra Attack (Level 5), Improved Armorer.
 - **[[Artillerist]]** — Eldritch Cannon, Arcane Firearm, Explosive Cannon.
-- **[[Battle Smith]]** — Battle Ready, Steel Defender, Extra Attack (Lvl 5), Arcane Jolt.
+- **[[Battle Smith]]** — Battle Ready, Steel Defender, Extra Attack (Level 5), Arcane Jolt.
 
 ## [[Monster Hunter]]
 
@@ -352,12 +352,12 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 
 ### Core Features
 
-- **Lvl 1** — Weapon Mastery
-- **Lvl 2** — Fighting Style, Studied Response
-- **Lvl 5** — Expert Strike
-- **Lvl 6** — Improved Monster Hunting
-- **Lvl 9** — Knowledgeable Defense
-- **Lvl 11** — Extra Attack
+- **Level 1** — Weapon Mastery
+- **Level 2** — Fighting Style, Studied Response
+- **Level 5** — Expert Strike
+- **Level 6** — Improved Monster Hunting
+- **Level 9** — Knowledgeable Defense
+- **Level 11** — Extra Attack
 
 ### Subclasses
 
