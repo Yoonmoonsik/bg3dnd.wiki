@@ -1,6 +1,6 @@
 ﻿![03_class_overhaul](banners/03_class_overhaul.svg)
 
- All 12 base classes have been fully redesigned to match the **2024 Player's Handbook** standards. Every subclass now unlocks at **Level 3** for unified progression across all classes.
+All 12 base classes have been fully redesigned to match the **2024 Player's Handbook** standards. Every subclass now unlocks at **Level 3** for unified progression across all classes.
 
 | Class | Subclasses |
 |-------|-----------|
@@ -21,7 +21,7 @@
 | [[Warlock]] | [[Archfey-Patron]], [[Celestial-Patron]], [[Fiend-Patron]], [[Great-Old-One-Patron]], [[Hexblade-Patron]], [[Undead-Patron]] |
 | [[Wizard]] | [[Abjurer]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]] |
 
-##  [[Barbarian]]
+## [[Barbarian]]
 
 The Barbarian is a full martial class built around Rage — a combat state that grants bonus damage, resistance to physical damage, and unique Primal Path abilities.
 
@@ -42,7 +42,7 @@ The Barbarian is a full martial class built around Rage — a combat state that 
 - **[[World Tree]]** — Vitality of the Tree, Branches of the Tree, Battering Roots
 - **[[Zealot]]** — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
 
-##  [[Bard]]
+## [[Bard]]
 
 The Bard is a full spellcaster built around Charisma and Bardic Inspiration — a die that scales from d6 to d10 and fuels both support effects and subclass mechanics.
 
@@ -63,7 +63,7 @@ The Bard is a full spellcaster built around Charisma and Bardic Inspiration — 
 - **[[College of Swords]]** — Blade Flourish, Fighting Style, Extra Attack
 - **[[College of Valor]]** — Combat Inspiration, Martial Training, Extra Attack, War Magic
 
-##  [[Cleric]]
+## [[Cleric]]
 
 The Cleric is a full spellcaster that channels divine power through Wisdom. Divine Order at Level 1 defines your combat role — Protector for heavy armor and martial weapons, Thaumaturge for an extra cantrip and Religion Expertise. Channel Divinity at Level 2 fuels subclass-specific Short Rest effects. Blessed Strikes at Level 7 permanently enhances weapons or cantrips with divine damage.
 
@@ -89,7 +89,7 @@ The Cleric is a full spellcaster that channels divine power through Wisdom. Divi
 - **[[Trickery Domain]]** — Blessing of the Trickster, Invoke Duplicity, Cloak of Shadows
 - **[[War Domain]]** — War Priest, Guided Strike, War God's Blessing
 
-##  [[Druid]]
+## [[Druid]]
 
 The Druid is a full spellcaster built around Wisdom, Wild Shape, and the living natural world. Wild Shape at Level 2 converts the Druid into a beast form that maintains Concentration spells, absorbs damage through Temporary Hit Points, and recharges on Short Rest — giving the Druid a second body to cycle through across combat.
 
@@ -111,7 +111,7 @@ The Druid is a full spellcaster built around Wisdom, Wild Shape, and the living 
 - **[[Circle of the Stars]]** — Starry Form, Cosmic Omen, Twinkling Constellations
 - **[[Circle of the Unbroken]]** — Improved Shillelagh, Wild Recovery, Shillelagh Mastery, War Druid
 
-##  [[Fighter]]
+## [[Fighter]]
 
 The Fighter is the broadest martial class — full armor and weapon proficiency, a self-sustaining Short-Rest heal in Second Wind, and Action Surge for an additional full action once per Short Rest. The 2024 rework adds Tactical Mind (spend Second Wind on ability checks), Tactical Shift (free movement with Second Wind), and Tactical Master (Push/Sap/Slow on any hit at Level 9).
 
@@ -135,7 +135,7 @@ The Fighter is the broadest martial class — full armor and weapon proficiency,
 - **[[Rune Knight]]** — Rune Carver, Giant's Might, Runic Shield, Great Stature
 - **[[Viking]]** — Seaborne, Viking Weapon Mastery, Savage Charge, Call of the Northlands
 
-##  [[Monk]]
+## [[Monk]]
 
 The Monk is a full martial class built around Ki — pure physical and spiritual discipline. No armor, no spells, no equipment dependency: the Monk uses its own body as the primary weapon. Martial Arts scales the unarmed damage die with level. Uncanny Metabolism at Level 2 can restore all Ki when rolling Initiative. Stunning Strike at Level 5 is the defining debuff: spend 1 Ki on a hit, force a Constitution save, and stun the target for a full round on failure.
 
@@ -155,7 +155,7 @@ The Monk is a full martial class built around Ki — pure physical and spiritual
 - **[[Way of the Four Elements]]** — Elemental Attunement, Aura Combat
 - **[[Way of the Kensei]]** — Weapon Mastery, Precision, Sword Saint
 
-##  [[Paladin]]
+## [[Paladin]]
 
 The Paladin is a half-caster built around Charisma, divine oaths, and Aura of Protection — one of the strongest party-wide defensive passives in the game. Divine Smite is redesigned as a prepared spell with one free Long-Rest cast, removing the nova-burst incentive. Lay on Hands provides a scalable healing pool. Channel Oath (Short Rest) fuels subclass features.
 
@@ -180,7 +180,7 @@ The Paladin is a half-caster built around Charisma, divine oaths, and Aura of Pr
 - **[[Oath of Vengeance]]** — Vow of Enmity, Relentless Avenger
 - **[[Oathbreaker]]** — Control Undead, Dreadful Aspect, Aura of Hate
 
-##  [[Ranger]]
+## [[Ranger]]
 
 The Ranger is a half-caster martial class built around Wisdom, Hunter's Mark, and environmental mastery. Favored Enemy at Level 1 redesigns Hunter's Mark as a core class resource — always prepared and free to cast 2–4 times per Long Rest. Spellcasting unlocks at Level 2. Extra Attack at Level 5 compounding with Hunter's Mark makes the Ranger one of the most efficient single-target damage dealers in the early to mid game.
 
@@ -203,7 +203,7 @@ The Ranger is a half-caster martial class built around Wisdom, Hunter's Mark, an
 - **[[Swarm Keeper]]** — Gathered Swarm, Writhing Tide, Mighty Swarm
 - **[[Winter Walker]]** — Frigid Explorer, Hunter's Rime, Fortifying Soul, Chilling Retribution
 
-##  [[Rogue]]
+## [[Rogue]]
 
 The Rogue is a precision martial class built around Sneak Attack, Cunning Action, and skill mastery. Cunning Strike at Level 5 redesigns Sneak Attack: sacrifice dice to apply Poison, Trip, or Withdraw conditions. Improved Cunning Strike at Level 11 allows two effects on one hit. Four skills at Level 1 plus double Expertise make the Rogue the most skilled character in the party.
 
@@ -226,7 +226,7 @@ The Rogue is a precision martial class built around Sneak Attack, Cunning Action
 - **[[Swashbuckler]]** — Fancy Footwork, Rakish Audacity, Panache
 - **[[Thief]]** — Fast Hands, Second-Story Work, Supreme Sneak
 
-##  [[Sorcerer]]
+## [[Sorcerer]]
 
 The Sorcerer is a full spellcaster built around Charisma, Sorcery Points, and Metamagic. Innate Sorcery at Level 1 raises spell save DC and grants Concentration Advantage for 1 minute. Font of Magic converts between spell slots and Sorcery Points. Metamagic reshapes spells — Quicken to Bonus Action, Twin to hit two targets, Heighten to impose Disadvantage on saves. Sorcery Incarnate at Level 7 extends Metamagic access when Innate Sorcery is depleted.
 
@@ -248,7 +248,7 @@ The Sorcerer is a full spellcaster built around Charisma, Sorcery Points, and Me
 - **[[Storm Sorcery]]** — Tempestuous Magic, Heart of the Storm, Storm's Fury
 - **[[Wild Magic Sorcery]]** — Wild Magic Surge, Tides of Chaos, Bend Luck, Controlled Chaos
 
-##  [[Warlock]]
+## [[Warlock]]
 
 The Warlock is a Charisma-based spellcaster powered by a pact with an otherworldly patron. Pact Magic provides very few spell slots — but they recover on Short Rest and always scale to your highest available level. Eldritch Invocations from Level 1 provide 20+ permanent abilities, including all three Pact Boons (Blade, Chain, Tome). Magical Cunning at Level 2 recovers half your slots mid-day. Mystic Arcanum at Level 11 adds a free 6th-level-or-higher spell once per Long Rest.
 
@@ -268,7 +268,7 @@ The Warlock is a Charisma-based spellcaster powered by a pact with an otherworld
 - **[[Hexblade Patron]]** — Hexblade Manifest, Life Stealer, Armor of Hexes
 - **[[Undead Patron]]** — Form of Dread, Grave Touched, Necrotic Husk
 
-##  [[Wizard]]
+## [[Wizard]]
 
 The Wizard is a full spellcaster built around Intelligence, the Spellbook, and the broadest spell list in the game. Arcane Recovery at Level 1 restores spell slots on Short Rest. Ritual Adept at Level 2 adds rotating free ritual spells. Scholar at Level 2 grants Expertise in one academic skill. The Wizard's core advantage is versatility: access to virtually every utility, control, and damage spell in the game.
 
