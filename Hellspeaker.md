@@ -68,4 +68,4 @@ The Hellspeaker is a **social-combat hybrid** that wins fights before they fully
 
 ---
 
-**[[Illrigger]]**, [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]
+**[[Illrigger]]**, [[Architect of Ruin]], [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]

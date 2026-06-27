@@ -68,4 +68,4 @@ The Painkiller is a **precision striker and party accelerator** that maximizes s
 
 ---
 
-**[[Illrigger]]**, [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]
+**[[Illrigger]]**, [[Architect of Ruin]], [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]

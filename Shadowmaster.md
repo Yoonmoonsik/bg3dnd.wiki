@@ -74,4 +74,4 @@ The Shadowmaster is a **single-target elimination specialist** that locks down i
 
 ---
 
-**[[Illrigger]]**, [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]
+**[[Illrigger]]**, [[Architect of Ruin]], [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]

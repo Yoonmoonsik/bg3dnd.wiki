@@ -69,4 +69,4 @@ The Sanguine Knight is a **self-sustaining frontliner** that becomes progressive
 
 ---
 
-**[[Illrigger]]**, [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]
+**[[Illrigger]]**, [[Architect of Ruin]], [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]]
