@@ -2,9 +2,7 @@
 
 Over **60 new and revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
-## New & Revised Spells
-
-### Cantrips
+## Cantrips
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
@@ -24,7 +22,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Vengeful Blade** | [Illrigger](Class-Illrigger), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Melee attack; on a hit, target radiates a dark aura — if it attacks or casts a spell before your next turn, it takes Necrotic damage |
 | **Word of Radiance** | [Cleric](Class-Cleric) | Constitution save; Radiant damage to chosen creatures in a 5-ft Emanation |
 
-### Level 1
+## Level 1
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
@@ -38,7 +36,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Spellfire Flare** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Ranged spell attack dealing Radiant damage |
 | **Witch Bolt** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Initial hit now deals 2d12 Lightning damage; linked lightning deals bonus damage each subsequent turn |
 
-### Level 2
+## Level 2
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
@@ -55,7 +53,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Tasha's Mind Whip** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Intelligence save; Psychic damage; failed save: target loses its reaction and must choose Action or Bonus Action (not both) on its next turn |
 | **Warding Bond** | [Cleric](Class-Cleric), [Paladin](Class-Paladin) | Link to an ally to share damage and grant resistances |
 
-### Level 3
+## Level 3
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
@@ -67,7 +65,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Lightning Arrow** | [Ranger](Class-Ranger), [Artillerist](Subclass-Artificer-Artillerist) | Transform a weapon attack: 4d8 Lightning on a hit (half on a miss); creatures within 10 ft of target take 2d8 Lightning |
 | **Summon Fey** | [Druid](Class-Druid), [Ranger](Class-Ranger), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Conjure a fey spirit with multiple mood options |
 
-### Level 4
+## Level 4
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
@@ -75,7 +73,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Spellfire Storm** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | 20-ft-radius Cylinder; Constitution save for 4d10 Radiant damage; spellcasting inside requires a Constitution save or the spell is wasted |
 | **Vitriolic Sphere** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Dexterity save; acid explodes in a 20-ft Sphere; damage on a failed save and again at end of next turn; half damage on success |
 
-### Level 5
+## Level 5
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
@@ -83,7 +81,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Steel Wind Strike** | [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [War](Subclass-Cleric-War-Domain) | Vanish and make melee spell attacks against up to 5 creatures; teleport to one of the targets |
 | **Synaptic Static** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Intelligence save; 8d6 Psychic damage in a 6m sphere; applies Synaptic Static on a failed save |
 
-### Level 6
+## Level 6
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
