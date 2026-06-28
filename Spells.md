@@ -8,75 +8,87 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Booming Blade** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Melee attack; deals bonus thunder damage if the target moves |
+| **Blade Ward** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | 2024 PHB revision: now Concentration; forces attackers to subtract 1d4 from attack rolls against you for up to 10 turns |
+| **Booming Blade** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Melee attack; afflicts your foe with resonance that deals bonus Thunder damage when they move |
 | **Bursting Sinew** | [Cleric](Class-Cleric), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Necrotic cantrip that impedes the target's movement |
-| **Green-Flame Blade** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Melee attack that leaps fire to a nearby target |
-| **Mind Sliver** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Psychic damage + subtract d4 from next save |
-| **Sorcerous Burst** | [Sorcerer](Class-Sorcerer) | Choose from 7 damage types; chance for magical surge dealing bonus 1d8 damage |
-| **Starry Wisp** | [Druid](Class-Druid), [Bard](Class-Bard) | Radiant damage + reveal invisible creatures |
-| **Sword Burst** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Force damage in a 5 ft radius burst |
-| **Thunderclap** | [Bard](Class-Bard), [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Thunder damage to all creatures within 5 ft |
+| **Finger Guns** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Spellslinger](Subclass-Gunslinger-Spellslinger) | Ranged attack mimicking a gun; deals Force damage |
+| **Green-Flame Blade** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Melee attack; on a hit, green fire leaps from the target to a creature within 5 ft |
+| **Hellfire** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Eruption of smoldering hellfire centered on a creature within range |
+| **Mind Sliver** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Intelligence save; Psychic damage; target subtracts 1d4 from its next saving throw on a failed save |
+| **Sorcerous Burst** | [Sorcerer](Class-Sorcerer) | Ranged spell attack; choose from 7 damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder |
+| **Starry Wisp** | [Druid](Class-Druid), [Bard](Class-Bard) | Ranged spell attack; Radiant damage; target emits Dim Light and loses Invisible benefits until end of your next turn |
+| **Sword Burst** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Dexterity save; spectral blades deal Force damage to all creatures within 5 ft |
+| **Thunderclap** | [Bard](Class-Bard), [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Constitution save; Thunder damage to all creatures in a 5-ft Emanation |
 | **Toll the Dead** | [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Necrotic damage; deals more to injured targets |
-| **True Strike** *(redesigned)* | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Now a melee spell attack with Charisma |
-| **Vengeful Blade** | [Illrigger](Class-Illrigger), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Melee cantrip; deals necrotic damage on retaliation |
-| **Word of Radiance** | [Cleric](Class-Cleric) | Radiant damage to all creatures within 5 ft |
-| **Finger Guns** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Spellslinger](Subclass-Gunslinger-Spellslinger) | Ranged force damage cantrip; applies Weapon Mastery Slow on hit |
-| **Hellfire** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Deals fire and necrotic damage on a failed Charisma save |
+| **True Strike** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Melee spell attack using your spellcasting ability; can deal Radiant or weapon damage type |
+| **Vengeful Blade** | [Illrigger](Class-Illrigger), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Melee attack; on a hit, target radiates a dark aura — if it attacks or casts a spell before your next turn, it takes Necrotic damage |
+| **Word of Radiance** | [Cleric](Class-Cleric) | Constitution save; Radiant damage to chosen creatures in a 5-ft Emanation |
 
 ### Level 1
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Chromatic Orb** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies) | Choose damage type from 6 elements |
-| **Divine Smite** *(now a spell)* | [Paladin](Class-Paladin) | Redesigned as a prepared spell in the 2024 PHB |
-| **Hell's Lash** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Constitution save; fire damage and tethers target for ongoing fire damage each turn |
-| **Spellfire Flare** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Ranged spell attack dealing radiant damage |
+| **Armor of Agathys** | [Warlock](Class-Warlock) | Now cast as a Bonus Action; surrounds with icy armor granting temporary HP and dealing Cold damage to attackers |
+| **Chromatic Orb** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies) | Hurl a sphere for damage, possibly creating a surface on impact; choose from multiple damage types |
+| **Color Spray** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | 2024 PHB revision: Constitution save in a 15 ft cone; Blinded until end of next turn on a failed save |
+| **Cure Wounds** | [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Artificer](Class-Artificer) | Now restores 2d8 + spellcasting modifier HP (up from 1d8) |
+| **Divine Smite** | [Paladin](Class-Paladin) | Redesigned as a prepared spell in the 2024 PHB |
+| **Healing Word** | [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid) | Now restores 2d4 + spellcasting modifier HP (up from 1d4) |
+| **Hell's Lash** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Constitution save; 4d4 fire damage and tethers target; tethered creature takes 2d4 fire damage each turn until it saves |
+| **Spellfire Flare** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Ranged spell attack dealing Radiant damage |
+| **Witch Bolt** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Initial hit now deals 2d12 Lightning damage; linked lightning deals bonus damage each subsequent turn |
 
 ### Level 2
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Arcane Vigor** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [Artificer](Class-Artificer) | Expend a spell slot to regain hit points |
-| **Elminster's Elusion** | [Wizard](Class-Wizard) | Concentration; grants advantage on saving throws vs spells and resistance to spell damage |
-| **Mind Spike** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Psychic damage + learn target's location |
+| **Arcane Vigor** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [Artificer](Class-Artificer) | Expend a spell slot to tap into your life force and regain hit points |
+| **Elminster's Elusion** | [Wizard](Class-Wizard) | Concentration; Advantage on saves vs spells and magical effects; Resistance to spell damage |
+| **Find Steed** | [Paladin](Class-Paladin) | Summon an otherworldly steed and immediately mount it; steed can Dash, Disengage, Dodge, or Attack each turn |
+| **Gust of Wind** | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Push direction reworked; can now be recast as a Bonus Action each turn for up to 10 turns |
+| **Lesser Restoration** | [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Artificer](Class-Artificer) | Now costs a Bonus Action instead of an Action |
+| **Mind Spike** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Wisdom save; Psychic damage; on a failed save, you always know the target's location until the spell ends |
+| **Prayer of Healing** | [Cleric](Class-Cleric) | Now also triggers a Short Rest effect (once per rest) when used out of combat |
 | **Shadow Blade** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Create a psychic weapon from shadow |
-| **Snilloc's Snowball Swarm** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Cold damage in an area |
+| **Snilloc's Snowball Swarm** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Hurl multiple snowballs; Dexterity save in a 5-ft sphere per snowball; Cold damage per snowball on a failed save |
 | **Summon Beast** | [Druid](Class-Druid), [Ranger](Class-Ranger) | Conjure a spirit beast ally |
-| **Tasha's Mind Whip** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Psychic damage + limit target's actions |
+| **Tasha's Mind Whip** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Intelligence save; Psychic damage; failed save: target loses its reaction and must choose Action or Bonus Action (not both) on its next turn |
 | **Warding Bond** | [Cleric](Class-Cleric), [Paladin](Class-Paladin) | Link to an ally to share damage and grant resistances |
 
 ### Level 3
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Aura of Vitality** | [Paladin](Class-Paladin), [Cleric](Class-Cleric), [Druid](Class-Druid) | Bonus action healing aura |
-| **Bestow Curse** | [Bard](Class-Bard), [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Impose a debilitating curse on a target |
+| **Astral Flood** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | New: 30-ft Cone of Radiant energy; Dexterity save; failed save also limits vision to 15 ft (Blinded beyond that) until end of your next turn |
+| **Aura of Vitality** | [Paladin](Class-Paladin), [Cleric](Class-Cleric), [Druid](Class-Druid) | Concentration; grants a Bonus Action each turn to cast Restore Vitality and heal yourself or nearby allies |
+| **Bestow Curse** | [Bard](Class-Bard), [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Touch; choose: Disadvantage on checks/saves/attacks, deal bonus damage, or rob target of its actions |
 | **Conjure Barrage** | [Ranger](Class-Ranger), [Hexblade](Subclass-Warlock-Hexblade-Patron), [Battle Smith](Subclass-Artificer-Battle-Smith) | Cone of weapon projectiles dealing force damage (5d8); Dexterity save |
 | **Crusader's Mantle** | [Paladin](Class-Paladin), [War](Subclass-Cleric-War-Domain) | Aura that adds radiant damage to allies' attacks |
-| **Lightning Arrow** | [Ranger](Class-Ranger), [Artillerist](Subclass-Artificer-Artillerist) | Transform an attack into a lightning strike |
+| **Lightning Arrow** | [Ranger](Class-Ranger), [Artillerist](Subclass-Artificer-Artillerist) | Transform a weapon attack: 4d8 Lightning on a hit (half on a miss); creatures within 10 ft of target take 2d8 Lightning |
 | **Summon Fey** | [Druid](Class-Druid), [Ranger](Class-Ranger), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Conjure a fey spirit with multiple mood options |
 
 ### Level 4
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Fount of Moonlight** | [Druid](Class-Druid), [Bard](Class-Bard) | Radiant damage aura and light emission |
-| **Spellfire Storm** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Radiant damage in an area; creatures that cast spells inside must save or the spell is wasted |
-| **Vitriolic Sphere** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Acid damage sphere dealing lingering damage over time |
+| **Fount of Moonlight** | [Druid](Class-Druid), [Bard](Class-Bard) | Concentration; Resistance to Radiant damage; melee attacks deal bonus Radiant damage on a hit |
+| **Spellfire Storm** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | 20-ft-radius Cylinder; Constitution save for 4d10 Radiant damage; spellcasting inside requires a Constitution save or the spell is wasted |
+| **Vitriolic Sphere** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Dexterity save; acid explodes in a 20-ft Sphere; damage on a failed save and again at end of next turn; half damage on success |
 
 ### Level 5
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Steel Wind Strike** | [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [War](Subclass-Cleric-War-Domain) | Teleport and attack up to 5 creatures |
-| **Synaptic Static** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Psychic explosion that impairs concentration |
+| **Cone of Cold** | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Revised to 8d8 Cold damage in an 18m cone; Constitution save, half damage on success |
+| **Steel Wind Strike** | [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [War](Subclass-Cleric-War-Domain) | Vanish and make melee spell attacks against up to 5 creatures; teleport to one of the targets |
+| **Synaptic Static** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Intelligence save; 8d6 Psychic damage in a 6m sphere; applies Synaptic Static on a failed save |
 
 ### Level 6
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
 | **Circle of Death** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Necrotic damage in a massive sphere |
-| **Disintegrate** *(revised)* | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Updated mechanics for the 2024 PHB version |
+| **Disintegrate** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Updated mechanics for the 2024 PHB version |
 
 ---
 
