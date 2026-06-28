@@ -20,11 +20,11 @@ These subclasses access the Wizard scroll list at **Level 3+**, representing the
 
 | SUBCLASS | CLASS | CONDITION |
 |---|---|---|
-| **Arcane Trickster** | [[Rogue]] | Level 3+ |
-| **Eldritch Knight** | [[Fighter]] | Level 3+ |
-| **Spellslinger** | [[Gunslinger]] | Level 3+ |
-| **Architect of Ruin** | [[Illrigger]] | Level 3+ |
-| **Carver Guild** | [[Monster Hunter]] | Level 3+ |
+| **Arcane Trickster** | [Rogue](Class-Rogue) | Level 3+ |
+| **Eldritch Knight** | [Fighter](Class-Fighter) | Level 3+ |
+| **Spellslinger** | [Gunslinger](Class-Gunslinger) | Level 3+ |
+| **Architect of Ruin** | [Illrigger](Class-Illrigger) | Level 3+ |
+| **Carver Guild** | [Monster Hunter](Class-Monster-Hunter) | Level 3+ |
 
 ## Full Spell Restriction List
 
@@ -32,90 +32,90 @@ These subclasses access the Wizard scroll list at **Level 3+**, representing the
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Chain Lightning | [[Sorcerer]], [[Wizard]] |
-| Disintegrate | [[Sorcerer]], [[Wizard]] |
-| Fireball | [[Sorcerer]], [[Wizard]] |
-| Lightning Bolt | [[Sorcerer]], [[Wizard]] |
-| Cone of Cold | [[Druid]], [[Sorcerer]], [[Wizard]] |
-| Wall of Fire | [[Druid]], [[Sorcerer]], [[Wizard]] |
-| Wall of Ice | [[Wizard]] |
-| Wall of Stone | [[Druid]], [[Sorcerer]], [[Wizard]], [[Artificer]] |
+| Chain Lightning | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Disintegrate | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Fireball | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Lightning Bolt | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Cone of Cold | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Wall of Fire | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Wall of Ice | [Wizard](Class-Wizard) |
+| Wall of Stone | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
 
 ### Abjuration & Protection
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Globe of Invulnerability | [[Sorcerer]], [[Wizard]] |
-| Protection from Energy | [[Cleric]], [[Druid]], [[Ranger]], [[Sorcerer]], [[Wizard]], [[Artificer]] |
-| Resilient Sphere | [[Wizard]], [[Artificer]] |
-| Stoneskin | [[Druid]], [[Ranger]], [[Sorcerer]], [[Wizard]], [[Artificer]] |
-| Glyph of Warding | [[Bard]], [[Cleric]], [[Wizard]], [[Artificer]] |
+| Globe of Invulnerability | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Protection from Energy | [Cleric](Class-Cleric), [Druid](Class-Druid), [Ranger](Class-Ranger), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
+| Resilient Sphere | [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
+| Stoneskin | [Druid](Class-Druid), [Ranger](Class-Ranger), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
+| Glyph of Warding | [Bard](Class-Bard), [Cleric](Class-Cleric), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
 
 ### Transmutation & Utility
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Blink | [[Sorcerer]], [[Wizard]], [[Artificer]] |
-| Dimension Door | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]] |
-| Fly | [[Sorcerer]], [[Warlock]], [[Wizard]], [[Artificer]] |
-| Gaseous Form | [[Sorcerer]], [[Warlock]], [[Wizard]] |
-| Haste | [[Sorcerer]], [[Wizard]], [[Artificer]] |
-| Slow | [[Bard]], [[Sorcerer]], [[Wizard]] |
-| Telekinesis | [[Sorcerer]], [[Wizard]] |
+| Blink | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
+| Dimension Door | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Fly | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
+| Gaseous Form | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Haste | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
+| Slow | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Telekinesis | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 
 ### Illusion & Enchantment
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Mirror Image | [[Bard]], [[Sorcerer]], [[Wizard]] |
-| Hypnotic Pattern | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]] |
-| Greater Invisibility | [[Bard]], [[Sorcerer]], [[Wizard]] |
-| Irresistible Dance | [[Bard]], [[Wizard]] |
-| Phantasmal Killer | [[Bard]], [[Wizard]] |
-| Dominate Person | [[Bard]], [[Sorcerer]], [[Wizard]] |
-| Seeming | [[Bard]], [[Sorcerer]], [[Wizard]] |
+| Mirror Image | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Hypnotic Pattern | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Greater Invisibility | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Irresistible Dance | [Bard](Class-Bard), [Wizard](Class-Wizard) |
+| Phantasmal Killer | [Bard](Class-Bard), [Wizard](Class-Wizard) |
+| Dominate Person | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Seeming | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 
 ### Necromancy
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Blight | [[Druid]], [[Sorcerer]], [[Warlock]], [[Wizard]] |
-| Circle of Death | [[Sorcerer]], [[Warlock]], [[Wizard]] |
-| Vampiric Touch | [[Sorcerer]], [[Warlock]], [[Wizard]] |
-| Eyebite | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]] |
+| Blight | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Circle of Death | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Vampiric Touch | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Eyebite | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 
 ### Conjuration
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Cloudkill | [[Sorcerer]], [[Wizard]] |
-| Conjure Elemental | [[Druid]], [[Wizard]] |
-| Conjure Minor Elemental | [[Druid]], [[Wizard]] |
-| Stinking Cloud | [[Bard]], [[Sorcerer]], [[Wizard]] |
+| Cloudkill | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Conjure Elemental | [Druid](Class-Druid), [Wizard](Class-Wizard) |
+| Conjure Minor Elemental | [Druid](Class-Druid), [Wizard](Class-Wizard) |
+| Stinking Cloud | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 
 ### Divination & Other
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Confusion | [[Bard]], [[Druid]], [[Sorcerer]], [[Wizard]] |
-| Fear | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]] |
-| Flesh to Stone | [[Druid]], [[Sorcerer]], [[Wizard]] |
-| Feign Death | [[Bard]], [[Cleric]], [[Druid]], [[Wizard]] |
-| Frenzy (Hold Monster) | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]] |
-| Ice Storm | [[Druid]], [[Sorcerer]], [[Wizard]] |
-| Planar Binding | [[Bard]], [[Cleric]], [[Druid]], [[Warlock]], [[Wizard]] |
-| Polymorph | [[Bard]], [[Druid]], [[Sorcerer]], [[Wizard]] |
-| Sleet Storm | [[Druid]], [[Sorcerer]], [[Wizard]] |
-| Sunbeam | [[Cleric]], [[Druid]], [[Sorcerer]], [[Wizard]] |
+| Confusion | [Bard](Class-Bard), [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Fear | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Flesh to Stone | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Feign Death | [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Wizard](Class-Wizard) |
+| Frenzy (Hold Monster) | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Ice Storm | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Planar Binding | [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Polymorph | [Bard](Class-Bard), [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Sleet Storm | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Sunbeam | [Cleric](Class-Cleric), [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 
 ### Fire Shield
 
 | SPELL | ALLOWED CLASSES |
 |---|---|
-| Fire Shield | [[Druid]], [[Sorcerer]], [[Wizard]] |
-| Fire Shield (Warm) | [[Druid]], [[Sorcerer]], [[Wizard]] |
-| Fire Shield (Chill) | [[Druid]], [[Sorcerer]], [[Wizard]] |
-| Flame Blade | [[Druid]], [[Sorcerer]] |
+| Fire Shield | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Fire Shield (Warm) | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Fire Shield (Chill) | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Flame Blade | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer) |
 
 ## Technical Implementation
 

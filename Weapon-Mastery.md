@@ -22,16 +22,16 @@ Fighters, Barbarians, Paladins, Rangers, Rogues, Monks, Monster Hunters, and all
 
 | CLASS | LEVEL GAINED |
 | :--- | :--- |
-| **[[Barbarian]]** | Level 1 |
-| **[[Fighter]]** | Level 1 |
-| **[[Monk]]** | Level 1 |
-| **[[Paladin]]** | Level 1 |
-| **[[Ranger]]** | Level 1 |
-| **[[Rogue]]** | Level 1 |
-| **[[Gunslinger]]** *(new)* | Level 1 |
-| **[[Illrigger]]** *(new)* | Level 1 |
-| **[[Artificer]]** *(new)* | Level 1 |
-| **[[Monster Hunter]]** *(new)* | Level 1 |
+| **[Barbarian](Class-Barbarian)** | Level 1 |
+| **[Fighter](Class-Fighter)** | Level 1 |
+| **[Monk](Class-Monk)** | Level 1 |
+| **[Paladin](Class-Paladin)** | Level 1 |
+| **[Ranger](Class-Ranger)** | Level 1 |
+| **[Rogue](Class-Rogue)** | Level 1 |
+| **[Gunslinger](Class-Gunslinger)** *(new)* | Level 1 |
+| **[Illrigger](Class-Illrigger)** *(new)* | Level 1 |
+| **[Artificer](Class-Artificer)** *(new)* | Level 1 |
+| **[Monster Hunter](Class-Monster-Hunter)** *(new)* | Level 1 |
 
 ## How It Works
 

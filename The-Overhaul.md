@@ -11,7 +11,7 @@ Baldur's Gate 3 shipped with D&D 5e (2014). This mod updates the ruleset to the 
 | CATEGORY | CONTENT |
 | :--- | :--- |
 | [[Classes]] | 12 base classes updated for 2024 PHB |
-| New Classes | [[Artificer]] • [[Gunslinger]] • [[Illrigger]] • [[Monster Hunter]] |
+| New Classes | [Artificer](Class-Artificer) • [Gunslinger](Class-Gunslinger) • [Illrigger](Class-Illrigger) • [Monster Hunter](Class-Monster-Hunter) |
 | [[Weapon Mastery]] | New combat layer for all martial characters |
 | [[Feats]] | 80+ feats from PHB, Xanathar's, Tasha's, Forgotten Realms, LOTR |
 | [[Races]] | All base races reworked + 4 new races via Human passive |
@@ -52,70 +52,70 @@ These changes affect **every character** regardless of class or build.
 
 Every subclass now unlocks at Level 3 for unified progression across the board.
 
-**[[Barbarian]]:** gets Brutal Strike at Level 9 — forgo Reckless Attack's Advantage to apply devastating combat effects instead. Instinctive Pounce lets you move when you rage.
+**[Barbarian](Class-Barbarian):** gets Brutal Strike at Level 9 — forgo Reckless Attack's Advantage to apply devastating combat effects instead. Instinctive Pounce lets you move when you rage.
 
-**[[Bard]]:** recovers Bardic Inspiration on a Short Rest from Level 5. Font of Inspiration changes the whole pacing of how you support your party.
+**[Bard](Class-Bard):** recovers Bardic Inspiration on a Short Rest from Level 5. Font of Inspiration changes the whole pacing of how you support your party.
 
-**[[Cleric]]:** chooses a Divine Order at Level 1 — Protector or Thaumaturge — before you even pick a subclass.
+**[Cleric](Class-Cleric):** chooses a Divine Order at Level 1 — Protector or Thaumaturge — before you even pick a subclass.
 
-**[[Druid]]:** gets Wild Resurgence at Level 5: spend a spell slot to get Wild Shape back, or burn Wild Shape to recover a spell slot.
+**[Druid](Class-Druid):** gets Wild Resurgence at Level 5: spend a spell slot to get Wild Shape back, or burn Wild Shape to recover a spell slot.
 
-**[[Fighter]]:** gains a full Tactical suite — Tactical Mind, Tactical Shift, Tactical Master — turning Second Wind from a panic button into a genuine tactical resource.
+**[Fighter](Class-Fighter):** gains a full Tactical suite — Tactical Mind, Tactical Shift, Tactical Master — turning Second Wind from a panic button into a genuine tactical resource.
 
-**[[Monk]]:** replaces Ki with Monk's Focus, gains Uncanny Metabolism on Initiative rolls, and Deflect Attacks at Level 3 that lets you redirect incoming damage as a thrown projectile.
+**[Monk](Class-Monk):** replaces Ki with Monk's Focus, gains Uncanny Metabolism on Initiative rolls, and Deflect Attacks at Level 3 that lets you redirect incoming damage as a thrown projectile.
 
-**[[Paladin]]:** Divine Smite is now a prepared spell, limiting nova turns to a deliberate choice.
+**[Paladin](Class-Paladin):** Divine Smite is now a prepared spell, limiting nova turns to a deliberate choice.
 
-**[[Ranger]]:** gets a reworked Favored Enemy at Level 1 and Roving at Level 6 for permanent speed bonuses and climbing/swimming movement.
+**[Ranger](Class-Ranger):** gets a reworked Favored Enemy at Level 1 and Roving at Level 6 for permanent speed bonuses and climbing/swimming movement.
 
-**[[Rogue]]:** gains Cunning Strike at Level 5 — spend Sneak Attack dice to apply effects: Poison, Trip, Daze, Withdraw, Knock Out.
+**[Rogue](Class-Rogue):** gains Cunning Strike at Level 5 — spend Sneak Attack dice to apply effects: Poison, Trip, Daze, Withdraw, Knock Out.
 
-**[[Sorcerer]]:** enters Innate Sorcery at Level 1 as a bonus action — boosted spell save DC, Advantage on concentration. Sorcery Incarnate at Level 7 makes Metamagic cheaper while active.
+**[Sorcerer](Class-Sorcerer):** enters Innate Sorcery at Level 1 as a bonus action — boosted spell save DC, Advantage on concentration. Sorcery Incarnate at Level 7 makes Metamagic cheaper while active.
 
-**[[Warlock]]:** gets Eldritch Invocations at **Level 1** with 20+ available options including all three Pacts. Magical Cunning at Level 2 recovers half your Pact slots on a Short Rest.
+**[Warlock](Class-Warlock):** gets Eldritch Invocations at **Level 1** with 20+ available options including all three Pacts. Magical Cunning at Level 2 recovers half your Pact slots on a Short Rest.
 
-**[[Wizard]]:** gains Ritual Adept at Level 2 — cast any ritual from your spellbook without preparing it. Scholar gives expertise in your academic skill of choice.
+**[Wizard](Class-Wizard):** gains Ritual Adept at Level 2 — cast any ritual from your spellbook without preparing it. Scholar gives expertise in your academic skill of choice.
 
 ### Subclasses
 
 | CLASS | SUBCLASSES |
 | :--- | :--- |
-| **[[Barbarian]]** | [[Berserker]], [[Shadow Gnawer]], [[World Tree]], [[Zealot]] |
-| **[[Bard]]** | [[College of Dance]], [[College of Glamour]], [[College of Lore]], [[College of Moon]], [[College of Swords]], [[College of Valor]] |
-| **[[Cleric]]** | [[Apocalypse Domain]], [[Astral Domain]], [[Death Domain]], [[Grave Domain]], [[Knowledge Domain]], [[Life Domain]], [[Light Domain]], [[Mind Domain]], [[Nature Domain]], [[Tempest Domain]], [[Trickery Domain]], [[War Domain]] |
-| **[[Druid]]** | [[Circle of Dragons]], [[Circle of Dreams]], [[Circle of the Land]], [[Circle of the Moon]], [[Circle of the Sea]], [[Circle of the Spores]], [[Circle of the Stars]], [[Circle of the Unbroken]] |
-| **[[Fighter]]** | [[Arcane Archer]], [[Banneret]], [[Battle Master]], [[Cavalier]], [[Champion]], [[Eldritch Knight]], [[Psi Warrior]], [[Rune Knight]], [[Viking]] |
-| **[[Monk]]** | [[Way of the Open Hand]], [[Way of Mercy]], [[Way of the Four Elements]], [[Way of the Kensei]] |
-| **[[Paladin]]** | [[Oath of the Ancients]], [[Oath of the Crown]], [[Oath of Devotion]], [[Oath of Glory]], [[Oath of the Noble Genies]], [[Oath of Vengeance]], [[Oathbreaker]] |
-| **[[Ranger]]** | [[Beast Master]], [[Fey Wanderer]], [[Gloom Stalker]], [[Hollow Warden]], [[Hunter]], [[Swarm Keeper]], [[Winter Walker]] |
-| **[[Rogue]]** | [[Arcane Trickster]], [[Assassin]], [[Highway Rider]], [[Scion of the Three]], [[Soulknife]], [[Swashbuckler]], [[Thief]] |
-| **[[Sorcerer]]** | [[Aberrant Sorcery]], [[Clockwork Sorcery]], [[Draconic Sorcery]], [[Frost Sorcery]], [[Shadow Magic]], [[Spellfire Sorcery]], [[Storm Sorcery]], [[Wild Magic Sorcery]] |
-| **[[Warlock]]** | [[Archfey Patron]], [[Celestial Patron]], [[Fiend Patron]], [[Great Old One Patron]], [[Hexblade Patron]], [[Undead Patron]] |
-| **[[Wizard]]** | [[Abjurer]], [[Bladesinger]], [[Conjurer]], [[Diviner]], [[Enchanter]], [[Evoker]], [[Illusionist]], [[Necromancer]], [[Transmuter]] |
-| **[[Gunslinger]]** *(NEW)* | [[High Roller]], [[Spellslinger]], [[White Hat]] |
-| **[[Illrigger]]** *(NEW)* | [[Hellspeaker]], [[Painkiller]], [[Sanguine Knight]], [[Shadowmaster]] |
-| **[[Artificer]]** *(NEW)* | [[Alchemist]], [[Armorer]], [[Artillerist]], [[Battle Smith]] |
-| **[[Monster Hunter]]** *(NEW)* | [[Carver Guild]], [[Devourer Guild]], [[Occultist Guild]] |
+| **[Barbarian](Class-Barbarian)** | [Berserker](Subclass-Berserker), [Shadow Gnawer](Subclass-Shadow-Gnawer), [World Tree](Subclass-World-Tree), [Zealot](Subclass-Zealot) |
+| **[Bard](Class-Bard)** | [College of Dance](Subclass-College-of-Dance), [College of Glamour](Subclass-College-of-Glamour), [College of Lore](Subclass-College-of-Lore), [College of Moon](Subclass-College-of-Moon), [College of Swords](Subclass-College-of-Swords), [College of Valor](Subclass-College-of-Valor) |
+| **[Cleric](Class-Cleric)** | [Apocalypse Domain](Subclass-Apocalypse-Domain), [Astral Domain](Subclass-Astral-Domain), [Death Domain](Subclass-Death-Domain), [Grave Domain](Subclass-Grave-Domain), [Knowledge Domain](Subclass-Knowledge-Domain), [Life Domain](Subclass-Life-Domain), [Light Domain](Subclass-Light-Domain), [Mind Domain](Subclass-Mind-Domain), [Nature Domain](Subclass-Nature-Domain), [Tempest Domain](Subclass-Tempest-Domain), [Trickery Domain](Subclass-Trickery-Domain), [War Domain](Subclass-War-Domain) |
+| **[Druid](Class-Druid)** | [Circle of Dragons](Subclass-Circle-of-Dragons), [Circle of Dreams](Subclass-Circle-of-Dreams), [Circle of the Land](Subclass-Circle-of-the-Land), [Circle of the Moon](Subclass-Circle-of-the-Moon), [Circle of the Sea](Subclass-Circle-of-the-Sea), [Circle of the Spores](Subclass-Circle-of-the-Spores), [Circle of the Stars](Subclass-Circle-of-the-Stars), [Circle of the Unbroken](Subclass-Circle-of-the-Unbroken) |
+| **[Fighter](Class-Fighter)** | [Arcane Archer](Subclass-Arcane-Archer), [Banneret](Subclass-Banneret), [Battle Master](Subclass-Battle-Master), [Cavalier](Subclass-Cavalier), [Champion](Subclass-Champion), [Eldritch Knight](Subclass-Eldritch-Knight), [Psi Warrior](Subclass-Psi-Warrior), [Rune Knight](Subclass-Rune-Knight), [Viking](Subclass-Viking) |
+| **[Monk](Class-Monk)** | [Way of the Open Hand](Subclass-Way-of-the-Open-Hand), [Way of Mercy](Subclass-Way-of-Mercy), [Way of the Four Elements](Subclass-Way-of-the-Four-Elements), [Way of the Kensei](Subclass-Way-of-the-Kensei) |
+| **[Paladin](Class-Paladin)** | [Oath of the Ancients](Subclass-Oath-of-the-Ancients), [Oath of the Crown](Subclass-Oath-of-the-Crown), [Oath of Devotion](Subclass-Oath-of-Devotion), [Oath of Glory](Subclass-Oath-of-Glory), [Oath of the Noble Genies](Subclass-Oath-of-the-Noble-Genies), [Oath of Vengeance](Subclass-Oath-of-Vengeance), [Oathbreaker](Subclass-Oathbreaker) |
+| **[Ranger](Class-Ranger)** | [Beast Master](Subclass-Beast-Master), [Fey Wanderer](Subclass-Fey-Wanderer), [Gloom Stalker](Subclass-Gloom-Stalker), [Hollow Warden](Subclass-Hollow-Warden), [Hunter](Subclass-Hunter), [Swarm Keeper](Subclass-Swarm-Keeper), [Winter Walker](Subclass-Winter-Walker) |
+| **[Rogue](Class-Rogue)** | [Arcane Trickster](Subclass-Arcane-Trickster), [Assassin](Subclass-Assassin), [Highway Rider](Subclass-Highway-Rider), [Scion of the Three](Subclass-Scion-of-the-Three), [Soulknife](Subclass-Soulknife), [Swashbuckler](Subclass-Swashbuckler), [Thief](Subclass-Thief) |
+| **[Sorcerer](Class-Sorcerer)** | [Aberrant Sorcery](Subclass-Aberrant-Sorcery), [Clockwork Sorcery](Subclass-Clockwork-Sorcery), [Draconic Sorcery](Subclass-Draconic-Sorcery), [Frost Sorcery](Subclass-Frost-Sorcery), [Shadow Magic](Subclass-Shadow-Magic), [Spellfire Sorcery](Subclass-Spellfire-Sorcery), [Storm Sorcery](Subclass-Storm-Sorcery), [Wild Magic Sorcery](Subclass-Wild-Magic-Sorcery) |
+| **[Warlock](Class-Warlock)** | [Archfey Patron](Subclass-Archfey-Patron), [Celestial Patron](Subclass-Celestial-Patron), [Fiend Patron](Subclass-Fiend-Patron), [Great Old One Patron](Subclass-Great-Old-One-Patron), [Hexblade Patron](Subclass-Hexblade-Patron), [Undead Patron](Subclass-Undead-Patron) |
+| **[Wizard](Class-Wizard)** | [Abjurer](Subclass-Abjurer), [Bladesinger](Subclass-Bladesinger), [Conjurer](Subclass-Conjurer), [Diviner](Subclass-Diviner), [Enchanter](Subclass-Enchanter), [Evoker](Subclass-Evoker), [Illusionist](Subclass-Illusionist), [Necromancer](Subclass-Necromancer), [Transmuter](Subclass-Transmuter) |
+| **[Gunslinger](Class-Gunslinger)** *(NEW)* | [High Roller](Subclass-High-Roller), [Spellslinger](Subclass-Spellslinger), [White Hat](Subclass-White-Hat) |
+| **[Illrigger](Class-Illrigger)** *(NEW)* | [Hellspeaker](Subclass-Hellspeaker), [Painkiller](Subclass-Painkiller), [Sanguine Knight](Subclass-Sanguine-Knight), [Shadowmaster](Subclass-Shadowmaster) |
+| **[Artificer](Class-Artificer)** *(NEW)* | [Alchemist](Subclass-Alchemist), [Armorer](Subclass-Armorer), [Artillerist](Subclass-Artillerist), [Battle Smith](Subclass-Battle-Smith) |
+| **[Monster Hunter](Class-Monster-Hunter)** *(NEW)* | [Carver Guild](Subclass-Carver-Guild), [Devourer Guild](Subclass-Devourer-Guild), [Occultist Guild](Subclass-Occultist-Guild) |
 
 ## New Classes
 
-### [[Gunslinger]]
+### [Gunslinger](Class-Gunslinger)
 
 A full martial class built around firearms, the **Risk** resource, and high-reward combat decisions. Gains Weapon Mastery at Level 1 with access to firearms.
 
-Subclasses: **[[High Roller]]**, **[[Spellslinger]]**, **[[White Hat]]**
+Subclasses: **[High Roller](Subclass-High-Roller)**, **[Spellslinger](Subclass-Spellslinger)**, **[White Hat](Subclass-White-Hat)**
 
-### [[Illrigger]]
+### [Illrigger](Class-Illrigger)
 
 Place **Seals** on enemies and detonate them for infernal effects. Each subclass serves a different archdevil patron with a distinct combat identity.
 
-Subclasses: **[[Hellspeaker]]**, **[[Painkiller]]**, **[[Sanguine Knight]]**, **[[Shadowmaster]]**
+Subclasses: **[Hellspeaker](Subclass-Hellspeaker)**, **[Painkiller](Subclass-Painkiller)**, **[Sanguine Knight](Subclass-Sanguine-Knight)**, **[Shadowmaster](Subclass-Shadowmaster)**
 
-### [[Artificer]]
+### [Artificer](Class-Artificer)
 
 A half-caster built around magical invention and item replication.
 
-Subclasses: **[[Alchemist]]**, **[[Armorer]]**, **[[Artillerist]]**
+Subclasses: **[Alchemist](Subclass-Alchemist)**, **[Armorer](Subclass-Armorer)**, **[Artillerist](Subclass-Artillerist)**
 
 ### Coming Soon
 
@@ -123,7 +123,7 @@ Subclasses: **[[Alchemist]]**, **[[Armorer]]**, **[[Artillerist]]**
 
 ## [[Weapon Mastery]]
 
-Every martial character — [[Barbarian]], [[Fighter]], [[Paladin]], [[Ranger]], [[Rogue]], [[Monk]], and all new classes — gains **[[Weapon Mastery]]** at Level 1. Each weapon type carries a Mastery property.
+Every martial character — [Barbarian](Class-Barbarian), [Fighter](Class-Fighter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Monk](Class-Monk), and all new classes — gains **[[Weapon Mastery]]** at Level 1. Each weapon type carries a Mastery property.
 
 - **Cleave** — hits a second adjacent target on the same attack
 - **Graze** — deals damage even on a miss
