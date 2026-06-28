@@ -10,34 +10,34 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | :--- | :--- | :--- |
 | **Booming Blade** | [[Sorcerer]], [[Warlock]], [[Wizard]], [[Artificer]] | Melee attack; deals bonus thunder damage if the target moves |
 | **Bursting Sinew** | [[Cleric]], [[Sorcerer]], [[Wizard]] | Necrotic cantrip that impedes the target's movement |
-| **Green-Flame Blade** | [[Sorcerer]], [[Warlock]], [[Wizard]] | Melee attack that leaps fire to a nearby target |
+| **Green-Flame Blade** | [[Sorcerer]], [[Warlock]], [[Wizard]], [[Artificer]] | Melee attack that leaps fire to a nearby target |
 | **Mind Sliver** | [[Sorcerer]], [[Warlock]], [[Wizard]] | Psychic damage + subtract d4 from next save |
-| **Sorcerous Burst** | [[Sorcerer]] | Variable damage type; reroll on max damage die |
+| **Sorcerous Burst** | [[Sorcerer]] | Choose from 7 damage types; chance for magical surge dealing bonus 1d8 damage |
 | **Starry Wisp** | [[Druid]], [[Bard]] | Radiant damage + reveal invisible creatures |
-| **Sword Burst** | [[Sorcerer]], [[Warlock]], [[Wizard]] | Force damage in a 5 ft radius burst |
-| **Thunderclap** | All casters | Thunder damage to all creatures within 5 ft |
+| **Sword Burst** | [[Sorcerer]], [[Warlock]], [[Wizard]], [[Artificer]] | Force damage in a 5 ft radius burst |
+| **Thunderclap** | [[Bard]], [[Druid]], [[Sorcerer]], [[Warlock]], [[Wizard]], [[Artificer]] | Thunder damage to all creatures within 5 ft |
 | **Toll the Dead** | [[Cleric]], [[Warlock]], [[Wizard]] | Necrotic damage; deals more to injured targets |
-| **True Strike** *(redesigned)* | All casters | Now a melee spell attack with Charisma |
+| **True Strike** *(redesigned)* | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]], [[Artificer]] | Now a melee spell attack with Charisma |
 | **Vengeful Blade** | [[Illrigger]], [[Sorcerer]], [[Warlock]], [[Wizard]] | Melee cantrip; deals necrotic damage on retaliation |
 | **Word of Radiance** | [[Cleric]] | Radiant damage to all creatures within 5 ft |
-| **Finger Guns** | [[Gunslinger]] | Unique to the [[Gunslinger]] class |
-| **Hellfire** | [[Illrigger]] | Unique to the [[Illrigger]] class |
+| **Finger Guns** | [[Bard]], [[Sorcerer]], [[Wizard]], [[Artificer]], [[Gunslinger]] (Spellslinger) | Ranged force damage cantrip; applies Weapon Mastery Slow on hit |
+| **Hellfire** | [[Sorcerer]], [[Warlock]], [[Wizard]] | Deals fire and necrotic damage on a failed Charisma save |
 
 ### Level 1
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Chromatic Orb** | [[Sorcerer]], [[Wizard]] | Choose damage type from 6 elements |
+| **Chromatic Orb** | [[Sorcerer]], [[Wizard]], [[Paladin]] (Noble Genies) | Choose damage type from 6 elements |
 | **Divine Smite** *(now a spell)* | [[Paladin]] | Redesigned as a prepared spell in the 2024 PHB |
-| **Hell's Lash** | [[Sorcerer]], [[Warlock]], [[Wizard]] | Necrotic lash dealing psychic damage to the target |
-| **Spellfire Flare** | [[Sorcerer]], [[Wizard]] | Channeled Spellfire energy launched as a burning projectile |
+| **Hell's Lash** | [[Sorcerer]], [[Warlock]], [[Wizard]] | Constitution save; fire damage and tethers target for ongoing fire damage each turn |
+| **Spellfire Flare** | [[Sorcerer]], [[Wizard]] | Ranged spell attack dealing radiant damage |
 
 ### Level 2
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
 | **Arcane Vigor** | [[Sorcerer]], [[Wizard]], [[Warlock]] (Hexblade), [[Artificer]] | Expend a spell slot to regain hit points |
-| **Elminster's Elusion** | [[Wizard]] | Teleport away from danger; unique Wizard movement ability |
+| **Elminster's Elusion** | [[Wizard]] | Concentration; grants advantage on saving throws vs spells and resistance to spell damage |
 | **Mind Spike** | [[Sorcerer]], [[Warlock]], [[Wizard]] | Psychic damage + learn target's location |
 | **Shadow Blade** | [[Sorcerer]], [[Warlock]], [[Wizard]] | Create a psychic weapon from shadow |
 | **Snilloc's Snowball Swarm** | [[Sorcerer]], [[Wizard]] | Cold damage in an area |
@@ -51,7 +51,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | :--- | :--- | :--- |
 | **Aura of Vitality** | [[Paladin]], [[Cleric]], [[Druid]] | Bonus action healing aura |
 | **Bestow Curse** | [[Bard]], [[Cleric]], [[Warlock]], [[Wizard]] | Impose a debilitating curse on a target |
-| **Conjure Barrage** | [[Ranger]], [[Warlock]] (Hexblade), [[Artificer]] (Battle Smith) | Cone of weapon projectiles |
+| **Conjure Barrage** | [[Ranger]], [[Warlock]] (Hexblade), [[Artificer]] (Battle Smith) | Cone of weapon projectiles dealing force damage (5d8); Dexterity save |
 | **Crusader's Mantle** | [[Paladin]], [[Cleric]] (War) | Aura that adds radiant damage to allies' attacks |
 | **Lightning Arrow** | [[Ranger]], [[Artificer]] (Artillerist) | Transform an attack into a lightning strike |
 | **Summon Fey** | [[Druid]], [[Ranger]], [[Warlock]], [[Wizard]] | Conjure a fey spirit with multiple mood options |
@@ -61,7 +61,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
 | **Fount of Moonlight** | [[Druid]], [[Bard]] | Radiant damage aura and light emission |
-| **Spellfire Storm** | [[Sorcerer]], [[Wizard]] | Storm of Spellfire energy dealing fire damage in an area |
+| **Spellfire Storm** | [[Sorcerer]], [[Wizard]] | Radiant damage in an area; creatures that cast spells inside must save or the spell is wasted |
 | **Vitriolic Sphere** | [[Sorcerer]], [[Wizard]] | Acid damage sphere dealing lingering damage over time |
 
 ### Level 5
