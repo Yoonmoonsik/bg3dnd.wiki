@@ -20,14 +20,14 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **True Strike** *(redesigned)* | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]], [[Artificer]] | Now a melee spell attack with Charisma |
 | **Vengeful Blade** | [[Illrigger]], [[Sorcerer]], [[Warlock]], [[Wizard]] | Melee cantrip; deals necrotic damage on retaliation |
 | **Word of Radiance** | [[Cleric]] | Radiant damage to all creatures within 5 ft |
-| **Finger Guns** | [[Bard]], [[Sorcerer]], [[Wizard]], [[Artificer]], [[Gunslinger]] (Spellslinger) | Ranged force damage cantrip; applies Weapon Mastery Slow on hit |
+| **Finger Guns** | [[Bard]], [[Sorcerer]], [[Wizard]], [[Artificer]], [[Spellslinger]] | Ranged force damage cantrip; applies Weapon Mastery Slow on hit |
 | **Hellfire** | [[Sorcerer]], [[Warlock]], [[Wizard]] | Deals fire and necrotic damage on a failed Charisma save |
 
 ### Level 1
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Chromatic Orb** | [[Sorcerer]], [[Wizard]], [[Paladin]] (Noble Genies) | Choose damage type from 6 elements |
+| **Chromatic Orb** | [[Sorcerer]], [[Wizard]], [[Oath-of-the-Noble-Genies|Noble Genies]] | Choose damage type from 6 elements |
 | **Divine Smite** *(now a spell)* | [[Paladin]] | Redesigned as a prepared spell in the 2024 PHB |
 | **Hell's Lash** | [[Sorcerer]], [[Warlock]], [[Wizard]] | Constitution save; fire damage and tethers target for ongoing fire damage each turn |
 | **Spellfire Flare** | [[Sorcerer]], [[Wizard]] | Ranged spell attack dealing radiant damage |
@@ -36,7 +36,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Arcane Vigor** | [[Sorcerer]], [[Wizard]], [[Warlock]] (Hexblade), [[Artificer]] | Expend a spell slot to regain hit points |
+| **Arcane Vigor** | [[Sorcerer]], [[Wizard]], [[Hexblade-Patron|Hexblade]], [[Artificer]] | Expend a spell slot to regain hit points |
 | **Elminster's Elusion** | [[Wizard]] | Concentration; grants advantage on saving throws vs spells and resistance to spell damage |
 | **Mind Spike** | [[Sorcerer]], [[Warlock]], [[Wizard]] | Psychic damage + learn target's location |
 | **Shadow Blade** | [[Sorcerer]], [[Warlock]], [[Wizard]] | Create a psychic weapon from shadow |
@@ -51,9 +51,9 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | :--- | :--- | :--- |
 | **Aura of Vitality** | [[Paladin]], [[Cleric]], [[Druid]] | Bonus action healing aura |
 | **Bestow Curse** | [[Bard]], [[Cleric]], [[Warlock]], [[Wizard]] | Impose a debilitating curse on a target |
-| **Conjure Barrage** | [[Ranger]], [[Warlock]] (Hexblade), [[Artificer]] (Battle Smith) | Cone of weapon projectiles dealing force damage (5d8); Dexterity save |
-| **Crusader's Mantle** | [[Paladin]], [[Cleric]] (War) | Aura that adds radiant damage to allies' attacks |
-| **Lightning Arrow** | [[Ranger]], [[Artificer]] (Artillerist) | Transform an attack into a lightning strike |
+| **Conjure Barrage** | [[Ranger]], [[Hexblade-Patron|Hexblade]], [[Battle-Smith|Battle Smith]] | Cone of weapon projectiles dealing force damage (5d8); Dexterity save |
+| **Crusader's Mantle** | [[Paladin]], [[War-Domain|War]] | Aura that adds radiant damage to allies' attacks |
+| **Lightning Arrow** | [[Ranger]], [[Artillerist]] | Transform an attack into a lightning strike |
 | **Summon Fey** | [[Druid]], [[Ranger]], [[Warlock]], [[Wizard]] | Conjure a fey spirit with multiple mood options |
 
 ### Level 4
@@ -68,7 +68,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Steel Wind Strike** | [[Wizard]], [[Warlock]] (Hexblade), [[Cleric]] (War) | Teleport and attack up to 5 creatures |
+| **Steel Wind Strike** | [[Wizard]], [[Hexblade-Patron|Hexblade]], [[War-Domain|War]] | Teleport and attack up to 5 creatures |
 | **Synaptic Static** | [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]] | Psychic explosion that impairs concentration |
 
 ### Level 6
