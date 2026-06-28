@@ -13,7 +13,7 @@
 ### Spanish Localization
 The Spanish localization covers both **Castilian Spanish** and **Latin American Spanish** and is maintained separately from the main mod.
 
-- **Maintainer:** @HermexVar / [incolhermex-droid](https://github.com/incolhermex-droid)
+- **Maintainer:** @HermexVar / [incolhermex droid](https://github.com/incolhermex-droid)
 - **Scope:** All class features, feats, spells, items, race traits, backgrounds, and UI strings
 - **Updates:** Kept in sync with every major mod release
 
