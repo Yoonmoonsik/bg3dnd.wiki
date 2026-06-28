@@ -27,7 +27,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
 | **Armor of Agathys** | [Warlock](Class-Warlock) | Now cast as a Bonus Action; surrounds with icy armor granting temporary HP and dealing Cold damage to attackers |
-| **Chromatic Orb** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies) | Hurl a sphere for damage, possibly creating a surface on impact; choose from multiple damage types |
+| **Chromatic Orb** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies) | Ranged spell attack; choose from Acid, Cold, Fire, Lightning, Poison, or Thunder; on hit, rolls d20 to chain to a nearby enemy (Lv1: 3d8/35%, Lv2: 4d8/60%, Lv3: 5d8/80%, Lv4: 6d8/90%) |
 | **Color Spray** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | 2024 PHB revision: Constitution save in a 15 ft cone; Blinded until end of next turn on a failed save |
 | **Cure Wounds** | [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Artificer](Class-Artificer) | Now restores 2d8 + spellcasting modifier HP (up from 1d8) |
 | **Divine Smite** | [Paladin](Class-Paladin) | Redesigned as a prepared spell in the 2024 PHB |
