@@ -1,7 +1,5 @@
 ## [Home](Home)
 
----
-
 ## Core Content
 - [Core Rules](Core-Rules)
 - [Races](Races)
@@ -11,8 +9,6 @@
 - [Spells](Spells)
 - [Spell Scroll Restrictions](Spell-Scroll-Restrictions)
 - [Localization and Compatibility](Localization-and-Compatibility)
-
----
 
 ## Classes
 - [Artificer](Class-Artificer)
