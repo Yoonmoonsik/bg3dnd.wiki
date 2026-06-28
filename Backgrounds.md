@@ -54,4 +54,4 @@
 
 ---
 
-← [[Races]], [[Spells and Items]] →
+← [[Races]], [[Spells]] →

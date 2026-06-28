@@ -58,4 +58,4 @@ The Spanish localization covers both **Castilian Spanish** and **Latin American 
 
 ---
 
-← [[Spells and Items]], ←←← [[Home]] →→→
+← [[Spells]], ←←← [[Home]] →→→

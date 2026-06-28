@@ -21,7 +21,7 @@ This mod updates Baldur's Gate 3's ruleset to match the 2024 Player's Handbook (
 | [[Feats]] | All 80+ feats organized by sourcebook |
 | [[Races]] | All reworked races and the 4 new ones |
 | [[Backgrounds]] | All 37 backgrounds with their Origin Feats |
-| [[Spells and Items]] | New spells, firearms, armor, and unique loot |
+| [[Spells]] | New and revised spells across all levels |
 | [[Localization and Compatibility]] | Languages, installation, and compatibility notes |
 
 ## Localization

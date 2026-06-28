@@ -8,5 +8,5 @@
 - [[Feats]]
 - [[Races]]
 - [[Backgrounds]]
-- [[Spells and Items]]
+- [[Spells]]
 - [[Localization and Compatibility]]

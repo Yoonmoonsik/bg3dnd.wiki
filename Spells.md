@@ -78,54 +78,6 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Circle of Death** | [[Sorcerer]], [[Wizard]] | Necrotic damage in a massive sphere |
 | **Disintegrate** *(revised)* | [[Sorcerer]], [[Wizard]] | Updated mechanics for the 2024 PHB version |
 
-## New Items & Equipment
-
-### Firearms *([[Gunslinger]] class weapons)*
-
-| ITEM | NOTES |
-| :--- | :--- |
-| **Pistol** | Base firearm — one-handed |
-| **Pistol +1** | Enhanced accuracy |
-| **Pistol +2** | Further enhanced accuracy |
-| **Musket** | Base firearm — two-handed, longer range |
-| **Musket +1** | Enhanced accuracy |
-| **Musket +2** | Further enhanced accuracy |
-
-Firearms are **exclusive to the Gunslinger class** and cannot be used effectively by other classes.
-
-### Class-Specific Equipment
-
-| ITEM | CLASS | LOCATION |
-| :--- | :--- | :--- |
-| **Moon Sickle** | [[Druid]], [[Ranger]] | Front of the Idol of Silvanus |
-| **Holy Avenger** | [[Paladin]] | Rosymorn Monastery |
-| **True Name** | [[Illrigger]] | He Who Was |
-
-### Notable New Items
-
-| ITEM | NOTES |
-| :--- | :--- |
-| **Argument Solver** | — |
-| **Blazer of Benevolence** | — |
-| **Cap of Curing** | — |
-| **Chain of Liberation** | — |
-| **Corrosive Flail** | — |
-| **Dragon's Grasp** | — |
-| **Enforcer Club** | — |
-| **Enforcer Helmet** | — |
-| **Enforcer Shield** | — |
-| **Gloves of Heroism** | — |
-| **Hellrider's Pride** | — |
-| **Helmet of Smiting** | — |
-| **Hoppy** | — |
-| **Rupturing Blade** | — |
-| **Spellthief** | — |
-| **The Oak Father's Embrace** | — |
-| **The Sacred Star** | Dank Crypt |
-| **Xyanyde** | — |
-
-*For class features that interact with spells, see [[Classes]].*
-
 ---
 
 ← [[Backgrounds]], [[Localization and Compatibility]] →

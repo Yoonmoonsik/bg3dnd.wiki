@@ -140,7 +140,7 @@ Finding a high-level scroll used to mean "free spell, whoever picks it up." Now 
 
 Scrolls have weight again. Plan accordingly.
 
-*For related mechanics, see [[Core Rules]] and [[Spells and Items]].*
+*For related mechanics, see [[Core Rules]] and [[Spells]].*
 
 ---
 
