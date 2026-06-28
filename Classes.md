@@ -4,22 +4,22 @@ All 12 base classes have been fully redesigned to match the **2024 Player's Hand
 
 | Class | Subclasses |
 |-------|-----------|
-| [Artificer](Class-Artificer) | [Alchemist](Subclass-Alchemist), [Armorer](Subclass-Armorer), [Artillerist](Subclass-Artillerist), [Battle-Smith](Subclass-Battle-Smith) |
-| [Barbarian](Class-Barbarian) | [Berserker](Subclass-Berserker), [Shadow-Gnawer](Subclass-Shadow-Gnawer), [World-Tree](Subclass-World-Tree), [Zealot](Subclass-Zealot) |
-| [Bard](Class-Bard) | [College-of-Dance](Subclass-College-of-Dance), [College-of-Glamour](Subclass-College-of-Glamour), [College-of-Lore](Subclass-College-of-Lore), [College-of-Moon](Subclass-College-of-Moon), [College-of-Swords](Subclass-College-of-Swords), [College-of-Valor](Subclass-College-of-Valor) |
-| [Cleric](Class-Cleric) | [Apocalypse-Domain](Subclass-Apocalypse-Domain), [Astral-Domain](Subclass-Astral-Domain), [Death-Domain](Subclass-Death-Domain), [Grave-Domain](Subclass-Grave-Domain), [Knowledge-Domain](Subclass-Knowledge-Domain), [Life-Domain](Subclass-Life-Domain), [Light-Domain](Subclass-Light-Domain), [Mind-Domain](Subclass-Mind-Domain), [Nature-Domain](Subclass-Nature-Domain), [Tempest-Domain](Subclass-Tempest-Domain), [Trickery-Domain](Subclass-Trickery-Domain), [War-Domain](Subclass-War-Domain) |
-| [Druid](Class-Druid) | [Circle-of-Dragons](Subclass-Circle-of-Dragons), [Circle-of-Dreams](Subclass-Circle-of-Dreams), [Circle-of-the-Land](Subclass-Circle-of-the-Land), [Circle-of-the-Moon](Subclass-Circle-of-the-Moon), [Circle-of-the-Sea](Subclass-Circle-of-the-Sea), [Circle-of-the-Spores](Subclass-Circle-of-the-Spores), [Circle-of-the-Stars](Subclass-Circle-of-the-Stars), [Circle-of-the-Unbroken](Subclass-Circle-of-the-Unbroken) |
-| [Fighter](Class-Fighter) | [Arcane-Archer](Subclass-Arcane-Archer), [Banneret](Subclass-Banneret), [Battle-Master](Subclass-Battle-Master), [Cavalier](Subclass-Cavalier), [Champion](Subclass-Champion), [Eldritch-Knight](Subclass-Eldritch-Knight), [Psi-Warrior](Subclass-Psi-Warrior), [Rune-Knight](Subclass-Rune-Knight), [Viking](Subclass-Viking) |
-| [Gunslinger](Class-Gunslinger) | [High-Roller](Subclass-High-Roller), [Spellslinger](Subclass-Spellslinger), [White-Hat](Subclass-White-Hat) |
-| [Illrigger](Class-Illrigger) | [Architect-of-Ruin](Subclass-Architect-of-Ruin), [Hellspeaker](Subclass-Hellspeaker), [Painkiller](Subclass-Painkiller), [Sanguine-Knight](Subclass-Sanguine-Knight), [Shadowmaster](Subclass-Shadowmaster) |
-| [Monk](Class-Monk) | [Way-of-Mercy](Subclass-Way-of-Mercy), [Way-of-the-Four-Elements](Subclass-Way-of-the-Four-Elements), [Way-of-the-Kensei](Subclass-Way-of-the-Kensei), [Way-of-the-Open-Hand](Subclass-Way-of-the-Open-Hand) |
-| [Monster-Hunter](Class-Monster-Hunter) | [Carver-Guild](Subclass-Carver-Guild), [Devourer-Guild](Subclass-Devourer-Guild), [Occultist-Guild](Subclass-Occultist-Guild) |
-| [Paladin](Class-Paladin) | [Oath-of-Devotion](Subclass-Oath-of-Devotion), [Oath-of-Glory](Subclass-Oath-of-Glory), [Oath-of-Vengeance](Subclass-Oath-of-Vengeance), [Oath-of-the-Ancients](Subclass-Oath-of-the-Ancients), [Oath-of-the-Crown](Subclass-Oath-of-the-Crown), [Oath-of-the-Noble-Genies](Subclass-Oath-of-the-Noble-Genies), [Oathbreaker](Subclass-Oathbreaker) |
-| [Ranger](Class-Ranger) | [Beast-Master](Subclass-Beast-Master), [Fey-Wanderer](Subclass-Fey-Wanderer), [Gloom-Stalker](Subclass-Gloom-Stalker), [Hollow-Warden](Subclass-Hollow-Warden), [Hunter](Subclass-Hunter), [Swarm-Keeper](Subclass-Swarm-Keeper), [Winter-Walker](Subclass-Winter-Walker) |
-| [Rogue](Class-Rogue) | [Arcane-Trickster](Subclass-Arcane-Trickster), [Assassin](Subclass-Assassin), [Highway-Rider](Subclass-Highway-Rider), [Scion-of-the-Three](Subclass-Scion-of-the-Three), [Soulknife](Subclass-Soulknife), [Swashbuckler](Subclass-Swashbuckler), [Thief](Subclass-Thief) |
-| [Sorcerer](Class-Sorcerer) | [Aberrant-Sorcery](Subclass-Aberrant-Sorcery), [Clockwork-Sorcery](Subclass-Clockwork-Sorcery), [Draconic-Sorcery](Subclass-Draconic-Sorcery), [Frost-Sorcery](Subclass-Frost-Sorcery), [Shadow-Magic](Subclass-Shadow-Magic), [Spellfire-Sorcery](Subclass-Spellfire-Sorcery), [Storm-Sorcery](Subclass-Storm-Sorcery), [Wild-Magic-Sorcery](Subclass-Wild-Magic-Sorcery) |
-| [Warlock](Class-Warlock) | [Archfey-Patron](Subclass-Archfey-Patron), [Celestial-Patron](Subclass-Celestial-Patron), [Fiend-Patron](Subclass-Fiend-Patron), [Great-Old-One-Patron](Subclass-Great-Old-One-Patron), [Hexblade-Patron](Subclass-Hexblade-Patron), [Undead-Patron](Subclass-Undead-Patron) |
-| [Wizard](Class-Wizard) | [Abjurer](Subclass-Abjurer), [Conjurer](Subclass-Conjurer), [Diviner](Subclass-Diviner), [Enchanter](Subclass-Enchanter), [Evoker](Subclass-Evoker), [Illusionist](Subclass-Illusionist), [Necromancer](Subclass-Necromancer), [Transmuter](Subclass-Transmuter) |
+| [Artificer](Class-Artificer) | [Alchemist](Subclass-Artificer-Alchemist), [Armorer](Subclass-Artificer-Armorer), [Artillerist](Subclass-Artificer-Artillerist), [Battle-Smith](Subclass-Artificer-Battle-Smith) |
+| [Barbarian](Class-Barbarian) | [Berserker](Subclass-Barbarian-Berserker), [Shadow-Gnawer](Subclass-Barbarian-Shadow-Gnawer), [World-Tree](Subclass-Barbarian-World-Tree), [Zealot](Subclass-Barbarian-Zealot) |
+| [Bard](Class-Bard) | [College-of-Dance](Subclass-Bard-College-of-Dance), [College-of-Glamour](Subclass-Bard-College-of-Glamour), [College-of-Lore](Subclass-Bard-College-of-Lore), [College-of-Moon](Subclass-Bard-College-of-Moon), [College-of-Swords](Subclass-Bard-College-of-Swords), [College-of-Valor](Subclass-Bard-College-of-Valor) |
+| [Cleric](Class-Cleric) | [Apocalypse-Domain](Subclass-Cleric-Apocalypse-Domain), [Astral-Domain](Subclass-Cleric-Astral-Domain), [Death-Domain](Subclass-Cleric-Death-Domain), [Grave-Domain](Subclass-Cleric-Grave-Domain), [Knowledge-Domain](Subclass-Cleric-Knowledge-Domain), [Life-Domain](Subclass-Cleric-Life-Domain), [Light-Domain](Subclass-Cleric-Light-Domain), [Mind-Domain](Subclass-Cleric-Mind-Domain), [Nature-Domain](Subclass-Cleric-Nature-Domain), [Tempest-Domain](Subclass-Cleric-Tempest-Domain), [Trickery-Domain](Subclass-Cleric-Trickery-Domain), [War-Domain](Subclass-Cleric-War-Domain) |
+| [Druid](Class-Druid) | [Circle-of-Dragons](Subclass-Druid-Circle-of-Dragons), [Circle-of-Dreams](Subclass-Druid-Circle-of-Dreams), [Circle-of-the-Land](Subclass-Druid-Circle-of-the-Land), [Circle-of-the-Moon](Subclass-Druid-Circle-of-the-Moon), [Circle-of-the-Sea](Subclass-Druid-Circle-of-the-Sea), [Circle-of-the-Spores](Subclass-Druid-Circle-of-the-Spores), [Circle-of-the-Stars](Subclass-Druid-Circle-of-the-Stars), [Circle-of-the-Unbroken](Subclass-Druid-Circle-of-the-Unbroken) |
+| [Fighter](Class-Fighter) | [Arcane-Archer](Subclass-Fighter-Arcane-Archer), [Banneret](Subclass-Fighter-Banneret), [Battle-Master](Subclass-Fighter-Battle-Master), [Cavalier](Subclass-Fighter-Cavalier), [Champion](Subclass-Fighter-Champion), [Eldritch-Knight](Subclass-Fighter-Eldritch-Knight), [Psi-Warrior](Subclass-Fighter-Psi-Warrior), [Rune-Knight](Subclass-Fighter-Rune-Knight), [Viking](Subclass-Fighter-Viking) |
+| [Gunslinger](Class-Gunslinger) | [High-Roller](Subclass-Gunslinger-High-Roller), [Spellslinger](Subclass-Gunslinger-Spellslinger), [White-Hat](Subclass-Gunslinger-White-Hat) |
+| [Illrigger](Class-Illrigger) | [Architect-of-Ruin](Subclass-Illrigger-Architect-of-Ruin), [Hellspeaker](Subclass-Illrigger-Hellspeaker), [Painkiller](Subclass-Illrigger-Painkiller), [Sanguine-Knight](Subclass-Illrigger-Sanguine-Knight), [Shadowmaster](Subclass-Illrigger-Shadowmaster) |
+| [Monk](Class-Monk) | [Way-of-Mercy](Subclass-Monk-Way-of-Mercy), [Way-of-the-Four-Elements](Subclass-Monk-Way-of-the-Four-Elements), [Way-of-the-Kensei](Subclass-Monk-Way-of-the-Kensei), [Way-of-the-Open-Hand](Subclass-Monk-Way-of-the-Open-Hand) |
+| [Monster-Hunter](Class-Monster-Hunter) | [Carver-Guild](Subclass-Monster-Hunter-Carver-Guild), [Devourer-Guild](Subclass-Monster-Hunter-Devourer-Guild), [Occultist-Guild](Subclass-Monster-Hunter-Occultist-Guild) |
+| [Paladin](Class-Paladin) | [Oath-of-Devotion](Subclass-Paladin-Oath-of-Devotion), [Oath-of-Glory](Subclass-Paladin-Oath-of-Glory), [Oath-of-Vengeance](Subclass-Paladin-Oath-of-Vengeance), [Oath-of-the-Ancients](Subclass-Paladin-Oath-of-the-Ancients), [Oath-of-the-Crown](Subclass-Paladin-Oath-of-the-Crown), [Oath-of-the-Noble-Genies](Subclass-Paladin-Oath-of-the-Noble-Genies), [Oathbreaker](Subclass-Paladin-Oathbreaker) |
+| [Ranger](Class-Ranger) | [Beast-Master](Subclass-Ranger-Beast-Master), [Fey-Wanderer](Subclass-Ranger-Fey-Wanderer), [Gloom-Stalker](Subclass-Ranger-Gloom-Stalker), [Hollow-Warden](Subclass-Ranger-Hollow-Warden), [Hunter](Subclass-Ranger-Hunter), [Swarm-Keeper](Subclass-Ranger-Swarm-Keeper), [Winter-Walker](Subclass-Ranger-Winter-Walker) |
+| [Rogue](Class-Rogue) | [Arcane-Trickster](Subclass-Rogue-Arcane-Trickster), [Assassin](Subclass-Rogue-Assassin), [Highway-Rider](Subclass-Rogue-Highway-Rider), [Scion-of-the-Three](Subclass-Rogue-Scion-of-the-Three), [Soulknife](Subclass-Rogue-Soulknife), [Swashbuckler](Subclass-Rogue-Swashbuckler), [Thief](Subclass-Rogue-Thief) |
+| [Sorcerer](Class-Sorcerer) | [Aberrant-Sorcery](Subclass-Sorcerer-Aberrant-Sorcery), [Clockwork-Sorcery](Subclass-Sorcerer-Clockwork-Sorcery), [Draconic-Sorcery](Subclass-Sorcerer-Draconic-Sorcery), [Frost-Sorcery](Subclass-Sorcerer-Frost-Sorcery), [Shadow-Magic](Subclass-Sorcerer-Shadow-Magic), [Spellfire-Sorcery](Subclass-Sorcerer-Spellfire-Sorcery), [Storm-Sorcery](Subclass-Sorcerer-Storm-Sorcery), [Wild-Magic-Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery) |
+| [Warlock](Class-Warlock) | [Archfey-Patron](Subclass-Warlock-Archfey-Patron), [Celestial-Patron](Subclass-Warlock-Celestial-Patron), [Fiend-Patron](Subclass-Warlock-Fiend-Patron), [Great-Old-One-Patron](Subclass-Warlock-Great-Old-One-Patron), [Hexblade-Patron](Subclass-Warlock-Hexblade-Patron), [Undead-Patron](Subclass-Warlock-Undead-Patron) |
+| [Wizard](Class-Wizard) | [Abjurer](Subclass-Wizard-Abjurer), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Transmuter](Subclass-Wizard-Transmuter) |
 
 ## [Barbarian](Class-Barbarian)
 
@@ -37,10 +37,10 @@ The Barbarian is a full martial class built around Rage — a combat state that 
 
 ### Subclasses
 
-- **[Berserker](Subclass-Berserker)** — Frenzy, Mindless Rage, Retaliation
-- **[Shadow Gnawer](Subclass-Shadow-Gnawer)** — Shadow Smoke, Creeping Fog, Consume Darkness
-- **[World Tree](Subclass-World-Tree)** — Vitality of the Tree, Branches of the Tree, Battering Roots
-- **[Zealot](Subclass-Zealot)** — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
+- **[Berserker](Subclass-Barbarian-Berserker)** — Frenzy, Mindless Rage, Retaliation
+- **[Shadow Gnawer](Subclass-Barbarian-Shadow-Gnawer)** — Shadow Smoke, Creeping Fog, Consume Darkness
+- **[World Tree](Subclass-Barbarian-World-Tree)** — Vitality of the Tree, Branches of the Tree, Battering Roots
+- **[Zealot](Subclass-Barbarian-Zealot)** — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
 
 ## [Bard](Class-Bard)
 
@@ -56,12 +56,12 @@ The Bard is a full spellcaster built around Charisma and Bardic Inspiration — 
 
 ### Subclasses
 
-- **[College of Dance](Subclass-College-of-Dance)** — Dazzling Footwork, Inspiring Movement, Tandem Footwork
-- **[College of Glamour](Subclass-College-of-Glamour)** — Beguiling Magic, Mantle of Inspiration, Mantle of Majesty
-- **[College of Lore](Subclass-College-of-Lore)** — Cutting Words, Bonus Proficiencies, Magical Discoveries
-- **[College of Moon](Subclass-College-of-Moon)** — Moon's Inspiration, Primal Lore, Blessings of Moonlight
-- **[College of Swords](Subclass-College-of-Swords)** — Blade Flourish, Fighting Style, Extra Attack
-- **[College of Valor](Subclass-College-of-Valor)** — Combat Inspiration, Martial Training, Extra Attack, War Magic
+- **[College of Dance](Subclass-Bard-College-of-Dance)** — Dazzling Footwork, Inspiring Movement, Tandem Footwork
+- **[College of Glamour](Subclass-Bard-College-of-Glamour)** — Beguiling Magic, Mantle of Inspiration, Mantle of Majesty
+- **[College of Lore](Subclass-Bard-College-of-Lore)** — Cutting Words, Bonus Proficiencies, Magical Discoveries
+- **[College of Moon](Subclass-Bard-College-of-Moon)** — Moon's Inspiration, Primal Lore, Blessings of Moonlight
+- **[College of Swords](Subclass-Bard-College-of-Swords)** — Blade Flourish, Fighting Style, Extra Attack
+- **[College of Valor](Subclass-Bard-College-of-Valor)** — Combat Inspiration, Martial Training, Extra Attack, War Magic
 
 ## [Cleric](Class-Cleric)
 
@@ -76,18 +76,18 @@ The Cleric is a full spellcaster that channels divine power through Wisdom. Divi
 
 ### Subclasses
 
-- **[Apocalypse Domain](Subclass-Apocalypse-Domain)** — Doom Song, Visions of Annihilation, Entropic Cascade
-- **[Astral Domain](Subclass-Astral-Domain)** — Create Void, Planar Reach, Astral Domain Spells
-- **[Death Domain](Subclass-Death-Domain)** — Reaper, Touch of Death, Inescapable Destruction
-- **[Grave Domain](Subclass-Grave-Domain)** — Circle of Mortality, Path to the Grave, Sentinel at Death's Door
-- **[Knowledge Domain](Subclass-Knowledge-Domain)** — Blessings of Knowledge, Read Thoughts, Visions of the Past
-- **[Life Domain](Subclass-Life-Domain)** — Disciple of Life, Preserve Life, Blessed Healer
-- **[Light Domain](Subclass-Light-Domain)** — Warding Flare, Radiance of the Dawn, Improved Flare
-- **[Mind Domain](Subclass-Mind-Domain)** — Psychic Feedback, Psychic Force, Gestalt Anchor
-- **[Nature Domain](Subclass-Nature-Domain)** — Acolyte of Nature, Charm Animals and Plants, Dampen Elements
-- **[Tempest Domain](Subclass-Tempest-Domain)** — Wrath of the Storm, Destructive Wrath, Thunderbolt Strike
-- **[Trickery Domain](Subclass-Trickery-Domain)** — Blessing of the Trickster, Invoke Duplicity, Cloak of Shadows
-- **[War Domain](Subclass-War-Domain)** — War Priest, Guided Strike, War God's Blessing
+- **[Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain)** — Doom Song, Visions of Annihilation, Entropic Cascade
+- **[Astral Domain](Subclass-Cleric-Astral-Domain)** — Create Void, Planar Reach, Astral Domain Spells
+- **[Death Domain](Subclass-Cleric-Death-Domain)** — Reaper, Touch of Death, Inescapable Destruction
+- **[Grave Domain](Subclass-Cleric-Grave-Domain)** — Circle of Mortality, Path to the Grave, Sentinel at Death's Door
+- **[Knowledge Domain](Subclass-Cleric-Knowledge-Domain)** — Blessings of Knowledge, Read Thoughts, Visions of the Past
+- **[Life Domain](Subclass-Cleric-Life-Domain)** — Disciple of Life, Preserve Life, Blessed Healer
+- **[Light Domain](Subclass-Cleric-Light-Domain)** — Warding Flare, Radiance of the Dawn, Improved Flare
+- **[Mind Domain](Subclass-Cleric-Mind-Domain)** — Psychic Feedback, Psychic Force, Gestalt Anchor
+- **[Nature Domain](Subclass-Cleric-Nature-Domain)** — Acolyte of Nature, Charm Animals and Plants, Dampen Elements
+- **[Tempest Domain](Subclass-Cleric-Tempest-Domain)** — Wrath of the Storm, Destructive Wrath, Thunderbolt Strike
+- **[Trickery Domain](Subclass-Cleric-Trickery-Domain)** — Blessing of the Trickster, Invoke Duplicity, Cloak of Shadows
+- **[War Domain](Subclass-Cleric-War-Domain)** — War Priest, Guided Strike, War God's Blessing
 
 ## [Druid](Class-Druid)
 
@@ -102,14 +102,14 @@ The Druid is a full spellcaster built around Wisdom, Wild Shape, and the living 
 
 ### Subclasses
 
-- **[Circle of Dragons](Subclass-Circle-of-Dragons)** — Dragon Shape, Improved Dragon Shape, Draconic Magic
-- **[Circle of Dreams](Subclass-Circle-of-Dreams)** — Balm of the Summer Court, Hearth of Moonlight and Shadow, Hidden Paths
-- **[Circle of the Land](Subclass-Circle-of-the-Land)** — Circle of the Land Spells, Natural Recovery, Nature's Ward
-- **[Circle of the Moon](Subclass-Circle-of-the-Moon)** — Circle Forms, Improved Circle Forms, Moonlight Step
-- **[Circle of the Sea](Subclass-Circle-of-the-Sea)** — Wrath of the Sea, Aquatic Affinity, Stormborn
-- **[Circle of the Spores](Subclass-Circle-of-the-Spores)** — Symbiotic Entity, Fungal Infestation, Spreading Spores
-- **[Circle of the Stars](Subclass-Circle-of-the-Stars)** — Starry Form, Cosmic Omen, Twinkling Constellations
-- **[Circle of the Unbroken](Subclass-Circle-of-the-Unbroken)** — Improved Shillelagh, Wild Recovery, Shillelagh Mastery, War Druid
+- **[Circle of Dragons](Subclass-Druid-Circle-of-Dragons)** — Dragon Shape, Improved Dragon Shape, Draconic Magic
+- **[Circle of Dreams](Subclass-Druid-Circle-of-Dreams)** — Balm of the Summer Court, Hearth of Moonlight and Shadow, Hidden Paths
+- **[Circle of the Land](Subclass-Druid-Circle-of-the-Land)** — Circle of the Land Spells, Natural Recovery, Nature's Ward
+- **[Circle of the Moon](Subclass-Druid-Circle-of-the-Moon)** — Circle Forms, Improved Circle Forms, Moonlight Step
+- **[Circle of the Sea](Subclass-Druid-Circle-of-the-Sea)** — Wrath of the Sea, Aquatic Affinity, Stormborn
+- **[Circle of the Spores](Subclass-Druid-Circle-of-the-Spores)** — Symbiotic Entity, Fungal Infestation, Spreading Spores
+- **[Circle of the Stars](Subclass-Druid-Circle-of-the-Stars)** — Starry Form, Cosmic Omen, Twinkling Constellations
+- **[Circle of the Unbroken](Subclass-Druid-Circle-of-the-Unbroken)** — Improved Shillelagh, Wild Recovery, Shillelagh Mastery, War Druid
 
 ## [Fighter](Class-Fighter)
 
@@ -125,15 +125,15 @@ The Fighter is the broadest martial class — full armor and weapon proficiency,
 
 ### Subclasses
 
-- **[Arcane Archer](Subclass-Arcane-Archer)** — Arcane Shot, Magic Arrow, Ever-Ready Shot
-- **[Banneret](Subclass-Banneret)** — Knightly Envoy, Group Recovery, Team Tactics, Rallying Surge
-- **[Battle Master](Subclass-Battle-Master)** — Combat Superiority, Maneuvers, Improved Combat Superiority
-- **[Cavalier](Subclass-Cavalier)** — Born to the Saddle, Unwavering Mark, Warding Maneuver, Hold the Line
-- **[Champion](Subclass-Champion)** — Improved Critical, Remarkable Athlete, Additional Fighting Style, Heroic Warrior
-- **[Eldritch Knight](Subclass-Eldritch-Knight)** — Spellcasting, War Bond, War Magic, Eldritch Strike
-- **[Psi Warrior](Subclass-Psi-Warrior)** — Psionic Power, Telekinetic Adept, Guarded Mind
-- **[Rune Knight](Subclass-Rune-Knight)** — Rune Carver, Giant's Might, Runic Shield, Great Stature
-- **[Viking](Subclass-Viking)** — Seaborne, Viking Weapon Mastery, Savage Charge, Call of the Northlands
+- **[Arcane Archer](Subclass-Fighter-Arcane-Archer)** — Arcane Shot, Magic Arrow, Ever-Ready Shot
+- **[Banneret](Subclass-Fighter-Banneret)** — Knightly Envoy, Group Recovery, Team Tactics, Rallying Surge
+- **[Battle Master](Subclass-Fighter-Battle-Master)** — Combat Superiority, Maneuvers, Improved Combat Superiority
+- **[Cavalier](Subclass-Fighter-Cavalier)** — Born to the Saddle, Unwavering Mark, Warding Maneuver, Hold the Line
+- **[Champion](Subclass-Fighter-Champion)** — Improved Critical, Remarkable Athlete, Additional Fighting Style, Heroic Warrior
+- **[Eldritch Knight](Subclass-Fighter-Eldritch-Knight)** — Spellcasting, War Bond, War Magic, Eldritch Strike
+- **[Psi Warrior](Subclass-Fighter-Psi-Warrior)** — Psionic Power, Telekinetic Adept, Guarded Mind
+- **[Rune Knight](Subclass-Fighter-Rune-Knight)** — Rune Carver, Giant's Might, Runic Shield, Great Stature
+- **[Viking](Subclass-Fighter-Viking)** — Seaborne, Viking Weapon Mastery, Savage Charge, Call of the Northlands
 
 ## [Monk](Class-Monk)
 
@@ -150,10 +150,10 @@ The Monk is a full martial class built around Ki — pure physical and spiritual
 
 ### Subclasses
 
-- **[Way of the Open Hand](Subclass-Way-of-the-Open-Hand)** — Open Hand Technique, Wholeness of Body, Quivering Palm
-- **[Way of Mercy](Subclass-Way-of-Mercy)** — Harm and Heal, Ki as Medicine and Poison
-- **[Way of the Four Elements](Subclass-Way-of-the-Four-Elements)** — Elemental Attunement, Aura Combat
-- **[Way of the Kensei](Subclass-Way-of-the-Kensei)** — Weapon Mastery, Precision, Sword Saint
+- **[Way of the Open Hand](Subclass-Monk-Way-of-the-Open-Hand)** — Open Hand Technique, Wholeness of Body, Quivering Palm
+- **[Way of Mercy](Subclass-Monk-Way-of-Mercy)** — Harm and Heal, Ki as Medicine and Poison
+- **[Way of the Four Elements](Subclass-Monk-Way-of-the-Four-Elements)** — Elemental Attunement, Aura Combat
+- **[Way of the Kensei](Subclass-Monk-Way-of-the-Kensei)** — Weapon Mastery, Precision, Sword Saint
 
 ## [Paladin](Class-Paladin)
 
@@ -172,13 +172,13 @@ The Paladin is a half-caster built around Charisma, divine oaths, and Aura of Pr
 
 ### Subclasses
 
-- **[Oath of the Ancients](Subclass-Oath-of-the-Ancients)** — Nature's Wrath, Aura of Warding
-- **[Oath of the Crown](Subclass-Oath-of-the-Crown)** — Champion Challenge, Turn the Tide, Divine Allegiance
-- **[Oath of Devotion](Subclass-Oath-of-Devotion)** — Sacred Weapon, Aura of Devotion
-- **[Oath of Glory](Subclass-Oath-of-Glory)** — Inspiring Glory, Peerless Athlete, Aura of Alacrity
-- **[Oath of the Noble Genies](Subclass-Oath-of-the-Noble-Genies)** — Elemental Smite, Genie's Splendor, Aura of Elemental Shielding
-- **[Oath of Vengeance](Subclass-Oath-of-Vengeance)** — Vow of Enmity, Relentless Avenger
-- **[Oathbreaker](Subclass-Oathbreaker)** — Control Undead, Dreadful Aspect, Aura of Hate
+- **[Oath of the Ancients](Subclass-Paladin-Oath-of-the-Ancients)** — Nature's Wrath, Aura of Warding
+- **[Oath of the Crown](Subclass-Paladin-Oath-of-the-Crown)** — Champion Challenge, Turn the Tide, Divine Allegiance
+- **[Oath of Devotion](Subclass-Paladin-Oath-of-Devotion)** — Sacred Weapon, Aura of Devotion
+- **[Oath of Glory](Subclass-Paladin-Oath-of-Glory)** — Inspiring Glory, Peerless Athlete, Aura of Alacrity
+- **[Oath of the Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies)** — Elemental Smite, Genie's Splendor, Aura of Elemental Shielding
+- **[Oath of Vengeance](Subclass-Paladin-Oath-of-Vengeance)** — Vow of Enmity, Relentless Avenger
+- **[Oathbreaker](Subclass-Paladin-Oathbreaker)** — Control Undead, Dreadful Aspect, Aura of Hate
 
 ## [Ranger](Class-Ranger)
 
@@ -195,13 +195,13 @@ The Ranger is a half-caster martial class built around Wisdom, Hunter's Mark, an
 
 ### Subclasses
 
-- **[Beast Master](Subclass-Beast-Master)** — Primal Companion, Exceptional Training, Bestial Fury
-- **[Fey Wanderer](Subclass-Fey-Wanderer)** — Dreadful Strikes, Otherworldly Glamour, Beguiling Twist, Misty Wanderer
-- **[Gloom Stalker](Subclass-Gloom-Stalker)** — Dread Ambusher, Umbral Sight, Iron Mind, Stalker's Flurry
-- **[Hollow Warden](Subclass-Hollow-Warden)** — Wrath of the Wild, Hungering Might, Rot and Violence
-- **[Hunter](Subclass-Hunter)** — Hunter's Prey, Defensive Tactics, Superior Hunter's Prey
-- **[Swarm Keeper](Subclass-Swarm-Keeper)** — Gathered Swarm, Writhing Tide, Mighty Swarm
-- **[Winter Walker](Subclass-Winter-Walker)** — Frigid Explorer, Hunter's Rime, Fortifying Soul, Chilling Retribution
+- **[Beast Master](Subclass-Ranger-Beast-Master)** — Primal Companion, Exceptional Training, Bestial Fury
+- **[Fey Wanderer](Subclass-Ranger-Fey-Wanderer)** — Dreadful Strikes, Otherworldly Glamour, Beguiling Twist, Misty Wanderer
+- **[Gloom Stalker](Subclass-Ranger-Gloom-Stalker)** — Dread Ambusher, Umbral Sight, Iron Mind, Stalker's Flurry
+- **[Hollow Warden](Subclass-Ranger-Hollow-Warden)** — Wrath of the Wild, Hungering Might, Rot and Violence
+- **[Hunter](Subclass-Ranger-Hunter)** — Hunter's Prey, Defensive Tactics, Superior Hunter's Prey
+- **[Swarm Keeper](Subclass-Ranger-Swarm-Keeper)** — Gathered Swarm, Writhing Tide, Mighty Swarm
+- **[Winter Walker](Subclass-Ranger-Winter-Walker)** — Frigid Explorer, Hunter's Rime, Fortifying Soul, Chilling Retribution
 
 ## [Rogue](Class-Rogue)
 
@@ -218,13 +218,13 @@ The Rogue is a precision martial class built around Sneak Attack, Cunning Action
 
 ### Subclasses
 
-- **[Arcane Trickster](Subclass-Arcane-Trickster)** — Mage Hand Legerdemain, Magical Ambush
-- **[Assassin](Subclass-Assassin)** — Assassinate, Assassin's Tools, Roving Aim
-- **[Highway Rider](Subclass-Highway-Rider)** — Hair Trigger, Trusty Mount, Ride Them Down, Horse Lord
-- **[Scion of the Three](Subclass-Scion-of-the-Three)** — Bloodthirst, Dread Allegiance, Strike Fear
-- **[Soulknife](Subclass-Soulknife)** — Psionic Power, Psychic Blades, Soul Blades
-- **[Swashbuckler](Subclass-Swashbuckler)** — Fancy Footwork, Rakish Audacity, Panache
-- **[Thief](Subclass-Thief)** — Fast Hands, Second-Story Work, Supreme Sneak
+- **[Arcane Trickster](Subclass-Rogue-Arcane-Trickster)** — Mage Hand Legerdemain, Magical Ambush
+- **[Assassin](Subclass-Rogue-Assassin)** — Assassinate, Assassin's Tools, Roving Aim
+- **[Highway Rider](Subclass-Rogue-Highway-Rider)** — Hair Trigger, Trusty Mount, Ride Them Down, Horse Lord
+- **[Scion of the Three](Subclass-Rogue-Scion-of-the-Three)** — Bloodthirst, Dread Allegiance, Strike Fear
+- **[Soulknife](Subclass-Rogue-Soulknife)** — Psionic Power, Psychic Blades, Soul Blades
+- **[Swashbuckler](Subclass-Rogue-Swashbuckler)** — Fancy Footwork, Rakish Audacity, Panache
+- **[Thief](Subclass-Rogue-Thief)** — Fast Hands, Second-Story Work, Supreme Sneak
 
 ## [Sorcerer](Class-Sorcerer)
 
@@ -239,14 +239,14 @@ The Sorcerer is a full spellcaster built around Charisma, Sorcery Points, and Me
 
 ### Subclasses
 
-- **[Aberrant Sorcery](Subclass-Aberrant-Sorcery)** — Psionic Spells, Psionic Sorcery, Psychic Defenses
-- **[Clockwork Sorcery](Subclass-Clockwork-Sorcery)** — Clockwork Spells, Restore Balance, Bastion of Law
-- **[Draconic Sorcery](Subclass-Draconic-Sorcery)** — Draconic Resilience, Elemental Affinity, Dragon Wings
-- **[Frost Sorcery](Subclass-Frost-Sorcery)** — Create Ice, Frozen Body, Cold-Hearted
-- **[Shadow Magic](Subclass-Shadow-Magic)** — Shadow Spells, Power of Shadow, Beasts of Ill Omen
-- **[Spellfire Sorcery](Subclass-Spellfire-Sorcery)** — Spellfire Burst, Spellfire Spells, Absorb Spells
-- **[Storm Sorcery](Subclass-Storm-Sorcery)** — Tempestuous Magic, Heart of the Storm, Storm's Fury
-- **[Wild Magic Sorcery](Subclass-Wild-Magic-Sorcery)** — Wild Magic Surge, Tides of Chaos, Bend Luck, Controlled Chaos
+- **[Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery)** — Psionic Spells, Psionic Sorcery, Psychic Defenses
+- **[Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery)** — Clockwork Spells, Restore Balance, Bastion of Law
+- **[Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery)** — Draconic Resilience, Elemental Affinity, Dragon Wings
+- **[Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery)** — Create Ice, Frozen Body, Cold-Hearted
+- **[Shadow Magic](Subclass-Sorcerer-Shadow-Magic)** — Shadow Spells, Power of Shadow, Beasts of Ill Omen
+- **[Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery)** — Spellfire Burst, Spellfire Spells, Absorb Spells
+- **[Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery)** — Tempestuous Magic, Heart of the Storm, Storm's Fury
+- **[Wild Magic Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery)** — Wild Magic Surge, Tides of Chaos, Bend Luck, Controlled Chaos
 
 ## [Warlock](Class-Warlock)
 
@@ -261,12 +261,12 @@ The Warlock is a Charisma-based spellcaster powered by a pact with an otherworld
 
 ### Subclasses
 
-- **[Archfey Patron](Subclass-Archfey-Patron)** — Steps of the Fey, Misty Escape, Beguiling Defenses
-- **[Celestial Patron](Subclass-Celestial-Patron)** — Healing Light, Radiant Soul, Celestial Resilience
-- **[Fiend Patron](Subclass-Fiend-Patron)** — Dark One's Blessing, Dark One's Own Luck, Fiendish Resilience
-- **[Great Old One Patron](Subclass-Great-Old-One-Patron)** — Eldritch Hex, Entropic Ward, Thought Shield
-- **[Hexblade Patron](Subclass-Hexblade-Patron)** — Hexblade Manifest, Life Stealer, Armor of Hexes
-- **[Undead Patron](Subclass-Undead-Patron)** — Form of Dread, Grave Touched, Necrotic Husk
+- **[Archfey Patron](Subclass-Warlock-Archfey-Patron)** — Steps of the Fey, Misty Escape, Beguiling Defenses
+- **[Celestial Patron](Subclass-Warlock-Celestial-Patron)** — Healing Light, Radiant Soul, Celestial Resilience
+- **[Fiend Patron](Subclass-Warlock-Fiend-Patron)** — Dark One's Blessing, Dark One's Own Luck, Fiendish Resilience
+- **[Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron)** — Eldritch Hex, Entropic Ward, Thought Shield
+- **[Hexblade Patron](Subclass-Warlock-Hexblade-Patron)** — Hexblade Manifest, Life Stealer, Armor of Hexes
+- **[Undead Patron](Subclass-Warlock-Undead-Patron)** — Form of Dread, Grave Touched, Necrotic Husk
 
 ## [Wizard](Class-Wizard)
 
@@ -280,15 +280,15 @@ The Wizard is a full spellcaster built around Intelligence, the Spellbook, and t
 
 ### Subclasses
 
-- **[Abjurer](Subclass-Abjurer)** — Arcane Ward, Projected Ward, Improved Abjuration
-- **[Bladesinger](Subclass-Bladesinger)** — Training in War and Song, Bladesong, Extra Attack, Song of Defense
-- **[Conjurer](Subclass-Conjurer)** — Minor Conjuration, Benign Transposition, Focused Conjuration
-- **[Diviner](Subclass-Diviner)** — Portent, Expert Divination, The Third Eye
-- **[Enchanter](Subclass-Enchanter)** — Hypnotic Gaze, Instinctive Charm, Split Enchantment
-- **[Evoker](Subclass-Evoker)** — Potent Cantrip, Sculpt Spells, Empowered Evocation
-- **[Illusionist](Subclass-Illusionist)** — Improved Illusions, Phantasmal Creatures, Illusory Self
-- **[Necromancer](Subclass-Necromancer)** — Grim Harvest, Undead Thralls, Inured to Undeath
-- **[Transmuter](Subclass-Transmuter)** — Minor Alchemy, Transmuter's Stone, Master Transmuter
+- **[Abjurer](Subclass-Wizard-Abjurer)** — Arcane Ward, Projected Ward, Improved Abjuration
+- **[Bladesinger](Subclass-Wizard-Bladesinger)** — Training in War and Song, Bladesong, Extra Attack, Song of Defense
+- **[Conjurer](Subclass-Wizard-Conjurer)** — Minor Conjuration, Benign Transposition, Focused Conjuration
+- **[Diviner](Subclass-Wizard-Diviner)** — Portent, Expert Divination, The Third Eye
+- **[Enchanter](Subclass-Wizard-Enchanter)** — Hypnotic Gaze, Instinctive Charm, Split Enchantment
+- **[Evoker](Subclass-Wizard-Evoker)** — Potent Cantrip, Sculpt Spells, Empowered Evocation
+- **[Illusionist](Subclass-Wizard-Illusionist)** — Improved Illusions, Phantasmal Creatures, Illusory Self
+- **[Necromancer](Subclass-Wizard-Necromancer)** — Grim Harvest, Undead Thralls, Inured to Undeath
+- **[Transmuter](Subclass-Wizard-Transmuter)** — Minor Alchemy, Transmuter's Stone, Master Transmuter
 
 ## [Gunslinger](Class-Gunslinger)
 
@@ -304,9 +304,9 @@ Gunslingers are a full martial class built around **firearms**, the **Risk** res
 
 ### Subclasses
 
-- **[High Roller](Subclass-High-Roller)** — Poker Face, Liar's Dice, Risky Business
-- **[Spellslinger](Subclass-Spellslinger)** — Bang, You're Dead!, Spellshot, Counter-Mage
-- **[White Hat](Subclass-White-Hat)** — Lay Down the Law, Steely-Eyed, Long Arm of the Law
+- **[High Roller](Subclass-Gunslinger-High-Roller)** — Poker Face, Liar's Dice, Risky Business
+- **[Spellslinger](Subclass-Gunslinger-Spellslinger)** — Bang, You're Dead!, Spellshot, Counter-Mage
+- **[White Hat](Subclass-Gunslinger-White-Hat)** — Lay Down the Law, Steely-Eyed, Long Arm of the Law
 
 ## [Illrigger](Class-Illrigger)
 
@@ -322,11 +322,11 @@ The Illrigger is a full martial class built around placing **Seals** on enemies 
 
 ### Subclasses
 
-- **[Architect of Ruin](Subclass-Architect-of-Ruin)** — Spellblade, Axiomatic Seals, War Magic, Submit
-- **[Hellspeaker](Subclass-Hellspeaker)** *(Moloch)* — Moloch's Blessing, Charm Enemy, Honey-Sweet Blades
-- **[Painkiller](Subclass-Painkiller)** *(Dispater)* — Dispater's Blessing, Grand Strategist, Dispater's Supremacy
-- **[Sanguine Knight](Subclass-Sanguine-Knight)** *(Sutekh)* — Exsanguinate, Embolden Allies, Blood for Blood
-- **[Shadowmaster](Subclass-Shadowmaster)** — Marked for Death, Strike from the Dark, Hell's Assassin
+- **[Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin)** — Spellblade, Axiomatic Seals, War Magic, Submit
+- **[Hellspeaker](Subclass-Illrigger-Hellspeaker)** *(Moloch)* — Moloch's Blessing, Charm Enemy, Honey-Sweet Blades
+- **[Painkiller](Subclass-Illrigger-Painkiller)** *(Dispater)* — Dispater's Blessing, Grand Strategist, Dispater's Supremacy
+- **[Sanguine Knight](Subclass-Illrigger-Sanguine-Knight)** *(Sutekh)* — Exsanguinate, Embolden Allies, Blood for Blood
+- **[Shadowmaster](Subclass-Illrigger-Shadowmaster)** — Marked for Death, Strike from the Dark, Hell's Assassin
 
 ## [Artificer](Class-Artificer)
 
@@ -342,10 +342,10 @@ The Artificer is a half-caster class that combines spellcasting with magical ite
 
 ### Subclasses
 
-- **[Alchemist](Subclass-Alchemist)** — Experimental Elixir, Alchemical Savant, Restorative Reagents.
-- **[Armorer](Subclass-Armorer)** — Arcane Armor, Armor Model, Extra Attack (Level 5), Improved Armorer.
-- **[Artillerist](Subclass-Artillerist)** — Eldritch Cannon, Arcane Firearm, Explosive Cannon.
-- **[Battle Smith](Subclass-Battle-Smith)** — Battle Ready, Steel Defender, Extra Attack (Level 5), Arcane Jolt.
+- **[Alchemist](Subclass-Artificer-Alchemist)** — Experimental Elixir, Alchemical Savant, Restorative Reagents.
+- **[Armorer](Subclass-Artificer-Armorer)** — Arcane Armor, Armor Model, Extra Attack (Level 5), Improved Armorer.
+- **[Artillerist](Subclass-Artificer-Artillerist)** — Eldritch Cannon, Arcane Firearm, Explosive Cannon.
+- **[Battle Smith](Subclass-Artificer-Battle-Smith)** — Battle Ready, Steel Defender, Extra Attack (Level 5), Arcane Jolt.
 
 ## [Monster Hunter](Class-Monster-Hunter)
 
@@ -362,9 +362,9 @@ The Monster Hunter is a full martial class built around **Intelligence** as a co
 
 ### Subclasses
 
-- **[Carver Guild](Subclass-Carver-Guild)** — Heavy Armor, Close Quarters, True Grit, Terrorize the Terrors
-- **[Devourer Guild](Subclass-Devourer-Guild)** — Transmuting Metabolism, Synchronized Response, Gnawing Hunger
-- **[Occultist Guild](Subclass-Occultist-Guild)** — Spellcasting, Arcane Interference, Mage Hunter, Occult Knowledge
+- **[Carver Guild](Subclass-Monster-Hunter-Carver-Guild)** — Heavy Armor, Close Quarters, True Grit, Terrorize the Terrors
+- **[Devourer Guild](Subclass-Monster-Hunter-Devourer-Guild)** — Transmuting Metabolism, Synchronized Response, Gnawing Hunger
+- **[Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild)** — Spellcasting, Arcane Interference, Mage Hunter, Occult Knowledge
 
 ## Coming Soon
 

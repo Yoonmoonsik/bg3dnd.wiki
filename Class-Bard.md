@@ -10,12 +10,12 @@
 
 Your Subclass is chosen at **Level 3** and defines how your Bardic Inspiration works and what secondary role you fill.
 
-- [College of Dance](Subclass-College-of-Dance) — Dazzling Footwork, Extra Attack, Inspiring Movement, Tandem Footwork
-- [College of Glamour](Subclass-College-of-Glamour) — Beguiling Magic, Mantle of Inspiration, Mantle of Majesty
-- [College of Lore](Subclass-College-of-Lore) — Cutting Words, Bonus Proficiencies, Magical Discoveries
-- [College of Moon](Subclass-College-of-Moon) — Moon's Inspiration, Primal Lore, Blessings of Moonlight
-- [College of Swords](Subclass-College-of-Swords) — Blade Flourish, Fighting Style, Extra Attack
-- [College of Valor](Subclass-College-of-Valor) — Combat Inspiration, Martial Training, Extra Attack, War Magic
+- [College of Dance](Subclass-Bard-College-of-Dance) — Dazzling Footwork, Extra Attack, Inspiring Movement, Tandem Footwork
+- [College of Glamour](Subclass-Bard-College-of-Glamour) — Beguiling Magic, Mantle of Inspiration, Mantle of Majesty
+- [College of Lore](Subclass-Bard-College-of-Lore) — Cutting Words, Bonus Proficiencies, Magical Discoveries
+- [College of Moon](Subclass-Bard-College-of-Moon) — Moon's Inspiration, Primal Lore, Blessings of Moonlight
+- [College of Swords](Subclass-Bard-College-of-Swords) — Blade Flourish, Fighting Style, Extra Attack
+- [College of Valor](Subclass-Bard-College-of-Valor) — Combat Inspiration, Martial Training, Extra Attack, War Magic
 
 ## Core Bard Traits
 

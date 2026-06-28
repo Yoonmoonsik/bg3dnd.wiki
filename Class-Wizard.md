@@ -10,15 +10,15 @@
 
 Your Tradition is chosen at **Level 3** and defines your school of magical specialization.
 
-- [Abjurer](Subclass-Abjurer) — Arcane Ward, Projected Ward, Improved Abjuration
-- [Bladesinger](Subclass-Bladesinger) — Bladesong, Training in War and Song, Extra Attack, Song of Defense
-- [Conjurer](Subclass-Conjurer) — Minor Conjuration, Benign Transposition, Focused Conjuration
-- [Diviner](Subclass-Diviner) — Portent, Expert Divination, The Third Eye
-- [Enchanter](Subclass-Enchanter) — Hypnotic Gaze, Instinctive Charm, Split Enchantment
-- [Evoker](Subclass-Evoker) — Potent Cantrip, Sculpt Spells, Empowered Evocation
-- [Illusionist](Subclass-Illusionist) — Improved Illusions, Phantasmal Creatures, Illusory Self
-- [Necromancer](Subclass-Necromancer) — Grim Harvest, Undead Thralls, Inured to Undeath
-- [Transmuter](Subclass-Transmuter) — Minor Alchemy, Transmuter's Stone, Master Transmuter
+- [Abjurer](Subclass-Wizard-Abjurer) — Arcane Ward, Projected Ward, Improved Abjuration
+- [Bladesinger](Subclass-Wizard-Bladesinger) — Bladesong, Training in War and Song, Extra Attack, Song of Defense
+- [Conjurer](Subclass-Wizard-Conjurer) — Minor Conjuration, Benign Transposition, Focused Conjuration
+- [Diviner](Subclass-Wizard-Diviner) — Portent, Expert Divination, The Third Eye
+- [Enchanter](Subclass-Wizard-Enchanter) — Hypnotic Gaze, Instinctive Charm, Split Enchantment
+- [Evoker](Subclass-Wizard-Evoker) — Potent Cantrip, Sculpt Spells, Empowered Evocation
+- [Illusionist](Subclass-Wizard-Illusionist) — Improved Illusions, Phantasmal Creatures, Illusory Self
+- [Necromancer](Subclass-Wizard-Necromancer) — Grim Harvest, Undead Thralls, Inured to Undeath
+- [Transmuter](Subclass-Wizard-Transmuter) — Minor Alchemy, Transmuter's Stone, Master Transmuter
 
 ## Core Wizard Traits
 

@@ -10,15 +10,15 @@
 
 Your Subclass is chosen at **Level 3** and defines what approach to combat you've mastered.
 
-- [Arcane Archer](Subclass-Arcane-Archer) — Arcane Shot, Magic Arrow, Ever-Ready Shot
-- [Banneret](Subclass-Banneret) — Knightly Envoy, Group Recovery, Team Tactics, Rallying Surge
-- [Battle Master](Subclass-Battle-Master) — Combat Superiority, Maneuvers, Improved Combat Superiority
-- [Cavalier](Subclass-Cavalier) — Born to the Saddle, Unwavering Mark, Warding Maneuver, Hold the Line
-- [Champion](Subclass-Champion) — Improved Critical, Remarkable Athlete, Additional Fighting Style, Heroic Warrior
-- [Eldritch Knight](Subclass-Eldritch-Knight) — Spellcasting, War Bond, War Magic, Eldritch Strike
-- [Psi Warrior](Subclass-Psi-Warrior) — Psionic Power, Psi-Powered Leap, Telekinetic Thrust, Guarded Mind
-- [Rune Knight](Subclass-Rune-Knight) — Rune Carver, Giant's Might, Runic Shield, Great Stature
-- [Viking](Subclass-Viking) — Seaborne, Viking Weapon Mastery, Savage Charge, Call of the Northlands
+- [Arcane Archer](Subclass-Fighter-Arcane-Archer) — Arcane Shot, Magic Arrow, Ever-Ready Shot
+- [Banneret](Subclass-Fighter-Banneret) — Knightly Envoy, Group Recovery, Team Tactics, Rallying Surge
+- [Battle Master](Subclass-Fighter-Battle-Master) — Combat Superiority, Maneuvers, Improved Combat Superiority
+- [Cavalier](Subclass-Fighter-Cavalier) — Born to the Saddle, Unwavering Mark, Warding Maneuver, Hold the Line
+- [Champion](Subclass-Fighter-Champion) — Improved Critical, Remarkable Athlete, Additional Fighting Style, Heroic Warrior
+- [Eldritch Knight](Subclass-Fighter-Eldritch-Knight) — Spellcasting, War Bond, War Magic, Eldritch Strike
+- [Psi Warrior](Subclass-Fighter-Psi-Warrior) — Psionic Power, Psi-Powered Leap, Telekinetic Thrust, Guarded Mind
+- [Rune Knight](Subclass-Fighter-Rune-Knight) — Rune Carver, Giant's Might, Runic Shield, Great Stature
+- [Viking](Subclass-Fighter-Viking) — Seaborne, Viking Weapon Mastery, Savage Charge, Call of the Northlands
 
 ## Core Fighter Traits
 

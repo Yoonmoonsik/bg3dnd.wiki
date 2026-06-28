@@ -20,14 +20,14 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **True Strike** *(redesigned)* | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Now a melee spell attack with Charisma |
 | **Vengeful Blade** | [Illrigger](Class-Illrigger), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Melee cantrip; deals necrotic damage on retaliation |
 | **Word of Radiance** | [Cleric](Class-Cleric) | Radiant damage to all creatures within 5 ft |
-| **Finger Guns** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Spellslinger](Subclass-Spellslinger) | Ranged force damage cantrip; applies Weapon Mastery Slow on hit |
+| **Finger Guns** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Spellslinger](Subclass-Gunslinger-Spellslinger) | Ranged force damage cantrip; applies Weapon Mastery Slow on hit |
 | **Hellfire** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Deals fire and necrotic damage on a failed Charisma save |
 
 ### Level 1
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Chromatic Orb** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Oath-of-the-Noble-Genies) | Choose damage type from 6 elements |
+| **Chromatic Orb** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies) | Choose damage type from 6 elements |
 | **Divine Smite** *(now a spell)* | [Paladin](Class-Paladin) | Redesigned as a prepared spell in the 2024 PHB |
 | **Hell's Lash** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Constitution save; fire damage and tethers target for ongoing fire damage each turn |
 | **Spellfire Flare** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Ranged spell attack dealing radiant damage |
@@ -36,7 +36,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Arcane Vigor** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Hexblade](Subclass-Hexblade-Patron), [Artificer](Class-Artificer) | Expend a spell slot to regain hit points |
+| **Arcane Vigor** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [Artificer](Class-Artificer) | Expend a spell slot to regain hit points |
 | **Elminster's Elusion** | [Wizard](Class-Wizard) | Concentration; grants advantage on saving throws vs spells and resistance to spell damage |
 | **Mind Spike** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Psychic damage + learn target's location |
 | **Shadow Blade** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Create a psychic weapon from shadow |
@@ -51,9 +51,9 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | :--- | :--- | :--- |
 | **Aura of Vitality** | [Paladin](Class-Paladin), [Cleric](Class-Cleric), [Druid](Class-Druid) | Bonus action healing aura |
 | **Bestow Curse** | [Bard](Class-Bard), [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Impose a debilitating curse on a target |
-| **Conjure Barrage** | [Ranger](Class-Ranger), [Hexblade](Subclass-Hexblade-Patron), [Battle Smith](Subclass-Battle-Smith) | Cone of weapon projectiles dealing force damage (5d8); Dexterity save |
-| **Crusader's Mantle** | [Paladin](Class-Paladin), [War](Subclass-War-Domain) | Aura that adds radiant damage to allies' attacks |
-| **Lightning Arrow** | [Ranger](Class-Ranger), [Artillerist](Subclass-Artillerist) | Transform an attack into a lightning strike |
+| **Conjure Barrage** | [Ranger](Class-Ranger), [Hexblade](Subclass-Warlock-Hexblade-Patron), [Battle Smith](Subclass-Artificer-Battle-Smith) | Cone of weapon projectiles dealing force damage (5d8); Dexterity save |
+| **Crusader's Mantle** | [Paladin](Class-Paladin), [War](Subclass-Cleric-War-Domain) | Aura that adds radiant damage to allies' attacks |
+| **Lightning Arrow** | [Ranger](Class-Ranger), [Artillerist](Subclass-Artificer-Artillerist) | Transform an attack into a lightning strike |
 | **Summon Fey** | [Druid](Class-Druid), [Ranger](Class-Ranger), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Conjure a fey spirit with multiple mood options |
 
 ### Level 4
@@ -68,7 +68,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Steel Wind Strike** | [Wizard](Class-Wizard), [Hexblade](Subclass-Hexblade-Patron), [War](Subclass-War-Domain) | Teleport and attack up to 5 creatures |
+| **Steel Wind Strike** | [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [War](Subclass-Cleric-War-Domain) | Teleport and attack up to 5 creatures |
 | **Synaptic Static** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Psychic explosion that impairs concentration |
 
 ### Level 6

@@ -10,10 +10,10 @@
 
 Your Path is chosen at **Level 3** and defines what your Rage draws from.
 
-- [Berserker](Subclass-Berserker) — Frenzy, Mindless Rage, Retaliation
-- [Shadow Gnawer](Subclass-Shadow-Gnawer) — Shadow Smoke, Creeping Fog, Consume Darkness
-- [World Tree](Subclass-World-Tree) — Vitality of the Tree, Branches of the Tree, Battering Roots
-- [Zealot](Subclass-Zealot) — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
+- [Berserker](Subclass-Barbarian-Berserker) — Frenzy, Mindless Rage, Retaliation
+- [Shadow Gnawer](Subclass-Barbarian-Shadow-Gnawer) — Shadow Smoke, Creeping Fog, Consume Darkness
+- [World Tree](Subclass-Barbarian-World-Tree) — Vitality of the Tree, Branches of the Tree, Battering Roots
+- [Zealot](Subclass-Barbarian-Zealot) — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
 
 ## Core Barbarian Traits
 

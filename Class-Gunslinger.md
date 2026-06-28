@@ -4,7 +4,7 @@
 
 Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity beyond raw marksmanship.
 
-### [High Roller](Subclass-High-Roller)
+### [High Roller](Subclass-Gunslinger-High-Roller)
 
 | LEVEL | FEATURE | DESCRIPTION |
 |---|---|---|
@@ -13,7 +13,7 @@ Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity be
 | 6 | **Risky Business** | Once per turn when you make an attack roll against an enemy without Disadvantage, you can choose to make the roll with Disadvantage. When you do, you regain one expended Risk Die. |
 | 10 | **Risk Taker** | You can use your Maverick Spirit and Skin of Your Teeth maneuvers without expending a Risk Die. When you do, roll a d6 instead. |
 
-### [Spellslinger](Subclass-Spellslinger)
+### [Spellslinger](Subclass-Gunslinger-Spellslinger)
 
 | LEVEL | FEATURE | DESCRIPTION |
 |---|---|---|
@@ -22,7 +22,7 @@ Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity be
 | 6 | **Spellshot** | When you take the Attack action, you can replace one of the attacks with a casting of one of your Wizard cantrips that has a casting time of an action. |
 | 10 | **Counter-Mage** | **Concentration-Breaker:** Whenever you make a ranged attack roll, you disrupt protective magic and break the target's concentration. **Antimagic Shot:** A Critical Hit against a Gut Shot target also prevents it from casting spells or taking the Magic action while lodged. **Inured to Magic:** When you fail a saving throw against a spell or magical effect, take a Reaction to roll 1d6 and add it to the result. |
 
-### [White Hat](Subclass-White-Hat)
+### [White Hat](Subclass-Gunslinger-White-Hat)
 
 | LEVEL | FEATURE | DESCRIPTION |
 |---|---|---|

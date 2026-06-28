@@ -10,10 +10,10 @@
 
 Your Tradition is chosen at **Level 3** and defines your Monk's combat identity — how you use Ki, what additional features you gain, and what role you fill in a party.
 
-- [Way of the Open Hand](Subclass-Way-of-the-Open-Hand) — Control, Battlefield Dominance, Wholeness
-- [Way of Mercy](Subclass-Way-of-Mercy) — Harm and Heal, Ki as Medicine and Poison
-- [Way of the Four Elements](Subclass-Way-of-the-Four-Elements) — Elemental Attunement, Aura Combat
-- [Way of the Kensei](Subclass-Way-of-the-Kensei) — Weapon Mastery, Precision, Sword Saint
+- [Way of the Open Hand](Subclass-Monk-Way-of-the-Open-Hand) — Control, Battlefield Dominance, Wholeness
+- [Way of Mercy](Subclass-Monk-Way-of-Mercy) — Harm and Heal, Ki as Medicine and Poison
+- [Way of the Four Elements](Subclass-Monk-Way-of-the-Four-Elements) — Elemental Attunement, Aura Combat
+- [Way of the Kensei](Subclass-Monk-Way-of-the-Kensei) — Weapon Mastery, Precision, Sword Saint
 
 ## Core Monk Traits
 

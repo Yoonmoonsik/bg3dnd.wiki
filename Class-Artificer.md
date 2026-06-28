@@ -10,10 +10,10 @@
 
 Your Specialist is chosen at **Level 3** and defines your Artificer's approach to magical invention.
 
-- [Alchemist](Subclass-Alchemist) — Experimental Elixir, Alchemical Savant, Restorative Reagents
-- [Armorer](Subclass-Armorer) — Arcane Armor, Armor Model, Extra Attack (Level 5), Improved Armorer
-- [Artillerist](Subclass-Artillerist) — Eldritch Cannon, Arcane Firearm, Explosive Cannon
-- [Battle Smith](Subclass-Battle-Smith) — Battle Ready, Steel Defender, Extra Attack (Level 5), Arcane Jolt
+- [Alchemist](Subclass-Artificer-Alchemist) — Experimental Elixir, Alchemical Savant, Restorative Reagents
+- [Armorer](Subclass-Artificer-Armorer) — Arcane Armor, Armor Model, Extra Attack (Level 5), Improved Armorer
+- [Artillerist](Subclass-Artificer-Artillerist) — Eldritch Cannon, Arcane Firearm, Explosive Cannon
+- [Battle Smith](Subclass-Artificer-Battle-Smith) — Battle Ready, Steel Defender, Extra Attack (Level 5), Arcane Jolt
 
 ## Core Artificer Traits
 

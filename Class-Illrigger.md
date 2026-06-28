@@ -8,11 +8,11 @@
 
 Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.
 
-- [Architect of Ruin](Subclass-Architect-of-Ruin) — Spellblade, Axiomatic Seals, War Magic
-- [Hellspeaker](Subclass-Hellspeaker) — Words, Charm, Moloch's Authority
-- [Painkiller](Subclass-Painkiller) — Precision, Devastation, Dispater's Strategy
-- [Sanguine Knight](Subclass-Sanguine-Knight) — Blood, Sacrifice, Sutekh's Power
-- [Shadowmaster](Subclass-Shadowmaster) — Stealth, Assassination, Shadow Mark
+- [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin) — Spellblade, Axiomatic Seals, War Magic
+- [Hellspeaker](Subclass-Illrigger-Hellspeaker) — Words, Charm, Moloch's Authority
+- [Painkiller](Subclass-Illrigger-Painkiller) — Precision, Devastation, Dispater's Strategy
+- [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight) — Blood, Sacrifice, Sutekh's Power
+- [Shadowmaster](Subclass-Illrigger-Shadowmaster) — Stealth, Assassination, Shadow Mark
 
 ## Core Illrigger Traits
 

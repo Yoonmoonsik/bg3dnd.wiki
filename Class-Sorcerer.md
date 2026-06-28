@@ -10,14 +10,14 @@
 
 Your Origin is chosen at **Level 3** and defines the magical heritage that shaped your power.
 
-- [Aberrant Sorcery](Subclass-Aberrant-Sorcery) — Psionic Spells, Psionic Sorcery, Psychic Defenses
-- [Clockwork Sorcery](Subclass-Clockwork-Sorcery) — Clockwork Spells, Restore Balance, Bastion of Law
-- [Draconic Sorcery](Subclass-Draconic-Sorcery) — Draconic Resilience, Elemental Affinity, Dragon Wings
-- [Frost Sorcery](Subclass-Frost-Sorcery) — Create Ice, Frozen Body, Cold-Hearted
-- [Shadow Magic](Subclass-Shadow-Magic) — Shadow Spells, Power of Shadow, Beasts of Ill Omen
-- [Spellfire Sorcery](Subclass-Spellfire-Sorcery) — Spellfire Burst, Spellfire Spells, Absorb Spells
-- [Storm Sorcery](Subclass-Storm-Sorcery) — Tempestuous Magic, Heart of the Storm, Storm's Fury
-- [Wild Magic Sorcery](Subclass-Wild-Magic-Sorcery) — Wild Magic Surge, Tides of Chaos, Bend Luck, Controlled Chaos
+- [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery) — Psionic Spells, Psionic Sorcery, Psychic Defenses
+- [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery) — Clockwork Spells, Restore Balance, Bastion of Law
+- [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery) — Draconic Resilience, Elemental Affinity, Dragon Wings
+- [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery) — Create Ice, Frozen Body, Cold-Hearted
+- [Shadow Magic](Subclass-Sorcerer-Shadow-Magic) — Shadow Spells, Power of Shadow, Beasts of Ill Omen
+- [Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery) — Spellfire Burst, Spellfire Spells, Absorb Spells
+- [Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery) — Tempestuous Magic, Heart of the Storm, Storm's Fury
+- [Wild Magic Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery) — Wild Magic Surge, Tides of Chaos, Bend Luck, Controlled Chaos
 
 ## Core Sorcerer Traits
 

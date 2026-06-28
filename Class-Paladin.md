@@ -10,13 +10,13 @@
 
 Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 
-- [Oath of the Ancients](Subclass-Oath-of-the-Ancients) — Nature's Wrath, Aura of Warding
-- [Oath of the Crown](Subclass-Oath-of-the-Crown) — Champion Challenge, Turn the Tide
-- [Oath of Devotion](Subclass-Oath-of-Devotion) — Sacred Weapon, Aura of Devotion
-- [Oath of Glory](Subclass-Oath-of-Glory) — Inspiring Glory, Peerless Athlete, Aura of Alacrity
-- [Oath of the Noble Genies](Subclass-Oath-of-the-Noble-Genies) — Elemental Smite, Genie Spells, Aura of Elemental Shielding
-- [Oath of Vengeance](Subclass-Oath-of-Vengeance) — Vow of Enmity, Relentless Avenger
-- [Oathbreaker](Subclass-Oathbreaker) — Control Undead, Dreadful Aspect, Aura of Hate
+- [Oath of the Ancients](Subclass-Paladin-Oath-of-the-Ancients) — Nature's Wrath, Aura of Warding
+- [Oath of the Crown](Subclass-Paladin-Oath-of-the-Crown) — Champion Challenge, Turn the Tide
+- [Oath of Devotion](Subclass-Paladin-Oath-of-Devotion) — Sacred Weapon, Aura of Devotion
+- [Oath of Glory](Subclass-Paladin-Oath-of-Glory) — Inspiring Glory, Peerless Athlete, Aura of Alacrity
+- [Oath of the Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies) — Elemental Smite, Genie Spells, Aura of Elemental Shielding
+- [Oath of Vengeance](Subclass-Paladin-Oath-of-Vengeance) — Vow of Enmity, Relentless Avenger
+- [Oathbreaker](Subclass-Paladin-Oathbreaker) — Control Undead, Dreadful Aspect, Aura of Hate
 
 ## Core Paladin Traits
 

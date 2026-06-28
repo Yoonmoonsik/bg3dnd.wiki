@@ -168,8 +168,8 @@ The pinnacle Blade Warlock Invocation. Enhances your Pact weapon attacks with ad
 - `BeguilingInfluence` + `MaskOfManyFaces` — the ultimate social infiltrator.
 
 *For the full Warlock class breakdown, see [Warlock](Class-Warlock).*
-*For Patron-specific features, see [Archfey Patron](Subclass-Archfey-Patron), [Celestial Patron](Subclass-Celestial-Patron), [Fiend Patron](Subclass-Fiend-Patron), [Great Old One Patron](Subclass-Great-Old-One-Patron), [Hexblade Patron](Subclass-Hexblade-Patron), [Undead Patron](Subclass-Undead-Patron).*
+*For Patron-specific features, see [Archfey Patron](Subclass-Warlock-Archfey-Patron), [Celestial Patron](Subclass-Warlock-Celestial-Patron), [Fiend Patron](Subclass-Warlock-Fiend-Patron), [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron), [Hexblade Patron](Subclass-Warlock-Hexblade-Patron), [Undead Patron](Subclass-Warlock-Undead-Patron).*
 
 ---
 
-← [Warlock](Class-Warlock), [Archfey Patron](Subclass-Archfey-Patron) →
+← [Warlock](Class-Warlock), [Archfey Patron](Subclass-Warlock-Archfey-Patron) →

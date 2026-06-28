@@ -10,13 +10,13 @@
 
 Your Subclass is chosen at **Level 3** and defines your hunting specialization.
 
-- [Beast Master](Subclass-Beast-Master) — Primal Companion, Exceptional Training, Bestial Fury
-- [Fey Wanderer](Subclass-Fey-Wanderer) — Dreadful Strikes, Otherworldly Glamour, Beguiling Twist, Misty Wanderer
-- [Gloom Stalker](Subclass-Gloom-Stalker) — Dread Ambusher, Umbral Sight, Iron Mind, Stalker's Flurry
-- [Hollow Warden](Subclass-Hollow-Warden) — Wrath of the Wild, Hungering Might, Rot and Violence
-- [Hunter](Subclass-Hunter) — Hunter's Prey, Defensive Tactics, Superior Hunter's Prey
-- [Swarm Keeper](Subclass-Swarm-Keeper) — Gathered Swarm, Writhing Tide, Mighty Swarm
-- [Winter Walker](Subclass-Winter-Walker) — Frigid Explorer, Hunter's Rime, Fortifying Soul, Chilling Retribution
+- [Beast Master](Subclass-Ranger-Beast-Master) — Primal Companion, Exceptional Training, Bestial Fury
+- [Fey Wanderer](Subclass-Ranger-Fey-Wanderer) — Dreadful Strikes, Otherworldly Glamour, Beguiling Twist, Misty Wanderer
+- [Gloom Stalker](Subclass-Ranger-Gloom-Stalker) — Dread Ambusher, Umbral Sight, Iron Mind, Stalker's Flurry
+- [Hollow Warden](Subclass-Ranger-Hollow-Warden) — Wrath of the Wild, Hungering Might, Rot and Violence
+- [Hunter](Subclass-Ranger-Hunter) — Hunter's Prey, Defensive Tactics, Superior Hunter's Prey
+- [Swarm Keeper](Subclass-Ranger-Swarm-Keeper) — Gathered Swarm, Writhing Tide, Mighty Swarm
+- [Winter Walker](Subclass-Ranger-Winter-Walker) — Frigid Explorer, Hunter's Rime, Fortifying Soul, Chilling Retribution
 
 ## Core Ranger Traits
 

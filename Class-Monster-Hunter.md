@@ -10,9 +10,9 @@
 
 Your Guild is chosen at **Level 3** and defines your Monster Hunter's professional specialization.
 
-- [Carver Guild](Subclass-Carver-Guild) — Heavy Armor, Close Quarters, Frightened immunity, Terrorize the Terrors
-- [Devourer Guild](Subclass-Devourer-Guild) — Monster consumption, Transmuting Metabolism, Synchronized Response, Gnawing Hunger
-- [Occultist Guild](Subclass-Occultist-Guild) — Arcane knowledge, Spellcasting, Arcane Interference, Mage Hunter
+- [Carver Guild](Subclass-Monster-Hunter-Carver-Guild) — Heavy Armor, Close Quarters, Frightened immunity, Terrorize the Terrors
+- [Devourer Guild](Subclass-Monster-Hunter-Devourer-Guild) — Monster consumption, Transmuting Metabolism, Synchronized Response, Gnawing Hunger
+- [Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild) — Arcane knowledge, Spellcasting, Arcane Interference, Mage Hunter
 
 ## Core Monster Hunter Traits
 
