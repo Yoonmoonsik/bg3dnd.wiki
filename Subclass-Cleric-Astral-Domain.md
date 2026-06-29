@@ -1,6 +1,6 @@
 ## What Is the Astral Domain?
 
-The Astral Domain is a **completely original Cleric subclass** — not found in any official D&D sourcebook. It was designed from scratch for this mod, built around one concept: **control of space itself**. Where other Domains give you fire, death, trickery, or war, the Astral Domain gives you the ability to reshape the battlefield through force, displacement, and planar manipulation.
+The Astral Domain is built around one concept: **control of space itself**. Where other Domains give you fire, death, trickery, or war, the Astral Domain gives you the ability to reshape the battlefield through force, displacement, and planar manipulation.
 
 At Level 3 you gain **Create Void** — a Channel Divinity that deals force damage and pushes enemies with gravitational force — and **Planar Reach**, a dedicated action resource for spatial effects. At Level 6, **Spatial Exchange** lets you swap positions with any character on the battlefield as a Bonus Action.
 
@@ -97,5 +97,3 @@ The Astral Domain is a **spatial controller** that treats the battlefield as a r
 3. **Spatial Exchange** at Level 6 — the most flexible repositioning tool in the mod; use it every time a swap would change the fight's dynamics
 4. **Dimension Door** at Level 7 — always prepared; extract yourself and an ally from any situation instantly
 5. **Wall of Stone** at Level 9 — permanently reshape the physical battlefield; create corridors, seal exits, split enemy formations
-
->  **Note:** The Astral Domain is an **original creation** exclusive to this mod — it does not exist in any official D&D sourcebook. It was designed and implemented by Yoonmoonsik as a unique addition to the Cleric class.

@@ -39,7 +39,6 @@ Effect: ApplyStatus(OBSERVER_OBSERVER, DARK_ONES_BLESSING, 100, -1)
 Temporary HP: Charisma modifier + Warlock level
 ```
 
-**Critical bug fix (commit `a490212`):** The original implementation incorrectly applied the Temporary HP boost to `SELF` — meaning the **dead enemy** received the buff instead of the observing Warlock. This was corrected so the status correctly targets `OBSERVER_OBSERVER`, ensuring the Warlock who witnessed the kill is the one who gains Temporary HP.
 
 > *Dark One's Blessing means every enemy that dies within 10 feet of you makes you tankier. In a fight against multiple weak enemies, this can stack significant Temporary HP before the encounter even reaches its midpoint. The closer you fight, the more you benefit — this is a Fiend Patron that wants to be near the action, not behind it.*
 
