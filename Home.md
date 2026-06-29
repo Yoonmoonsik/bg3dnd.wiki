@@ -9,6 +9,7 @@
 | [Feats](Feats) | 80+ feats from PHB 2024, Xanathar's, Tasha's, Forgotten Realms, and Lord of the Rings |
 | [Races](Races) | All base races reworked + 4 new races via Human passive |
 | [Rules](Rules) | 8 rule changes affecting every character |
+| [Spell Scroll Restrictions](Spell-Scroll-Restrictions) | Spell scrolls restricted to classes that have the spell on their list |
 | [Spells](Spells) | 60+ new and revised spells across all levels |
 | [Weapon Mastery](Weapon-Mastery) | 8 combat properties tied to weapon types, unlocked at Level 1 for all martial characters |
 
