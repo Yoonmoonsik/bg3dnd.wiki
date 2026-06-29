@@ -10,6 +10,8 @@ Over **60 new and revised spells** have been added across all spell levels, alon
   - Necrotic cantrip that impedes the target's movement
 - **Finger Guns** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Spellslinger](Subclass-Gunslinger-Spellslinger)
   - Ranged spell attack; Force damage; applies Weapon Mastery Slow on hit
+- **Frightful Start** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+  - Wisdom save; target must succeed or have the Frightened condition until the start of your next turn
 - **Green-Flame Blade** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
   - Melee attack; on a hit, green fire leaps from the target to a creature within 5 ft
 - **Hellfire** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
