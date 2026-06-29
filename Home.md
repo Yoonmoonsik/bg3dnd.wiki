@@ -35,7 +35,7 @@
 
 ## Credits
 
-| CONTRIBUTOR | ROLE |
+| CONTRIBUTOR | CONTRIBUTION |
 | :--- | :--- |
 | **Translation** | |
 | [incolhermex-droid](https://github.com/incolhermex-droid) | Spanish / Latin Spanish |
