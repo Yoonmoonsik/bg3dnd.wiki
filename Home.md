@@ -12,19 +12,6 @@
 | [Spells](Spells) | 60+ new and revised spells across all levels |
 | [Core Rules](Core-Rules) | 8 foundational mechanics updated for 5.5e |
 
-## Localization
-
-| Language | Status |
-| :--- | :--- |
-|  English |  [Built in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/English/english.xml) |
-|  Spanish (Castilian) |  [Built in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/Spanish/spanish.xml) |
-|  Spanish (Latin American) |  [Built in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/LatinSpanish/latinSpanish.xml) |
-|  Korean |  [Built in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/Korean/korean.xml) |
-|  Japanese |  [Built in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/Japanese/japanese.xml) |
-|  Brazilian Portuguese |  [Built in](https://github.com/Yoonmoonsik/dnd55e/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Localization/BrazilianPortuguese/DnD55eAllInOneBEYONDPTBR.xml) |
-|  Russian |  [External Patch](https://mod.io/g/baldursgate3/m/dnd-55e-all-in-one-beyond-russian-localization) |
-|  Chinese (Simplified) |  [External Patch](https://mod.io/g/baldursgate3/m/dnd-phb-2024-all-in-one-chs) |
-
 ## Installation & Compatibility
 
 - **Install via:** BG3 Mod Manager (in-game)
