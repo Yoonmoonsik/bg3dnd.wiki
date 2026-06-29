@@ -16,6 +16,8 @@ Over **60 new and revised spells** have been added across all spell levels, alon
   - Melee attack; on a hit, green fire leaps from the target to a creature within 5 ft
 - **Hellfire** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Charisma save; deals Fire and Necrotic damage (each scaling with level) to a creature within range
+- **Holy Word** — [Cleric](Class-Cleric)
+  - Ranged spell attack; Radiant damage; Fey, Fiend, or Undead also lose 10 ft Speed and can't take Reactions until end of next turn
 - **Mind Sliver** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Intelligence save; Psychic damage; target subtracts 1d4 from its next saving throw on a failed save
 - **Sorcerous Burst** — [Sorcerer](Class-Sorcerer)
