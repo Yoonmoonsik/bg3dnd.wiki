@@ -14,7 +14,7 @@
 - **Skilled** — Proficiency in any combination of 3 skills or tools.
 - **Tavern Brawler** — Unarmed strikes use a d4. Grapple as a bonus action after an unarmed hit.
 - **Tough** — HP maximum increases by 2 per level (current and future).
-- **Healer** *(new)* — Use a healer's kit to stabilize and restore 1d6+4 HP once per creature per Short Rest.
+- **Healer** — Use a healer's kit to stabilize and restore 1d6+4 HP once per creature per Short Rest.
 
 ### General Feats
 

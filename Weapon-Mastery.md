@@ -38,9 +38,9 @@ Eight martial classes gain Weapon Mastery at **Level 1**: Barbarian, Fighter, Pa
 | **[Paladin](Class-Paladin)** | Level 1 |
 | **[Ranger](Class-Ranger)** | Level 1 |
 | **[Rogue](Class-Rogue)** | Level 1 |
-| **[Gunslinger](Class-Gunslinger)** *(new)* | Level 1 |
-| **[Illrigger](Class-Illrigger)** *(new)* | Level 1 |
-| **[Monster Hunter](Class-Monster-Hunter)** *(new)* | Level 1 |
+| **[Gunslinger](Class-Gunslinger)** | Level 1 |
+| **[Illrigger](Class-Illrigger)** | Level 1 |
+| **[Monster Hunter](Class-Monster-Hunter)** | Level 1 |
 
 ## How It Works
 
