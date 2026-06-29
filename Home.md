@@ -33,13 +33,6 @@
 | **[Artificer](Class-Artificer)** *(NEW)* | [Alchemist](Subclass-Artificer-Alchemist), [Armorer](Subclass-Artificer-Armorer), [Artillerist](Subclass-Artificer-Artillerist), [Battle Smith](Subclass-Artificer-Battle-Smith) |
 | **[Monster Hunter](Class-Monster-Hunter)** *(NEW)* | [Carver Guild](Subclass-Monster-Hunter-Carver-Guild), [Devourer Guild](Subclass-Monster-Hunter-Devourer-Guild), [Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild) |
 
-## Installation & Compatibility
-
-- **Install via:** BG3 Mod Manager (in-game)
-- **Standalone:** No other mods required
--  Not compatible with saves from before a major version update
--  May conflict with other class or feat overhaul mods
-
 ## Credits
 
 | ROLE | CONTRIBUTOR |
