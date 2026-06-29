@@ -34,11 +34,13 @@
 
 ## Credits
 
-| Role | Contributor |
+| ROLE | CONTRIBUTOR |
 | :--- | :--- |
-| Original Mod | [Yoonmoonsik](https://github.com/Yoonmoonsik) |
-| Spanish / Latin Spanish Localization | [incolhermex-droid](https://github.com/incolhermex-droid) |
-| Korean / Japanese Localization | [Eolaloe](https://www.nexusmods.com/profile/Eolaloe) |
-| French Localization | CyberBoloss |
-| Brazilian Portuguese Localization | CaioShin |
+| Mod Author | [Yoonmoonsik](https://github.com/Yoonmoonsik) |
+| **Translation** | |
+| Spanish / Latin Spanish | [incolhermex-droid](https://github.com/incolhermex-droid) |
+| Korean / Japanese | [Eolaloe](https://www.nexusmods.com/profile/Eolaloe) |
+| French | CyberBoloss |
+| Brazilian Portuguese | CaioShin |
+| **Assets** | |
 | Item Models | [skirbie](https://mod.io/g/baldursgate3/u/skirbie) |
