@@ -1,22 +1,33 @@
-﻿## Weapon Mastery
+﻿Every martial character now has access to **Weapon Mastery** — a set of special properties tied to specific weapon types that add a new layer of tactical decision-making to every encounter.
 
-Every martial character now has access to **Weapon Mastery** — a set of special properties tied to specific weapon types that add a new layer of tactical decision-making to every encounter.
-
-Fighters, Barbarians, Paladins, Rangers, Rogues, Monks, Monster Hunters, and all four new classes gain Weapon Mastery at **Level 1**.
+Eight martial classes gain Weapon Mastery at **Level 1**: Barbarian, Fighter, Paladin, Ranger, Rogue, Gunslinger, Illrigger, and Monster Hunter.
 
 ## Mastery Properties
 
 | PROPERTY | EFFECT |
 | :--- | :--- |
-|  **Cleave** | On a hit, make an additional attack against a second creature adjacent to the first. |
-|  **Graze** | Even on a miss, deal damage equal to your ability modifier. |
-|  **Topple** | Force a Constitution save or knock the target Prone. |
-|  **Nick** | The Light property allows an extra attack without consuming your Bonus Action. |
-|  **Vex** | On a hit, gain Advantage on your next attack against the same target. |
-|  **Slow** | On a hit, reduce the target's Speed by 10 feet until the start of your next turn. |
-| ↩ **Push** | On a hit, push the target 10 feet away from you. |
-|  **Sap** | On a hit, the target has Disadvantage on its next attack roll. |
-|  **Flex** | Use this weapon one-handed or two-handed for different damage dice. |
+| **Cleave** | On a hit, make an additional attack against a second creature adjacent to the first. |
+| **Graze** | Even on a miss, deal damage equal to your ability modifier. |
+| **Topple** | Force a Constitution save or knock the target Prone. |
+| **Nick** | The Light property allows an extra attack without consuming your Bonus Action. |
+| **Vex** | On a hit, gain Advantage on your next attack against the same target. |
+| **Slow** | On a hit, reduce the target's Speed by 10 feet until the start of your next turn. |
+| **Push** | On a hit, push the target 10 feet away from you. |
+| **Sap** | On a hit, the target has Disadvantage on its next attack roll. |
+| **Flex** | Use this weapon one-handed or two-handed for different damage dice. |
+
+## Weapon Assignments
+
+| PROPERTY | WEAPONS |
+| :--- | :--- |
+| **Cleave** | Greataxe, Halberd |
+| **Graze** | Greatsword, Glaive |
+| **Nick** | Dagger, Scimitar, Sickle, Light Hammer |
+| **Vex** | Handaxe, Rapier, Shortsword, Hand Crossbow, Shortbow |
+| **Slow** | Club, Javelin, Longbow, Light Crossbow |
+| **Topple** | Battleaxe, Quarterstaff, Maul |
+| **Push** | Greatclub, Warhammer, Pike, Heavy Crossbow |
+| **Sap** | Flail, Longsword, Mace, Morningstar, Spear |
 
 ## Which Classes Get Weapon Mastery
 
@@ -24,22 +35,28 @@ Fighters, Barbarians, Paladins, Rangers, Rogues, Monks, Monster Hunters, and all
 | :--- | :--- |
 | **[Barbarian](Class-Barbarian)** | Level 1 |
 | **[Fighter](Class-Fighter)** | Level 1 |
-| **[Monk](Class-Monk)** | Level 1 |
 | **[Paladin](Class-Paladin)** | Level 1 |
 | **[Ranger](Class-Ranger)** | Level 1 |
 | **[Rogue](Class-Rogue)** | Level 1 |
 | **[Gunslinger](Class-Gunslinger)** *(new)* | Level 1 |
 | **[Illrigger](Class-Illrigger)** *(new)* | Level 1 |
-| **[Artificer](Class-Artificer)** *(new)* | Level 1 |
 | **[Monster Hunter](Class-Monster-Hunter)** *(new)* | Level 1 |
 
 ## How It Works
 
-Each weapon type in the game has one or more Mastery properties assigned to it. When your class grants Weapon Mastery, you choose which property to activate for each weapon you're proficient with.
+Each weapon type has one Mastery property assigned to it. When your class grants Weapon Mastery, you **activate one property per weapon** you're proficient with — chosen before combat from your inventory or equipment screen.
 
-This adds a layer of **pre-combat decision making** — do you want Cleave for crowd control, Vex for consistent damage, or Topple to set up your allies?
+You can swap your active Mastery when you finish a **Long Rest**. This adds a layer of pre-combat decision making: do you want Cleave for crowd control, Vex for consistent damage, or Topple to set up your allies?
 
-*Weapon Mastery interacts directly with several class features, including the Fighter's **Tactical Master** (Level 9) and the Rogue's **Cunning Strike** (Level 5).*
+**Mastery slots per class:**
+
+- **Fighter** — 3 weapons at Level 1, gains more through class features
+- **All other martial classes** — 2 weapons at Level 1
+
+**Class synergies:**
+
+- **Fighter — Tactical Master (Level 9):** Can use a Mastery property for any weapon they're holding, even if it isn't that weapon's assigned property.
+- **Rogue — Cunning Strike (Level 5):** Interacts with Slow and Sap for extended debuff applications.
 
 ---
 
