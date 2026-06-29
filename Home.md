@@ -1,4 +1,4 @@
-﻿Baldur's Gate 3 shipped with D&D 5e (2014). This mod updates the ruleset to the 2024 Player's Handbook (5.5e).
+﻿Baldur's Gate 3 runs on the 2014 D&D 5e ruleset. This mod upgrades it to the **2024 Player's Handbook**, overhauling classes, feats, spells, races, and core mechanics — plus four new classes not found in the base game.
 
 ## At a Glance
 
