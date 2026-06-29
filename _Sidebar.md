@@ -8,7 +8,6 @@
 - [Weapon Mastery](Weapon-Mastery)
 - [Spells](Spells)
 - [Spell Scroll Restrictions](Spell-Scroll-Restrictions)
-- [Localization and Compatibility](Localization-and-Compatibility)
 
 ## Classes
 - [Artificer](Class-Artificer)
