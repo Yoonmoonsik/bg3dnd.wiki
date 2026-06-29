@@ -37,5 +37,8 @@
 | Role | Contributor |
 | :--- | :--- |
 | Original Mod | [Yoonmoonsik](https://github.com/Yoonmoonsik) |
-| Spanish Localization | [HermexVar](https://github.com/incolhermex-droid) |
+| Spanish / Latin Spanish Localization | [incolhermex-droid](https://github.com/incolhermex-droid) |
 | Korean / Japanese Localization | [Eolaloe](https://www.nexusmods.com/profile/Eolaloe) |
+| French Localization | CyberBoloss |
+| Brazilian Portuguese Localization | CaioShin |
+| Item Models | [skirbie](https://mod.io/g/baldursgate3/u/skirbie) |
