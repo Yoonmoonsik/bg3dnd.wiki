@@ -4,13 +4,13 @@
 
 | CATEGORY | CONTENT |
 | :--- | :--- |
+| [Backgrounds](Backgrounds) | 37 backgrounds (19 PHB + 18 Forgotten Realms) with Origin Feats |
 | Classes | 16 classes total — 12 updated for 2024 PHB, 4 new: Artificer, Gunslinger, Illrigger, Monster Hunter |
-| [Weapon Mastery](Weapon-Mastery) | 8 combat properties tied to weapon types, unlocked at Level 1 for all martial characters |
 | [Feats](Feats) | 80+ feats from PHB 2024, Xanathar's, Tasha's, Forgotten Realms, and Lord of the Rings |
 | [Races](Races) | All base races reworked + 4 new races via Human passive |
-| [Backgrounds](Backgrounds) | 37 backgrounds (19 PHB + 18 Forgotten Realms) with Origin Feats |
-| [Spells](Spells) | 60+ new and revised spells across all levels |
 | [Rules](Rules) | 8 rule changes affecting every character |
+| [Spells](Spells) | 60+ new and revised spells across all levels |
+| [Weapon Mastery](Weapon-Mastery) | 8 combat properties tied to weapon types, unlocked at Level 1 for all martial characters |
 
 ## Subclasses
 
