@@ -1,13 +1,13 @@
 ## [Home](Home)
 
 ## Core Content
-- [Rules](Rules)
-- [Races](Races)
 - [Backgrounds](Backgrounds)
 - [Feats](Feats)
-- [Weapon Mastery](Weapon-Mastery)
-- [Spells](Spells)
+- [Races](Races)
+- [Rules](Rules)
 - [Spell Scroll Restrictions](Spell-Scroll-Restrictions)
+- [Spells](Spells)
+- [Weapon Mastery](Weapon-Mastery)
 
 ## Classes
 - [Artificer](Class-Artificer)
