@@ -1,4 +1,4 @@
-﻿## What Is the Spellfire Sorcery?
+## What Is the Spellfire Sorcery?
 
 The Spellfire Sorcery is a **Sorcerer subclass** built around Metamagic synergy and spell absorption. Spellfire Burst at Level 3 triggers a bonus magical effect whenever you spend Sorcery Points during a spell or as a Bonus Action — once per turn. Spellfire Spells provides an always-prepared list of healing and fire-themed spells. Absorb Spells at Level 6 lets you regain 1d4 Sorcery Points whenever a creature fails its saving throw against your Counterspell.
 
@@ -40,7 +40,3 @@ Absorb Spells at Level 6 creates a Counterspell economy loop: when you Countersp
 Counterspell is on the Spellfire Spells list (always prepared at Level 5), ensuring you always have it ready without sacrificing a known spell slot.
 
 The Spellfire Spells list is hybrid offensive-support: Guiding Bolt (2d6 Radiant + Advantage on next attack against target), Scorching Ray, Aura of Vitality (2d6 healing as Bonus Action for 1 minute), Greater Restoration, Flame Strike. This gives the Spellfire Sorcerer meaningful healing options without being a dedicated healer.
-
----
-
-**[Sorcerer](Class-Sorcerer)**, [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery), [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery), [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery), [Shadow Magic](Subclass-Sorcerer-Shadow-Magic), [Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery), [Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery), [Wild Magic Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery)

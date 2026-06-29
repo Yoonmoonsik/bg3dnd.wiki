@@ -1,4 +1,4 @@
-﻿> *The pact gives you power. The invocations decide what you do with it.*
+> *The pact gives you power. The invocations decide what you do with it.*
 > *Every Warlock has Eldritch Blast. Not every Warlock has the same Eldritch Blast.*
 > *Choose carefully. These choices define what kind of Warlock you are.*
 
@@ -161,7 +161,3 @@ The pinnacle Blade Warlock Invocation. Enhances your Pact weapon attacks with ad
 
 *For the full Warlock class breakdown, see [Warlock](Class-Warlock).*
 *For Patron-specific features, see [Archfey Patron](Subclass-Warlock-Archfey-Patron), [Celestial Patron](Subclass-Warlock-Celestial-Patron), [Fiend Patron](Subclass-Warlock-Fiend-Patron), [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron), [Hexblade Patron](Subclass-Warlock-Hexblade-Patron), [Undead Patron](Subclass-Warlock-Undead-Patron).*
-
----
-
-← [Warlock](Class-Warlock), [Archfey Patron](Subclass-Warlock-Archfey-Patron) →

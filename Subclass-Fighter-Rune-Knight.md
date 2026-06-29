@@ -1,4 +1,4 @@
-﻿## What Is the Rune Knight?
+## What Is the Rune Knight?
 
 The Rune Knight is a **Fighter subclass** that channels giant magic through carved runes. Rune Carver at Level 3 teaches four runes — Cloud, Fire, Frost, and Stone — each providing a passive bonus and an active spell. Giant's Might lets you grow Large as a Bonus Action for 1 minute, gaining Advantage on Strength checks and saves and dealing +1d6 damage. Runic Shield at Level 7 adds Hill and Storm runes, plus a Reaction to force attackers to reroll. Great Stature at Level 10 increases the bonus damage in Giant's Might from 1d6 to 1d8.
 
@@ -46,7 +46,3 @@ Rune Carver provides both passive and active bonuses — the passives are perman
 Runic Shield at Level 7 is a Reaction that forces an attacker to reroll their hit against any ally within 60 feet. It doesn't cost any rune uses, has no daily limit, and can convert what would be a critical hit into a miss. It's strictly better than the Fighting Style Protection in range (60 feet vs. 5 feet) and triggers on hits rather than just adjacent creatures.
 
 Great Stature at Level 10 bumps the Giant's Might bonus from 1d6 to 1d8. Combined with Hill Rune's Damage Resistance while armored, the Level 10 Rune Knight is both harder to kill and dealing consistent extra damage in every fight.
-
----
-
-**[Fighter](Class-Fighter)**, [Arcane Archer](Subclass-Fighter-Arcane-Archer), [Banneret](Subclass-Fighter-Banneret), [Battle Master](Subclass-Fighter-Battle-Master), [Cavalier](Subclass-Fighter-Cavalier), [Champion](Subclass-Fighter-Champion), [Eldritch Knight](Subclass-Fighter-Eldritch-Knight), [Psi Warrior](Subclass-Fighter-Psi-Warrior), [Rune Knight](Subclass-Fighter-Rune-Knight), [Viking](Subclass-Fighter-Viking)

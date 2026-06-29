@@ -1,4 +1,4 @@
-﻿## What Is the Psi Warrior?
+## What Is the Psi Warrior?
 
 The Psi Warrior is a **Fighter subclass** that channels psionic energy to enhance attacks and control the battlefield telekinetically. Psionic Power at Level 3 provides a pool of Psionic Energy Dice that fuel Protective Field (absorb incoming damage) and Psionic Strike (extra psychic damage plus telekinetic throw). Telekinetic Adept at Level 7 adds Psi-Powered Leap (bonus action flight) and Telekinetic Thrust (force a Strength save to push or prone a target after Psionic Strike). Guarded Mind at Level 10 grants Psychic resistance and immunity to Charmed and Frightened.
 
@@ -51,7 +51,3 @@ The Psionic Energy Dice pool is small but consistent: 1 die recovered per Short 
 Telekinetic Thrust at Level 7 adds significant utility — after hitting with Psionic Strike (which costs 1 die), you can force Prone or push 10 feet on a failed Strength save. Prone on a melee enemy means all melee attacks against them have Advantage, setting up the rest of your attack sequence. Push can break enemy formations or create Opportunity Attacks.
 
 Guarded Mind at Level 10 provides passive Psychic resistance and mental condition immunity — Charmed and Frightened are two of the most disruptive conditions in the game, and blanket immunity prevents both from affecting your combat performance.
-
----
-
-**[Fighter](Class-Fighter)**, [Arcane Archer](Subclass-Fighter-Arcane-Archer), [Banneret](Subclass-Fighter-Banneret), [Battle Master](Subclass-Fighter-Battle-Master), [Cavalier](Subclass-Fighter-Cavalier), [Champion](Subclass-Fighter-Champion), [Eldritch Knight](Subclass-Fighter-Eldritch-Knight), [Psi Warrior](Subclass-Fighter-Psi-Warrior), [Rune Knight](Subclass-Fighter-Rune-Knight), [Viking](Subclass-Fighter-Viking)

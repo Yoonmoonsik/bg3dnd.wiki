@@ -1,4 +1,4 @@
-﻿## What Is the Circle of Dreams?
+## What Is the Circle of Dreams?
 
 The Circle of Dreams is a **Druid subclass** that draws power from the Feywild's Summer and Gloaming Courts. Balm of the Summer Court at Level 3 provides a scalable pool of healing dice — equal to your Druid level in d6s — that you can distribute to injured creatures as a Bonus Action. Hearth of Moonlight and Shadow at Level 6 lets you conjure a protective refuge and gain the benefits of a Short Rest as an Action. Hidden Paths at Level 10 grants Wisdom-modifier teleportation uses per Long Rest, plus the ability to teleport allies.
 
@@ -42,7 +42,3 @@ The pool of d6s scales automatically with Druid level, meaning this feature gets
 Hearth of Moonlight and Shadow at Level 6 provides a free Short Rest on demand. Combined with Wild Shape (which also recovers on Short Rest), this means you can recover Wild Shape uses mid-encounter or between fights without finding an inn.
 
 Hidden Paths at Level 10 adds tactical teleportation. The Bonus Action teleport is personal; the Action teleport moves an ally — useful for repositioning a grappled or flanked party member. With high Wisdom, you get multiple uses per Long Rest, making it a regular tool rather than a once-per-day emergency.
-
----
-
-**[Druid](Class-Druid)**, [Circle of Dragons](Subclass-Druid-Circle-of-Dragons), [Circle of Dreams](Subclass-Druid-Circle-of-Dreams), [Circle of the Land](Subclass-Druid-Circle-of-the-Land), [Circle of the Moon](Subclass-Druid-Circle-of-the-Moon), [Circle of the Sea](Subclass-Druid-Circle-of-the-Sea), [Circle of the Spores](Subclass-Druid-Circle-of-the-Spores), [Circle of the Stars](Subclass-Druid-Circle-of-the-Stars), [Circle of the Unbroken](Subclass-Druid-Circle-of-the-Unbroken)

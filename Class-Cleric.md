@@ -1,4 +1,4 @@
-﻿## Subclasses
+## Subclasses
 
 Your Domain is chosen at **Level 3** and defines everything about your Cleric's identity — your expanded spell list, your Channel Divinity options, and your higher-level features.
 
@@ -78,7 +78,3 @@ Choose one option that enhances your attacks with divine power:
 The Cleric's core advantage is **spell preparation flexibility** layered on top of a fixed Domain identity. Domain spells are always prepared — they define the floor. Every Long Rest you build around them with the remaining slots: healing into damage, utility into control, or pure redundancy for the toughest encounters.
 
 Divine Order at Level 1 creates a second fork before the Domain enters play. Protector (Martial weapons + Heavy Armor) and Thaumaturge (extra cantrip + Religion Expertise) produce fundamentally different Clerics from the same Domain — a Protector Life Cleric is a frontline anchor; a Thaumaturge Life Cleric is a pure support caster.
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

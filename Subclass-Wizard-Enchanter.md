@@ -1,4 +1,4 @@
-﻿## What Is the Enchanter?
+## What Is the Enchanter?
 
 The Enchanter is a **Wizard subclass** specialized in mind-affecting magic. Hypnotic Gaze at Level 3 lets you Incapacitate a creature adjacent to you with a look — no spell slot, Bonus Action, and it can repeat each turn. Instinctive Charm at Level 6 redirects attacks against you to other creatures as a Reaction. Split Enchantment at Level 10 doubles single-target Enchantment spells to hit two targets for the cost of one.
 
@@ -40,7 +40,3 @@ Instinctive Charm at Level 6 is a Reaction redirect: when attacked, force the at
 Split Enchantment at Level 10 doubles all single-target Enchantment spells. Hold Person hits two targets simultaneously. Dominate Person controls two creatures for one Level 5 slot. Charm Monster hits two creatures. This is one of the highest efficiency Level 10 features — most single-target Enchantment spells are already powerful; doubling them is transformative.
 
 The Enchanter functions best in encounters with multiple dangerous humanoids or creatures vulnerable to Wisdom saves. Against targets with low Wisdom modifiers, the Enchantment spell list is effectively auto-success territory.
-
----
-
-**[Wizard](Class-Wizard)**, [Abjurer](Subclass-Wizard-Abjurer), [Bladesinger](Subclass-Wizard-Bladesinger), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Transmuter](Subclass-Wizard-Transmuter)

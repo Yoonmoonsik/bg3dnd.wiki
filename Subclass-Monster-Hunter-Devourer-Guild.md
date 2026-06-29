@@ -1,4 +1,4 @@
-﻿## What Is the Devourer Guild?
+## What Is the Devourer Guild?
 
 The Devourer Guild is a **Monster Hunter subclass** built around the practice of consuming monster remains to undergo powerful physical mutations. Instead of armor or spellcraft, the Devourer uses the monsters themselves as a resource — ingesting their parts to gain temporary abilities, amplifying those abilities with Synchronized Response, and sustaining themselves in combat through Gnawing Hunger's Temporary HP generation.
 
@@ -32,7 +32,3 @@ Your hunger for your enemy allows you to partake of its essence during battle. W
 The Devourer Guild is the most **mechanically unique** of the three guilds. Transmuting Metabolism scales with Intelligence — your uses per Long Rest equal 1 + Int modifier, meaning the same stat that powers Expert Strike also determines how many mutations you can carry into combat. Synchronized Response at Level 7 layers additional Reaction damage on top of the base Studied Response counter, making every Reaction strike deal more output.
 
 Gnawing Hunger at Level 10 turns every successful melee attack into 6 Temporary HP, creating a self-sustaining combat loop: you hit, you absorb, you counter through Studied Response, and the Reaction hit also generates HP. Combined with Expert Strike adding Intelligence to every damage roll, the Devourer eventually has a continuously renewing health buffer from melee combat alone.
-
----
-
-**[Monster Hunter](Class-Monster-Hunter)**, [Carver Guild](Subclass-Monster-Hunter-Carver-Guild), [Devourer Guild](Subclass-Monster-Hunter-Devourer-Guild), [Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild)

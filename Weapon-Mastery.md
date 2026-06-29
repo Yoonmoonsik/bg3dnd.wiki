@@ -1,4 +1,4 @@
-﻿Every martial character now has access to **Weapon Mastery** — a set of special properties tied to specific weapon types that add a new layer of tactical decision-making to every encounter.
+Every martial character now has access to **Weapon Mastery** — a set of special properties tied to specific weapon types that add a new layer of tactical decision-making to every encounter.
 
 Eight martial classes gain Weapon Mastery at **Level 1**: Barbarian, Fighter, Paladin, Ranger, Rogue, Gunslinger, Illrigger, and Monster Hunter.
 
@@ -57,7 +57,3 @@ You can swap your active Mastery when you finish a **Long Rest**. This adds a la
 
 - **Fighter — Tactical Master (Level 9):** Can use a Mastery property for any weapon they're holding, even if it isn't that weapon's assigned property.
 - **Rogue — Cunning Strike (Level 5):** Interacts with Slow and Sap for extended debuff applications.
-
----
-
-← [[Classes]], [[Feats]] →

@@ -1,4 +1,4 @@
-﻿## What Is the Bladesinger?
+## What Is the Bladesinger?
 
 The Bladesinger is a **Wizard subclass** that combines elven melee martial arts with arcane magic. Training in War and Song at Level 3 grants proficiency with all non-Heavy, non-Two-Handed melee weapons and allows using them as a spellcasting focus. Bladesong lets you activate a magical state that adds Intelligence modifier to AC, Speed, Acrobatics, and concentration saves — scaled by Intelligence. Extra Attack at Level 6 gives a second weapon attack per attack action. Song of Defense at Level 10 lets you expend a spell slot to reduce incoming damage while Bladesong is active.
 
@@ -48,7 +48,3 @@ The Concentration bonus is the Bladesinger's strongest non-obvious synergy: Inte
 Extra Attack at Level 6 makes the Bladesinger genuinely competitive in melee: two weapon attacks + a cantrip option (via War Magic from multiclass or natural spellcasting) per turn. Combined with Intelligence-based weapon-as-focus, a Longsword swing and a Fireball can happen from the same full attack action economy.
 
 Song of Defense at Level 10 converts spell slots into damage reduction: a Level 5 slot reduces incoming damage by 25. As a Reaction, this doesn't consume your action — you attack on your turn and absorb damage on theirs.
-
----
-
-**[Wizard](Class-Wizard)**, [Abjurer](Subclass-Wizard-Abjurer), [Bladesinger](Subclass-Wizard-Bladesinger), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Transmuter](Subclass-Wizard-Transmuter)

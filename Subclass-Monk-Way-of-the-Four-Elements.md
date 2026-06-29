@@ -1,4 +1,4 @@
-﻿## What Is the Way of the Four Elements?
+## What Is the Way of the Four Elements?
 
 The Way of the Four Elements is a **Monk subclass** built around elemental attunement — choosing an elemental aura that reshapes your combat presence and dealing elemental damage with every strike. This rework gives the Four Elements Monk a completely new **VFX system** with distinct visual effects for each of the five elements, a scaling elemental burst at Level 6, and expanded elemental spells at Level 11.
 
@@ -71,7 +71,3 @@ The Way of the Four Elements is an **elemental striker** that fights in melee wh
 > *The VFX alone make it worth trying. The elemental damage on every strike makes it worth keeping.*
 
 >  **Element choice is permanent.** Choose carefully at character creation — your entire subclass scales around your attunement.
-
----
-
-**[Monk](Class-Monk)**, [Way of Mercy](Subclass-Monk-Way-of-Mercy), [Way of the Four Elements](Subclass-Monk-Way-of-the-Four-Elements), [Way of the Kensei](Subclass-Monk-Way-of-the-Kensei), [Way of the Open Hand](Subclass-Monk-Way-of-the-Open-Hand)

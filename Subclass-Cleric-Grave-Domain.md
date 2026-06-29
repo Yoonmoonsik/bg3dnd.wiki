@@ -1,4 +1,4 @@
-﻿## What Is the Grave Domain?
+## What Is the Grave Domain?
 
 The Grave Domain is a **Cleric subclass** built around the idea that death is not evil — it is inevitable, sacred, and necessary. Grave Clerics don't raise undead or revel in destruction. They ensure that life ends when it should, that the dying find peace, and that those who cling to life beyond their time are **pulled back into balance**.
 
@@ -88,7 +88,3 @@ The Grave Domain is a **battlefield controller disguised as a support Cleric**. 
 5. **Pull of Death** — every attack drains a little more from enemies near their end
 
 The Grave Domain rewards players who **read the battlefield** — who to mark, when to intervene, when to let death do its work naturally.
-
----
-
-**[Cleric](Class-Cleric)**, [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain), [Astral Domain](Subclass-Cleric-Astral-Domain), [Death Domain](Subclass-Cleric-Death-Domain), [Grave Domain](Subclass-Cleric-Grave-Domain), [Knowledge Domain](Subclass-Cleric-Knowledge-Domain), [Life Domain](Subclass-Cleric-Life-Domain), [Light Domain](Subclass-Cleric-Light-Domain), [Mind Domain](Subclass-Cleric-Mind-Domain), [Nature Domain](Subclass-Cleric-Nature-Domain), [Tempest Domain](Subclass-Cleric-Tempest-Domain), [Trickery Domain](Subclass-Cleric-Trickery-Domain), [War Domain](Subclass-Cleric-War-Domain)

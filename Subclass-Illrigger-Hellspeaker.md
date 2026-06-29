@@ -1,4 +1,4 @@
-﻿## What Is the Hellspeaker?
+## What Is the Hellspeaker?
 
 The Hellspeaker is an **Illrigger subclass** built around Moloch's authority — the Lord of the Nine Hells' infernal bureaucracy. Where other Illriggers deal in curses and steel, the Hellspeaker wields something more dangerous than any blade: **words**. Charm, compel, and unmake an enemy's will before the first blow is ever struck. By the time they raise a weapon, the fight is already over.
 
@@ -63,7 +63,3 @@ The Hellspeaker is a **social-combat hybrid** that wins fights before they fully
 
 > *Other Illriggers mark their targets and destroy them.*
 > *The Hellspeaker marks theirs and makes them wish they'd surrendered.*
-
----
-
-**[Illrigger](Class-Illrigger)**, [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin), [Hellspeaker](Subclass-Illrigger-Hellspeaker), [Painkiller](Subclass-Illrigger-Painkiller), [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight), [Shadowmaster](Subclass-Illrigger-Shadowmaster)

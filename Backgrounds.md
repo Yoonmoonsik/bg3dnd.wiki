@@ -1,4 +1,4 @@
-﻿37 Backgrounds are available — 19 from the Player's Handbook and 18 from the Forgotten Realms supplement. Each grants an Origin Feat at character creation.
+37 Backgrounds are available — 19 from the Player's Handbook and 18 from the Forgotten Realms supplement. Each grants an Origin Feat at character creation.
 
 ## Player's Handbook (19)
 
@@ -49,7 +49,3 @@
 - They are separate from the standard Feat progression — you don't lose a Feat slot to gain them
 
 *For the full list of Origin Feats and General Feats, see [[Feats]].*
-
----
-
-← [[Races]], [[Spells]] →

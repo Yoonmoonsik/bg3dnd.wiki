@@ -1,4 +1,4 @@
-﻿## What Is the Way of the Open Hand?
+## What Is the Way of the Open Hand?
 
 The Way of the Open Hand is the **definitive control Monk subclass**. Where other traditions add elements, weapons, or healing, the Open Hand adds **consequences** to every unarmed strike. Your Flurry of Blows becomes a toolkit — knock prone, push away, or strip reactions — and everything else in the subclass builds on that foundation.
 
@@ -70,7 +70,3 @@ The Way of the Open Hand is a **battlefield controller** that turns every Flurry
 2. Flurry of Blows — choose your technique based on the fight: Knock for advantage setup, Push for terrain control, No Reactions before a critical play
 3. Wholeness of Body on Short Rest — sustain through multiple encounters
 4. Fleet Step at Level 11 — move freely, Disengage freely, Flurry freely
-
----
-
-**[Monk](Class-Monk)**, [Way of Mercy](Subclass-Monk-Way-of-Mercy), [Way of the Four Elements](Subclass-Monk-Way-of-the-Four-Elements), [Way of the Kensei](Subclass-Monk-Way-of-the-Kensei), [Way of the Open Hand](Subclass-Monk-Way-of-the-Open-Hand)

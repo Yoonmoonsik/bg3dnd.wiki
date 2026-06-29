@@ -1,4 +1,4 @@
-﻿## Subclasses
+## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines what approach to combat you've mastered.
 
@@ -101,7 +101,3 @@ Subclass defines the secondary identity:
 - **Rune Knight** — rune magic buffs and Large size transformation
 - **Viking** — harsh-land survivability and bonus damage with mastery weapons
 - **Arcane Archer** — magical arrow effects attached to physical ranged attacks
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

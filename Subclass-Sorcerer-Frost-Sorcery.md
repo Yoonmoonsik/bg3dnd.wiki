@@ -1,4 +1,4 @@
-﻿## What Is the Frost Sorcery?
+## What Is the Frost Sorcery?
 
 The Frost Sorcery is a **Sorcerer subclass** with Cold as its elemental identity. Create Ice at Level 3 lets you generate icy difficult terrain as a Bonus Action, optionally spending Sorcery Points to expand the coverage. Frost Spells provides an always-prepared list of Cold and control spells. Frozen Body increases your Hit Points by Sorcerer level and reduces movement cost on ice. Cold-Hearted at Level 6 adds Charisma modifier to Cold spell damage, reduces Large or smaller creatures' Speed on hits, and grants Cold Resistance.
 
@@ -45,7 +45,3 @@ The Frost Spells list covers multiple roles:
 - Burst damage: Cone of Cold, Ice Knife
 - Mobility: Misty Step
 - Sustained combat: Fire Shield (reflecting damage to melee attackers)
-
----
-
-**[Sorcerer](Class-Sorcerer)**, [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery), [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery), [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery), [Shadow Magic](Subclass-Sorcerer-Shadow-Magic), [Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery), [Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery), [Wild Magic Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery)

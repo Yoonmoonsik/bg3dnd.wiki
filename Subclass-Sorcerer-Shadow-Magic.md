@@ -1,4 +1,4 @@
-﻿## What Is the Shadow Magic?
+## What Is the Shadow Magic?
 
 The Shadow Magic Sorcerer is a **Sorcerer subclass** whose powers were born in the Shadowfell. Shadow Spells at Level 3 provides a dark-themed spell list including Bane, Darkness, and Hunger of Hadar. Power of Shadow grants Eyes of the Dark (120ft Darkvision + Darkness spell) and Strength of the Grave (survive lethal hits with a Charisma save). Beasts of Ill Omen at Level 6 summons a Hound of Ill Omen that imposes Disadvantage on saving throws against your spells.
 
@@ -64,7 +64,3 @@ Combined with Heightened Metamagic (target already saves with Disadvantage), the
 Strength of the Grave provides a functional "second life" once per Long Rest — making the Shadow Sorcerer harder to kill outright than any other Sorcerer subclass. The Charisma save (your primary stat) makes success likely except on very high damage spikes.
 
 Eyes of the Dark's 2-Sorcery-Point Darkness spell creates obscured zones that the Shadow Sorcerer (with Darkvision 120ft) can operate inside freely. Casting spells from within Darkness zones creates Advantage on attack rolls against blinded creatures.
-
----
-
-**[Sorcerer](Class-Sorcerer)**, [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery), [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery), [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery), [Shadow Magic](Subclass-Sorcerer-Shadow-Magic), [Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery), [Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery), [Wild Magic Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery)

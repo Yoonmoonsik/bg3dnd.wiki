@@ -1,4 +1,4 @@
-﻿## What Is the College of Valor?
+## What Is the College of Valor?
 
 The College of Valor is a **Bard subclass** that turns the Bard into a martial support hybrid. Medium Armor, Shields, and Martial Weapons at Level 3 give full martial capability. Combat Inspiration lets Bardic Inspiration buff allies' attacks, defenses, and damage. Extra Attack at Level 6 pairs with War Magic — the Valor Bard can replace one of those extra attacks with any cantrip.
 
@@ -35,7 +35,3 @@ When you take the Attack action, you can replace one of the attacks with a casti
 The College of Valor is the **martial generalist** Bard. Combat Inspiration changes the timing on Bardic Inspiration from "use now to add to a roll" to "hold and react" — allies can save the die for a defensive use (adding to AC after being hit) or an offensive use (adding to attack or damage). This makes Inspiration more efficient since it responds to the highest-impact moment.
 
 War Magic at Level 6 creates an attack-and-cantrip turn: when you take the Attack action and get two attacks, you can fire one attack and replace the other with a Bard cantrip. This means *Vicious Mockery* or *Thunderclap* can fire alongside a sword swing in the same action. The combination of full martial kit (Medium Armor + Shield + Martial Weapons), Combat Inspiration's flexible timing, and War Magic's action economy makes the Valor Bard the most capable in direct fights.
-
----
-
-**[Bard](Class-Bard)**, [College of Dance](Subclass-Bard-College-of-Dance), [College of Glamour](Subclass-Bard-College-of-Glamour), [College of Lore](Subclass-Bard-College-of-Lore), [College of Moon](Subclass-Bard-College-of-Moon), [College of Swords](Subclass-Bard-College-of-Swords), [College of Valor](Subclass-Bard-College-of-Valor)

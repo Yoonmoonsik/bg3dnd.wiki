@@ -1,4 +1,4 @@
-﻿## Druid Circles
+## Druid Circles
 
 Your Subclass is chosen at **Level 3** and defines what natural force you draw power from.
 
@@ -95,7 +95,3 @@ Subclass defines the secondary role:
 - **Circle of the Spores** — necromantic flavor; Fungal Infestation animates corpses as fungal zombies
 - **Circle of the Stars** — three distinct buff forms via Starry Form; Cosmic Omen manipulates rolls each Short Rest
 - **Circle of the Unbroken** — melee caster using Shillelagh as spellcasting focus; Extra Attack at Level 6, War Magic at Level 10
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

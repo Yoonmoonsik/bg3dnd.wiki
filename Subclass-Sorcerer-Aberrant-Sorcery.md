@@ -1,4 +1,4 @@
-﻿## What Is the Aberrant Sorcery?
+## What Is the Aberrant Sorcery?
 
 The Aberrant Sorcery is a **Sorcerer subclass** born from exposure to Far Realm influences or psionic aberrations. Psionic Spells at Level 3 provides an always-prepared list of mind-affecting spells. Psionic Sorcery at Level 6 allows you to cast Psionic Spells by spending Sorcery Points instead of spell slots — and those casts have no Verbal or Somatic components, making them invisible to observers. Psychic Defenses grants Resistance to Psychic damage and immunity to Charmed and Frightened conditions.
 
@@ -40,7 +40,3 @@ The Sorcery Point casting cost equals spell level: a Level 3 spell costs 3 Sorce
 Psychic Defenses at Level 6 fills two immunities simultaneously: Charmed and Frightened are two of the most disabling conditions, and Psychic Resistance reduces the most common mental-attack damage type. This makes the Aberrant Sorcerer one of the hardest casters to mentally shut down.
 
 The silent casting mechanic has particular value in BG3's social and stealth encounters: Psionic Sorcery lets you affect NPC minds without them seeing you cast.
-
----
-
-**[Sorcerer](Class-Sorcerer)**, [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery), [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery), [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery), [Shadow Magic](Subclass-Sorcerer-Shadow-Magic), [Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery), [Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery), [Wild Magic Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery)

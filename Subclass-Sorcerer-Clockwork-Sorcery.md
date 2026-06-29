@@ -1,4 +1,4 @@
-﻿## What Is the Clockwork Sorcery?
+## What Is the Clockwork Sorcery?
 
 The Clockwork Sorcery is a **Sorcerer subclass** attuned to Mechanus — the plane of absolute order. Clockwork Spells at Level 3 provides an always-prepared list of protective and restorative spells. Restore Balance lets you use a Reaction to cancel Advantage or Disadvantage on any d20 roll within 60 feet. Bastion of Law at Level 6 lets you spend Sorcery Points to create a damage-absorbing ward on any creature — a layered shield measured in d8s.
 
@@ -42,7 +42,3 @@ Bastion of Law at Level 6 is a variable-cost damage shield. Spending 3 Sorcery P
 The Clockwork Spells list is fully protective: Aid (HP maximum increase), Lesser Restoration (condition removal), Dispel Magic, Freedom of Movement, Greater Restoration. Combined with the Sorcerer's full spellcasting list, the Clockwork Sorcery can fill a hybrid support-offensive role without sacrificing damage potential.
 
 Restore Balance works offensively too: cancel an enemy's Advantage on their saving throw against your spell (e.g., a creature with Advantage on Wisdom saves about to roll against your Hold Person). This converts a likely-success into a normal-probability roll.
-
----
-
-**[Sorcerer](Class-Sorcerer)**, [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery), [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery), [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery), [Shadow Magic](Subclass-Sorcerer-Shadow-Magic), [Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery), [Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery), [Wild Magic Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery)

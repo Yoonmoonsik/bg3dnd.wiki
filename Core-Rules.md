@@ -1,4 +1,4 @@
-﻿Before touching classes or feats, this mod rebuilds the foundational mechanics that affect **every character** in the game — regardless of class, race, or build.
+Before touching classes or feats, this mod rebuilds the foundational mechanics that affect **every character** in the game — regardless of class, race, or build.
 
 ## Bloodied
 
@@ -91,7 +91,3 @@ Heavy weapons now require minimum ability scores to wield effectively.
 > *Ranged: "If a creature wielding this Heavy weapon has a Dexterity score lower than 13, it has Disadvantage on attack rolls made with this weapon."*
 
 *These core changes affect the entire game — every class, every build, every encounter.*
-
----
-
-← [[Home]], [[Spell Scroll Restrictions]] →

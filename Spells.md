@@ -1,4 +1,4 @@
-﻿Over **60 new and revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+Over **60 new and revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 ## Cantrips
 
@@ -122,7 +122,3 @@
   - 8d8 Necrotic damage in an 18m-radius sphere
 - **Disintegrate** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - 2024 PHB revision: creatures that succeed on the save still take 40 Force damage
-
----
-
-← [[Backgrounds]], [[Localization and Compatibility]] →

@@ -1,4 +1,4 @@
-﻿## What Is the Circle of the Spores?
+## What Is the Circle of the Spores?
 
 The Circle of the Spores is a **Druid subclass** that embraces the necromantic side of nature — the cycle of decay, fungus, and rebirth. At Level 3, Symbiotic Entity lets you expend Wild Shape to supercharge your spore abilities, gaining Temporary Hit Points and adding necrotic damage to melee attacks. Fungal Infestation at Level 6 animates slain humanoids and beasts as fungal zombies that fight for you. Spreading Spores at Level 10 extends your spore cloud into a persistent zone.
 
@@ -49,7 +49,3 @@ Symbiotic Entity's Temporary Hit Points scale quickly — 4× Druid level means 
 Fungal Infestation at Level 6 is highly situational but powerful in the right encounters — any fight that kills multiple humanoids gives you Reaction-speed zombie reinforcements. With Wisdom modifier 4, that's 4 uses per Long Rest.
 
 Spreading Spores at Level 10 converts the single-target Halo reaction into a persistent zone. Place it on a chokepoint or on top of a grappled enemy for repeated forced saves each turn — no Reaction required from that point on.
-
----
-
-**[Druid](Class-Druid)**, [Circle of Dragons](Subclass-Druid-Circle-of-Dragons), [Circle of Dreams](Subclass-Druid-Circle-of-Dreams), [Circle of the Land](Subclass-Druid-Circle-of-the-Land), [Circle of the Moon](Subclass-Druid-Circle-of-the-Moon), [Circle of the Sea](Subclass-Druid-Circle-of-the-Sea), [Circle of the Spores](Subclass-Druid-Circle-of-the-Spores), [Circle of the Stars](Subclass-Druid-Circle-of-the-Stars), [Circle of the Unbroken](Subclass-Druid-Circle-of-the-Unbroken)

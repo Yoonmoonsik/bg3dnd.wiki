@@ -1,4 +1,4 @@
-﻿## What Is the Way of the Kensei?
+## What Is the Way of the Kensei?
 
 The Way of the Kensei is a **Monk subclass** built around weapon mastery — the philosophy that a chosen weapon, trained to perfection, is as much a part of the monk as any unarmed strike. Where other traditions abandon weapons entirely, the Kensei designates specific weapons as **Kensei weapons** and builds an entire combat identity around them.
 
@@ -103,7 +103,3 @@ The Way of the Kensei is a **precision weapon striker** that combines the Monk's
 4. **Flurry of Blows** — mix unarmed and weapon strikes
 5. **Stunning Strike** — still available and still devastating; save Ki for it
 6. **Kensei's Shot** — when range is needed, Bonus Action to boost next arrow
-
----
-
-**[Monk](Class-Monk)**, [Way of Mercy](Subclass-Monk-Way-of-Mercy), [Way of the Four Elements](Subclass-Monk-Way-of-the-Four-Elements), [Way of the Kensei](Subclass-Monk-Way-of-the-Kensei), [Way of the Open Hand](Subclass-Monk-Way-of-the-Open-Hand)

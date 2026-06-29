@@ -1,4 +1,4 @@
-﻿## Infernal Covenants
+## Infernal Covenants
 
 Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.
 
@@ -83,7 +83,3 @@ The Illrigger is a **seal-engine melee class** that rewards aggressive positioni
 - **Lissome** — skirmisher; hit and reposition freely without provoking opportunity attacks
 
 Blood Price at Level 10 is most powerful on Inexorable builds already stacking +5 saves from melee range — spending a Hit Die on a failed roll converts a potential Concentration break or death save failure into a likely success.
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

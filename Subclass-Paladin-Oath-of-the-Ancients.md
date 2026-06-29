@@ -1,4 +1,4 @@
-﻿## What Is the Oath of the Ancients?
+## What Is the Oath of the Ancients?
 
 The Oath of the Ancients is a **Paladin subclass** that channels ancient nature magic and fey power. Nature's Wrath at Level 3 uses Channel Oath to Restrain a target with spectral vines. The Oath of the Ancients Spells provide nature-themed control and healing. Aura of Warding at Level 7 grants you and nearby allies Resistance to all spell damage.
 
@@ -38,7 +38,3 @@ The Oath Spells include *Ensnaring Strike* (Channel non-Channel Oath Restrain on
 Aura of Warding at Level 7 is the defining defensive feature: Resistance to all spell damage for you and every ally within the Aura. Against spellcasting enemies (fireball, ice storm, magic missile), this halves all magical damage on your entire party. Combined with the base Aura of Protection's save bonus, the Level 7+ Ancients Paladin is the most durable spellcaster-counter in the game.
 
 The main tradeoff is that Nature's Wrath requires proximity (10 feet) and targets physical saves (Strength or Dex), so enemies with high physical stats may resist. Ensnaring Strike on hits provides a ranged alternative at the cost of Concentration.
-
----
-
-**[Paladin](Class-Paladin)**, [Oath of the Ancients](Subclass-Paladin-Oath-of-the-Ancients), [Oath of the Crown](Subclass-Paladin-Oath-of-the-Crown), [Oath of Devotion](Subclass-Paladin-Oath-of-Devotion), [Oath of Glory](Subclass-Paladin-Oath-of-Glory), [Oath of the Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies), [Oath of Vengeance](Subclass-Paladin-Oath-of-Vengeance), [Oathbreaker](Subclass-Paladin-Oathbreaker)

@@ -1,4 +1,4 @@
-﻿## What Is the College of Moon?
+## What Is the College of Moon?
 
 The College of Moon is a **Bard subclass** that channels primal lunar energy — blending nature magic with Bardic Inspiration to create a hybrid support-caster identity. Moon's Inspiration at Level 3 links Bardic Inspiration use to teleportation and healing-amplification. Primal Lore grants Druidic and a Druid cantrip, expanding the Bard's nature toolkit. Blessings of Moonlight at Level 6 gives always-prepared *Moonbeam* with built-in healing on cast.
 
@@ -39,7 +39,3 @@ Once you use this feature to modify a casting of *Moonbeam*, you can't use it ag
 The College of Moon is the **primal support** Bard. Moon's Inspiration creates a unique Bardic Inspiration pattern: every time you give an ally Inspiration, you also vanish and reposition up to 30 feet. This makes giving out Inspiration offensively safe — you hand the die and immediately become Invisible, ending your turn at a position of your choice. The Invisibility ends on your next action, but the repositioning value alone is significant.
 
 Lunar Vitality amplifies healing spells — spend a Bardic Inspiration die when casting any healing spell to add the die's result to HP restored plus give 10-foot speed. This isn't a replacement for dedicated healing; it's an amplifier that makes *Healing Word* or *Mass Cure Wounds* noticeably more effective on the turns you have Inspiration to spend. Blessings of Moonlight at Level 6 gives always-prepared *Moonbeam* with bonus healing on cast, completing the nature-healer identity.
-
----
-
-**[Bard](Class-Bard)**, [College of Dance](Subclass-Bard-College-of-Dance), [College of Glamour](Subclass-Bard-College-of-Glamour), [College of Lore](Subclass-Bard-College-of-Lore), [College of Moon](Subclass-Bard-College-of-Moon), [College of Swords](Subclass-Bard-College-of-Swords), [College of Valor](Subclass-Bard-College-of-Valor)

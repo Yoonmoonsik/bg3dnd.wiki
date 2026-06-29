@@ -1,4 +1,4 @@
-﻿## What Is the Apocalypse Domain?
+## What Is the Apocalypse Domain?
 
 The Apocalypse Domain is a **Cleric subclass** built around one idea: total annihilation. Where other Domains give Clerics tools to support, control, or protect, the Apocalypse Domain gives you a countdown — and everything in its path gets erased.
 
@@ -72,7 +72,3 @@ The Apocalypse Domain is a **pure offense Cleric** with a chain-reaction passive
 3. Land the first kill — **All Will Be Dust** fires and the cascade begins
 4. Control the sequence — position yourself so each death triggers the next
 5. At Level 9, drop **Cloudkill** or **Insect Plague** into a locked-down cluster and watch All Will Be Dust chain through the aftermath
-
----
-
-**[Cleric](Class-Cleric)**, [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain), [Astral Domain](Subclass-Cleric-Astral-Domain), [Death Domain](Subclass-Cleric-Death-Domain), [Grave Domain](Subclass-Cleric-Grave-Domain), [Knowledge Domain](Subclass-Cleric-Knowledge-Domain), [Life Domain](Subclass-Cleric-Life-Domain), [Light Domain](Subclass-Cleric-Light-Domain), [Mind Domain](Subclass-Cleric-Mind-Domain), [Nature Domain](Subclass-Cleric-Nature-Domain), [Tempest Domain](Subclass-Cleric-Tempest-Domain), [Trickery Domain](Subclass-Cleric-Trickery-Domain), [War Domain](Subclass-Cleric-War-Domain)

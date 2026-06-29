@@ -1,4 +1,4 @@
-﻿All base races have been reworked with updated traits and spell progression by level. Four additional races are accessible by selecting a **Level 1 Passive as Human**.
+All base races have been reworked with updated traits and spell progression by level. Four additional races are accessible by selecting a **Level 1 Passive as Human**.
 
 ## All Races at a Glance
 
@@ -105,7 +105,3 @@ These four races are not selectable directly at character creation. Instead, cho
 - **Dual Mind** — Advantage on Wisdom saving throws
 - **Mental Discipline** — Resistance to psychic damage
 - **Severed from Dreams** — Immune to spells that require the target to dream
-
----
-
-← [[Feats]], [[Backgrounds]] →

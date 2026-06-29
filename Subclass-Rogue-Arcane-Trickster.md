@@ -1,4 +1,4 @@
-﻿## What Is the Arcane Trickster?
+## What Is the Arcane Trickster?
 
 The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spellcasting onto the Rogue's core. Mage Hand Legerdemain at Level 3 upgrades Mage Hand with invisible action options — picking locks, disarming traps, and sleight of hand checks from a distance. Spellcasting gives access to Wizard spells (Enchantment and Illusion specialties). Magical Ambush at Level 9 applies Disadvantage on saving throws against your spells when you're hidden or Invisible.
 
@@ -40,7 +40,3 @@ Magical Ambush at Level 9 creates a powerful loop: Hide (Cunning Action Bonus Ac
 The Intelligence-based spellcasting creates a stat split: Rogues typically maximize Dexterity, but the Arcane Trickster also benefits from high Intelligence for spell save DC and Mage Hand Legerdemain checks. This can be managed by prioritizing Dexterity first and Intelligence second.
 
 Enchantment spells like Charm Person and Hold Person pair well with Sneak Attack: a charmed or paralyzed target creates automatic Advantage on melee attacks, guaranteeing Sneak Attack without needing an ally adjacent.
-
----
-
-**[Rogue](Class-Rogue)**, [Arcane Trickster](Subclass-Rogue-Arcane-Trickster), [Assassin](Subclass-Rogue-Assassin), [Highway Rider](Subclass-Rogue-Highway-Rider), [Scion of the Three](Subclass-Rogue-Scion-of-the-Three), [Soulknife](Subclass-Rogue-Soulknife), [Swashbuckler](Subclass-Rogue-Swashbuckler), [Thief](Subclass-Rogue-Thief)

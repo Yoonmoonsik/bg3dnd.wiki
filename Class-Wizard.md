@@ -1,4 +1,4 @@
-﻿## Subclasses
+## Subclasses
 
 Your Tradition is chosen at **Level 3** and defines your school of magical specialization.
 
@@ -67,7 +67,3 @@ Subclass defines the secondary identity:
 - **Enchanter** — Mind control and charm manipulation
 - **Necromancer** — Undead army building with improved undead thralls
 - **Transmuter** — Adaptive combat buffs via Transmuter's Stone
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

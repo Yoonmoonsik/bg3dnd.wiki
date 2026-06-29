@@ -1,4 +1,4 @@
-﻿## What Is the Circle of the Land?
+## What Is the Circle of the Land?
 
 The Circle of the Land is a **Druid subclass** built around an expanded, terrain-specific spell list that changes every Long Rest. At Level 3, you choose Arid, Polar, Temperate, or Tropical — each granting access to a distinct set of spells that would not normally be available to a Druid. Natural Recovery restores spell slots on Short Rest. Nature's Ward at Level 10 grants poison and disease immunity plus elemental resistance tied to your current land type.
 
@@ -49,7 +49,3 @@ Natural Recovery at Level 3 is one of the most valuable features in the game for
 The cantrip from each land type effectively gives the Circle of the Land a bonus elemental cantrip that fits the terrain. Combined with Elemental Fury at Level 7 (Potent Spellcasting adds Wisdom to cantrip damage), this cantrip becomes a notable damage source.
 
 Nature's Ward at Level 10 provides both defensive immunity (Poison) and a resistance that matches the offensive damage type you're focused on — a Land Druid hitting with Fire Bolt (Arid) also gets Fire Resistance, adding survivability in the same niche they're attacking.
-
----
-
-**[Druid](Class-Druid)**, [Circle of Dragons](Subclass-Druid-Circle-of-Dragons), [Circle of Dreams](Subclass-Druid-Circle-of-Dreams), [Circle of the Land](Subclass-Druid-Circle-of-the-Land), [Circle of the Moon](Subclass-Druid-Circle-of-the-Moon), [Circle of the Sea](Subclass-Druid-Circle-of-the-Sea), [Circle of the Spores](Subclass-Druid-Circle-of-the-Spores), [Circle of the Stars](Subclass-Druid-Circle-of-the-Stars), [Circle of the Unbroken](Subclass-Druid-Circle-of-the-Unbroken)

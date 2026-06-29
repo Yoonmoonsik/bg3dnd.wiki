@@ -1,4 +1,4 @@
-﻿## What Is the Hexblade?
+## What Is the Hexblade?
 
 The Hexblade is a **Warlock subclass** built around a pact with a powerful entity from the Shadowfell — a sentient weapon of immense power. Where other Warlocks blast enemies from range, the Hexblade steps into melee, applies **Hex**, and turns every attack into a layered curse that dismantles whatever stands in front of it.
 
@@ -119,7 +119,3 @@ The Hexblade is a **Charisma-first melee striker** with strong curse-based debuf
 6. At Level 10, use your **Reaction** to absorb punishment and stay in the fight
 
 > *The more Charisma you stack, the more Hex you cast. The more you cast, the more you drain. The more you drain, the longer you survive. Everything feeds everything.*
-
----
-
-**[Warlock](Class-Warlock)**, [Archfey Patron](Subclass-Warlock-Archfey-Patron), [Celestial Patron](Subclass-Warlock-Celestial-Patron), [Fiend Patron](Subclass-Warlock-Fiend-Patron), [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron), [Hexblade Patron](Subclass-Warlock-Hexblade-Patron), [Undead Patron](Subclass-Warlock-Undead-Patron)

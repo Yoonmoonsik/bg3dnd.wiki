@@ -1,4 +1,4 @@
-﻿## What Is the Circle of the Unbroken?
+## What Is the Circle of the Unbroken?
 
 The Circle of the Unbroken is a **Druid subclass** built around the Shillelagh cantrip as a melee weapon and spellcasting focus simultaneously. Improved Shillelagh at Level 3 expands Shillelagh to any melee weapon you're holding, lets you retain the weapon's normal damage die, and allows you to use any proficient weapon as a Spellcasting Focus. Wild Recovery provides Bonus Action healing from Wild Shape uses. Shillelagh Mastery at Level 6 grants Extra Attack. War Druid at Level 10 allows you to replace an attack with a Druid cantrip.
 
@@ -49,7 +49,3 @@ Wild Recovery converts Wild Shape charges into healing — at Level 3, that's 2d
 Shillelagh Mastery at Level 6 grants Extra Attack — unique among Druid subclasses. With Shillelagh converting a large weapon to Wisdom-based attacks, each hit uses the highest ability modifier in the build. Combined with Elemental Fury (Primal Strike) at Level 7, each hit also adds 1d8 elemental damage.
 
 War Druid at Level 10 adds the cantrip-replacement attack from the War Magic tradition. Replace one attack with a Druid cantrip — *Shillelagh* (to rebuff the weapon if it expired), *Thornwhip* (pull + damage), or any other cantrip with an action cast time. Combined with Extra Attack, this creates a per-turn pattern of: one weapon attack + one cantrip, all using the same weapon as a focus.
-
----
-
-**[Druid](Class-Druid)**, [Circle of Dragons](Subclass-Druid-Circle-of-Dragons), [Circle of Dreams](Subclass-Druid-Circle-of-Dreams), [Circle of the Land](Subclass-Druid-Circle-of-the-Land), [Circle of the Moon](Subclass-Druid-Circle-of-the-Moon), [Circle of the Sea](Subclass-Druid-Circle-of-the-Sea), [Circle of the Spores](Subclass-Druid-Circle-of-the-Spores), [Circle of the Stars](Subclass-Druid-Circle-of-the-Stars), [Circle of the Unbroken](Subclass-Druid-Circle-of-the-Unbroken)

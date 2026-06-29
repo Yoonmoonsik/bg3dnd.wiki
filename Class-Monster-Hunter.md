@@ -1,4 +1,4 @@
-﻿## Hunter's Guilds
+## Hunter's Guilds
 
 Your Guild is chosen at **Level 3** and defines your Monster Hunter's professional specialization.
 
@@ -79,7 +79,3 @@ Subclass defines the combat identity:
 - **Carver** — heavy armor access; Terrorize the Terrors turns the Frightened condition into a mutual damage multiplier
 - **Devourer** — consume monster remains for stacking mutations; Synchronized Response lets the whole party chain Reactions off each other
 - **Occultist** — limited arcane spell access plus Arcane Interference to disrupt concentration; Mage Hunter converts incoming spell saves into offensive advantage
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

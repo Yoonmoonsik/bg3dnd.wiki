@@ -1,4 +1,4 @@
-﻿## Subclasses
+## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines everything about your Warlock's identity — your expanded spell list, your unique features, and the nature of your pact.
 
@@ -104,7 +104,3 @@ Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or
 The Warlock's ceiling is set by **Invocation selection**, not level. Agonizing Blast converts Eldritch Blast into the game's most consistent damage cantrip; Thirsting Blade enables dual attacks on Pact of the Blade builds; Armor of Shadows eliminates armor dependency. First-level Invocation picks shape identity for the entire campaign — choose for your Patron's playstyle.
 
 Pact Magic's Short Rest recovery changes encounter math. Two slots sounds constrained until you count the rests: two Short Rests per Long Rest means six high-level spell casts in a typical day — matching a full caster's non-nova output at the same level. At Level 11, three slots plus Mystic Arcanum adds a free 6th-level spell per Long Rest on top.
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

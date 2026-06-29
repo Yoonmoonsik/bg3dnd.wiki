@@ -1,4 +1,4 @@
-﻿## What Is the Cavalier?
+## What Is the Cavalier?
 
 The Cavalier is a **Fighter subclass** built around mounted combat and martial marking. Born to the Saddle at Level 3 provides a permanent Find Steed (Intelligence-based) and Hunter's Mark prepared. Unwavering Mark lets you cast Hunter's Mark a Strength-modifier number of times per Long Rest without a spell slot. Warding Maneuver at Level 7 uses a Reaction to add 1d8 to a nearby creature's AC against an attack. Hold the Line at Level 10 extends your Opportunity Attack trigger to any 5-foot movement within reach, and reduces speed to 0 on a hit.
 
@@ -44,7 +44,3 @@ Born to the Saddle gives permanent mount access (via Find Steed) — in outdoor 
 Hold the Line at Level 10 is the defining battlefield control feature: you now trigger Opportunity Attacks against any creature that moves even 5 feet while in your reach, rather than the standard "leaving reach" trigger. Against enemies that need to reposition, this turns you into a hard wall — hit them once and their speed drops to 0, preventing any further movement. Pair with Sentinel (if taking a feat) for maximum zone denial.
 
 Warding Maneuver at Level 7 is a reliable reaction: a 1d8 AC roll averages 4.5, which often tips a marginal hit into a miss. It functions on yourself, your mount, or any adjacent creature.
-
----
-
-**[Fighter](Class-Fighter)**, [Arcane Archer](Subclass-Fighter-Arcane-Archer), [Banneret](Subclass-Fighter-Banneret), [Battle Master](Subclass-Fighter-Battle-Master), [Cavalier](Subclass-Fighter-Cavalier), [Champion](Subclass-Fighter-Champion), [Eldritch Knight](Subclass-Fighter-Eldritch-Knight), [Psi Warrior](Subclass-Fighter-Psi-Warrior), [Rune Knight](Subclass-Fighter-Rune-Knight), [Viking](Subclass-Fighter-Viking)

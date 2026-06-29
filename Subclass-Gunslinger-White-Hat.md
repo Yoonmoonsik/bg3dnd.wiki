@@ -1,4 +1,4 @@
-﻿## What Is the White Hat?
+## What Is the White Hat?
 
 The White Hat is a **Gunslinger subclass** that embodies the law itself — a relentless, principled gunfighter who has appointed themselves enforcer of order in a chaotic world. Where the High Roller bluffs and the Spellslinger fuses magic with bullets, the White Hat brings something neither offers: unshakable resolve and zero tolerance.
 
@@ -55,7 +55,3 @@ The White Hat is a **control-oriented enforcer** that protects allies reactively
 4. **Long Arm of the Law** at Level 10 — one Strength save per turn; a failed save means Restrained for 2 turns on top of everything else
 
 > *The High Roller gambles. The Spellslinger improvises. The White Hat doesn't need either — there is no cover, no fear, and no escape from the sentence already passed.*
-
----
-
-**[Gunslinger](Class-Gunslinger)**, [High Roller](Subclass-Gunslinger-High-Roller), [Spellslinger](Subclass-Gunslinger-Spellslinger), [White Hat](Subclass-Gunslinger-White-Hat)

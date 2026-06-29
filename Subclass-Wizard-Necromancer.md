@@ -1,4 +1,4 @@
-﻿## What Is the Necromancer?
+## What Is the Necromancer?
 
 The Necromancer is a **Wizard subclass** built around commanding undead and thriving alongside them. Grim Harvest at Level 3 restores HP when you kill with spells — a sustained combat healing mechanic. Undead Thralls at Level 6 upgrades your animated undead: they deal extra damage equal to your Proficiency Bonus and have extra maximum HP equal to your Wizard level. Inured to Undeath at Level 10 grants Necrotic damage Resistance and immunity to HP maximum reduction.
 
@@ -41,7 +41,3 @@ Grim Harvest at Level 3 turns kill spells into healing: a Level 3 Fireball that 
 Inured to Undeath at Level 10 is a defensive baseline: Necrotic Resistance and HP maximum immunity. In BG3, many boss-tier undead abilities reduce HP maximums or deal Necrotic damage. Immunity to both means the Necromancer doesn't degrade in sustained fights against undead-adjacent bosses (Shadowheart enemies, Shar-associated combat).
 
 The Necromancer builds best with party compositions that can protect the Wizard long enough to build an undead horde. Once Animate Dead and Create Undead are online, the Necromancer effectively adds 2–4 additional combatants per Long Rest cycle without spending per-round actions.
-
----
-
-**[Wizard](Class-Wizard)**, [Abjurer](Subclass-Wizard-Abjurer), [Bladesinger](Subclass-Wizard-Bladesinger), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Transmuter](Subclass-Wizard-Transmuter)

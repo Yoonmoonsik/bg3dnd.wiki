@@ -1,4 +1,4 @@
-﻿## Subclasses
+## Subclasses
 
 Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 
@@ -107,7 +107,3 @@ Channel Oath at Level 3 (Short Rest recovery) and the subclass oath features def
 - **Noble Genies** — four elemental smite options tied to genie types; Cha-based AC and all-element resistance aura
 - **Crown** — loyalty and defense-focused, Turn the Tide heals
 - **Oathbreaker** — necromantic inversion; Aura of Hate adds Charisma to undead and fiend damage
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

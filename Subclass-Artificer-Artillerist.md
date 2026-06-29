@@ -1,4 +1,4 @@
-﻿## What Is the Artillerist?
+## What Is the Artillerist?
 
 The Artillerist is an **Subclass** that deploys magical artillery — creating an Eldritch Cannon that acts as an autonomous weapon or support turret. The Artillerist also gains crossbow proficiencies and the Firearm Expert passive, making it the ranged-combat specialist of the four Artificer subclasses. At Level 5, Arcane Firearm amplifies every spell cast through a designated weapon with a free d8 damage bonus.
 
@@ -47,7 +47,3 @@ What defines the Artillerist:
 - **Arcane Firearm** — free +1d8 to one damage roll per spell cast through the firearm
 - **Explosive Cannon** at Level 9 — escalates cannon output significantly
 - **Artillerist Spells** emphasize raw damage: Scorching Ray, Fireball, Conjure Barrage
-
----
-
-**[Artificer](Class-Artificer)**, [Alchemist](Subclass-Artificer-Alchemist), [Armorer](Subclass-Artificer-Armorer), [Artillerist](Subclass-Artificer-Artillerist), [Battle Smith](Subclass-Artificer-Battle-Smith)

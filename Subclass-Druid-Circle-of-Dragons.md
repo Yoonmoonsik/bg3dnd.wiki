@@ -1,4 +1,4 @@
-﻿## What Is the Circle of Dragons?
+## What Is the Circle of Dragons?
 
 The Circle of Dragons is a **Druid subclass** that replaces the standard Beast Wild Shape with a unique Dragon Shape. Draconic Lore at Level 3 grants Expertise in History. Dragon Shape lets you transform into a Medium dragon using a Wild Shape use, retaining your statistics and senses. Improved Dragon Shape at Level 6 makes your attacks magical and increases your AC by 1 while transformed. Draconic Magic at Level 10 allows you to cast prepared Druid spells while in Dragon Shape and increases your AC by 2.
 
@@ -39,7 +39,3 @@ The Circle of Dragons is the **dragon-form melee** Druid subclass. Dragon Shape 
 Draconic Lore's Expertise in History is a minor utility boost, but the real draw is the magical damage qualifier at Level 6 — Improved Dragon Shape makes all attacks bypass nonmagical resistance, which applies to many dungeon encounters. The +1 AC in dragon form improves durability in melee.
 
 Draconic Magic at Level 10 is the defining upgrade: you can now cast spells while in Dragon Shape. Standard Wild Shape prevents spellcasting, which means Druids normally choose between casting and transforming. Draconic Magic removes that tradeoff — you can stay in Dragon Shape for the AC and form bonuses while maintaining full spell access. Pair with Primal Order: Warden for Medium Armor base AC, then add the Level 10 +2 AC bonus in dragon form.
-
----
-
-**[Druid](Class-Druid)**, [Circle of Dragons](Subclass-Druid-Circle-of-Dragons), [Circle of Dreams](Subclass-Druid-Circle-of-Dreams), [Circle of the Land](Subclass-Druid-Circle-of-the-Land), [Circle of the Moon](Subclass-Druid-Circle-of-the-Moon), [Circle of the Sea](Subclass-Druid-Circle-of-the-Sea), [Circle of the Spores](Subclass-Druid-Circle-of-the-Spores), [Circle of the Stars](Subclass-Druid-Circle-of-the-Stars), [Circle of the Unbroken](Subclass-Druid-Circle-of-the-Unbroken)

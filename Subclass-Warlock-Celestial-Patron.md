@@ -1,4 +1,4 @@
-﻿## What Is the Celestial Patron?
+## What Is the Celestial Patron?
 
 The Celestial Patron is a **Warlock subclass** built around a pact with a powerful being from the Upper Planes — a solar, a ki-rin, a unicorn, or another radiant entity. Where other Warlocks wield darkness, necrotic energy, or eldritch horror, the Celestial Patron Warlock channels **healing light and radiant power**.
 
@@ -98,7 +98,3 @@ The Celestial Patron is a **radiant support Warlock** that brings healing and pr
 > *The Celestial Patron doesn't ask you to choose between dealing damage and supporting allies.*
 > *It gives you both — and a Bonus Action economy to use them at the same time.*
 > *Your patron is a being of light. You fight like it.*
-
----
-
-**[Warlock](Class-Warlock)**, [Archfey Patron](Subclass-Warlock-Archfey-Patron), [Celestial Patron](Subclass-Warlock-Celestial-Patron), [Fiend Patron](Subclass-Warlock-Fiend-Patron), [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron), [Hexblade Patron](Subclass-Warlock-Hexblade-Patron), [Undead Patron](Subclass-Warlock-Undead-Patron)

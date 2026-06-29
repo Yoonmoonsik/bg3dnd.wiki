@@ -1,4 +1,4 @@
-﻿## What Is the Oath of Glory?
+## What Is the Oath of Glory?
 
 The Oath of Glory is a **Paladin subclass** built around inspiring physical excellence and speed. Inspiring Glory at Level 3 lets you spend Channel Oath to distribute Temporary Hit Points among nearby creatures. Peerless Athlete grants Advantage on Athletics and Acrobatics checks and extended jump distance. The Oath of Glory Spells provide battle-support options. Aura of Alacrity at Level 7 increases your Speed by 10 feet and grants allies in range an equal bonus.
 
@@ -42,7 +42,3 @@ Peerless Athlete gives Advantage on all Athletics and Acrobatics checks — cove
 The Oath of Glory Spells are particularly strong. *Magic Weapon* scales any weapon attack into a +1/+2/+3 bonus — stacking with Paladin's already high attack modifier. *Haste* at Level 9 doubles speed and adds an extra attack action (the most powerful combat buff in the game). *Heroism* grants temporary HP equal to Charisma modifier every turn while concentrating.
 
 Aura of Alacrity at Level 7 provides a flat speed increase to every ally in range each turn — in practice, this makes the Glory Paladin the fastest melee combatant in the party while also speeding up everyone who stays nearby.
-
----
-
-**[Paladin](Class-Paladin)**, [Oath of the Ancients](Subclass-Paladin-Oath-of-the-Ancients), [Oath of the Crown](Subclass-Paladin-Oath-of-the-Crown), [Oath of Devotion](Subclass-Paladin-Oath-of-Devotion), [Oath of Glory](Subclass-Paladin-Oath-of-Glory), [Oath of the Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies), [Oath of Vengeance](Subclass-Paladin-Oath-of-Vengeance), [Oathbreaker](Subclass-Paladin-Oathbreaker)

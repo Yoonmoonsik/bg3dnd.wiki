@@ -1,4 +1,4 @@
-﻿## What Is the Astral Domain?
+## What Is the Astral Domain?
 
 The Astral Domain is a **completely original Cleric subclass** — not found in any official D&D sourcebook. It was designed from scratch for this mod, built around one concept: **control of space itself**. Where other Domains give you fire, death, trickery, or war, the Astral Domain gives you the ability to reshape the battlefield through force, displacement, and planar manipulation.
 
@@ -99,7 +99,3 @@ The Astral Domain is a **spatial controller** that treats the battlefield as a r
 5. **Wall of Stone** at Level 9 — permanently reshape the physical battlefield; create corridors, seal exits, split enemy formations
 
 >  **Note:** The Astral Domain is an **original creation** exclusive to this mod — it does not exist in any official D&D sourcebook. It was designed and implemented by Yoonmoonsik as a unique addition to the Cleric class.
-
----
-
-**[Cleric](Class-Cleric)**, [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain), [Astral Domain](Subclass-Cleric-Astral-Domain), [Death Domain](Subclass-Cleric-Death-Domain), [Grave Domain](Subclass-Cleric-Grave-Domain), [Knowledge Domain](Subclass-Cleric-Knowledge-Domain), [Life Domain](Subclass-Cleric-Life-Domain), [Light Domain](Subclass-Cleric-Light-Domain), [Mind Domain](Subclass-Cleric-Mind-Domain), [Nature Domain](Subclass-Cleric-Nature-Domain), [Tempest Domain](Subclass-Cleric-Tempest-Domain), [Trickery Domain](Subclass-Cleric-Trickery-Domain), [War Domain](Subclass-Cleric-War-Domain)

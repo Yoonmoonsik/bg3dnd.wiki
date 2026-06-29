@@ -1,4 +1,4 @@
-﻿## What Is the Oath of the Crown?
+## What Is the Oath of the Crown?
 
 The Oath of the Crown is a **Paladin subclass** dedicated to civilization, law, and protecting society. Champion Challenge at Level 3 uses Channel Oath to force nearby enemies to make a Wisdom save or be forced to stay and fight you. Turn the Tide uses Channel Oath to heal severely injured creatures. The Crown Spell list provides utility and defensive options. Aura of Courage is strengthened by the Level 7 subclass feature.
 
@@ -41,7 +41,3 @@ Turn the Tide is an emergency heal: Charisma modifier + 1d6 HP to each creature 
 Divine Allegiance at Level 7 is a high-risk defensive reaction: redirect any damage taken by a creature within 5 feet to yourself. With heavy armor, high HP, and Aura of Protection bonuses on your own saves, you're better equipped to take damage than most allies. However, the damage is unmitigated — this is a true sacrifice mechanic, not a damage reduction.
 
 *Compelled Duel* (always prepared) is the canonical Paladin control spell: force one creature to fight you or have Disadvantage on attacks against others, while preventing you from moving away. Pairs with Champion Challenge for complete zone lock.
-
----
-
-**[Paladin](Class-Paladin)**, [Oath of the Ancients](Subclass-Paladin-Oath-of-the-Ancients), [Oath of the Crown](Subclass-Paladin-Oath-of-the-Crown), [Oath of Devotion](Subclass-Paladin-Oath-of-Devotion), [Oath of Glory](Subclass-Paladin-Oath-of-Glory), [Oath of the Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies), [Oath of Vengeance](Subclass-Paladin-Oath-of-Vengeance), [Oathbreaker](Subclass-Paladin-Oathbreaker)

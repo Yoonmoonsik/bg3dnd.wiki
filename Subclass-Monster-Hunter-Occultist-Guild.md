@@ -1,4 +1,4 @@
-﻿## What Is the Occultist Guild?
+## What Is the Occultist Guild?
 
 The Occultist Guild is a **Monster Hunter subclass** that specializes in hunting spellcasters. At Level 3, it gains limited arcane spellcasting alongside **Arcane Interference** — extending Studied Response to trigger on spellcasts, not just attacks. Mage Hunter at Level 7 grants Advantage on all spell saves and forces Disadvantage on Concentration saves when you deal damage. Occult Knowledge at Level 10 expands your spell list from the Cleric, Druid, or Wizard pools.
 
@@ -40,7 +40,3 @@ You learn two spells of your choice. These spells can come from the Cleric, Drui
 The Occultist Guild is the **anti-caster specialist** of the three guilds. Arcane Interference is the defining feature — it extends Studied Response beyond physical attacks to cover all spellcasting. Any spellcaster within 60 feet who tries to cast now triggers your Reaction counter before the spell resolves. Combined with Mage Hunter's Concentration Disadvantage, a single melee or ranged hit from an Occultist can both interrupt the current spell and threaten the enemy caster's next one.
 
 Mage Hunter at Level 7 also gives personal resilience: Advantage on all spell saving throws means the Occultist is the most durable monster hunter against magical enemies. The limited spellcasting (Intelligence-based, Abjuration/Evocation focused) provides utility and defense while staying true to the martial identity.
-
----
-
-**[Monster Hunter](Class-Monster-Hunter)**, [Carver Guild](Subclass-Monster-Hunter-Carver-Guild), [Devourer Guild](Subclass-Monster-Hunter-Devourer-Guild), [Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild)

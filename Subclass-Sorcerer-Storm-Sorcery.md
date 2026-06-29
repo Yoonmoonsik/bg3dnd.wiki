@@ -1,4 +1,4 @@
-﻿## What Is the Storm Sorcery?
+## What Is the Storm Sorcery?
 
 The Storm Sorcery is a **Sorcerer subclass** whose magic was born from elemental air and lightning. Tempestuous Magic at Level 3 lets you fly 10 feet as a free Bonus Action movement after casting a spell, triggering without provoking Opportunity Attacks. Heart of the Storm at Level 6 grants Resistance to Lightning and Thunder damage and deals automatic Lightning or Thunder damage to nearby creatures when you cast a spell of Level 1 or higher that deals that damage type. Storm's Fury at Level 11 retaliates against melee attackers with Lightning damage and a forced push.
 
@@ -36,7 +36,3 @@ Heart of the Storm at Level 6 deals half your Sorcerer level in Lightning or Thu
 Resistance to both Lightning and Thunder from Heart of the Storm covers the two most common storm-environment damage types and many enemy spell types.
 
 Storm's Fury at Level 11 turns every incoming melee attack into a potential Strength save or 20-foot push. Against melee-focused enemies, this creates a feedback loop: they approach to attack, get dealt Sorcerer-level Lightning damage and pushed back 20 feet. Combined with Tempestuous Magic (reposition after cast), the Storm Sorcerer maintains extreme positional control.
-
----
-
-**[Sorcerer](Class-Sorcerer)**, [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery), [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery), [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery), [Shadow Magic](Subclass-Sorcerer-Shadow-Magic), [Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery), [Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery), [Wild Magic Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery)

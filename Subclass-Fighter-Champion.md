@@ -1,4 +1,4 @@
-﻿## What Is the Champion?
+## What Is the Champion?
 
 The Champion is a **Fighter subclass** built around critical hits and athletic excellence. Improved Critical at Level 3 expands the critical hit range from 20 to 19-20. Remarkable Athlete adds Advantage on Initiative and Athletics checks, plus an additional effect on critical hits. Additional Fighting Style at Level 7 grants a second Fighting Style from the Fighter list. Heroic Warrior at Level 10 grants a new Heroic Inspiration at the start of each turn, ensuring consistent access to the d20 reroll mechanic.
 
@@ -43,7 +43,3 @@ Remarkable Athlete at Level 3 also adds Initiative Advantage — pairing with th
 Heroic Warrior at Level 10 gives Heroic Inspiration every turn. Heroic Inspiration allows a d20 reroll once, making every turn's roll safe to commit to. Since it refreshes at the start of the turn, it's always available as long as you start without one — which means you'll use it every turn you can.
 
 Additional Fighting Style at Level 7 doubles the passive bonuses from the Fighting Style system. Common picks: Defense (+1 AC while armored) or Protection (Reaction shield for nearby allies).
-
----
-
-**[Fighter](Class-Fighter)**, [Arcane Archer](Subclass-Fighter-Arcane-Archer), [Banneret](Subclass-Fighter-Banneret), [Battle Master](Subclass-Fighter-Battle-Master), [Cavalier](Subclass-Fighter-Cavalier), [Champion](Subclass-Fighter-Champion), [Eldritch Knight](Subclass-Fighter-Eldritch-Knight), [Psi Warrior](Subclass-Fighter-Psi-Warrior), [Rune Knight](Subclass-Fighter-Rune-Knight), [Viking](Subclass-Fighter-Viking)

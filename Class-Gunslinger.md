@@ -1,4 +1,4 @@
-﻿## Subclasses
+## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity beyond raw marksmanship.
 
@@ -136,7 +136,3 @@ Subclass defines the secondary identity:
 - **High Roller** — variance amplifier; Liar's Dice doubles damage on a d20 roll of 10+, Risky Business regenerates Risk Dice from Disadvantage attacks
 - **Spellslinger** — INT-based Wizard spell access layered on the martial chassis; Spellshot swaps one attack per turn for a cantrip
 - **White Hat** — party protector; Lay Down the Law fires a ranged Reaction attack when an ally is hit, granting TempHP equal to the Risk Die roll
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

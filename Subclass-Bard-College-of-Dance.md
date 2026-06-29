@@ -1,4 +1,4 @@
-﻿## What Is the College of Dance?
+## What Is the College of Dance?
 
 The College of Dance is a **Bard subclass** that channels music into movement — replacing the need for armor with an unarmored AC formula using Dexterity and Charisma, and using Bardic Inspiration to fuel powerful unarmed strikes. Inspiring Movement at Level 6 lets you and an ally both move as a Reaction, and Tandem Footwork boosts allies' Initiative through coordinated encouragement.
 
@@ -40,7 +40,3 @@ You can expend one use of your Bardic Inspiration to encourage allies within 30 
 The College of Dance is the **mobile melee Bard**. Dazzling Footwork at Level 3 creates a complete unarmored identity — using 10+Dex+Cha as AC means a Bard with 18 Dex and 18 Cha has AC 18 without any armor investment. Agile Strikes and Bardic Damage turn Bardic Inspiration into an unarmed attack trigger — whenever you spend Inspiration for any purpose, you also punch something. The damage uses your Bardic die (d6 → d8 → d10) plus Dex, scaling well.
 
 Extra Attack at Level 6 gives the Dance Bard two attacks plus Agile Strikes, creating a hybrid casting-and-melee turn structure. Inspiring Movement turns movement into a group benefit: spend one Inspiration die to move you and an ally simultaneously without Opportunity Attacks.
-
----
-
-**[Bard](Class-Bard)**, [College of Dance](Subclass-Bard-College-of-Dance), [College of Glamour](Subclass-Bard-College-of-Glamour), [College of Lore](Subclass-Bard-College-of-Lore), [College of Moon](Subclass-Bard-College-of-Moon), [College of Swords](Subclass-Bard-College-of-Swords), [College of Valor](Subclass-Bard-College-of-Valor)

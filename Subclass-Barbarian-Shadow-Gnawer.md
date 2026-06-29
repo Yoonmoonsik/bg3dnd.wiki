@@ -1,4 +1,4 @@
-﻿## What Is the Shadow Gnawer?
+## What Is the Shadow Gnawer?
 
 The Shadow Gnawer is a **Barbarian subclass** that channels Rage into shadow and darkness. Where other Paths hit harder or heal, the Shadow Gnawer controls the battlefield through obscurement — Shadow Smoke blinds everything in a 10-foot radius during Rage, Creeping Fog teleports you up to 30 feet as an Action, and Consume Darkness heals you from dim light or darkness as a Bonus Action while Raging.
 
@@ -36,7 +36,3 @@ While raging, you can feed on the shadows around you to restore your vitality. W
 The Shadow Gnawer is the **battlefield control** Barbarian. Shadow Smoke at Level 3 creates a moving Blinded zone centered on you — any enemy that enters or stays in melee range is Blinded, which means they attack with Disadvantage and targets have Advantage against them. Combined with Reckless Attack giving you Advantage offensively, the Blinded zone inverts the usual Reckless trade-off: you have Advantage against everything near you, and they have Disadvantage against you.
 
 Creeping Fog at Level 6 gives the Barbarian something they usually lack: mobility without provoking Opportunity Attacks. Teleport 30 feet, attack, then Shadow Smoke follows you to the new position. Consume Darkness at Level 10 provides sustain — if you're fighting in dim light or darkness (which Shadow Smoke naturally creates around you), you heal every Bonus Action while Raging.
-
----
-
-**[Barbarian](Class-Barbarian)**, [Berserker](Subclass-Barbarian-Berserker), [Shadow Gnawer](Subclass-Barbarian-Shadow-Gnawer), [World Tree](Subclass-Barbarian-World-Tree), [Zealot](Subclass-Barbarian-Zealot)

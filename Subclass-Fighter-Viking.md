@@ -1,4 +1,4 @@
-﻿## What Is the Viking?
+## What Is the Viking?
 
 The Viking is a **Fighter subclass** built around northern resilience, momentum, and the mastery of axes, swords, and spears. Seaborne at Level 3 grants Advantage on Strength and Dexterity saves against being moved, pushed, or knocked prone. Viking Weapon Mastery adds Proficiency Bonus to damage rolls with Battleaxe, Longsword, or Spear when you have Mastery with those weapons. Savage Charge at Level 7 adds a Bonus Action Dash after a single melee attack hit. Call of the Northlands at Level 10 grants Cold Resistance and Advantage against Dragons, Giants, and Large-or-bigger creatures.
 
@@ -39,7 +39,3 @@ Seaborne provides defensive stability — Advantage on forced movement saves pre
 Savage Charge at Level 7 extends your mobility after a successful hit: attack once as your Attack action, then Dash without Opportunity Attacks as a Bonus Action. This turns every melee hit into an effective repositioning — you can close distance, hit, then move to a better tactical position or disengage from dangerous melee.
 
 Call of the Northlands at Level 10 is the defining combat specialty: Advantage against Dragons, Giants, and Large+ creatures. In the late game, these are precisely the enemies the Fighter needs to challenge most — bosses and powerful monsters are frequently Large or bigger. Cold Resistance adds passive survivability in the same thematic niche.
-
----
-
-**[Fighter](Class-Fighter)**, [Arcane Archer](Subclass-Fighter-Arcane-Archer), [Banneret](Subclass-Fighter-Banneret), [Battle Master](Subclass-Fighter-Battle-Master), [Cavalier](Subclass-Fighter-Cavalier), [Champion](Subclass-Fighter-Champion), [Eldritch Knight](Subclass-Fighter-Eldritch-Knight), [Psi Warrior](Subclass-Fighter-Psi-Warrior), [Rune Knight](Subclass-Fighter-Rune-Knight), [Viking](Subclass-Fighter-Viking)

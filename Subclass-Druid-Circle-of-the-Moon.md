@@ -1,4 +1,4 @@
-﻿## What Is the Circle of the Moon?
+## What Is the Circle of the Moon?
 
 The Circle of the Moon is a **Druid subclass** built around maximizing Wild Shape survivability and mobility. Circle Forms at Level 3 triples the Temporary Hit Points you gain when entering Wild Shape — turning every transformation into a massive HP buffer. Improved Circle Forms at Level 6 adds your Wisdom modifier to Constitution saving throws while transformed. Moonlight Step at Level 10 grants Wisdom-modifier-per-Long-Rest teleportation as a Bonus Action.
 
@@ -40,7 +40,3 @@ Improved Circle Forms at Level 6 adds Wisdom-to-Constitution saves while transfo
 Moonlight Step at Level 10 adds positioning utility: teleport as a Bonus Action up to Wisdom-modifier times per Long Rest. With a 20 Wisdom (+5 modifier), that's 5 teleports. Useful for repositioning in and out of melee, jumping gaps, or escaping grapples.
 
 Pair with Primal Order: Warden for Medium Armor access. In human form the Warden Moon Druid has solid AC; in Wild Shape the Circle Forms Temp HP absorbs the rest.
-
----
-
-**[Druid](Class-Druid)**, [Circle of Dragons](Subclass-Druid-Circle-of-Dragons), [Circle of Dreams](Subclass-Druid-Circle-of-Dreams), [Circle of the Land](Subclass-Druid-Circle-of-the-Land), [Circle of the Moon](Subclass-Druid-Circle-of-the-Moon), [Circle of the Sea](Subclass-Druid-Circle-of-the-Sea), [Circle of the Spores](Subclass-Druid-Circle-of-the-Spores), [Circle of the Stars](Subclass-Druid-Circle-of-the-Stars), [Circle of the Unbroken](Subclass-Druid-Circle-of-the-Unbroken)

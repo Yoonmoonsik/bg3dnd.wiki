@@ -1,4 +1,4 @@
-﻿## Subclasses
+## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines how your Bardic Inspiration works and what secondary role you fill.
 
@@ -100,7 +100,3 @@ College selection defines the secondary identity:
 - **Moon** — primal-themed; Moon's Inspiration pairs inspiration use with teleportation and healing
 - **Swords** — melee Bard with Blade Flourish maneuvers; Extra Attack at Level 6
 - **Valor** — martial Bard with full weapon and armor access; War Magic swaps attacks for cantrips
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

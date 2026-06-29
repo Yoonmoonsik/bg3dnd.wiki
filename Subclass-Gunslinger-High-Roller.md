@@ -1,4 +1,4 @@
-﻿## What Is the High Roller?
+## What Is the High Roller?
 
 The High Roller is a **Gunslinger subclass** built around fortune, bluffing, and calculated chaos. A gambler, a risk-taker, a manipulator of luck itself — the High Roller doesn't just fight, they **play the odds**. Whether at the card table or the battlefield, they always have one more trick up their sleeve.
 
@@ -58,7 +58,3 @@ The High Roller is a **variance-embracing striker** that turns the base Gunsling
 4. **Poker Face** — social toolkit that earns its keep outside of combat
 
 > *Other Gunslingers spend Risk Dice carefully. The High Roller spends them fast, earns them back, and doubles down every time the odds are even close to fair.*
-
----
-
-**[Gunslinger](Class-Gunslinger)**, [High Roller](Subclass-Gunslinger-High-Roller), [Spellslinger](Subclass-Gunslinger-Spellslinger), [White Hat](Subclass-Gunslinger-White-Hat)

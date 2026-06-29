@@ -1,4 +1,4 @@
-﻿## Available Languages
+## Available Languages
 
 | LANGUAGE | STATUS | TYPE |
 | :--- | :--- | :--- |
@@ -53,7 +53,3 @@ The Spanish localization covers both **Castilian Spanish** and **Latin American 
 - **Chinese Patch:** https://mod.io/g/baldursgate3/m/dnd-phb-2024-all-in-one-chs
 
 *For questions, bug reports, or compatibility issues, use the Comments section on mod.io or open an Issue on GitHub.*
-
----
-
-← [[Spells]], ←←← [[Home]] →→→

@@ -1,4 +1,4 @@
-﻿## What Is the Evoker?
+## What Is the Evoker?
 
 The Evoker is a **Wizard subclass** built around raw Evocation damage maximization. Potent Cantrip at Level 3 ensures cantrip misses and saves still deal half damage — eliminating the total-miss scenario. Sculpt Spells at Level 6 protects chosen creatures in AOE Evocation spells, allowing allies to automatically succeed on saves and take no damage. Empowered Evocation at Level 10 adds Intelligence modifier to the damage rolls of all Evocation spells.
 
@@ -36,7 +36,3 @@ This transforms AOE Evocation into a targeted-damage tool: you hit every enemy i
 Potent Cantrip at Level 3 eliminates the "wasted action" problem: Fire Bolt misses don't result in zero damage. Half cantrip damage on a miss is a meaningful consolation — Fire Bolt (2d10 at Level 9) dealing 5-10 on a miss rather than zero.
 
 Empowered Evocation at Level 10 adds Intelligence modifier to one Evocation damage roll per cast. At 20 Intelligence (+5), every Fireball, Lightning Bolt, or Ice Storm gets +5 damage. This stacks with the Empowered Metamagic option (Sorcerer), making multiclass Sorcerer/Wizard Evokers particularly efficient.
-
----
-
-**[Wizard](Class-Wizard)**, [Abjurer](Subclass-Wizard-Abjurer), [Bladesinger](Subclass-Wizard-Bladesinger), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Transmuter](Subclass-Wizard-Transmuter)

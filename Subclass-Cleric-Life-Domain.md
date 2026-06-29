@@ -1,4 +1,4 @@
-﻿## What Is the Life Domain?
+## What Is the Life Domain?
 
 The Life Domain is the **definitive healing Cleric subclass** — rebuilt for the 2024 PHB with a complete mechanical identity from Level 1. It is the subclass that makes healing worth investing in, that makes every spell slot spent on restoration feel like it actually did something, and that makes the Cleric the most reliable life insurance policy any party can have.
 
@@ -94,7 +94,3 @@ The Life Domain is a **dedicated healer** that makes every healing action return
 4. **Blessed Healer** — stay alive by keeping others alive; the more you heal, the longer you last
 5. **Revivify** at Level 5 — always prepared, always available; no ally needs to stay dead
 6. **Greater Restoration + Mass Cure Wounds** at Level 9 — your entire Domain spell list frees up prepared slots for damage and control
-
----
-
-**[Cleric](Class-Cleric)**, [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain), [Astral Domain](Subclass-Cleric-Astral-Domain), [Death Domain](Subclass-Cleric-Death-Domain), [Grave Domain](Subclass-Cleric-Grave-Domain), [Knowledge Domain](Subclass-Cleric-Knowledge-Domain), [Life Domain](Subclass-Cleric-Life-Domain), [Light Domain](Subclass-Cleric-Light-Domain), [Mind Domain](Subclass-Cleric-Mind-Domain), [Nature Domain](Subclass-Cleric-Nature-Domain), [Tempest Domain](Subclass-Cleric-Tempest-Domain), [Trickery Domain](Subclass-Cleric-Trickery-Domain), [War Domain](Subclass-Cleric-War-Domain)

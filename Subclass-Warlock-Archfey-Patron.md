@@ -1,4 +1,4 @@
-﻿## What Is the Archfey Patron?
+## What Is the Archfey Patron?
 
 The Archfey Patron is a **Warlock subclass** built around a pact with a powerful being from the Feywild — a Summer Queen, an Archdruid of the Green, or another ancient fey entity that bends reality through charm, fear, and the beauty of terrible things.
 
@@ -145,7 +145,3 @@ The Archfey Patron is a **mobile controller** that fights through positioning, c
 > *It fights everywhere — and nowhere — at once.*
 > *Your patron gave you the ability to be somewhere else at a moment's notice.*
 > *Use it. Constantly.*
-
----
-
-**[Warlock](Class-Warlock)**, [Archfey Patron](Subclass-Warlock-Archfey-Patron), [Celestial Patron](Subclass-Warlock-Celestial-Patron), [Fiend Patron](Subclass-Warlock-Fiend-Patron), [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron), [Hexblade Patron](Subclass-Warlock-Hexblade-Patron), [Undead Patron](Subclass-Warlock-Undead-Patron)

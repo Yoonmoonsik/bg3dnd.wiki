@@ -1,4 +1,4 @@
-﻿## What Is the Assassin?
+## What Is the Assassin?
 
 The Assassin is a **Rogue subclass** built around Initiative, ambush, and disguise. Assassinate at Level 3 grants two simultaneous benefits: Advantage on Initiative rolls (+5 Initiative bonus) and massive bonus damage on the first round against creatures that haven't acted yet. Assassin's Tools provides Disguise Self and a Poisoner's Kit. Roving Aim at Level 9 removes the movement restriction from Steady Aim — you can have Advantage on your attack and still move freely.
 
@@ -38,7 +38,3 @@ The Turn 1 sequence: Act first (Advantage + Initiative bonus) → Hidden from se
 Roving Aim at Level 9 removes the last downside of the Assassin's core toolkit. Steady Aim normally pins you in place — valuable for guaranteed Advantage, but creates an obvious kill target. Roving Aim lets you use Steady Aim, take the attack, and still move to cover using Cunning Action: Dash or Disengage.
 
 Assassin's Tools supports non-combat applications: Disguise Self for infiltration, Poisoner's Kit for coating weapons with contact poison before encounters.
-
----
-
-**[Rogue](Class-Rogue)**, [Arcane Trickster](Subclass-Rogue-Arcane-Trickster), [Assassin](Subclass-Rogue-Assassin), [Highway Rider](Subclass-Rogue-Highway-Rider), [Scion of the Three](Subclass-Rogue-Scion-of-the-Three), [Soulknife](Subclass-Rogue-Soulknife), [Swashbuckler](Subclass-Rogue-Swashbuckler), [Thief](Subclass-Rogue-Thief)

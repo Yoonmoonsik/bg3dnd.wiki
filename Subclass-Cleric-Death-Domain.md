@@ -1,4 +1,4 @@
-﻿## What Is the Death Domain?
+## What Is the Death Domain?
 
 The Death Domain is a **Cleric subclass** dedicated to the power and inevitability of death — not undeath, but the final journey itself. At Level 3, Reaper extends Necromancy cantrips to two targets simultaneously, and Touch of Death deals extra Necrotic damage to a nearby creature when one of your spells kills. Inescapable Destruction at Level 6 makes your Necrotic damage bypass resistance entirely.
 
@@ -37,7 +37,3 @@ Your ability to channel the power of death makes Necrotic damage more potent. Ne
 The Death Domain is the **necromantic offensive** Cleric subclass. Reaper at Level 3 doubles the coverage of Necromancy cantrips like *Toll the Dead* — both targets save independently, meaning the damage applies twice from one action. Touch of Death punishes kills with a free Necrotic burst on a nearby enemy, turning enemy deaths into chain damage.
 
 Inescapable Destruction at Level 6 removes the ceiling on Necrotic damage against resistant creatures — monsters with Necrotic resistance (many undead, devils, and death-adjacent creatures) take full damage from your spells. Combined with *Blight* at Level 9 (4d6 direct damage Necrotic) and *Vampiric Touch* at Level 7 (self-healing Necrotic melee), the Death Domain Cleric functions as a sustained Necrotic damage dealer while maintaining the Cleric's spell support role.
-
----
-
-**[Cleric](Class-Cleric)**, [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain), [Astral Domain](Subclass-Cleric-Astral-Domain), [Death Domain](Subclass-Cleric-Death-Domain), [Grave Domain](Subclass-Cleric-Grave-Domain), [Knowledge Domain](Subclass-Cleric-Knowledge-Domain), [Life Domain](Subclass-Cleric-Life-Domain), [Light Domain](Subclass-Cleric-Light-Domain), [Mind Domain](Subclass-Cleric-Mind-Domain), [Nature Domain](Subclass-Cleric-Nature-Domain), [Tempest Domain](Subclass-Cleric-Tempest-Domain), [Trickery Domain](Subclass-Cleric-Trickery-Domain), [War Domain](Subclass-Cleric-War-Domain)

@@ -1,4 +1,4 @@
-﻿## What Is the Scion of the Three?
+## What Is the Scion of the Three?
 
 The Scion of the Three is a **Rogue subclass** dedicated to one of the Dead Three gods of death: Bane, Bhaal, or Myrkul. Bloodthirst at Level 3 provides a Reaction teleport and attack when a nearby creature becomes Bloodied. Dread Allegiance grants resistance to a specific damage type and a matching cantrip based on your chosen deity, using Intelligence as the spellcasting ability. Strike Fear at Level 9 unlocks a Cunning Strike: Terrify option and grants Advantage on attacks against Frightened targets.
 
@@ -41,7 +41,3 @@ This creates a synergy loop: deal Sneak Attack damage → target becomes Bloodie
 Dread Allegiance lets you choose your defensive and utility identity at Level 3. Bhaal (Poison Resistance + Blade Ward) leans defensive. Myrkul (Necrotic Resistance + Chill Touch) is more offensive — Chill Touch prevents healing and applies Necrotic damage. Bane (Psychic Resistance + Minor Illusion) leans utility.
 
 Strike Fear at Level 9 creates a persistent Frightened control loop. Apply Terrify with Cunning Strike → target is Frightened (Disadvantage on attacks, can't move toward you) → Advantage on all your attacks against them. Combined with Bloodthirst (Reaction attack) and the Frightened Advantage, the Level 9 Scion delivers reliable damage without Cunning Action Hide.
-
----
-
-**[Rogue](Class-Rogue)**, [Arcane Trickster](Subclass-Rogue-Arcane-Trickster), [Assassin](Subclass-Rogue-Assassin), [Highway Rider](Subclass-Rogue-Highway-Rider), [Scion of the Three](Subclass-Rogue-Scion-of-the-Three), [Soulknife](Subclass-Rogue-Soulknife), [Swashbuckler](Subclass-Rogue-Swashbuckler), [Thief](Subclass-Rogue-Thief)

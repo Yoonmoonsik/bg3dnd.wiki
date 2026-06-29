@@ -1,4 +1,4 @@
-﻿## What Is the Way of Mercy?
+## What Is the Way of Mercy?
 
 The Way of Mercy is a **Monk subclass** built around duality — the same Ki that drives your strikes into enemies can be redirected to restore allies. The Mercy Monk is a **support-striker hybrid** that deals necrotic damage with every unarmed hit through Hand of Harm, heals with Hand of Healing at the same cost, and at Level 11 gains a full Flurry of Healing and Harm that turns a single Bonus Action into a triage + damage sequence.
 
@@ -78,7 +78,3 @@ The Way of Mercy is a **Ki-economy hybrid** that gives you genuine flexibility e
 3. **Flurry of Blows** — 2-3 unarmed strikes as Bonus Action
 4. **Hand of Healing** — when allies need it, spend 1 Ki to heal + cleanse conditions
 5. **Flurry of Healing and Harm** — once per Long Rest, triage multiple allies or devastate clustered enemies
-
----
-
-**[Monk](Class-Monk)**, [Way of Mercy](Subclass-Monk-Way-of-Mercy), [Way of the Four Elements](Subclass-Monk-Way-of-the-Four-Elements), [Way of the Kensei](Subclass-Monk-Way-of-the-Kensei), [Way of the Open Hand](Subclass-Monk-Way-of-the-Open-Hand)

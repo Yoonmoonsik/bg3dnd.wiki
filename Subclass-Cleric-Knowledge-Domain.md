@@ -1,4 +1,4 @@
-﻿## What Is the Knowledge Domain?
+## What Is the Knowledge Domain?
 
 The Knowledge Domain is a **Cleric subclass** built around the divine gift of understanding — the ability to read minds, unravel secrets, and turn information into power. Where other Domains give Clerics weapons of destruction or shields of protection, the Knowledge Domain gives you something more dangerous: **clarity**.
 
@@ -81,7 +81,3 @@ The Knowledge Domain is a **psychic controller and skill powerhouse** that rewar
 3. **Mid-combat** — Mind Spike to track invisible or hiding targets; Synaptic Static at Level 9 to impair an entire cluster's concentration and action quality
 4. **Channel Divinity** — Unfettered Mind to charm a priority target and extract information or remove them from the fight entirely
 5. **Late game** — Dominate Person as an always-prepared option makes any humanoid a potential asset rather than a threat
-
----
-
-**[Cleric](Class-Cleric)**, [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain), [Astral Domain](Subclass-Cleric-Astral-Domain), [Death Domain](Subclass-Cleric-Death-Domain), [Grave Domain](Subclass-Cleric-Grave-Domain), [Knowledge Domain](Subclass-Cleric-Knowledge-Domain), [Life Domain](Subclass-Cleric-Life-Domain), [Light Domain](Subclass-Cleric-Light-Domain), [Mind Domain](Subclass-Cleric-Mind-Domain), [Nature Domain](Subclass-Cleric-Nature-Domain), [Tempest Domain](Subclass-Cleric-Tempest-Domain), [Trickery Domain](Subclass-Cleric-Trickery-Domain), [War Domain](Subclass-Cleric-War-Domain)

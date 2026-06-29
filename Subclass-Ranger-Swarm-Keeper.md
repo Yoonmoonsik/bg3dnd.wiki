@@ -1,4 +1,4 @@
-﻿## What Is the Swarm Keeper?
+## What Is the Swarm Keeper?
 
 The Swarm Keeper is a **Ranger subclass** built around a magical swarm of creatures that surrounds you at all times. Gathered Swarm at Level 3 triggers on weapon hits — forcing the target to move, knocking them Prone, or granting you movement. Writhing Tide at Level 7 lets you temporarily fly by riding the swarm. Mighty Swarm at Level 11 upgrades Gathered Swarm's damage and adds Restrained as an option.
 
@@ -51,7 +51,3 @@ The Prone option at Level 3 costs 1d6 extra damage + Strength save or Prone: a g
 Writhing Tide at Level 7 gives flying on demand for a full turn — useful for reaching elevated enemies, escaping melee, or attacking over obstacles. It uses Proficiency Bonus, so 3 uses at Level 7 (PB +3) scaling to 4 at Level 9.
 
 Mighty Swarm at Level 11 upgrades all three options: more damage, auto-Prone on moved targets, and Restrained as a new condition on failed saves. Restrained reduces Speed to 0, imposes Disadvantage on attack rolls, and gives Advantage on attack rolls against the target — making it one of the strongest control conditions in the game.
-
----
-
-**[Ranger](Class-Ranger)**, [Beast Master](Subclass-Ranger-Beast-Master), [Fey Wanderer](Subclass-Ranger-Fey-Wanderer), [Gloom Stalker](Subclass-Ranger-Gloom-Stalker), [Hollow Warden](Subclass-Ranger-Hollow-Warden), [Hunter](Subclass-Ranger-Hunter), [Swarm Keeper](Subclass-Ranger-Swarm-Keeper), [Winter Walker](Subclass-Ranger-Winter-Walker)

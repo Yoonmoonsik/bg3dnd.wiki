@@ -1,4 +1,4 @@
-﻿## What Is the Oath of Devotion?
+## What Is the Oath of Devotion?
 
 The Oath of Devotion is the **archetypal Paladin subclass** — the lawful good holy warrior. Sacred Weapon at Level 3 uses Channel Oath to add Charisma modifier to attack rolls with a chosen weapon and cause it to emit bright light. The Oath of Devotion Spells provide protective and smiting options. Aura of Devotion at Level 7 makes you and nearby allies immune to the Charmed condition.
 
@@ -40,7 +40,3 @@ Since Sacred Weapon uses a Channel Oath use (Short Rest recharge), you can activ
 Aura of Devotion at Level 7 provides blanket Charmed immunity. Charmed is one of the most debilitating conditions (prevents attacking the Charmer, can't benefit from Aura of Courage when Charmed by the enemy). Immunity in a 10-foot radius means the Devotion Paladin serves as a safe anchor point against mass-charm effects like *Dominate Person* AOE variants.
 
 The Oath Spells cover utility and protection: *Shield of Faith* (+2 AC Concentration), *Aid* (increases HP maximum for three creatures), *Beacon of Hope* (grants Advantage on Wisdom saves + death saves), and *Freedom of Movement* (immunity to difficult terrain and slowing effects). These provide flexible battlefield support without relying on nova burst damage.
-
----
-
-**[Paladin](Class-Paladin)**, [Oath of the Ancients](Subclass-Paladin-Oath-of-the-Ancients), [Oath of the Crown](Subclass-Paladin-Oath-of-the-Crown), [Oath of Devotion](Subclass-Paladin-Oath-of-Devotion), [Oath of Glory](Subclass-Paladin-Oath-of-Glory), [Oath of the Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies), [Oath of Vengeance](Subclass-Paladin-Oath-of-Vengeance), [Oathbreaker](Subclass-Paladin-Oathbreaker)

@@ -1,4 +1,4 @@
-﻿## What Is the Undead Patron?
+## What Is the Undead Patron?
 
 The Undead Patron is a **Warlock subclass** built around a pact with an ancient undead entity — a lich, a vampire, or another being that has transcended mortality. These patrons share their profane knowledge of death, fear, and necrotic power with those who serve their will among the living.
 
@@ -84,7 +84,3 @@ The Undead Patron is a **Charisma-based control and necrotic striker** that beco
 - At Level 10, you absorb necrotic damage entirely — enemy Warlocks, necromancers, and undead deal zero damage of their primary type to you
 
 > *Fear up. Resistance down. Death floors raised. And at the end of it all, immunity to the thing that should have killed you.*
-
----
-
-**[Warlock](Class-Warlock)**, [Archfey Patron](Subclass-Warlock-Archfey-Patron), [Celestial Patron](Subclass-Warlock-Celestial-Patron), [Fiend Patron](Subclass-Warlock-Fiend-Patron), [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron), [Hexblade Patron](Subclass-Warlock-Hexblade-Patron), [Undead Patron](Subclass-Warlock-Undead-Patron)

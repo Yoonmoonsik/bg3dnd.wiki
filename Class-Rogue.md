@@ -1,4 +1,4 @@
-﻿## Subclasses
+## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines your criminal specialty.
 
@@ -98,7 +98,3 @@ Subclass defines the secondary identity:
 - **Swashbuckler** — Charisma-based solo combatant; Sneak Attack without Advantage or ally adjacency
 - **Scion of the Three** — Intelligence-based death god affiliation; Frightened synergy
 - **Highway Rider** — Firearms + mounted combat; Intelligence-based steed and ranged dominance
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

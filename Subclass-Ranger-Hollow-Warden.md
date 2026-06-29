@@ -1,4 +1,4 @@
-﻿## What Is the Hollow Warden?
+## What Is the Hollow Warden?
 
 The Hollow Warden is a **Ranger subclass** that draws power from ancient eldritch horrors of the wild. Wrath of the Wild at Level 3 allows you to expend a Favored Enemy use to transform into a ghastly form — sprouting unnatural growths like bloody antlers or putrid fangs — for 1 minute. Hungering Might at Level 7 adds Wisdom modifier to Constitution saves and triggers a Hungering Might status when you take damage while Blooded in Wrath form. Rot and Violence at Level 11 adds Wisdom modifier damage to weapon attacks against Frightened targets and spreads a Menacing Aura on applying Frightened.
 
@@ -45,7 +45,3 @@ The Hollow Warden spell list leans into smite and summon territory: Wrathful Smi
 Hungering Might at Level 7 adds Wisdom modifier to Constitution saves — one of the most important save types for maintaining Concentration spells (like Spirit Guardians). With high Wisdom, the Hollow Warden becomes extremely reliable at holding Concentration under damage.
 
 Rot and Violence at Level 11 creates a Frightened damage synergy: apply Frightened (via Wrathful Smite or Spirit Guardians), then deal Wisdom modifier bonus damage to all Frightened targets. Combined with Menacing Aura spreading Frightened to nearby creatures, this creates an aura loop in dense combat.
-
----
-
-**[Ranger](Class-Ranger)**, [Beast Master](Subclass-Ranger-Beast-Master), [Fey Wanderer](Subclass-Ranger-Fey-Wanderer), [Gloom Stalker](Subclass-Ranger-Gloom-Stalker), [Hollow Warden](Subclass-Ranger-Hollow-Warden), [Hunter](Subclass-Ranger-Hunter), [Swarm Keeper](Subclass-Ranger-Swarm-Keeper), [Winter Walker](Subclass-Ranger-Winter-Walker)

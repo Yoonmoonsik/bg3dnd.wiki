@@ -1,4 +1,4 @@
-﻿## What Is the Spellslinger?
+## What Is the Spellslinger?
 
 The Spellslinger is a **Gunslinger subclass** that fuses arcane spellcasting with firearms. Not all Gunslingers walk the mundane path — the Spellslinger has unlocked a secret most arcane scholars refuse to acknowledge: a firearm can be a spellcasting focus, and a bullet can be a spell delivery system.
 
@@ -62,7 +62,3 @@ The Spellslinger is a **hybrid caster-marksman** that uses Wizard cantrips as bo
 4. **Counter-Mage** (Level 10) — every ranged attack breaks concentration; crits through Gut Shot silence the target
 
 > *Other casters worry about losing concentration in melee. The Spellslinger doesn't have that problem — their best spells are delivered at the speed of a bullet, and enemy casters can't maintain theirs while being shot at.*
-
----
-
-**[Gunslinger](Class-Gunslinger)**, [High Roller](Subclass-Gunslinger-High-Roller), [Spellslinger](Subclass-Gunslinger-Spellslinger), [White Hat](Subclass-Gunslinger-White-Hat)

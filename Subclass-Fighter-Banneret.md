@@ -1,4 +1,4 @@
-﻿## What Is the Banneret?
+## What Is the Banneret?
 
 The Banneret is a **Fighter subclass** built around leadership and shared recovery. Knightly Envoy at Level 3 grants Expertise in Insight, Intimidation, Persuasion, and Performance. Group Recovery lets you extend your Second Wind heal to nearby allies. Team Tactics at Level 7 adds Advantage on all D20 Tests to each ally healed by Group Recovery until the start of your next turn. Rallying Surge at Level 10 shares Action Surge with nearby allies.
 
@@ -41,7 +41,3 @@ Team Tactics at Level 7 adds a free Advantage buff on all D20 Tests (attacks, ab
 Rallying Surge at Level 10 is the defining feature: when you use Action Surge, you can share it with multiple allies. The number of allies is Charisma modifier — with +3 Charisma, three allies all gain Action Surge simultaneously. An entire party using Action Surge on the same turn is often a fight-ending sequence.
 
 The Banneret rewards Strength + Charisma builds — two stats it would use simultaneously from Strength (attacks and Saving Throws) and Charisma (Group Recovery and Rallying Surge scaling).
-
----
-
-**[Fighter](Class-Fighter)**, [Arcane Archer](Subclass-Fighter-Arcane-Archer), [Banneret](Subclass-Fighter-Banneret), [Battle Master](Subclass-Fighter-Battle-Master), [Cavalier](Subclass-Fighter-Cavalier), [Champion](Subclass-Fighter-Champion), [Eldritch Knight](Subclass-Fighter-Eldritch-Knight), [Psi Warrior](Subclass-Fighter-Psi-Warrior), [Rune Knight](Subclass-Fighter-Rune-Knight), [Viking](Subclass-Fighter-Viking)

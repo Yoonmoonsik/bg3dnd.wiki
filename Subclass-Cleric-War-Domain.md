@@ -1,4 +1,4 @@
-﻿## What Is the War Domain?
+## What Is the War Domain?
 
 The War Domain is a **Cleric subclass** built for one purpose: fighting. It is the most **martially capable** of all Cleric Domains — granting an extra Bonus Action attack resource, proficiency with martial weapons and heavy armor from the start, and a Level 6 passive that rewards staying in combat and landing hits.
 
@@ -101,7 +101,3 @@ The War Domain is a **frontline martial Cleric** that fights alongside its party
 4. **War God's Blessing** at Level 6 — extend your Channel Divinity to allies; be the party's hit guarantee
 5. **Divine Strike** at Level 8 — every weapon hit deals bonus damage; reward for staying in melee
 6. **Steel Wind Strike** at Level 9 — always prepared; teleport and hit up to 5 targets in one action
-
----
-
-**[Cleric](Class-Cleric)**, [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain), [Astral Domain](Subclass-Cleric-Astral-Domain), [Death Domain](Subclass-Cleric-Death-Domain), [Grave Domain](Subclass-Cleric-Grave-Domain), [Knowledge Domain](Subclass-Cleric-Knowledge-Domain), [Life Domain](Subclass-Cleric-Life-Domain), [Light Domain](Subclass-Cleric-Light-Domain), [Mind Domain](Subclass-Cleric-Mind-Domain), [Nature Domain](Subclass-Cleric-Nature-Domain), [Tempest Domain](Subclass-Cleric-Tempest-Domain), [Trickery Domain](Subclass-Cleric-Trickery-Domain), [War Domain](Subclass-Cleric-War-Domain)

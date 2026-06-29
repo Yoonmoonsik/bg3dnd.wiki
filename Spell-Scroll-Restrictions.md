@@ -1,4 +1,4 @@
-﻿> *In the 2024 Player's Handbook, a spell scroll can only be used by a class that has that spell on its list. This mod enforces that rule — completely.*
+> *In the 2024 Player's Handbook, a spell scroll can only be used by a class that has that spell on its list. This mod enforces that rule — completely.*
 
 Before this system, any character could use any scroll. A Barbarian could pull a Fireball scroll out of a chest and cast it without a second thought. That's not how scrolls work in 5.5e — and now, it's not how they work in BG3 either.
 
@@ -139,7 +139,3 @@ Finding a high-level scroll used to mean "free spell, whoever picks it up." Now 
 Scrolls have weight again. Plan accordingly.
 
 *For related mechanics, see [[Core Rules]] and [[Spells]].*
-
----
-
-← [[Core Rules]], [[Classes]] →

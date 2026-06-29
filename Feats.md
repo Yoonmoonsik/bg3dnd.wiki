@@ -1,4 +1,4 @@
-﻿Over 80 feats are available, spanning multiple sourcebooks.
+Over 80 feats are available, spanning multiple sourcebooks.
 
 ## Player's Handbook 2024
 
@@ -111,7 +111,3 @@
 - **Fierce Shot** — Use Strength (instead of Dexterity) for both attack and damage rolls with ranged weapons.
 - **Gleam of Wrath** — Bonus Action: your melee weapon emits dim sunlight in a 10 ft radius for 10 turns and deals Radiant damage instead of its normal type.
 - **Nimbleness** — +1 bonus to AC (lost while Incapacitated or holding a Shield).
-
----
-
-← [[Weapon Mastery]], [[Races]] →

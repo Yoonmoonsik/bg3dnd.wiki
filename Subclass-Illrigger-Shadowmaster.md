@@ -1,4 +1,4 @@
-﻿## What Is the Shadowmaster?
+## What Is the Shadowmaster?
 
 The Shadowmaster is an **Illrigger subclass** built around stealth, shadow control, and surgical elimination. Where other Illriggers confront their enemies with authority or curses, the Shadowmaster **erases** them. No warnings. No declarations. Already behind you, already done, already gone — and you won't understand what happened until it's far too late.
 
@@ -69,7 +69,3 @@ The Shadowmaster is a **single-target elimination specialist** that locks down i
 
 > *The Shadowmaster doesn't chase its targets.*
 > *It marks them — and waits for them to understand there's no way out.*
-
----
-
-**[Illrigger](Class-Illrigger)**, [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin), [Hellspeaker](Subclass-Illrigger-Hellspeaker), [Painkiller](Subclass-Illrigger-Painkiller), [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight), [Shadowmaster](Subclass-Illrigger-Shadowmaster)

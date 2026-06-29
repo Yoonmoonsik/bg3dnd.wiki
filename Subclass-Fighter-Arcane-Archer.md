@@ -1,4 +1,4 @@
-﻿## What Is the Arcane Archer?
+## What Is the Arcane Archer?
 
 The Arcane Archer is a **Fighter subclass** that infuses physical ranged attacks with arcane magic through **Arcane Shots** — a limited pool of magical arrow effects that layer debuffs, damage, and control on top of standard weapon attacks. Arcane Shot at Level 3 provides 2 uses per Short Rest and access to multiple different arrow types. Magic Arrow at Level 7 makes all ranged weapon attacks magical. Ever-Ready Shot at Level 10 ensures you always start combat with at least 1 Arcane Shot available.
 
@@ -53,7 +53,3 @@ The 2-use-per-Short-Rest limit makes Arcane Shot a precision resource. In a typi
 Curving Shot at Level 7 reduces wasted shots: miss on one target, redirect to another. Against enemies with high AC, this converts a miss from a lost Arcane Shot to a second chance.
 
 Magic Arrow ensures that at Level 7, every arrow bypasses nonmagical resistance — relevant for enemies immune to nonmagical attacks. Combined with Arcane Shots, this makes the Arcane Archer effective even against physically resistant enemies.
-
----
-
-**[Fighter](Class-Fighter)**, [Arcane Archer](Subclass-Fighter-Arcane-Archer), [Banneret](Subclass-Fighter-Banneret), [Battle Master](Subclass-Fighter-Battle-Master), [Cavalier](Subclass-Fighter-Cavalier), [Champion](Subclass-Fighter-Champion), [Eldritch Knight](Subclass-Fighter-Eldritch-Knight), [Psi Warrior](Subclass-Fighter-Psi-Warrior), [Rune Knight](Subclass-Fighter-Rune-Knight), [Viking](Subclass-Fighter-Viking)

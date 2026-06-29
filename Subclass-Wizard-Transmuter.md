@@ -1,4 +1,4 @@
-﻿## What Is the Transmuter?
+## What Is the Transmuter?
 
 The Transmuter is a **Wizard subclass** that converts physical substances and bestows persistent magical benefits on allies. Minor Alchemy at Level 3 transforms one material into another for short durations. Transmuter's Stone at Level 6 creates a permanent-until-dismissed stone that grants one of four powerful benefits to whoever carries it. Master Transmuter at Level 10 destroys the stone to perform a transformative magical effect instantly.
 
@@ -48,7 +48,3 @@ The Resistance option is situationally strong: if you know an upcoming fight inv
 Master Transmuter at Level 10 is the subclass's emergency tool: Panacea removes all curses, diseases, and poisons while fully healing a creature. In a single action, it ends the debuffed state that would normally require multiple spell slots (Remove Curse, Lesser/Greater Restoration, healing). Restore Life casts Raise Dead without a slot — saving a 5th-level slot in a fight where an ally has died.
 
 The tradeoff is that you destroy your Transmuter's Stone on use, resetting to a Long Rest cooldown. The strategic question is when to hold the stone vs. consume it — a daily buff for the whole day, or a single overwhelming use when the moment demands.
-
----
-
-**[Wizard](Class-Wizard)**, [Abjurer](Subclass-Wizard-Abjurer), [Bladesinger](Subclass-Wizard-Bladesinger), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Transmuter](Subclass-Wizard-Transmuter)

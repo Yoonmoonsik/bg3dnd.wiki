@@ -1,4 +1,4 @@
-﻿## What Is the Light Domain?
+## What Is the Light Domain?
 
 The Light Domain is a **Cleric subclass** built around radiant power, sacred fire, and the divine light that burns away darkness — and everything standing in it. This is the most **offensively capable** of the core Cleric Domains, with a spell list that includes Fireball, Wall of Fire, Flame Strike, and Destructive Wave alongside its unique Channel Divinity and a reaction system — **Warding Flare** — that scales directly with your Wisdom modifier.
 
@@ -85,7 +85,3 @@ The Light Domain is a **radiant damage dealer with a reaction-based defensive sy
 4. **Improved Warding Flare** at Level 6 — reactions now deal radiant damage; defensive turns offensive
 5. **Wall of Fire** at Level 7 — area denial always prepared; lock down chokepoints for free
 6. **Flame Strike + Destructive Wave** at Level 9 — two of the strongest AoE spells in the game, always available
-
----
-
-**[Cleric](Class-Cleric)**, [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain), [Astral Domain](Subclass-Cleric-Astral-Domain), [Death Domain](Subclass-Cleric-Death-Domain), [Grave Domain](Subclass-Cleric-Grave-Domain), [Knowledge Domain](Subclass-Cleric-Knowledge-Domain), [Life Domain](Subclass-Cleric-Life-Domain), [Light Domain](Subclass-Cleric-Light-Domain), [Mind Domain](Subclass-Cleric-Mind-Domain), [Nature Domain](Subclass-Cleric-Nature-Domain), [Tempest Domain](Subclass-Cleric-Tempest-Domain), [Trickery Domain](Subclass-Cleric-Trickery-Domain), [War Domain](Subclass-Cleric-War-Domain)

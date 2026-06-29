@@ -1,4 +1,4 @@
-﻿## Subclasses
+## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines your hunting specialization.
 
@@ -86,7 +86,3 @@ Subclass defines the secondary identity:
 - **Hollow Warden** — Eldritch transformation subclass with Frightened synergy at Level 11
 - **Beast Master** — Companion-based action economy; Beast acts independently each turn
 - **Swarm Keeper** — Swarm-based forced movement and flying speed
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

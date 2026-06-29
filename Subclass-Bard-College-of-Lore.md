@@ -1,4 +1,4 @@
-﻿## What Is the College of Lore?
+## What Is the College of Lore?
 
 The College of Lore is a **Bard subclass** built around knowledge, versatility, and debuffing. Cutting Words at Level 3 uses Bardic Inspiration as a Reaction to subtract from enemy rolls. Bonus Proficiencies expands the Bard's already wide skill list by 3 more choices. Magical Discoveries at Level 6 provides Magical Secrets access 4 levels early — two spells from any class list.
 
@@ -31,7 +31,3 @@ The chosen spells count as Bard spells for you but don't count against the numbe
 The College of Lore is the **knowledge and control** Bard. Cutting Words is a versatile Reaction — spending Bardic Inspiration to subtract the die roll from an enemy attack or ability check, potentially turning a hit into a miss or a successful check into a failure. With Font of Inspiration at Level 5 recovering uses on Short Rest, Cutting Words becomes a reliable per-encounter resource.
 
 The real payoff is Magical Discoveries at Level 6, which mirrors Magical Secrets 4 levels early. Two spells from any class list opens enormous flexibility: *Counterspell* or *Shield* from Wizard, *Healing Word* from Cleric, *Conjure Animals* from Druid — whatever the party most needs. Combined with the base Bard's 3 skill choices plus Lore's 3 Bonus Proficiencies plus Expertise in 2 skills, the Lore Bard covers more of the skill check space than almost any other class.
-
----
-
-**[Bard](Class-Bard)**, [College of Dance](Subclass-Bard-College-of-Dance), [College of Glamour](Subclass-Bard-College-of-Glamour), [College of Lore](Subclass-Bard-College-of-Lore), [College of Moon](Subclass-Bard-College-of-Moon), [College of Swords](Subclass-Bard-College-of-Swords), [College of Valor](Subclass-Bard-College-of-Valor)

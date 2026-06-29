@@ -1,4 +1,4 @@
-﻿## What Is the Winter Walker?
+## What Is the Winter Walker?
 
 The Winter Walker is a **Ranger subclass** built around Cold damage identity and survivability. Frigid Explorer at Level 3 makes your Cold damage ignore Resistance and grants you Cold Resistance in return. Hunter's Rime gives Temporary Hit Points equal to 1d10 + Ranger level each time you cast Hunter's Mark. Fortifying Soul at Level 7 heals multiple allies and gives them Advantage on Frightened saves. Chilling Retribution at Level 11 adds a Reaction attack that Stuns targets on a failed Wisdom save.
 
@@ -48,7 +48,3 @@ Frigid Explorer pairs Hunter's Rime with Cold damage penetration: any Cold damag
 Fortifying Soul at Level 7 is a party heal scaled to Wisdom modifier: at 20 Wisdom, you heal five creatures for 1d10+7 HP each as a Magic action. The Frightened Advantage rider for 1 hour makes this particularly valuable before encounters with enemies that apply Frightened en masse.
 
 Chilling Retribution at Level 11 is the subclass's premium defensive tool: a Reaction Stun on an attack that hits you. Stunned for 2 turns is an extremely powerful condition — Stunned creatures automatically fail Strength and Dexterity saves, lose their action, and grant Advantage to attackers. On a failed Wisdom save, this effectively removes the attacker from combat for two turns.
-
----
-
-**[Ranger](Class-Ranger)**, [Beast Master](Subclass-Ranger-Beast-Master), [Fey Wanderer](Subclass-Ranger-Fey-Wanderer), [Gloom Stalker](Subclass-Ranger-Gloom-Stalker), [Hollow Warden](Subclass-Ranger-Hollow-Warden), [Hunter](Subclass-Ranger-Hunter), [Swarm Keeper](Subclass-Ranger-Swarm-Keeper), [Winter Walker](Subclass-Ranger-Winter-Walker)

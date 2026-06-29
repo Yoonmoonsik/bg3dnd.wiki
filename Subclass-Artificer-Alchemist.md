@@ -1,4 +1,4 @@
-﻿## What Is the Alchemist?
+## What Is the Alchemist?
 
 The Alchemist is an **Subclass** that approaches magic through chemistry — brewing elixirs, amplifying healing and toxic spells through alchemical focus, and keeping the party alive through sustained restorative output. This is the Artificer's dedicated support and healer specialization, built around Alchemist's Supplies as both a tool and a spellcasting focus.
 
@@ -48,7 +48,3 @@ What defines the Alchemist:
 - **Experimental Elixir** provides useful consumables every Long Rest independent of spell slots
 - **Alchemist Spells** cover healing, debuff, and control — Mass Healing Word at Level 9 is one of the strongest party-wide recovery tools in the game
 - **Alchemical Savant** applies to healing and Acid/Fire/Poison damage, making every relevant spell roll +Int
-
----
-
-**[Artificer](Class-Artificer)**, [Alchemist](Subclass-Artificer-Alchemist), [Armorer](Subclass-Artificer-Armorer), [Artillerist](Subclass-Artificer-Artillerist), [Battle Smith](Subclass-Artificer-Battle-Smith)

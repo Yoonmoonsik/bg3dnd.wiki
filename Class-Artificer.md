@@ -1,4 +1,4 @@
-﻿## Subclasses
+## Subclasses
 
 Your Specialist is chosen at **Level 3** and defines your Artificer's approach to magical invention.
 
@@ -89,7 +89,3 @@ Subclass defines the combat identity:
 - **Armorer** — Arcane Armor with two distinct models (Guardian melee, Infiltrator stealth/ranged); Extra Attack at Level 5
 - **Artillerist** — Eldritch Cannon summon provides persistent damage independent of your action; Arcane Firearm adds a bonus die to any spell cast through it
 - **Battle Smith** — Steel Defender companion acts independently each turn; Arcane Jolt converts hits into healing for allies or bonus damage
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

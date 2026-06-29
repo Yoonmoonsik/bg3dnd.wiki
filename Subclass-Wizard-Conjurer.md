@@ -1,4 +1,4 @@
-﻿## What Is the Conjurer?
+## What Is the Conjurer?
 
 The Conjurer is a **Wizard subclass** specializing in summoning and teleportation magic. Minor Conjuration at Level 3 lets you conjure small nonmagical objects. Benign Transposition at Level 6 provides a 30-foot teleport or ally swap as a Bonus Action (recharges on casting a Conjuration spell). Focused Conjuration at Level 10 prevents your Concentration from being broken by damage while maintaining Conjuration spells.
 
@@ -36,7 +36,3 @@ The Conjurer is the **summoning mastery** Wizard subclass. The Wizard's broad sp
 Benign Transposition at Level 6 provides on-demand teleportation that recharges on Conjuration spells. Since Conjurers cast Conjuration spells frequently, this essentially gives free teleportation every few turns — escape grapples, reposition mid-combat, or swap places with a summoned ally to move them to an optimal position.
 
 Focused Conjuration is one of the strongest Level 10 features in any Wizard subclass: unconditional Concentration immunity while maintaining a Conjuration spell means you never have to make Concentration checks for those spells. Conjure Elemental (Level 5), Summon Greater Demon, or Animate Objects become permanent-until-ended rather than conditional.
-
----
-
-**[Wizard](Class-Wizard)**, [Abjurer](Subclass-Wizard-Abjurer), [Bladesinger](Subclass-Wizard-Bladesinger), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Transmuter](Subclass-Wizard-Transmuter)

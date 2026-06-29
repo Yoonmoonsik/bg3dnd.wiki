@@ -1,4 +1,4 @@
-﻿## What Is the Draconic Sorcery?
+## What Is the Draconic Sorcery?
 
 The Draconic Sorcery is a **Sorcerer subclass** descended from a draconic bloodline. Draconic Resilience at Level 3 provides natural armor: base AC = 10 + Dexterity + Charisma, removing the need for Mage Armor. Elemental Affinity at Level 6 adds Charisma modifier to damage rolls of spells matching your dragon ancestor's damage type, and lets you spend 1 Sorcery Point to gain Resistance to that type. Dragon Wings at Level 11 grants a Bonus Action fly equal to your Speed, usable once per Long Rest.
 
@@ -43,7 +43,3 @@ Elemental Affinity at Level 6 adds Charisma modifier to all matching-damage spel
 The Elemental Resistance option (1 Sorcery Point for 1 hour) is extremely cost-efficient: Fire Resistance for an entire hour costs one Sorcery Point, reducing the most common elemental damage type by half for a full dungeon wing.
 
 Dragon Wings at Level 11 is the subclass capstone: 10 minutes of flight that recharges on Long Rest. Not the most impactful Level 11 feature compared to other subclasses' sustained benefits, but vertical mobility is powerful in BG3's multi-level dungeon design.
-
----
-
-**[Sorcerer](Class-Sorcerer)**, [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery), [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery), [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery), [Shadow Magic](Subclass-Sorcerer-Shadow-Magic), [Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery), [Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery), [Wild Magic Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery)

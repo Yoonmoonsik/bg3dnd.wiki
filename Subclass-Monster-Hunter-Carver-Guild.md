@@ -1,4 +1,4 @@
-﻿## What Is the Carver Guild?
+## What Is the Carver Guild?
 
 The Carver Guild is a **Monster Hunter subclass** representing the oldest tradition of monster hunting — proper armor, direct combat, and the willingness to stand between a settlement and whatever is trying to eat it. Carvers are heavy-armored frontline hunters who use a devastating Reaction attack to punish every melee hit they land, grow immune to fear at Level 7, and at Level 10 can Frighten enemies with every Reaction strike.
 
@@ -35,7 +35,3 @@ Your reputation has become such that monsters preying on the fearful have come t
 The Carver Guild is the **armored frontliner** of the three Monster Hunter Guilds. Equipped for Battle at Level 3 gives Heavy Armor access, removing the base class's Medium Armor limitation. Close Quarters converts every melee hit into a potential Reaction attack — dealing extra damage and imposing Disadvantage on the target's next attack, turning the Hunter's Reaction into both offense and soft control.
 
 True Grit at Level 7 pairs naturally with the base class's Studied Response: you can stand in melee against fear-inducing creatures without flinching, and still counter their attacks with Reaction strikes. Terrorize the Terrors at Level 10 makes those Reaction strikes carry a fear proc, completing a loop — you hit them, Reaction-attack them, and now they might be Frightened on top of having Disadvantage.
-
----
-
-**[Monster Hunter](Class-Monster-Hunter)**, [Carver Guild](Subclass-Monster-Hunter-Carver-Guild), [Devourer Guild](Subclass-Monster-Hunter-Devourer-Guild), [Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild)

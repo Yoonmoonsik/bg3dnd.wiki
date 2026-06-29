@@ -1,4 +1,4 @@
-﻿## What Is the Trickery Domain?
+## What Is the Trickery Domain?
 
 The Trickery Domain is a **Cleric subclass** built around deception, illusion, and positional control. It is the most **mobile and elusive** of all Cleric Domains — creating illusions that enemies can't ignore, buffing allies to disappear into shadows, and at Level 6, teleporting between itself and its duplicate in a single Bonus Action.
 
@@ -101,7 +101,3 @@ The Trickery Domain is a **mobile illusionist** that wins fights by controlling 
 4. **Trickster's Transposition** — once per turn, swap with the duplicate to reposition; escape danger, reach a new angle, or simply confuse the enemy's targeting
 5. **Cloak of Shadows** — when things go wrong, go invisible and reset the position
 6. **Dominate Person** at Level 9 — always prepared; turn the most dangerous humanoid in the room into a temporary ally
-
----
-
-**[Cleric](Class-Cleric)**, [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain), [Astral Domain](Subclass-Cleric-Astral-Domain), [Death Domain](Subclass-Cleric-Death-Domain), [Grave Domain](Subclass-Cleric-Grave-Domain), [Knowledge Domain](Subclass-Cleric-Knowledge-Domain), [Life Domain](Subclass-Cleric-Life-Domain), [Light Domain](Subclass-Cleric-Light-Domain), [Mind Domain](Subclass-Cleric-Mind-Domain), [Nature Domain](Subclass-Cleric-Nature-Domain), [Tempest Domain](Subclass-Cleric-Tempest-Domain), [Trickery Domain](Subclass-Cleric-Trickery-Domain), [War Domain](Subclass-Cleric-War-Domain)

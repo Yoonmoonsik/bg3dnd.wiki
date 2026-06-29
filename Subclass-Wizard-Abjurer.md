@@ -1,4 +1,4 @@
-﻿## What Is the Abjurer?
+## What Is the Abjurer?
 
 The Abjurer is a **Wizard subclass** specialized in protection magic. Arcane Ward at Level 3 creates a persistent Hit Point shield that rebuilds whenever you cast an Abjuration spell with a spell slot. While the ward has HP, damage hits the ward instead of you — and your own resistances apply first. While the ward has HP, you also ignore concentration checks from damage. Projected Ward at Level 6 lets you redirect the ward's absorption to any creature within 30 feet as a Reaction. Improved Abjuration at Level 10 restores the full ward on every Short Rest.
 
@@ -42,7 +42,3 @@ The concentration ignore effect while the ward has HP is significant: in BG3, hi
 Projected Ward at Level 6 converts the personal shield into a party-wide absorb. As a Reaction, you can redirect incoming damage from any ally within 30 feet through your ward. This makes the Abjurer the strongest passive damage-reduction supporter in the game at Level 6.
 
 Improved Abjuration at Level 10 makes the Short Rest ward restoration automatic — no Abjuration spell cast required. Two Short Rests per Long Rest means the ward can fully restore twice per day, providing effectively triple the ward HP value across a full adventuring day.
-
----
-
-**[Wizard](Class-Wizard)**, [Abjurer](Subclass-Wizard-Abjurer), [Bladesinger](Subclass-Wizard-Bladesinger), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Transmuter](Subclass-Wizard-Transmuter)

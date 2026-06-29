@@ -1,4 +1,4 @@
-﻿## What Is the Painkiller?
+## What Is the Painkiller?
 
 The Painkiller is an **Illrigger subclass** built around Dispater's influence — the Iron Duke of Hell, master of strategy and cold, calculated paranoia. The Painkiller does not fight with rage. They fight with math, positioning, and the cold certainty that pain, applied correctly, is the most efficient tool in existence.
 
@@ -63,7 +63,3 @@ The Painkiller is a **precision striker and party accelerator** that maximizes s
 
 > *The Painkiller doesn't gamble on damage rolls.*
 > *It calculates the result — then delivers it.*
-
----
-
-**[Illrigger](Class-Illrigger)**, [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin), [Hellspeaker](Subclass-Illrigger-Hellspeaker), [Painkiller](Subclass-Illrigger-Painkiller), [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight), [Shadowmaster](Subclass-Illrigger-Shadowmaster)

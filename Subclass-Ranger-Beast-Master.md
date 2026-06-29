@@ -1,4 +1,4 @@
-﻿## What Is the Beast Master?
+## What Is the Beast Master?
 
 The Beast Master is a **Ranger subclass** built around an animal companion. Primal Companion at Level 3 lets you conjure a Beast of the Land, Sea, or Sky that fights alongside you. The Beast acts on your turn using a Bonus Action command, freeing your action for attacks. Exceptional Training at Level 7 removes the need to command the Beast for non-attack actions and makes its attacks magical. Bestial Fury at Level 11 allows the Beast to attack twice.
 
@@ -38,7 +38,3 @@ The Beast Master's core advantage is **action economy**: your Beast acts without
 Exceptional Training at Level 7 removes the need to spend a Bonus Action commanding the Beast for non-damaging actions (Dodge, Help, Dash). This frees your Bonus Action for other uses while the Beast independently repositions or provides flanking support.
 
 **Beast of the Sky** is generally the strongest pick: it can reach flying enemies, attack from range, and reposition freely. **Beast of the Land** has the highest damage potential with two attacks at Level 11 via Bestial Fury.
-
----
-
-**[Ranger](Class-Ranger)**, [Beast Master](Subclass-Ranger-Beast-Master), [Fey Wanderer](Subclass-Ranger-Fey-Wanderer), [Gloom Stalker](Subclass-Ranger-Gloom-Stalker), [Hollow Warden](Subclass-Ranger-Hollow-Warden), [Hunter](Subclass-Ranger-Hunter), [Swarm Keeper](Subclass-Ranger-Swarm-Keeper), [Winter Walker](Subclass-Ranger-Winter-Walker)

@@ -1,4 +1,4 @@
-﻿## What Is the Great Old One Patron?
+## What Is the Great Old One Patron?
 
 The Great Old One Patron is a **Warlock subclass** built around a pact with an entity of incomprehensible age and alien intelligence — Cthulhu, an Elder Brain, an Aboleth of cosmic proportions, or something that doesn't have a name because nothing survived the encounter to give it one.
 
@@ -120,7 +120,3 @@ The Great Old One Patron is a **psychic debilitator** that wins by making enemie
 > *The Great Old One Patron doesn't ask: "How much damage can I deal?"*
 > *It asks: "What can my enemy no longer do?"*
 > *By Level 10, the answer is: whatever stat you chose. Completely.*
-
----
-
-**[Warlock](Class-Warlock)**, [Archfey Patron](Subclass-Warlock-Archfey-Patron), [Celestial Patron](Subclass-Warlock-Celestial-Patron), [Fiend Patron](Subclass-Warlock-Fiend-Patron), [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron), [Hexblade Patron](Subclass-Warlock-Hexblade-Patron), [Undead Patron](Subclass-Warlock-Undead-Patron)

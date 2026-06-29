@@ -1,4 +1,4 @@
-﻿## Subclasses
+## Subclasses
 
 Your Origin is chosen at **Level 3** and defines the magical heritage that shaped your power.
 
@@ -95,7 +95,3 @@ Subclass defines the secondary identity:
 - **Spellfire** — Metamagic-triggered damage bonus; regain Sorcery Points from Counterspell
 - **Frost** — Cold-identity subclass; Cold damage bonus + Resistance + icy terrain control
 - **Storm** — Lightning/Thunder identity with mobility and reactive damage
-
----
-
-**[[Classes]]**, [Artificer](Class-Artificer), [Barbarian](Class-Barbarian), [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Fighter](Class-Fighter), [Gunslinger](Class-Gunslinger), [Illrigger](Class-Illrigger), [Monk](Class-Monk), [Monster Hunter](Class-Monster-Hunter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)

@@ -1,4 +1,4 @@
-﻿## What Is the Architect of Ruin?
+## What Is the Architect of Ruin?
 
 The Architect of Ruin is an **Illrigger subclass** that marries infernal seal mechanics with arcane spellcasting. Where other Illrigger covenants operate through brute force or deception, the Architect of Ruin **designs destruction systematically** — layering Abjuration and Evocation spells on top of Baleful Interdict to control the battlefield before dismantling it.
 
@@ -69,7 +69,3 @@ The Architect of Ruin is a **spell-and-seal hybrid** that uses magic to extend t
 3. **War Magic** at Level 7 — cast and strike in the same turn; your action economy shifts from double-strike to spell-plus-hit
 4. **Axiomatic Seals** — seals amplify magical targeting against Interdicted creatures
 5. **Submit** at Level 11 — punishes enemies who attempt to resist your authority
-
----
-
-**[Illrigger](Class-Illrigger)**, [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin), [Hellspeaker](Subclass-Illrigger-Hellspeaker), [Painkiller](Subclass-Illrigger-Painkiller), [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight), [Shadowmaster](Subclass-Illrigger-Shadowmaster)

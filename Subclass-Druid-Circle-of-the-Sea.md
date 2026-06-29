@@ -1,4 +1,4 @@
-﻿## What Is the Circle of the Sea?
+## What Is the Circle of the Sea?
 
 The Circle of the Sea is a **Druid subclass** that channels ocean storms as a combat aura. Wrath of the Sea at Level 3 lets you expend a Wild Shape use to generate a 5-foot ocean spray Emanation that debuffs nearby enemies with cold and lightning effects. Aquatic Affinity at Level 6 doubles the Emanation radius to 10 feet. Stormborn at Level 10 adds two additional benefits while the Wrath of the Sea aura is active. The Circle also expands the Druid's spell list with cold, lightning, and storm spells.
 
@@ -44,7 +44,3 @@ The spell list covers weather and water control: *Fog Cloud* for obscurement, *T
 Aquatic Affinity at Level 6 doubles the Emanation from 5 feet to 10 feet — effectively doubling the area covered and the number of creatures affected on a typical battlefield. Stormborn at Level 10 adds passive benefits while the aura is active, further rewarding sustained activation.
 
 This subclass pairs well with Potent Spellcasting from Elemental Fury at Level 7, adding Wisdom modifier to Ray of Frost damage to complement the cold/lightning theme.
-
----
-
-**[Druid](Class-Druid)**, [Circle of Dragons](Subclass-Druid-Circle-of-Dragons), [Circle of Dreams](Subclass-Druid-Circle-of-Dreams), [Circle of the Land](Subclass-Druid-Circle-of-the-Land), [Circle of the Moon](Subclass-Druid-Circle-of-the-Moon), [Circle of the Sea](Subclass-Druid-Circle-of-the-Sea), [Circle of the Spores](Subclass-Druid-Circle-of-the-Spores), [Circle of the Stars](Subclass-Druid-Circle-of-the-Stars), [Circle of the Unbroken](Subclass-Druid-Circle-of-the-Unbroken)

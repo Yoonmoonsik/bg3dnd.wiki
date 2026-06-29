@@ -1,4 +1,4 @@
-﻿## What Is the Oath of Vengeance?
+## What Is the Oath of Vengeance?
 
 The Oath of Vengeance is a **Paladin subclass** built around relentless single-target pursuit and Opportunity Attack punishment. Vow of Enmity at Level 3 uses Channel Oath to grant Advantage on all attacks against one target for 1 minute. Relentless Avenger at Level 7 reduces a struck enemy's Speed to 0 on an Opportunity Attack hit, and grants you increased movement on your next turn.
 
@@ -38,7 +38,3 @@ The Oath of Vengeance is the **highest single-target damage** Paladin. Vow of En
 *Hold Person* at Level 5 is the Vengeance Paladin's combo setup: Paralyze a target (Paralyzed = auto-critical within 5 feet), then spend your action attacking with Advantage. Every melee hit against a Paralyzed target within 5 feet is a guaranteed Critical — smiting on every attack doubles to quadruples Smite dice.
 
 Relentless Avenger at Level 7 adds zone control to the Opportunity Attack: hit them when they try to move away, reduce their Speed to 0, and your movement increases next turn. This prevents kiting while enabling pursuit. Paired with the Hold Person/Paralyzed combo, enemies that try to flee after breaking a save find they can't.
-
----
-
-**[Paladin](Class-Paladin)**, [Oath of the Ancients](Subclass-Paladin-Oath-of-the-Ancients), [Oath of the Crown](Subclass-Paladin-Oath-of-the-Crown), [Oath of Devotion](Subclass-Paladin-Oath-of-Devotion), [Oath of Glory](Subclass-Paladin-Oath-of-Glory), [Oath of the Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies), [Oath of Vengeance](Subclass-Paladin-Oath-of-Vengeance), [Oathbreaker](Subclass-Paladin-Oathbreaker)

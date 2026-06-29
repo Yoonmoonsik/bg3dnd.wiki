@@ -1,4 +1,4 @@
-﻿## What Is the Sanguine Knight?
+## What Is the Sanguine Knight?
 
 The Sanguine Knight is an **Illrigger subclass** built around Sutekh's blessing — the forgotten god of blood and sacrifice. Where other Illriggers draw power from curses, fear, or authority, the Sanguine Knight draws power from the most primal currency of all: **blood**.
 
@@ -64,7 +64,3 @@ The Sanguine Knight is a **self-sustaining frontliner** that becomes progressive
 
 > *The Sanguine Knight doesn't fear a long fight.*
 > *It feeds on one.*
-
----
-
-**[Illrigger](Class-Illrigger)**, [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin), [Hellspeaker](Subclass-Illrigger-Hellspeaker), [Painkiller](Subclass-Illrigger-Painkiller), [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight), [Shadowmaster](Subclass-Illrigger-Shadowmaster)

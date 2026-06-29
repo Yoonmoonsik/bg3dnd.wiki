@@ -1,4 +1,4 @@
-﻿## What Is the Battle Smith?
+## What Is the Battle Smith?
 
 The Battle Smith is an **Subclass** that combines frontline combat with a mechanical companion — the Steel Defender. You gain Martial Weapon proficiency and use your Intelligence modifier for magic weapon attacks through **Battle Ready**, turning the Artificer's primary stat into a combat stat. With Extra Attack at Level 5 and Arcane Jolt at Level 9, the Battle Smith is a self-sufficient attacker that also sustains allies through damage.
 
@@ -58,7 +58,3 @@ What defines the Battle Smith:
 - **Steel Defender** — a durable companion that attacks, threatens, and Deflects attacks against allies
 - **Extra Attack at Level 5** — two attacks plus Steel Defender on the same turn
 - **Arcane Jolt at Level 9** — on any hit, choose +2d6 force damage OR restore 2d6 HP to a nearby ally; the choice is made after you see the result
-
----
-
-**[Artificer](Class-Artificer)**, [Alchemist](Subclass-Artificer-Alchemist), [Armorer](Subclass-Artificer-Armorer), [Artillerist](Subclass-Artificer-Artillerist), [Battle Smith](Subclass-Artificer-Battle-Smith)

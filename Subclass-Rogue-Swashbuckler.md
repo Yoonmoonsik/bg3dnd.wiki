@@ -1,4 +1,4 @@
-﻿## What Is the Swashbuckler?
+## What Is the Swashbuckler?
 
 The Swashbuckler is a **Rogue subclass** built around Charisma, solo combat, and theatrical fighting style. Fancy Footwork at Level 3 prevents Opportunity Attacks from creatures you've attacked on the same turn. Rakish Audacity removes the Sneak Attack's ally adjacency requirement — you deal Sneak Attack whenever you're in one-on-one combat. Panache at Level 9 lets you use Charisma to charm or taunt enemies.
 
@@ -39,7 +39,3 @@ Fancy Footwork allows you to strike and retreat without Opportunity Attack punis
 Rakish Audacity's Initiative bonus (Charisma modifier) stacks with Dexterity for Initiative. A Swashbuckler with 20 Dexterity and 18 Charisma rolls d20+9 for Initiative — consistently acting before most enemies.
 
 Panache at Level 9 converts Charisma into a battlefield control tool. Against a hostile target, a successful contested Persuasion check forces the enemy to focus on you (Disadvantage on attacks against anyone else) without spending any combat resources. Against non-hostile targets, it applies the Charmed condition — valuable for social encounters or redirecting neutral creatures.
-
----
-
-**[Rogue](Class-Rogue)**, [Arcane Trickster](Subclass-Rogue-Arcane-Trickster), [Assassin](Subclass-Rogue-Assassin), [Highway Rider](Subclass-Rogue-Highway-Rider), [Scion of the Three](Subclass-Rogue-Scion-of-the-Three), [Soulknife](Subclass-Rogue-Soulknife), [Swashbuckler](Subclass-Rogue-Swashbuckler), [Thief](Subclass-Rogue-Thief)

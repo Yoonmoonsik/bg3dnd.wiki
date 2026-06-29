@@ -1,4 +1,4 @@
-﻿## What Is the Circle of the Stars?
+## What Is the Circle of the Stars?
 
 The Circle of the Stars is a **Druid subclass** built around **Starry Form** — a 10-minute transformation that channels the power of three constellations. Starry Form at Level 3 offers three distinct buff forms: Archer adds a free radiant cantrip shot each turn, Chalice heals nearby allies when you cast restoration spells, and Dragon grants Concentration advantage and bonus hit points. Cosmic Omen at Level 6 provides a d6 modifier to rolls each Short Rest. Twinkling Constellations at Level 10 upgrades all three Starry Forms simultaneously.
 
@@ -55,7 +55,3 @@ The three forms serve three different party roles in the same day:
 Cosmic Omen at Level 6 converts each Short Rest into a day's supply of +/- d6 reaction modifiers. At high proficiency bonus (4+), this is 4 reactions per Long Rest — enough to swing several important rolls.
 
 Twinkling Constellations at Level 10 upgrades Archer and Chalice from 1d8 to 2d8, and gives Dragon form flight. The flight is particularly notable — 20 feet hover while maintaining Resistance to all damage makes the Level 10 Dragon form a strong sustained defensive posture.
-
----
-
-**[Druid](Class-Druid)**, [Circle of Dragons](Subclass-Druid-Circle-of-Dragons), [Circle of Dreams](Subclass-Druid-Circle-of-Dreams), [Circle of the Land](Subclass-Druid-Circle-of-the-Land), [Circle of the Moon](Subclass-Druid-Circle-of-the-Moon), [Circle of the Sea](Subclass-Druid-Circle-of-the-Sea), [Circle of the Spores](Subclass-Druid-Circle-of-the-Spores), [Circle of the Stars](Subclass-Druid-Circle-of-the-Stars), [Circle of the Unbroken](Subclass-Druid-Circle-of-the-Unbroken)

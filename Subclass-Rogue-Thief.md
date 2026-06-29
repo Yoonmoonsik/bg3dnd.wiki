@@ -1,4 +1,4 @@
-﻿## What Is the Thief?
+## What Is the Thief?
 
 The Thief is the **simplest and most action-efficient Rogue subclass** — it multiplies Bonus Action options. Fast Hands at Level 3 adds Throw as a Bonus Action and enables using items, picking locks, and searching as Bonus Actions (in addition to the normal Cunning Action options). Second-Story Work grants a Climb Speed equal to your Speed. Supreme Sneak at Level 9 provides Advantage on Stealth checks when you Dash and allows using the Stealth action as a Bonus Action.
 
@@ -35,7 +35,3 @@ Fast Hands' Use Object covers all throwable items, consumable items, and interac
 Second-Story Work gives full Climb Speed — no difficult terrain penalties when climbing, no Athletics checks, and effective vertical movement at walking speed. This is primarily a traversal advantage in BG3's multi-level dungeons.
 
 Supreme Sneak at Level 9 gives the Thief the best stealth re-entry: Hide as a Bonus Action after each attack (on turns where you use Cunning Action for Dash or Withdraw rather than Hide). Combined with Stealth Advantage on half-Speed movement, the Thief can maintain stealth positioning turn-to-turn more reliably than any other subclass.
-
----
-
-**[Rogue](Class-Rogue)**, [Arcane Trickster](Subclass-Rogue-Arcane-Trickster), [Assassin](Subclass-Rogue-Assassin), [Highway Rider](Subclass-Rogue-Highway-Rider), [Scion of the Three](Subclass-Rogue-Scion-of-the-Three), [Soulknife](Subclass-Rogue-Soulknife), [Swashbuckler](Subclass-Rogue-Swashbuckler), [Thief](Subclass-Rogue-Thief)

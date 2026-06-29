@@ -1,4 +1,4 @@
-﻿## What Is the College of Glamour?
+## What Is the College of Glamour?
 
 The College of Glamour is a **Bard subclass** that draws power from the Feywild to enchant and support allies. Beguiling Magic at Level 3 makes every Enchantment or Illusion spell carry a follow-up Charmed or Frightened effect. Mantle of Inspiration distributes Temporary HP and free movement to multiple allies with a single Bonus Action. Mantle of Majesty at Level 6 lets you command creatures repeatedly while appearing otherworldly.
 
@@ -35,7 +35,3 @@ The College of Glamour is the **fey enchantment** Bard. Beguiling Magic at Level
 Mantle of Inspiration is one of the strongest Bardic Inspiration uses in the game: spending one die roll gives up to Charisma modifier allies both Temp HP (2× die roll each) and free movement. At Level 5 with Font of Inspiration recovering uses on Short Rest, this becomes a frequent combat opener.
 
 Mantle of Majesty at Level 6 converts *Command* into a sustained Bonus Action loop — one cast per turn for a minute, no spell slots required. Against Charmed creatures (which you can reliably create via Beguiling Magic), those *Command* saves auto-fail.
-
----
-
-**[Bard](Class-Bard)**, [College of Dance](Subclass-Bard-College-of-Dance), [College of Glamour](Subclass-Bard-College-of-Glamour), [College of Lore](Subclass-Bard-College-of-Lore), [College of Moon](Subclass-Bard-College-of-Moon), [College of Swords](Subclass-Bard-College-of-Swords), [College of Valor](Subclass-Bard-College-of-Valor)

@@ -1,4 +1,4 @@
-﻿## What Is the Diviner?
+## What Is the Diviner?
 
 The Diviner is a **Wizard subclass** that bends fate using foreknowledge. Portent at Level 3 rolls two d20s each Long Rest — you can replace any attack roll, saving throw, or ability check (yours or another creature's) with one of those numbers. Expert Divination at Level 6 recovers a lower-level spell slot each time you cast a Level 2+ Divination spell. The Third Eye at Level 10 grants a permanent vision enhancement — darkvision, ethereal sight, or see invisibility.
 
@@ -44,7 +44,3 @@ The key is holding high-value Portent dice for the right moments. Rolling a 2 an
 Expert Divination at Level 6 creates a slot-recovery loop: casting Divination spells (Identify, Detect Magic, Divination, True Seeing) recovers a lower-level slot. At Level 9, casting a Level 5 Divination spell recovers a Level 4 slot. If you cast multiple Divination spells per day, this sustains your slot economy better than Arcane Recovery alone.
 
 The Third Eye at Level 10 is a permanent always-on benefit. See Invisibility is the most universally impactful: invisible creatures (including Rogue Invisible, Darkness zones, and stealth attackers) are visible to you automatically, without requiring action.
-
----
-
-**[Wizard](Class-Wizard)**, [Abjurer](Subclass-Wizard-Abjurer), [Bladesinger](Subclass-Wizard-Bladesinger), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Transmuter](Subclass-Wizard-Transmuter)

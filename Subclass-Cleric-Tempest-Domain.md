@@ -1,4 +1,4 @@
-﻿## What Is the Tempest Domain?
+## What Is the Tempest Domain?
 
 The Tempest Domain is a **Cleric subclass** that channels storm power into both offense and defense. At Level 3, Wrath of the Storm lets you release lightning or thunder as a Reaction when hit in melee, and Destructive Wrath maximizes thunder and lightning damage using Channel Divinity. Thunderbolt Strike at Level 6 pushes creatures 10 feet whenever you deal Lightning damage. The Tempest Domain also grants Heavy Armor and Martial Weapon proficiencies at Level 3.
 
@@ -44,7 +44,3 @@ The Tempest Domain is the **storm-damage martial** Cleric. Heavy Armor and Marti
 Destructive Wrath pairs perfectly with *Shatter* (3d8 Thunder in a 10-foot sphere) or *Call Lightning* (3d10 Lightning per bolt) — maximizing the damage dice without extra spell slots. Thunderbolt Strike at Level 6 adds 10-foot forced movement to every Lightning damage instance, enabling repeated repositioning that complements *Call Lightning*'s sustained bolt attacks.
 
 The Domain Spell list covers fog, thunder zones, and weather control: *Fog Cloud* for obscurement, *Thunderwave* for push + damage, *Call Lightning* for sustained area control, *Sleet Storm* for difficult terrain and Concentration disruption.
-
----
-
-**[Cleric](Class-Cleric)**, [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain), [Astral Domain](Subclass-Cleric-Astral-Domain), [Death Domain](Subclass-Cleric-Death-Domain), [Grave Domain](Subclass-Cleric-Grave-Domain), [Knowledge Domain](Subclass-Cleric-Knowledge-Domain), [Life Domain](Subclass-Cleric-Life-Domain), [Light Domain](Subclass-Cleric-Light-Domain), [Mind Domain](Subclass-Cleric-Mind-Domain), [Nature Domain](Subclass-Cleric-Nature-Domain), [Tempest Domain](Subclass-Cleric-Tempest-Domain), [Trickery Domain](Subclass-Cleric-Trickery-Domain), [War Domain](Subclass-Cleric-War-Domain)

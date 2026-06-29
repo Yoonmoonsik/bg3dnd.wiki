@@ -1,4 +1,4 @@
-﻿## What Is the Highway Rider?
+## What Is the Highway Rider?
 
 The Highway Rider is a **Rogue subclass** built around firearms, mounted combat, and Intelligence. Hair Trigger at Level 3 grants Expertise with Firearms and allows a free weapon attack on the first turn of combat. Trusty Mount provides always-prepared Find Steed using Intelligence as the spellcasting ability. Ride Them Down grants Sneak Attack without needing Advantage or an ally while mounted. Horse Lord at Level 9 heals the steed out of combat.
 
@@ -41,7 +41,3 @@ Ride Them Down solves the Rogue's biggest single-target reliability problem: nor
 Trusty Mount is free Find Steed with no spell slot cost and Intelligence-based summoning. This gives the Highway Rider a permanent mount (resummoned for free each Long Rest) that scales independently of Charisma.
 
 Horse Lord at Level 9 provides out-of-combat mount sustainability: 2 × Rogue level TempHP per minute of care. At Level 9, that's 18 TempHP before each encounter. Not powerful in a burst sense, but ensures the mount enters combat durable.
-
----
-
-**[Rogue](Class-Rogue)**, [Arcane Trickster](Subclass-Rogue-Arcane-Trickster), [Assassin](Subclass-Rogue-Assassin), [Highway Rider](Subclass-Rogue-Highway-Rider), [Scion of the Three](Subclass-Rogue-Scion-of-the-Three), [Soulknife](Subclass-Rogue-Soulknife), [Swashbuckler](Subclass-Rogue-Swashbuckler), [Thief](Subclass-Rogue-Thief)
