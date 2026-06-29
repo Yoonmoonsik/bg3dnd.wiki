@@ -1,6 +1,6 @@
 ﻿Baldur's Gate 3 runs on the 2014 D&D 5e ruleset. This mod upgrades it to the **2024 Player's Handbook** and goes further — drawing from Xanathar's Guide, Tasha's Cauldron, Forgotten Realms supplements, Lord of the Rings Roleplaying, and original designs to overhaul classes, feats, spells, races, and rules.
 
-## At a Glance
+## Overview
 
 | CATEGORY | CONTENT |
 | :--- | :--- |
@@ -13,7 +13,7 @@
 | [Spells](Spells) | 60+ new and revised spells across all levels |
 | [Weapon Mastery](Weapon-Mastery) | 8 combat properties tied to weapon types, unlocked at Level 1 for all martial characters |
 
-## Subclasses
+## Classes
 
 | CLASS | SUBCLASSES |
 | :--- | :--- |
