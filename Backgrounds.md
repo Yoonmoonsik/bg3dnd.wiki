@@ -48,4 +48,4 @@
 - Origin Feats are granted automatically when you select a Background at character creation
 - They are separate from the standard Feat progression — you don't lose a Feat slot to gain them
 
-*For the full list of Origin Feats and General Feats, see [[Feats]].*
+*For the full list of Origin Feats and General Feats, see [Feats](Feats).*

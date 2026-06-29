@@ -78,9 +78,14 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 ### Tiefling
 - **Darkvision** — See in darkness up to 60 ft
 - **Thaumaturgy** — Minor magical effects cantrip
-- Gain additional spells by level based on subrace
 
-*Subraces:* Asmodeus, Mephistopheles, Zariel
+Each subrace grants spells at higher levels:
+
+| SUBRACE | LEVEL 1 | LEVEL 3 | LEVEL 5 |
+| :--- | :--- | :--- | :--- |
+| **Asmodeus** | Poison Spray | Ray of Sickness | Hold Person |
+| **Mephistopheles** | Chill Touch | False Life | Ray of Enfeeblement |
+| **Zariel** | Fire Bolt | Hellish Rebuke | Darkness |
 
 ## New Races (Via Human Passive)
 

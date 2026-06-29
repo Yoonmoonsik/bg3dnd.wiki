@@ -46,34 +46,104 @@ The Warlock's spellcasting works differently from every other caster. You have *
 
 > *Pact Magic rewards Short Rests. A Warlock who rests between encounters fights at full power every time. In an adventuring day with multiple Short Rests, the Warlock's effective spell output matches or exceeds other casters.*
 
-### Eldritch Invocations — From Level 1
+### Eldritch Invocations
 
-The Warlock gains **Eldritch Invocations** starting at **Level 1** — permanent magical abilities that shape how your Pact Magic and Eldritch Blast work. 20+ Invocations are available.
+Permanent magical abilities gained starting at **Level 1** — not spells, no spell slots. Passive enhancements, active abilities, and identity-defining choices that compound as you level. **Pact Boons** (Blade, Chain, Tome) are part of the Invocation system, chosen at Level 1.
 
-**Pact Boons** (available as Invocations):
+**Unlock schedule:**
 
-**Pact of the Blade** — Summon a magical weapon as a Bonus Action. The weapon uses Charisma for attack and damage rolls. Counts as a Warlock spell attack.
+| WARLOCK LEVEL | INVOCATIONS UNLOCKED |
+| :--- | :--- |
+| **1** | Pact Boons + Level 1 pool |
+| **2** | Level 2 pool |
+| **5** | Level 5 pool |
+| **7** | Level 7 pool |
+| **9** | Level 9 pool |
+| **12** | Level 12 pool — final tier |
 
-**Pact of the Chain** — Gain access to a powerful familiar beyond the standard Find Familiar options. Your familiar can take the Attack action on your command.
+#### Pact Boons (Level 1)
+
+**Pact of the Blade** — Summon a magical pact weapon as a Bonus Action. Uses Charisma for attack and damage rolls. Synergizes with Thirsting Blade at Level 5 for Extra Attack.
+
+**Pact of the Chain** — Gain a powerful familiar that can Attack on your command using your spell attack modifier.
 
 **Pact of the Tome** — Gain a Book of Shadows granting three additional cantrips from any class list.
 
-**Notable Invocations:**
+#### Level 1 Invocations
 
-| INVOCATION | EFFECT |
-|---|---|
-| **Agonizing Blast** | Add Charisma modifier to Eldritch Blast damage |
-| **Repelling Blast** | Eldritch Blast pushes targets 10 ft on hit |
-| **Devil's Sight** | See normally in magical and non-magical darkness |
-| **Armor of Shadows** | Cast Mage Armor on yourself at will |
-| **Eldritch Mind** | Advantage on Concentration saving throws |
-| **Fiendish Vigor** | Cast False Life on yourself at will |
-| **Mask of Many Faces** | Cast Disguise Self at will |
-| **Misty Visions** | Cast Silent Image at will |
-| **One with Shadows** | When in dim light or darkness, become Invisible as an Action |
-| **Thirsting Blade** | Attack twice when taking the Attack action with Pact of the Blade weapon |
+**Armor of Shadows** — Cast Mage Armor on yourself at will. Base AC becomes 13 + Dexterity modifier.
 
-> *Full Invocation list with details available in [[Eldritch Invocations]].*
+**Beast Speech** — Cast Speak with Animals at will.
+
+**Beguiling Influence** — Proficiency in Deception and Persuasion.
+
+**Eldritch Mind** — Advantage on Concentration saving throws.
+
+#### Level 2 Invocations
+
+**Agonizing Blast** — Add your Charisma modifier to every Eldritch Blast beam's damage.
+
+**Devil's Sight** — See normally in magical and non-magical darkness up to 120 feet. Pairs with Darkness — you fight normally, enemies are blind.
+
+**Eldritch Spear** — Eldritch Blast range increases to 300 feet.
+
+**Fiendish Vigor** — Cast False Life on yourself at will.
+
+**Mask of Many Faces** — Cast Disguise Self at will.
+
+**Misty Visions** — Cast Silent Image at will.
+
+**Otherworldly Leap** — Cast Jump on yourself at will.
+
+**Repelling Blast** — Eldritch Blast pushes targets 10 feet on hit. Multiple beams can push up to 40 feet total.
+
+**Thief of Five Fates** — Cast Bane once per rest without a spell slot.
+
+#### Level 5 Invocations
+
+**Thirsting Blade** — Attack twice when taking the Attack action with your Pact of the Blade weapon.
+
+**Eldritch Smite** — Expend a Warlock spell slot on a Pact weapon hit to deal extra Force damage and knock the target Prone.
+
+**Investment of the Chain Master** — Your Pact of the Chain familiar gains enhanced AC, attack bonuses, and new action options.
+
+**Gift of the Depths** — Gain a swimming speed equal to walking speed and breathe underwater. Cast Water Breathing once per rest.
+
+**Book of Ancient Secrets** — Cast any ritual spell from any class list from your Book of Shadows.
+
+**Mire the Mind** — Cast Slow once per rest.
+
+**One with Shadows** — While in dim light or darkness, become Invisible as an Action.
+
+**Sign of Ill Omen** — Cast Bestow Curse once per rest.
+
+#### Level 7 Invocations
+
+**Dreadful Word** — Cast Confusion once per rest.
+
+**Sculptor of Flesh** — Cast Polymorph once per rest.
+
+**Whispers of the Grave** — Cast Speak with Dead at will.
+
+#### Level 9 Invocations
+
+**Lifedrinker** — Deal additional Necrotic damage equal to your Charisma modifier on every Pact weapon hit. Passive, no resource cost.
+
+**Gift of the Protectors** — When an ally drops to 0 HP, they drop to 1 HP instead — once per rest.
+
+**Minions of Chaos** — Cast Conjure Elemental once per rest.
+
+#### Level 12 Invocations
+
+**Devouring Blade** — Enhances Pact weapon attacks with additional damage and debilitating conditions.
+
+#### Build Recommendations
+
+**Eldritch Blast builds:** Agonizing Blast + Repelling Blast is the core combination. Add Devil's Sight and cast Darkness on yourself for positional dominance. Add Eldritch Spear for 300-foot range.
+
+**Blade Pact builds:** Pact of the Blade + Thirsting Blade (Level 5) + Lifedrinker (Level 9) is the complete martial Warlock kit. Add Eldritch Smite for burst damage. Devouring Blade at Level 12 is the payoff.
+
+**Utility builds:** Pact of the Tome + Book of Ancient Secrets for ritual casting from any class list. Armor of Shadows + One with Shadows for free AC and invisibility. Beguiling Influence + Mask of Many Faces for social infiltration.
 
 ### Magical Cunning
 

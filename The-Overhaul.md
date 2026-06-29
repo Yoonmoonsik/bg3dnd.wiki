@@ -87,7 +87,7 @@ Every subclass now unlocks at Level 3 for unified progression across the board.
 | **[Warlock](Class-Warlock)** | [Archfey Patron](Subclass-Warlock-Archfey-Patron), [Celestial Patron](Subclass-Warlock-Celestial-Patron), [Fiend Patron](Subclass-Warlock-Fiend-Patron), [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron), [Hexblade Patron](Subclass-Warlock-Hexblade-Patron), [Undead Patron](Subclass-Warlock-Undead-Patron) |
 | **[Wizard](Class-Wizard)** | [Abjurer](Subclass-Wizard-Abjurer), [Bladesinger](Subclass-Wizard-Bladesinger), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Transmuter](Subclass-Wizard-Transmuter) |
 | **[Gunslinger](Class-Gunslinger)** *(NEW)* | [High Roller](Subclass-Gunslinger-High-Roller), [Spellslinger](Subclass-Gunslinger-Spellslinger), [White Hat](Subclass-Gunslinger-White-Hat) |
-| **[Illrigger](Class-Illrigger)** *(NEW)* | [Hellspeaker](Subclass-Illrigger-Hellspeaker), [Painkiller](Subclass-Illrigger-Painkiller), [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight), [Shadowmaster](Subclass-Illrigger-Shadowmaster) |
+| **[Illrigger](Class-Illrigger)** *(NEW)* | [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin), [Hellspeaker](Subclass-Illrigger-Hellspeaker), [Painkiller](Subclass-Illrigger-Painkiller), [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight), [Shadowmaster](Subclass-Illrigger-Shadowmaster) |
 | **[Artificer](Class-Artificer)** *(NEW)* | [Alchemist](Subclass-Artificer-Alchemist), [Armorer](Subclass-Artificer-Armorer), [Artillerist](Subclass-Artificer-Artillerist), [Battle Smith](Subclass-Artificer-Battle-Smith) |
 | **[Monster Hunter](Class-Monster-Hunter)** *(NEW)* | [Carver Guild](Subclass-Monster-Hunter-Carver-Guild), [Devourer Guild](Subclass-Monster-Hunter-Devourer-Guild), [Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild) |
 
@@ -103,13 +103,13 @@ Subclasses: **[High Roller](Subclass-Gunslinger-High-Roller)**, **[Spellslinger]
 
 Place **Seals** on enemies and detonate them for infernal effects. Each subclass serves a different archdevil patron with a distinct combat identity.
 
-Subclasses: **[Hellspeaker](Subclass-Illrigger-Hellspeaker)**, **[Painkiller](Subclass-Illrigger-Painkiller)**, **[Sanguine Knight](Subclass-Illrigger-Sanguine-Knight)**, **[Shadowmaster](Subclass-Illrigger-Shadowmaster)**
+Subclasses: **[Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin)**, **[Hellspeaker](Subclass-Illrigger-Hellspeaker)**, **[Painkiller](Subclass-Illrigger-Painkiller)**, **[Sanguine Knight](Subclass-Illrigger-Sanguine-Knight)**, **[Shadowmaster](Subclass-Illrigger-Shadowmaster)**
 
 ### [Artificer](Class-Artificer)
 
 A half-caster built around magical invention and item replication.
 
-Subclasses: **[Alchemist](Subclass-Artificer-Alchemist)**, **[Armorer](Subclass-Artificer-Armorer)**, **[Artillerist](Subclass-Artificer-Artillerist)**
+Subclasses: **[Alchemist](Subclass-Artificer-Alchemist)**, **[Armorer](Subclass-Artificer-Armorer)**, **[Artillerist](Subclass-Artificer-Artillerist)**, **[Battle Smith](Subclass-Artificer-Battle-Smith)**
 
 ### Coming Soon
 
@@ -117,7 +117,7 @@ Subclasses: **[Alchemist](Subclass-Artificer-Alchemist)**, **[Armorer](Subclass-
 
 ## [[Weapon Mastery]]
 
-Every martial character — [Barbarian](Class-Barbarian), [Fighter](Class-Fighter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), [Monk](Class-Monk), and all new classes — gains **[[Weapon Mastery]]** at Level 1. Each weapon type carries a Mastery property.
+Every martial character — [Barbarian](Class-Barbarian), [Fighter](Class-Fighter), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Rogue](Class-Rogue), and all new classes — gains **[[Weapon Mastery]]** at Level 1. Each weapon type carries a Mastery property.
 
 - **Cleave** — hits a second adjacent target on the same attack
 - **Graze** — deals damage even on a miss
@@ -127,7 +127,6 @@ Every martial character — [Barbarian](Class-Barbarian), [Fighter](Class-Fighte
 - **Sap** — leaves the target with Disadvantage on their next roll
 - **Push** — sends the target 10 feet back
 - **Slow** — cuts the target's speed
-- **Flex** — changes your damage die depending on one-handed or two-handed grip
 
 ## [[Feats]]
 
