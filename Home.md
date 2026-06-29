@@ -1,4 +1,4 @@
-﻿Baldur's Gate 3 runs on the 2014 D&D 5e ruleset. This mod upgrades it to the **2024 Player's Handbook** and goes further — drawing from Xanathar's Guide, Tasha's Cauldron, Forgotten Realms supplements, Lord of the Rings Roleplaying, and original designs to overhaul classes, feats, spells, races, and rules.
+﻿Baldur's Gate 3 runs on the 2014 D&D 5e ruleset. This mod upgrades it to the **2024 Player's Handbook** and goes further — drawing from Xanathar's Guide, Tasha's Cauldron, Forgotten Realms supplements, Lord of the Rings Roleplaying, and other published sources to overhaul classes, feats, spells, races, and rules.
 
 ## Overview
 
