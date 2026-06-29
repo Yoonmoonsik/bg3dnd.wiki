@@ -1,10 +1,4 @@
-![Four Elements Banner](banners/four-elements-banner.svg)
-
-<div align="center">
-
-![Four Elements Badge](banners/four-elements-badge.svg)
-
-</div>
+﻿# Four Elements
 
 ## What Is the Way of the Four Elements?
 

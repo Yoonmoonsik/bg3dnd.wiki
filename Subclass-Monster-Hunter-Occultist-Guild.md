@@ -1,4 +1,4 @@
-![Occultist Guild Banner](banners/occultist-guild-banner.svg)
+﻿# Occultist Guild
 
 ## What Is the Occultist Guild?
 

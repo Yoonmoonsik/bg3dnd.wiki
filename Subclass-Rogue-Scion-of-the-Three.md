@@ -1,4 +1,4 @@
-![Scion of the Three Banner](banners/scion-of-the-three-banner.svg)
+﻿# Scion of the Three
 
 ## What Is the Scion of the Three?
 

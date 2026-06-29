@@ -1,4 +1,4 @@
-![Arcane Archer Banner](banners/arcane-archer-banner.svg)
+﻿# Arcane Archer
 
 ## What Is the Arcane Archer?
 

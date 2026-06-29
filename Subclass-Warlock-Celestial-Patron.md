@@ -1,10 +1,4 @@
-![Celestial Patron Banner](banners/celestial-patron-banner.svg)
-
-<div align="center">
-
-![Celestial Patron Badge](banners/celestial-patron-badge.svg)
-
-</div>
+﻿# Celestial Patron
 
 ## What Is the Celestial Patron?
 

@@ -1,4 +1,4 @@
-![Diviner Banner](banners/diviner-banner.svg)
+﻿# Diviner
 
 ## What Is the Diviner?
 

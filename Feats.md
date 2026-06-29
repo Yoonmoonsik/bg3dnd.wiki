@@ -1,5 +1,4 @@
-#
-![09_feats](banners/09_feats.svg)
+﻿# Feats
 
 Over 80 feats are available, spanning multiple sourcebooks.
 

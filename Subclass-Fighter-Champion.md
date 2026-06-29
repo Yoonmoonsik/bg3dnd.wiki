@@ -1,4 +1,4 @@
-![Champion Banner](banners/champion-banner.svg)
+﻿# Champion
 
 ## What Is the Champion?
 

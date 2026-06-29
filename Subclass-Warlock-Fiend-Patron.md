@@ -1,10 +1,4 @@
-![Fiend Patron Banner](banners/fiend-patron-banner.svg)
-
-<div align="center">
-
-![Fiend Patron Badge](banners/fiend-patron-badge.svg)
-
-</div>
+﻿# Fiend Patron
 
 ## What Is the Fiend Patron?
 

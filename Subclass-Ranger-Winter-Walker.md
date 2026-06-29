@@ -1,4 +1,4 @@
-![Winter Walker Banner](banners/winter-walker-banner.svg)
+﻿# Winter Walker
 
 ## What Is the Winter Walker?
 

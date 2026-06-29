@@ -1,4 +1,4 @@
-![Wild Magic Sorcery Banner](banners/wild-magic-sorcery-banner.svg)
+﻿# Wild Magic Sorcery
 
 ## What Is the Wild Magic Sorcery?
 

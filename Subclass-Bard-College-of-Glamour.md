@@ -1,4 +1,4 @@
-![College of Glamour Banner](banners/college-of-glamour-banner.svg)
+﻿# College of Glamour
 
 ## What Is the College of Glamour?
 

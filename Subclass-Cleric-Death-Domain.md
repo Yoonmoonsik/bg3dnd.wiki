@@ -1,4 +1,4 @@
-![Death Domain Banner](banners/death-domain-banner.svg)
+﻿# Death Domain
 
 ## What Is the Death Domain?
 

@@ -1,4 +1,4 @@
-![Circle of the Unbroken Banner](banners/circle-of-the-unbroken-banner.svg)
+﻿# Circle of the Unbroken
 
 ## What Is the Circle of the Unbroken?
 

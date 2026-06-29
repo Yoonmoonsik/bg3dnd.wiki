@@ -1,4 +1,4 @@
-![Spellfire Sorcery Banner](banners/spellfire-sorcery-banner.svg)
+﻿# Spellfire Sorcery
 
 ## What Is the Spellfire Sorcery?
 

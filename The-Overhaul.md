@@ -1,8 +1,4 @@
-<div align="center">
-
-![01_header](banners/01_header.svg)
-
-</div>
+﻿# DnD 5.5e All-in-One BEYOND
 
 Baldur's Gate 3 shipped with D&D 5e (2014). This mod updates the ruleset to the 2024 Player's Handbook (5.5e).
 

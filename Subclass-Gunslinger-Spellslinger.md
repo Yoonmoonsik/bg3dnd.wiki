@@ -1,4 +1,4 @@
-![Spellslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/spellslinger-banner.svg)
+﻿# Spellslinger
 
 ## What Is the Spellslinger?
 

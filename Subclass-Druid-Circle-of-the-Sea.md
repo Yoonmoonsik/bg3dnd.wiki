@@ -1,4 +1,4 @@
-![Circle of the Sea Banner](banners/circle-of-the-sea-banner.svg)
+﻿# Circle of the Sea
 
 ## What Is the Circle of the Sea?
 

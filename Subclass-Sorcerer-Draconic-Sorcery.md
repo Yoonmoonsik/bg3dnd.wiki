@@ -1,4 +1,4 @@
-![Draconic Sorcery Banner](banners/draconic-sorcery-banner.svg)
+﻿# Draconic Sorcery
 
 ## What Is the Draconic Sorcery?
 

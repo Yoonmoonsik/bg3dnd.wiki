@@ -1,4 +1,4 @@
-![Hellspeaker Banner](banners/illrigger-subclass.svg)
+﻿# Hellspeaker
 
 ## What Is the Hellspeaker?
 

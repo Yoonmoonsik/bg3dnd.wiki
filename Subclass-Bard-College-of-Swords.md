@@ -1,4 +1,4 @@
-![College of Swords Banner](banners/college-of-swords-banner.svg)
+﻿# College of Swords
 
 ## What Is the College of Swords?
 

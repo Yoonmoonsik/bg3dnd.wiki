@@ -1,10 +1,4 @@
-![Hexblade Banner](banners/hexblade-banner.svg)
-
-<div align="center">
-
-![Hexblade Badge](banners/hexblade-badge.svg)
-
-</div>
+﻿# Hexblade
 
 ## What Is the Hexblade?
 

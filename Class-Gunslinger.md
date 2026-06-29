@@ -1,4 +1,4 @@
-![Gunslinger Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/gunslinger-banner.svg)
+﻿# Gunslinger
 
 ## Subclasses
 

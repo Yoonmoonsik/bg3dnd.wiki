@@ -1,4 +1,4 @@
-![Arcane Trickster Banner](banners/arcane-trickster-banner.svg)
+﻿# Arcane Trickster
 
 ## What Is the Arcane Trickster?
 

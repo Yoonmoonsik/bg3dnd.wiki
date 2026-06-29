@@ -1,4 +1,4 @@
-![Shadow Gnawer Banner](banners/shadow-gnawer-banner.svg)
+﻿# Shadow Gnawer
 
 ## What Is the Shadow Gnawer?
 

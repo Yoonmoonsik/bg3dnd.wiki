@@ -1,4 +1,4 @@
-![Shadowmaster Banner](banners/illrigger-subclass.svg)
+﻿# Shadowmaster
 
 ## What Is the Shadowmaster?
 

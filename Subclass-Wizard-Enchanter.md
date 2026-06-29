@@ -1,4 +1,4 @@
-![Enchanter Banner](banners/enchanter-banner.svg)
+﻿# Enchanter
 
 ## What Is the Enchanter?
 

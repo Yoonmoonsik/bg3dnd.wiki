@@ -1,4 +1,4 @@
-﻿![Artillerist Banner](banners/artillerist-banner.svg)
+﻿# Artillerist
 
 ## What Is the Artillerist?
 

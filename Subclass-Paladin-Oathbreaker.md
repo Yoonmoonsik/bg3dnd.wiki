@@ -1,4 +1,4 @@
-![Oathbreaker Banner](banners/oathbreaker-banner.svg)
+﻿# Oathbreaker
 
 ## What Is the Oathbreaker?
 

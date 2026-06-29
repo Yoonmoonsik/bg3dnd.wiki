@@ -1,4 +1,4 @@
-![Rune Knight Banner](banners/rune-knight-banner.svg)
+﻿# Rune Knight
 
 ## What Is the Rune Knight?
 

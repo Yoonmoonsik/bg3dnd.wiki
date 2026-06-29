@@ -1,4 +1,4 @@
-![College of Moon Banner](banners/college-of-moon-banner.svg)
+﻿# College of Moon
 
 ## What Is the College of Moon?
 

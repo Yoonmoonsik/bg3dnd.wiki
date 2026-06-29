@@ -1,4 +1,4 @@
-![Oath of Devotion Banner](banners/oath-of-devotion-banner.svg)
+﻿# Oath of Devotion
 
 ## What Is the Oath of Devotion?
 

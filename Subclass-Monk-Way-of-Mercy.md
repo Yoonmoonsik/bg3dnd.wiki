@@ -1,10 +1,4 @@
-![Mercy Banner](banners/mercy-banner.svg)
-
-<div align="center">
-
-![Mercy Badge](banners/mercy-badge.svg)
-
-</div>
+﻿# Mercy
 
 ## What Is the Way of Mercy?
 

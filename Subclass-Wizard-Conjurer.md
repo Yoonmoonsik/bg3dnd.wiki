@@ -1,4 +1,4 @@
-![Conjurer Banner](banners/conjurer-banner.svg)
+﻿# Conjurer
 
 ## What Is the Conjurer?
 

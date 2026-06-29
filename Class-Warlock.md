@@ -1,10 +1,4 @@
-![Warlock Banner](banners/warlock-banner.svg)
-
-<div align="center">
-
-![Warlock Badge](banners/warlock-badge.svg)
-
-</div>
+﻿# Warlock
 
 ## Subclasses
 

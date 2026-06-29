@@ -1,4 +1,4 @@
-# ![12_spells_items](banners/12_spells_items.svg)
+﻿# Spells & Items
 
 Over **60 new and revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 

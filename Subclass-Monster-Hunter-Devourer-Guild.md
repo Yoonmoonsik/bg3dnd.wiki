@@ -1,4 +1,4 @@
-![Devourer Guild Banner](banners/devourer-guild-banner.svg)
+﻿# Devourer Guild
 
 ## What Is the Devourer Guild?
 

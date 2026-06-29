@@ -1,4 +1,4 @@
-![Painkiller Banner](banners/illrigger-subclass.svg)
+﻿# Painkiller
 
 ## What Is the Painkiller?
 

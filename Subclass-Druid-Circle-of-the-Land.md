@@ -1,4 +1,4 @@
-![Circle of the Land Banner](banners/circle-of-the-land-banner.svg)
+﻿# Circle of the Land
 
 ## What Is the Circle of the Land?
 

@@ -1,4 +1,4 @@
-﻿![Alchemist Banner](banners/alchemist-banner.svg)
+﻿# Alchemist
 
 ## What Is the Alchemist?
 

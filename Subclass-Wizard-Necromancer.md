@@ -1,4 +1,4 @@
-![Necromancer Banner](banners/necromancer-banner.svg)
+﻿# Necromancer
 
 ## What Is the Necromancer?
 

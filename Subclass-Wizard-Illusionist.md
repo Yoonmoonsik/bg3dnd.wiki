@@ -1,4 +1,4 @@
-![Illusionist Banner](banners/illusionist-banner.svg)
+﻿# Illusionist
 
 ## What Is the Illusionist?
 

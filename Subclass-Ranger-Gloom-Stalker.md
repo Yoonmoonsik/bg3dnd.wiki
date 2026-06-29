@@ -1,4 +1,4 @@
-![Gloom Stalker Banner](banners/gloom-stalker-banner.svg)
+﻿# Gloom Stalker
 
 ## What Is the Gloom Stalker?
 

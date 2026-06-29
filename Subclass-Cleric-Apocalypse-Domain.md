@@ -1,10 +1,4 @@
-![Apocalypse Domain Banner](banners/apocalypse-domain-banner.svg)
-
-<div align="center">
-
-![Apocalypse Domain Badge](banners/apocalypse-domain-badge.svg)
-
-</div>
+﻿# Apocalypse Domain
 
 ## What Is the Apocalypse Domain?
 

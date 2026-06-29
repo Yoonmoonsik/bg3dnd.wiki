@@ -1,4 +1,4 @@
-﻿![Berserker Banner](banners/berserker-banner.svg)
+﻿# Berserker
 
 ## What Is the Berserker?
 

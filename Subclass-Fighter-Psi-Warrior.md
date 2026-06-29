@@ -1,4 +1,4 @@
-![Psi Warrior Banner](banners/psi-warrior-banner.svg)
+﻿# Psi Warrior
 
 ## What Is the Psi Warrior?
 

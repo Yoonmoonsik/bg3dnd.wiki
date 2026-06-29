@@ -1,4 +1,4 @@
-![Mind Domain Banner](banners/mind-domain-banner.svg)
+﻿# Mind Domain
 
 ## What Is the Mind Domain?
 

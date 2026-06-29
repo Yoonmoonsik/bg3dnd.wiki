@@ -1,4 +1,4 @@
-![Oath of Vengeance Banner](banners/oath-of-vengeance-banner.svg)
+﻿# Oath of Vengeance
 
 ## What Is the Oath of Vengeance?
 

@@ -1,4 +1,4 @@
-![Transmuter Banner](banners/transmuter-banner.svg)
+﻿# Transmuter
 
 ## What Is the Transmuter?
 

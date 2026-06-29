@@ -1,4 +1,4 @@
-![Thief Banner](banners/thief-banner.svg)
+﻿# Thief
 
 ## What Is the Thief?
 

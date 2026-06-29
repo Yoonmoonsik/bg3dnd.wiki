@@ -1,4 +1,4 @@
-![Architect of Ruin Banner](banners/illrigger-subclass.svg)
+﻿# Architect of Ruin
 
 ## What Is the Architect of Ruin?
 

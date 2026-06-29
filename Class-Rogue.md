@@ -1,10 +1,4 @@
-﻿![Rogue Banner](banners/rogue-banner.svg)
-
-<div align="center">
-
-![Rogue Badge](banners/rogue-badge.svg)
-
-</div>
+﻿# Rogue
 
 ## Subclasses
 

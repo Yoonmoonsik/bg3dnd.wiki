@@ -1,4 +1,4 @@
-![Oath of the Ancients Banner](banners/oath-of-the-ancients-banner.svg)
+﻿# Oath of the Ancients
 
 ## What Is the Oath of the Ancients?
 

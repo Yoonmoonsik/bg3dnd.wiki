@@ -1,4 +1,4 @@
-![Bladesinger Banner](banners/bladesinger-banner.svg)
+﻿# Bladesinger
 
 ## What Is the Bladesinger?
 

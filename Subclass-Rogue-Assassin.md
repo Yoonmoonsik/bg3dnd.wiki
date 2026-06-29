@@ -1,4 +1,4 @@
-![Assassin Banner](banners/assassin-banner.svg)
+﻿# Assassin
 
 ## What Is the Assassin?
 

@@ -1,4 +1,4 @@
-![Soulknife Banner](banners/soulknife-banner.svg)
+﻿# Soulknife
 
 ## What Is the Soulknife?
 

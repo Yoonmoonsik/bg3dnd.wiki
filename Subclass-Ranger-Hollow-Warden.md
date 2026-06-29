@@ -1,4 +1,4 @@
-![Hollow Warden Banner](banners/hollow-warden-banner.svg)
+﻿# Hollow Warden
 
 ## What Is the Hollow Warden?
 

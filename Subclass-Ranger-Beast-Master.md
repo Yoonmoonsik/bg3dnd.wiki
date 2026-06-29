@@ -1,4 +1,4 @@
-![Beast Master Banner](banners/beast-master-banner.svg)
+﻿# Beast Master
 
 ## What Is the Beast Master?
 

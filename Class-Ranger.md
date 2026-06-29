@@ -1,10 +1,4 @@
-﻿![Ranger Banner](banners/ranger-banner.svg)
-
-<div align="center">
-
-![Ranger Badge](banners/ranger-badge.svg)
-
-</div>
+﻿# Ranger
 
 ## Subclasses
 

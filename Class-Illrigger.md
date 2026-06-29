@@ -1,8 +1,4 @@
-<div align="center">
-
-![Illrigger Banner](banners/illrigger-banner.svg)
-
-</div>
+﻿# Illrigger
 
 ## Infernal Covenants
 

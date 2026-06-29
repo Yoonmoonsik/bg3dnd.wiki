@@ -1,4 +1,4 @@
-![Fey Wanderer Banner](banners/fey-wanderer-banner.svg)
+﻿# Fey Wanderer
 
 ## What Is the Fey Wanderer?
 

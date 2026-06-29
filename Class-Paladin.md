@@ -1,10 +1,4 @@
-﻿![Paladin Banner](banners/paladin-banner.svg)
-
-<div align="center">
-
-![Paladin Badge](banners/paladin-badge.svg)
-
-</div>
+﻿# Paladin
 
 ## Subclasses
 

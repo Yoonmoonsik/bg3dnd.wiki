@@ -1,12 +1,4 @@
-<div align="center">
-
-![Banner](banners/banner1.svg)
-
-![Badges](banners/badges.svg)
-
-</div>
-
-Baldur's Gate 3 shipped with D&D 5e (2014). This mod updates the ruleset to the 2024 Player's Handbook (5.5e).
+﻿Baldur's Gate 3 shipped with D&D 5e (2014). This mod updates the ruleset to the 2024 Player's Handbook (5.5e).
 
 ## At a Glance
 

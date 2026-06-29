@@ -1,4 +1,4 @@
-﻿![Armorer Banner](banners/armorer-banner.svg)
+﻿# Armorer
 
 ## What Is the Armorer?
 

@@ -1,10 +1,4 @@
-﻿![Sorcerer Banner](banners/sorcerer-banner.svg)
-
-<div align="center">
-
-![Sorcerer Badge](banners/sorcerer-badge.svg)
-
-</div>
+﻿# Sorcerer
 
 ## Subclasses
 

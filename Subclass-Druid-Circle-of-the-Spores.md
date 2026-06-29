@@ -1,4 +1,4 @@
-![Circle of the Spores Banner](banners/circle-of-the-spores-banner.svg)
+﻿# Circle of the Spores
 
 ## What Is the Circle of the Spores?
 

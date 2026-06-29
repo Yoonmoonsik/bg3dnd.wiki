@@ -1,4 +1,4 @@
-![Clockwork Sorcery Banner](banners/clockwork-sorcery-banner.svg)
+﻿# Clockwork Sorcery
 
 ## What Is the Clockwork Sorcery?
 

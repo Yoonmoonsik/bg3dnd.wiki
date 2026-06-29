@@ -1,4 +1,4 @@
-![Banneret Banner](banners/banneret-banner.svg)
+﻿# Banneret
 
 ## What Is the Banneret?
 

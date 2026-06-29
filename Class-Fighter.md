@@ -1,10 +1,4 @@
-﻿![Fighter Banner](banners/fighter-banner.svg)
-
-<div align="center">
-
-![Fighter Badge](banners/fighter-badge.svg)
-
-</div>
+﻿# Fighter
 
 ## Subclasses
 

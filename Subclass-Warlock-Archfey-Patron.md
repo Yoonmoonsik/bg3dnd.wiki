@@ -1,10 +1,4 @@
-![Archfey Patron Banner](banners/archfey-patron-banner.svg)
-
-<div align="center">
-
-![Archfey Patron Badge](banners/archfey-patron-badge.svg)
-
-</div>
+﻿# Archfey Patron
 
 ## What Is the Archfey Patron?
 

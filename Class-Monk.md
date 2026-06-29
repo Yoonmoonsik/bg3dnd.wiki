@@ -1,10 +1,4 @@
-![Monk Banner](banners/monk-banner.svg)
-
-<div align="center">
-
-![Monk Badge](banners/monk-badge.svg)
-
-</div>
+﻿# Monk
 
 ## Subclasses
 

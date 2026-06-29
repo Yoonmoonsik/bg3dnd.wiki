@@ -1,10 +1,4 @@
-![Cleric Banner](banners/cleric-banner.svg)
-
-<div align="center">
-
-![Cleric Badge](banners/cleric-badge.svg)
-
-</div>
+﻿# Cleric
 
 ## Subclasses
 

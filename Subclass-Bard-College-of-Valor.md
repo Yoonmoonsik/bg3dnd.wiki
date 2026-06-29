@@ -1,4 +1,4 @@
-![College of Valor Banner](banners/college-of-valor-banner.svg)
+﻿# College of Valor
 
 ## What Is the College of Valor?
 

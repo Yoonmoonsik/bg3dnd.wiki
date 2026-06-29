@@ -1,4 +1,4 @@
-![Abjurer Banner](banners/abjurer-banner.svg)
+﻿# Abjurer
 
 ## What Is the Abjurer?
 

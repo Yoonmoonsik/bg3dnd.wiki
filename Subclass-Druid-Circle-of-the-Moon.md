@@ -1,4 +1,4 @@
-![Circle of the Moon Banner](banners/circle-of-the-moon-banner.svg)
+﻿# Circle of the Moon
 
 ## What Is the Circle of the Moon?
 

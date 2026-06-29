@@ -1,4 +1,4 @@
-![College of Lore Banner](banners/college-of-lore-banner.svg)
+﻿# College of Lore
 
 ## What Is the College of Lore?
 

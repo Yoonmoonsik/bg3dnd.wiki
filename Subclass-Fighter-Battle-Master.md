@@ -1,4 +1,4 @@
-![Battle Master Banner](banners/battle-master-banner.svg)
+﻿# Battle Master
 
 ## What Is the Battle Master?
 

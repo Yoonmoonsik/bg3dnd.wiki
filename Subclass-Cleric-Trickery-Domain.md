@@ -1,10 +1,4 @@
-![Trickery Domain Banner](banners/trickery-domain-banner.svg)
-
-<div align="center">
-
-![Trickery Domain Badge](banners/trickery-domain-badge.svg)
-
-</div>
+﻿# Trickery Domain
 
 ## What Is the Trickery Domain?
 

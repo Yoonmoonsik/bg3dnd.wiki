@@ -1,4 +1,4 @@
-![Tempest Domain Banner](banners/tempest-domain-banner.svg)
+﻿# Tempest Domain
 
 ## What Is the Tempest Domain?
 

@@ -1,4 +1,4 @@
-![Circle of the Stars Banner](banners/circle-of-the-stars-banner.svg)
+﻿# Circle of the Stars
 
 ## What Is the Circle of the Stars?
 

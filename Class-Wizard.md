@@ -1,10 +1,4 @@
-﻿![Wizard Banner](banners/wizard-banner.svg)
-
-<div align="center">
-
-![Wizard Badge](banners/wizard-badge.svg)
-
-</div>
+﻿# Wizard
 
 ## Subclasses
 

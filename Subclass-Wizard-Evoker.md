@@ -1,4 +1,4 @@
-![Evoker Banner](banners/evoker-banner.svg)
+﻿# Evoker
 
 ## What Is the Evoker?
 

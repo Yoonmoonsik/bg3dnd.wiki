@@ -1,4 +1,4 @@
-![Shadow Magic Banner](banners/shadow-magic-banner.svg)
+﻿# Shadow Magic
 
 ## What Is the Shadow Magic?
 

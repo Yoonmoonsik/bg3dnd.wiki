@@ -1,4 +1,4 @@
-![Sanguine Knight Banner](banners/illrigger-subclass.svg)
+﻿# Sanguine Knight
 
 ## What Is the Sanguine Knight?
 

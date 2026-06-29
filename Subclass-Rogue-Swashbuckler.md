@@ -1,4 +1,4 @@
-![Swashbuckler Banner](banners/swashbuckler-banner.svg)
+﻿# Swashbuckler
 
 ## What Is the Swashbuckler?
 

@@ -1,4 +1,4 @@
-![High Roller Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/high-roller-banner.svg)
+﻿# High Roller
 
 ## What Is the High Roller?
 

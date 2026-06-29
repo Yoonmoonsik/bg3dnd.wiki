@@ -1,10 +1,4 @@
-![War Domain Banner](banners/war-domain-banner.svg)
-
-<div align="center">
-
-![War Domain Badge](banners/war-domain-badge.svg)
-
-</div>
+﻿# War Domain
 
 ## What Is the War Domain?
 

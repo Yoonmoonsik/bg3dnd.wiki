@@ -1,4 +1,4 @@
-![Oath of the Crown Banner](banners/oath-of-the-crown-banner.svg)
+﻿# Oath of the Crown
 
 ## What Is the Oath of the Crown?
 

@@ -1,4 +1,4 @@
-![Nature Domain Banner](banners/nature-domain-banner.svg)
+﻿# Nature Domain
 
 ## What Is the Nature Domain?
 

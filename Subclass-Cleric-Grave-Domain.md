@@ -1,10 +1,4 @@
-![Grave Domain Banner](banners/grave-domain-banner.svg)
-
-<div align="center">
-
-![Grave Domain Badge](banners/grave-domain-badge.svg)
-
-</div>
+﻿# Grave Domain
 
 ## What Is the Grave Domain?
 

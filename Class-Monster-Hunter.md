@@ -1,10 +1,4 @@
-![Monster Hunter Banner](banners/monster-hunter-banner.svg)
-
-<div align="center">
-
-![Monster Hunter Badge](banners/monster-hunter-badge.svg)
-
-</div>
+﻿# Monster Hunter
 
 ## Hunter's Guilds
 

@@ -1,10 +1,4 @@
-![Light Domain Banner](banners/light-domain-banner.svg)
-
-<div align="center">
-
-![Light Domain Badge](banners/light-domain-badge.svg)
-
-</div>
+﻿# Light Domain
 
 ## What Is the Light Domain?
 

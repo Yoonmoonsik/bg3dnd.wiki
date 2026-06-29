@@ -1,4 +1,4 @@
-![Frost Sorcery Banner](banners/frost-sorcery-banner.svg)
+﻿# Frost Sorcery
 
 ## What Is the Frost Sorcery?
 

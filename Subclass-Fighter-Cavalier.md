@@ -1,4 +1,4 @@
-![Cavalier Banner](banners/cavalier-banner.svg)
+﻿# Cavalier
 
 ## What Is the Cavalier?
 

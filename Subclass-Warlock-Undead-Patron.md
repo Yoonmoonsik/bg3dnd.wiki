@@ -1,10 +1,4 @@
-![Undead Patron Banner](banners/undead-patron-banner.svg)
-
-<div align="center">
-
-![Undead Patron Badge](banners/undead-patron-badge.svg)
-
-</div>
+﻿# Undead Patron
 
 ## What Is the Undead Patron?
 

@@ -1,10 +1,4 @@
-![Open Hand Banner](banners/open-hand-banner.svg)
-
-<div align="center">
-
-![Open Hand Badge](banners/open-hand-badge.svg)
-
-</div>
+﻿# Open Hand
 
 ## What Is the Way of the Open Hand?
 

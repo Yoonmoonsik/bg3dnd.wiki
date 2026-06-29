@@ -1,10 +1,4 @@
-![Kensei Banner](banners/kensei-banner.svg)
-
-<div align="center">
-
-![Kensei Badge](banners/kensei-badge.svg)
-
-</div>
+﻿# Kensei
 
 ## What Is the Way of the Kensei?
 

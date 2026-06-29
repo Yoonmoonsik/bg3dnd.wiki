@@ -1,10 +1,4 @@
-![Eldritch Invocations Banner](banners/eldritch-invocations-banner.svg)
-
-<div align="center">
-
-![Eldritch Invocations Badge](banners/eldritch-invocations-badge.svg)
-
-</div>
+﻿# Eldritch Invocations
 
 > *The pact gives you power. The invocations decide what you do with it.*
 > *Every Warlock has Eldritch Blast. Not every Warlock has the same Eldritch Blast.*

@@ -1,4 +1,4 @@
-![Circle of Dreams Banner](banners/circle-of-dreams-banner.svg)
+﻿# Circle of Dreams
 
 ## What Is the Circle of Dreams?
 

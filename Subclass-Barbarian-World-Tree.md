@@ -1,4 +1,4 @@
-﻿![World Tree Banner](banners/world-tree-banner.svg)
+﻿# World Tree
 
 ## What Is the World Tree?
 

@@ -1,10 +1,4 @@
-![Knowledge Domain Banner](banners/knowledge-domain-banner.svg)
-
-<div align="center">
-
-![Knowledge Domain Badge](banners/knowledge-domain-badge.svg)
-
-</div>
+﻿# Knowledge Domain
 
 ## What Is the Knowledge Domain?
 

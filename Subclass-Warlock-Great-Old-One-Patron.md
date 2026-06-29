@@ -1,10 +1,4 @@
-![Great Old One Banner](banners/great-old-one-banner.svg)
-
-<div align="center">
-
-![Great Old One Badge](banners/great-old-one-badge.svg)
-
-</div>
+﻿# Great Old One
 
 ## What Is the Great Old One Patron?
 

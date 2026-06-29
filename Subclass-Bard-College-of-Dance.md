@@ -1,4 +1,4 @@
-![College of Dance Banner](banners/college-of-dance-banner.svg)
+﻿# College of Dance
 
 ## What Is the College of Dance?
 

@@ -1,4 +1,4 @@
-![Eldritch Knight Banner](banners/eldritch-knight-banner.svg)
+﻿# Eldritch Knight
 
 ## What Is the Eldritch Knight?
 

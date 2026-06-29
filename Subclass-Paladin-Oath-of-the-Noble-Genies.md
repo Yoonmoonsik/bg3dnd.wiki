@@ -1,4 +1,4 @@
-![Oath of the Noble Genies Banner](banners/oath-of-the-noble-genies-banner.svg)
+﻿# Oath of the Noble Genies
 
 ## What Is the Oath of the Noble Genies?
 

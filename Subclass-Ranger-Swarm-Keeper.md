@@ -1,4 +1,4 @@
-![Swarm Keeper Banner](banners/swarm-keeper-banner.svg)
+﻿# Swarm Keeper
 
 ## What Is the Swarm Keeper?
 

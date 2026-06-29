@@ -1,4 +1,4 @@
-![Hunter Banner](banners/hunter-banner.svg)
+﻿# Hunter
 
 ## What Is the Hunter?
 

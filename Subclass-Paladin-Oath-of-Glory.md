@@ -1,4 +1,4 @@
-![Oath of Glory Banner](banners/oath-of-glory-banner.svg)
+﻿# Oath of Glory
 
 ## What Is the Oath of Glory?
 

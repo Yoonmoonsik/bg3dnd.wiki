@@ -1,10 +1,4 @@
-﻿![Druid Banner](banners/druid-banner.svg)
-
-<div align="center">
-
-![Druid Badge](banners/druid-badge.svg)
-
-</div>
+﻿# Druid
 
 ## Druid Circles
 

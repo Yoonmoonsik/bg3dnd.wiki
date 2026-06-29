@@ -1,4 +1,4 @@
-![Circle of Dragons Banner](banners/circle-of-dragons-banner.svg)
+﻿# Circle of Dragons
 
 ## What Is the Circle of Dragons?
 

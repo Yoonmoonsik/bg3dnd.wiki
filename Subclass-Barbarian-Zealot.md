@@ -1,4 +1,4 @@
-﻿![Zealot Banner](banners/zealot-banner.svg)
+﻿# Zealot
 
 ## What Is the Zealot?
 

@@ -1,4 +1,4 @@
-﻿![Battle Smith Banner](banners/battle-smith-banner.svg)
+﻿# Battle Smith
 
 ## What Is the Battle Smith?
 

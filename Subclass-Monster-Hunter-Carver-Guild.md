@@ -1,4 +1,4 @@
-![Carver Guild Banner](banners/carver-guild-banner.svg)
+﻿# Carver Guild
 
 ## What Is the Carver Guild?
 

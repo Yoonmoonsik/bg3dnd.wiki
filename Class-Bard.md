@@ -1,10 +1,4 @@
-![Bard Banner](banners/bard-banner.svg)
-
-<div align="center">
-
-![Bard Badge](banners/bard-badge.svg)
-
-</div>
+﻿# Bard
 
 ## Subclasses
 

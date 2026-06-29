@@ -1,4 +1,4 @@
-![Highway Rider Banner](banners/highway-rider-banner.svg)
+﻿# Highway Rider
 
 ## What Is the Highway Rider?
 

@@ -1,10 +1,4 @@
-﻿![Artificer Banner](banners/artificer-banner.svg)
-
-<div align="center">
-
-![Artificer Badge](banners/artificer-badge.svg)
-
-</div>
+﻿# Artificer
 
 ## Subclasses
 

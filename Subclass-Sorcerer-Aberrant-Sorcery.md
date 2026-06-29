@@ -1,4 +1,4 @@
-![Aberrant Sorcery Banner](banners/aberrant-sorcery-banner.svg)
+﻿# Aberrant Sorcery
 
 ## What Is the Aberrant Sorcery?
 

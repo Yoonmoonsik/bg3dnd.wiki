@@ -1,10 +1,4 @@
-![Astral Domain Banner](banners/astral-domain-banner.svg)
-
-<div align="center">
-
-![Astral Domain Badge](banners/astral-domain-badge.svg)
-
-</div>
+﻿# Astral Domain
 
 ## What Is the Astral Domain?
 

@@ -1,4 +1,4 @@
-![Storm Sorcery Banner](banners/storm-sorcery-banner.svg)
+﻿# Storm Sorcery
 
 ## What Is the Storm Sorcery?
 

@@ -1,4 +1,4 @@
-![White Hat Banner](https://raw.githubusercontent.com/incolhermex-droid/Assets/refs/heads/main/white-hat-banner.svg)
+﻿# White Hat
 
 ## What Is the White Hat?
 

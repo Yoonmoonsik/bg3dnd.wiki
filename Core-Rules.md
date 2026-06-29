@@ -1,8 +1,4 @@
-<div align="center">
-
-![02_core_rules](banners/02_core_rules.svg)
-
-</div>
+﻿# Core Rules 2024
 
 Before touching classes or feats, this mod rebuilds the foundational mechanics that affect **every character** in the game — regardless of class, race, or build.
 

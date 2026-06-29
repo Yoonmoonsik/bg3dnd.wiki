@@ -1,10 +1,4 @@
-﻿![Barbarian Banner](banners/barbarian-banner.svg)
-
-<div align="center">
-
-![Barbarian Badge](banners/barbarian-badge.svg)
-
-</div>
+﻿# Barbarian
 
 ## Subclasses
 

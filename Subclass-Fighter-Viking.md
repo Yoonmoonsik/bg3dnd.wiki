@@ -1,4 +1,4 @@
-![Viking Banner](banners/viking-banner.svg)
+﻿# Viking
 
 ## What Is the Viking?
 

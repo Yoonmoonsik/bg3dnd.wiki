@@ -1,10 +1,4 @@
-![Life Domain Banner](banners/life-domain-banner.svg)
-
-<div align="center">
-
-![Life Domain Badge](banners/life-domain-badge.svg)
-
-</div>
+﻿# Life Domain
 
 ## What Is the Life Domain?
 
