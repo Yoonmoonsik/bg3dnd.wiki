@@ -55,6 +55,8 @@ Over **60 new and revised spells** have been added across all spell levels, alon
   - Constitution save; 4d4 fire damage and tethers target; tethered creature takes 2d4 fire damage each turn until it saves
 - **Spellfire Flare** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Ranged spell attack; 2d10 Radiant damage
+- **Wardaway** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Paladin](Class-Paladin), [Wizard](Class-Wizard)
+  - Constitution save; 2d4 Force damage (scales +2d4 per slot level above 1st); on a failed save, target's Speed is halved and it can take only an Action or Bonus Action (not both) until the start of your next turn
 - **Witch Bolt** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Initial hit now deals 2d12 Lightning damage; linked lightning deals bonus damage each subsequent turn
 
@@ -62,6 +64,10 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 
 - **Arcane Vigor** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [Artificer](Class-Artificer)
   - Expend a spell slot to tap into your life force and regain hit points
+- **Darkbolt** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+  - Hurl three rays of dark energy (divided among targets as you choose); make a ranged spell attack per target; each ray deals 1d10 Cold damage on a hit; a target hit by one or more rays must succeed on a Constitution save or lose its reaction until the start of your next turn
+- **Death Armor** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+  - Surround one creature with an inky aura: the target has Advantage on Death Saving Throws; once per turn, a creature within 5 ft that hits the target with a melee attack takes 2d4 Necrotic damage
 - **Elminster's Elusion** — [Wizard](Class-Wizard)
   - Concentration; Advantage on saves vs spells and magical effects; Resistance to spell damage
 - **Find Steed** — [Paladin](Class-Paladin)
