@@ -1,56 +1,25 @@
 Every martial character now has access to **Weapon Mastery** — a set of special properties tied to specific weapon types that add a new layer of tactical decision-making to every encounter.
 
-Eight martial classes gain Weapon Mastery at **Level 1**: Barbarian, Fighter, Paladin, Ranger, Rogue, Gunslinger, Illrigger, and Monster Hunter.
+Eight martial classes gain Weapon Mastery at **Level 1**: Barbarian, Fighter, Paladin, Ranger, Rogue, Gunslinger, Illrigger, and Monster Hunter. Most activate **2 weapon masteries**; **Fighter** activates **3** and gains more through class features.
 
 ## Mastery Properties
 
-| PROPERTY | EFFECT |
-| :--- | :--- |
-| **Cleave** | On a hit, make an additional attack against a second creature adjacent to the first. |
-| **Graze** | Even on a miss, deal damage equal to your ability modifier. |
-| **Topple** | Force a Constitution save or knock the target Prone. |
-| **Nick** | The Light property allows an extra attack without consuming your Bonus Action. |
-| **Vex** | On a hit, gain Advantage on your next attack against the same target. |
-| **Slow** | On a hit, reduce the target's Speed by 10 feet until the start of your next turn. |
-| **Push** | On a hit, push the target 10 feet away from you. |
-| **Sap** | On a hit, the target has Disadvantage on its next attack roll. |
-
-## Weapon Assignments
-
-| PROPERTY | WEAPONS |
-| :--- | :--- |
-| **Cleave** | Greataxe, Halberd |
-| **Graze** | Greatsword, Glaive |
-| **Nick** | Dagger, Scimitar, Sickle, Light Hammer |
-| **Vex** | Handaxe, Rapier, Shortsword, Hand Crossbow, Shortbow |
-| **Slow** | Club, Javelin, Longbow, Light Crossbow |
-| **Topple** | Battleaxe, Quarterstaff, Maul |
-| **Push** | Greatclub, Warhammer, Pike, Heavy Crossbow |
-| **Sap** | Flail, Longsword, Mace, Morningstar, Spear |
-
-## Which Classes Get Weapon Mastery
-
-| CLASS | LEVEL GAINED |
-| :--- | :--- |
-| **[Barbarian](Class-Barbarian)** | Level 1 |
-| **[Fighter](Class-Fighter)** | Level 1 |
-| **[Paladin](Class-Paladin)** | Level 1 |
-| **[Ranger](Class-Ranger)** | Level 1 |
-| **[Rogue](Class-Rogue)** | Level 1 |
-| **[Gunslinger](Class-Gunslinger)** | Level 1 |
-| **[Illrigger](Class-Illrigger)** | Level 1 |
-| **[Monster Hunter](Class-Monster-Hunter)** | Level 1 |
+| PROPERTY | WEAPONS | EFFECT |
+| :--- | :--- | :--- |
+| **Cleave** | Greataxe, Halberd | On a hit, make an additional attack against a second creature adjacent to the first. |
+| **Graze** | Greatsword, Glaive | Even on a miss, deal damage equal to your Strength or Dexterity modifier. |
+| **Nick** | Dagger, Scimitar, Sickle, Light Hammer | On a hit with a Light weapon, make one extra attack without consuming your Bonus Action. |
+| **Vex** | Handaxe, Rapier, Shortsword, Hand Crossbow, Shortbow | On a hit, gain Advantage on your next attack against the same target. |
+| **Slow** | Club, Javelin, Longbow, Light Crossbow | On a hit, reduce the target's Speed by 10 feet until the start of your next turn. |
+| **Topple** | Battleaxe, Quarterstaff, Maul | On a hit, force a Constitution save or knock the target Prone. |
+| **Push** | Greatclub, Warhammer, Pike, Heavy Crossbow | On a hit, push the target 10 feet away from you. |
+| **Sap** | Flail, Longsword, Mace, Morningstar, Spear | On a hit, the target has Disadvantage on its next attack roll. |
 
 ## How It Works
 
-Each weapon type has one Mastery property assigned to it. When your class grants Weapon Mastery, you **activate one property per weapon** you're proficient with — chosen before combat from your inventory or equipment screen.
+Each weapon type has one Mastery property assigned to it. When your class grants Weapon Mastery, you **activate one property per weapon** you're proficient with — chosen when you finish a Long Rest.
 
-You can swap your active Mastery when you finish a **Long Rest**. This adds a layer of pre-combat decision making: do you want Cleave for crowd control, Vex for consistent damage, or Topple to set up your allies?
-
-**Mastery slots per class:**
-
-- **Fighter** — 3 weapons at Level 1, gains more through class features
-- **All other martial classes** — 2 weapons at Level 1
+This adds a layer of pre-combat decision making: do you want Cleave for crowd control, Vex for consistent damage, or Topple to set up your allies?
 
 **Class synergies:**
 
