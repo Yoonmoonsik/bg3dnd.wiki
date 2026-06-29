@@ -43,4 +43,4 @@
 | French | CyberBoloss |
 | Brazilian Portuguese | CaioShin |
 | **Assets** | |
-| Item Models | [skirbie](https://mod.io/g/baldursgate3/u/skirbie) |
+| Item Models | [skirbie](https://mod.io/g/baldursgate3/u/skirbie) — [Viper Carbine Steampunk Rifle Gun](https://mod.io/g/baldursgate3/m/viper-carbine-steampunk-rifle-gun), [Hand Cannon Gunslinger Weapon](https://mod.io/g/baldursgate3/m/hand-cannon-gunslinger-weapon) |
