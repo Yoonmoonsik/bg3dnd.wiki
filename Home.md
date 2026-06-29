@@ -37,7 +37,6 @@
 
 | ROLE | CONTRIBUTOR |
 | :--- | :--- |
-| Mod Author | [Yoonmoonsik](https://github.com/Yoonmoonsik) |
 | **Translation** | |
 | Spanish / Latin Spanish | [incolhermex-droid](https://github.com/incolhermex-droid) |
 | Korean / Japanese | [Eolaloe](https://www.nexusmods.com/profile/Eolaloe) |
