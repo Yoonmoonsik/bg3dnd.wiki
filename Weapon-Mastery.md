@@ -14,7 +14,6 @@ Eight martial classes gain Weapon Mastery at **Level 1**: Barbarian, Fighter, Pa
 | **Slow** | On a hit, reduce the target's Speed by 10 feet until the start of your next turn. |
 | **Push** | On a hit, push the target 10 feet away from you. |
 | **Sap** | On a hit, the target has Disadvantage on its next attack roll. |
-| **Flex** | Use this weapon one-handed or two-handed for different damage dice. |
 
 ## Weapon Assignments
 
