@@ -1,6 +1,4 @@
-﻿# Fey Wanderer
-
-## What Is the Fey Wanderer?
+﻿## What Is the Fey Wanderer?
 
 The Fey Wanderer is a **Ranger subclass** that channels Feywild magic into weapon strikes and charm resistance. Dreadful Strikes at Level 3 adds bonus Psychic damage to every weapon hit — once per turn per target. Otherworldly Glamour adds your Wisdom modifier to all Charisma-based skill checks. Beguiling Twist at Level 7 grants immunity to both Charmed and Frightened conditions. Misty Wanderer at Level 11 provides free Misty Step casts equal to your Wisdom modifier per Long Rest.
 

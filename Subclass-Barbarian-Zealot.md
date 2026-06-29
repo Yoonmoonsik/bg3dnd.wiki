@@ -1,6 +1,4 @@
-﻿# Zealot
-
-## What Is the Zealot?
+﻿## What Is the Zealot?
 
 The Zealot is a **Barbarian subclass** that channels divine energy through Rage. Divine Fury deals bonus Radiant or Necrotic damage on the first hit of every Rage turn. Warrior of the Gods provides a pool of d12s to spend as healing, ensuring the Zealot keeps fighting through wounds that would kill others. Fanatical Focus at Level 6 adds a bonus to saving throws while Raging. Zealous Presence at Level 10 grants the whole party Advantage on attacks and saves for a round.
 

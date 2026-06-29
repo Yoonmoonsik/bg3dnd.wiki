@@ -1,6 +1,4 @@
-﻿# Transmuter
-
-## What Is the Transmuter?
+﻿## What Is the Transmuter?
 
 The Transmuter is a **Wizard subclass** that converts physical substances and bestows persistent magical benefits on allies. Minor Alchemy at Level 3 transforms one material into another for short durations. Transmuter's Stone at Level 6 creates a permanent-until-dismissed stone that grants one of four powerful benefits to whoever carries it. Master Transmuter at Level 10 destroys the stone to perform a transformative magical effect instantly.
 

@@ -1,6 +1,4 @@
-﻿# Battle Master
-
-## What Is the Battle Master?
+﻿## What Is the Battle Master?
 
 The Battle Master is a **Fighter subclass** built around a library of **Maneuvers** — tactical moves that spend Superiority Dice to add effects to attacks, grant reactions, or improve allies' actions. Combat Superiority at Level 3 provides four d8 Superiority Dice and access to maneuvers like Trip Attack, Disarming Attack, Commanding Strike, and Precision Attack. Superiority Dice recover on Short Rest. Improved Combat Superiority at Level 10 upgrades the dice from d8 to d10.
 

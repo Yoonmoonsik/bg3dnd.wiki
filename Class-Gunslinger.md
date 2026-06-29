@@ -1,6 +1,4 @@
-﻿# Gunslinger
-
-## Subclasses
+﻿## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity beyond raw marksmanship.
 

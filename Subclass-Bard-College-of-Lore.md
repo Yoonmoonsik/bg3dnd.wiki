@@ -1,6 +1,4 @@
-﻿# College of Lore
-
-## What Is the College of Lore?
+﻿## What Is the College of Lore?
 
 The College of Lore is a **Bard subclass** built around knowledge, versatility, and debuffing. Cutting Words at Level 3 uses Bardic Inspiration as a Reaction to subtract from enemy rolls. Bonus Proficiencies expands the Bard's already wide skill list by 3 more choices. Magical Discoveries at Level 6 provides Magical Secrets access 4 levels early — two spells from any class list.
 

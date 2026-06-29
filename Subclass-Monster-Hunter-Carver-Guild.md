@@ -1,6 +1,4 @@
-﻿# Carver Guild
-
-## What Is the Carver Guild?
+﻿## What Is the Carver Guild?
 
 The Carver Guild is a **Monster Hunter subclass** representing the oldest tradition of monster hunting — proper armor, direct combat, and the willingness to stand between a settlement and whatever is trying to eat it. Carvers are heavy-armored frontline hunters who use a devastating Reaction attack to punish every melee hit they land, grow immune to fear at Level 7, and at Level 10 can Frighten enemies with every Reaction strike.
 

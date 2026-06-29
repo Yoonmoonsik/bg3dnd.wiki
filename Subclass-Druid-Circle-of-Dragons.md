@@ -1,6 +1,4 @@
-﻿# Circle of Dragons
-
-## What Is the Circle of Dragons?
+﻿## What Is the Circle of Dragons?
 
 The Circle of Dragons is a **Druid subclass** that replaces the standard Beast Wild Shape with a unique Dragon Shape. Draconic Lore at Level 3 grants Expertise in History. Dragon Shape lets you transform into a Medium dragon using a Wild Shape use, retaining your statistics and senses. Improved Dragon Shape at Level 6 makes your attacks magical and increases your AC by 1 while transformed. Draconic Magic at Level 10 allows you to cast prepared Druid spells while in Dragon Shape and increases your AC by 2.
 

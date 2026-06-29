@@ -1,6 +1,4 @@
-﻿# Circle of the Unbroken
-
-## What Is the Circle of the Unbroken?
+﻿## What Is the Circle of the Unbroken?
 
 The Circle of the Unbroken is a **Druid subclass** built around the Shillelagh cantrip as a melee weapon and spellcasting focus simultaneously. Improved Shillelagh at Level 3 expands Shillelagh to any melee weapon you're holding, lets you retain the weapon's normal damage die, and allows you to use any proficient weapon as a Spellcasting Focus. Wild Recovery provides Bonus Action healing from Wild Shape uses. Shillelagh Mastery at Level 6 grants Extra Attack. War Druid at Level 10 allows you to replace an attack with a Druid cantrip.
 

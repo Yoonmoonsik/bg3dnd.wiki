@@ -1,6 +1,4 @@
-﻿# Soulknife
-
-## What Is the Soulknife?
+﻿## What Is the Soulknife?
 
 The Soulknife is a **Rogue subclass** built around Psionic Energy Dice — a resource that fuels skill checks, attack rerolls, and Psychic Blade attacks. Psionic Power at Level 3 establishes the Psionic Energy Die pool (four d6, scaling to eight d10 at Level 11) and restores one die per Short Rest. Psi-Bolstered Knack lets you spend a die on a failed proficient skill check to potentially succeed. Homing Strikes lets you spend a die on a missed Psychic Blade attack to add that roll to the attack. Psychic Blades summons a psychic dagger that deals Psychic damage. Soul Blades at Level 9 adds Psychic Teleportation (teleport via thrown blade) and Psychic Veil (1-hour Invisibility).
 

@@ -1,6 +1,4 @@
-﻿# Swarm Keeper
-
-## What Is the Swarm Keeper?
+﻿## What Is the Swarm Keeper?
 
 The Swarm Keeper is a **Ranger subclass** built around a magical swarm of creatures that surrounds you at all times. Gathered Swarm at Level 3 triggers on weapon hits — forcing the target to move, knocking them Prone, or granting you movement. Writhing Tide at Level 7 lets you temporarily fly by riding the swarm. Mighty Swarm at Level 11 upgrades Gathered Swarm's damage and adds Restrained as an option.
 

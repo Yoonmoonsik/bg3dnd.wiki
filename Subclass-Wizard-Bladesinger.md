@@ -1,6 +1,4 @@
-﻿# Bladesinger
-
-## What Is the Bladesinger?
+﻿## What Is the Bladesinger?
 
 The Bladesinger is a **Wizard subclass** that combines elven melee martial arts with arcane magic. Training in War and Song at Level 3 grants proficiency with all non-Heavy, non-Two-Handed melee weapons and allows using them as a spellcasting focus. Bladesong lets you activate a magical state that adds Intelligence modifier to AC, Speed, Acrobatics, and concentration saves — scaled by Intelligence. Extra Attack at Level 6 gives a second weapon attack per attack action. Song of Defense at Level 10 lets you expend a spell slot to reduce incoming damage while Bladesong is active.
 

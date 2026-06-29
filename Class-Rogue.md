@@ -1,6 +1,4 @@
-﻿# Rogue
-
-## Subclasses
+﻿## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines your criminal specialty.
 

@@ -1,6 +1,4 @@
-﻿# Artificer
-
-## Subclasses
+﻿## Subclasses
 
 Your Specialist is chosen at **Level 3** and defines your Artificer's approach to magical invention.
 

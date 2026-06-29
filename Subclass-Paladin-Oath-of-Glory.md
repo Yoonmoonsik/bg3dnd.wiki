@@ -1,6 +1,4 @@
-﻿# Oath of Glory
-
-## What Is the Oath of Glory?
+﻿## What Is the Oath of Glory?
 
 The Oath of Glory is a **Paladin subclass** built around inspiring physical excellence and speed. Inspiring Glory at Level 3 lets you spend Channel Oath to distribute Temporary Hit Points among nearby creatures. Peerless Athlete grants Advantage on Athletics and Acrobatics checks and extended jump distance. The Oath of Glory Spells provide battle-support options. Aura of Alacrity at Level 7 increases your Speed by 10 feet and grants allies in range an equal bonus.
 

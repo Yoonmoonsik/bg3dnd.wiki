@@ -1,6 +1,4 @@
-﻿# Death Domain
-
-## What Is the Death Domain?
+﻿## What Is the Death Domain?
 
 The Death Domain is a **Cleric subclass** dedicated to the power and inevitability of death — not undeath, but the final journey itself. At Level 3, Reaper extends Necromancy cantrips to two targets simultaneously, and Touch of Death deals extra Necrotic damage to a nearby creature when one of your spells kills. Inescapable Destruction at Level 6 makes your Necrotic damage bypass resistance entirely.
 

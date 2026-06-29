@@ -1,6 +1,4 @@
-﻿# Barbarian
-
-## Subclasses
+﻿## Subclasses
 
 Your Path is chosen at **Level 3** and defines what your Rage draws from.
 

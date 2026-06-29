@@ -1,6 +1,4 @@
-﻿# Swashbuckler
-
-## What Is the Swashbuckler?
+﻿## What Is the Swashbuckler?
 
 The Swashbuckler is a **Rogue subclass** built around Charisma, solo combat, and theatrical fighting style. Fancy Footwork at Level 3 prevents Opportunity Attacks from creatures you've attacked on the same turn. Rakish Audacity removes the Sneak Attack's ally adjacency requirement — you deal Sneak Attack whenever you're in one-on-one combat. Panache at Level 9 lets you use Charisma to charm or taunt enemies.
 

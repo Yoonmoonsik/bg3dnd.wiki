@@ -1,6 +1,4 @@
-﻿# Paladin
-
-## Subclasses
+﻿## Subclasses
 
 Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 

@@ -1,6 +1,4 @@
-# Localization & Compatibility
-
-## Available Languages
+﻿## Available Languages
 
 | LANGUAGE | STATUS | TYPE |
 | :--- | :--- | :--- |

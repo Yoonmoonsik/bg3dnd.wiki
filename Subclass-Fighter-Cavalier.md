@@ -1,6 +1,4 @@
-﻿# Cavalier
-
-## What Is the Cavalier?
+﻿## What Is the Cavalier?
 
 The Cavalier is a **Fighter subclass** built around mounted combat and martial marking. Born to the Saddle at Level 3 provides a permanent Find Steed (Intelligence-based) and Hunter's Mark prepared. Unwavering Mark lets you cast Hunter's Mark a Strength-modifier number of times per Long Rest without a spell slot. Warding Maneuver at Level 7 uses a Reaction to add 1d8 to a nearby creature's AC against an attack. Hold the Line at Level 10 extends your Opportunity Attack trigger to any 5-foot movement within reach, and reduces speed to 0 on a hit.
 

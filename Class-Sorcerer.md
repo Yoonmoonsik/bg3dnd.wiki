@@ -1,6 +1,4 @@
-﻿# Sorcerer
-
-## Subclasses
+﻿## Subclasses
 
 Your Origin is chosen at **Level 3** and defines the magical heritage that shaped your power.
 

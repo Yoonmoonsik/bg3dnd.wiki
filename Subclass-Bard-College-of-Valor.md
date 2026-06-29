@@ -1,6 +1,4 @@
-﻿# College of Valor
-
-## What Is the College of Valor?
+﻿## What Is the College of Valor?
 
 The College of Valor is a **Bard subclass** that turns the Bard into a martial support hybrid. Medium Armor, Shields, and Martial Weapons at Level 3 give full martial capability. Combat Inspiration lets Bardic Inspiration buff allies' attacks, defenses, and damage. Extra Attack at Level 6 pairs with War Magic — the Valor Bard can replace one of those extra attacks with any cantrip.
 

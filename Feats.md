@@ -1,6 +1,4 @@
-﻿# Feats
-
-Over 80 feats are available, spanning multiple sourcebooks.
+﻿Over 80 feats are available, spanning multiple sourcebooks.
 
 ## Player's Handbook 2024
 

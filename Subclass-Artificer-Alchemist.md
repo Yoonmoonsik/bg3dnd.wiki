@@ -1,6 +1,4 @@
-﻿# Alchemist
-
-## What Is the Alchemist?
+﻿## What Is the Alchemist?
 
 The Alchemist is an **Subclass** that approaches magic through chemistry — brewing elixirs, amplifying healing and toxic spells through alchemical focus, and keeping the party alive through sustained restorative output. This is the Artificer's dedicated support and healer specialization, built around Alchemist's Supplies as both a tool and a spellcasting focus.
 

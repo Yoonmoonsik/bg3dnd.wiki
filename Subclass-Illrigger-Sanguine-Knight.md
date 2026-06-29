@@ -1,6 +1,4 @@
-﻿# Sanguine Knight
-
-## What Is the Sanguine Knight?
+﻿## What Is the Sanguine Knight?
 
 The Sanguine Knight is an **Illrigger subclass** built around Sutekh's blessing — the forgotten god of blood and sacrifice. Where other Illriggers draw power from curses, fear, or authority, the Sanguine Knight draws power from the most primal currency of all: **blood**.
 

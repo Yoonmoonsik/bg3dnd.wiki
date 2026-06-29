@@ -1,6 +1,4 @@
-﻿# College of Moon
-
-## What Is the College of Moon?
+﻿## What Is the College of Moon?
 
 The College of Moon is a **Bard subclass** that channels primal lunar energy — blending nature magic with Bardic Inspiration to create a hybrid support-caster identity. Moon's Inspiration at Level 3 links Bardic Inspiration use to teleportation and healing-amplification. Primal Lore grants Druidic and a Druid cantrip, expanding the Bard's nature toolkit. Blessings of Moonlight at Level 6 gives always-prepared *Moonbeam* with built-in healing on cast.
 

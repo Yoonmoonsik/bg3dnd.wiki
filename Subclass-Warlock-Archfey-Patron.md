@@ -1,6 +1,4 @@
-﻿# Archfey Patron
-
-## What Is the Archfey Patron?
+﻿## What Is the Archfey Patron?
 
 The Archfey Patron is a **Warlock subclass** built around a pact with a powerful being from the Feywild — a Summer Queen, an Archdruid of the Green, or another ancient fey entity that bends reality through charm, fear, and the beauty of terrible things.
 

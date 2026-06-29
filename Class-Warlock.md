@@ -1,6 +1,4 @@
-﻿# Warlock
-
-## Subclasses
+﻿## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines everything about your Warlock's identity — your expanded spell list, your unique features, and the nature of your pact.
 

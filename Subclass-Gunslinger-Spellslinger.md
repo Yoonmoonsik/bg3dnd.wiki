@@ -1,6 +1,4 @@
-﻿# Spellslinger
-
-## What Is the Spellslinger?
+﻿## What Is the Spellslinger?
 
 The Spellslinger is a **Gunslinger subclass** that fuses arcane spellcasting with firearms. Not all Gunslingers walk the mundane path — the Spellslinger has unlocked a secret most arcane scholars refuse to acknowledge: a firearm can be a spellcasting focus, and a bullet can be a spell delivery system.
 

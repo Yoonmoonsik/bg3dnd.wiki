@@ -1,6 +1,4 @@
-﻿# Assassin
-
-## What Is the Assassin?
+﻿## What Is the Assassin?
 
 The Assassin is a **Rogue subclass** built around Initiative, ambush, and disguise. Assassinate at Level 3 grants two simultaneous benefits: Advantage on Initiative rolls (+5 Initiative bonus) and massive bonus damage on the first round against creatures that haven't acted yet. Assassin's Tools provides Disguise Self and a Poisoner's Kit. Roving Aim at Level 9 removes the movement restriction from Steady Aim — you can have Advantage on your attack and still move freely.
 

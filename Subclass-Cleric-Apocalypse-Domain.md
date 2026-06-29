@@ -1,6 +1,4 @@
-﻿# Apocalypse Domain
-
-## What Is the Apocalypse Domain?
+﻿## What Is the Apocalypse Domain?
 
 The Apocalypse Domain is a **Cleric subclass** built around one idea: total annihilation. Where other Domains give Clerics tools to support, control, or protect, the Apocalypse Domain gives you a countdown — and everything in its path gets erased.
 

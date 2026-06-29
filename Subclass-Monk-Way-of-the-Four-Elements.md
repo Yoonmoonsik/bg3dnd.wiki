@@ -1,6 +1,4 @@
-﻿# Four Elements
-
-## What Is the Way of the Four Elements?
+﻿## What Is the Way of the Four Elements?
 
 The Way of the Four Elements is a **Monk subclass** built around elemental attunement — choosing an elemental aura that reshapes your combat presence and dealing elemental damage with every strike. This rework gives the Four Elements Monk a completely new **VFX system** with distinct visual effects for each of the five elements, a scaling elemental burst at Level 6, and expanded elemental spells at Level 11.
 

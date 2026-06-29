@@ -1,6 +1,4 @@
-﻿# Wizard
-
-## Subclasses
+﻿## Subclasses
 
 Your Tradition is chosen at **Level 3** and defines your school of magical specialization.
 

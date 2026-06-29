@@ -1,6 +1,4 @@
-﻿# Highway Rider
-
-## What Is the Highway Rider?
+﻿## What Is the Highway Rider?
 
 The Highway Rider is a **Rogue subclass** built around firearms, mounted combat, and Intelligence. Hair Trigger at Level 3 grants Expertise with Firearms and allows a free weapon attack on the first turn of combat. Trusty Mount provides always-prepared Find Steed using Intelligence as the spellcasting ability. Ride Them Down grants Sneak Attack without needing Advantage or an ally while mounted. Horse Lord at Level 9 heals the steed out of combat.
 

@@ -1,6 +1,4 @@
-﻿# Monster Hunter
-
-## Hunter's Guilds
+﻿## Hunter's Guilds
 
 Your Guild is chosen at **Level 3** and defines your Monster Hunter's professional specialization.
 

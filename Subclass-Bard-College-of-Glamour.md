@@ -1,6 +1,4 @@
-﻿# College of Glamour
-
-## What Is the College of Glamour?
+﻿## What Is the College of Glamour?
 
 The College of Glamour is a **Bard subclass** that draws power from the Feywild to enchant and support allies. Beguiling Magic at Level 3 makes every Enchantment or Illusion spell carry a follow-up Charmed or Frightened effect. Mantle of Inspiration distributes Temporary HP and free movement to multiple allies with a single Bonus Action. Mantle of Majesty at Level 6 lets you command creatures repeatedly while appearing otherworldly.
 

@@ -1,6 +1,4 @@
-﻿# Races Reworked
-
-All base races have been reworked with updated traits and spell progression by level. Four additional races are accessible by selecting a **Level 1 Passive as Human**.
+﻿All base races have been reworked with updated traits and spell progression by level. Four additional races are accessible by selecting a **Level 1 Passive as Human**.
 
 ## All Races at a Glance
 

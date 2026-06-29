@@ -1,6 +1,4 @@
-﻿# Eldritch Invocations
-
-> *The pact gives you power. The invocations decide what you do with it.*
+﻿> *The pact gives you power. The invocations decide what you do with it.*
 > *Every Warlock has Eldritch Blast. Not every Warlock has the same Eldritch Blast.*
 > *Choose carefully. These choices define what kind of Warlock you are.*
 

@@ -1,6 +1,4 @@
-﻿# Fighter
-
-## Subclasses
+﻿## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines what approach to combat you've mastered.
 

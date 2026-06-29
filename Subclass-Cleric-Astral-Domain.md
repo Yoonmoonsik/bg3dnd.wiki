@@ -1,6 +1,4 @@
-﻿# Astral Domain
-
-## What Is the Astral Domain?
+﻿## What Is the Astral Domain?
 
 The Astral Domain is a **completely original Cleric subclass** — not found in any official D&D sourcebook. It was designed from scratch for this mod, built around one concept: **control of space itself**. Where other Domains give you fire, death, trickery, or war, the Astral Domain gives you the ability to reshape the battlefield through force, displacement, and planar manipulation.
 

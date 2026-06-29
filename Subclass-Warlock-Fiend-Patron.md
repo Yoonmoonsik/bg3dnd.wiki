@@ -1,6 +1,4 @@
-﻿# Fiend Patron
-
-## What Is the Fiend Patron?
+﻿## What Is the Fiend Patron?
 
 The Fiend Patron is a **Warlock subclass** built around a pact with a being from the Lower Planes — a Pit Fiend, a Balor, an Archdevil, or another entity of infernal power. Where the Celestial heals and the Archfey teleports, the Fiend Patron Warlock **feeds on death** — every nearby kill strengthens you, and your patron's luck occasionally bends impossible rolls in your favor.
 

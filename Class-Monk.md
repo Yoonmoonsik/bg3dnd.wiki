@@ -1,6 +1,4 @@
-﻿# Monk
-
-## Subclasses
+﻿## Subclasses
 
 Your Tradition is chosen at **Level 3** and defines your Monk's combat identity — how you use Ki, what additional features you gain, and what role you fill in a party.
 

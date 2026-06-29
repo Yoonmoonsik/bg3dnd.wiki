@@ -1,6 +1,4 @@
-﻿# Gloom Stalker
-
-## What Is the Gloom Stalker?
+﻿## What Is the Gloom Stalker?
 
 The Gloom Stalker is a **Ranger subclass** built around ambush, Initiative control, and darkness exploitation. Dread Ambusher at Level 3 adds Initiative bonuses scaling with Wisdom modifier and grants a Dreadful Strike resource for bonus Psychic damage on weapon hits in the opening round. Umbral Sight grants automatic Invisibility when you move into obscured areas. Iron Mind at Level 7 adds Wisdom saving throw proficiency. Stalker's Flurry at Level 11 upgrades Dreadful Strike to 2d8 Psychic and adds a Frightened save on hit.
 

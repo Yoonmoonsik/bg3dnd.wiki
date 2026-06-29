@@ -1,6 +1,4 @@
-﻿# Berserker
-
-## What Is the Berserker?
+﻿## What Is the Berserker?
 
 The Berserker is a **Barbarian subclass** — the most direct and aggressive of the Subclasses. Where other Paths augment Rage with supernatural gifts, the Berserker amplifies the Rage itself: Frenzy deals extra damage on every Reckless Attack, Mindless Rage shuts off mind control while Raging, and Retaliation turns any hit taken into a free Reaction counterattack within 5 feet.
 

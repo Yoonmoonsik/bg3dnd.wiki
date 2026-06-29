@@ -1,6 +1,4 @@
-﻿# Necromancer
-
-## What Is the Necromancer?
+﻿## What Is the Necromancer?
 
 The Necromancer is a **Wizard subclass** built around commanding undead and thriving alongside them. Grim Harvest at Level 3 restores HP when you kill with spells — a sustained combat healing mechanic. Undead Thralls at Level 6 upgrades your animated undead: they deal extra damage equal to your Proficiency Bonus and have extra maximum HP equal to your Wizard level. Inured to Undeath at Level 10 grants Necrotic damage Resistance and immunity to HP maximum reduction.
 

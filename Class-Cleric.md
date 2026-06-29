@@ -1,6 +1,4 @@
-﻿# Cleric
-
-## Subclasses
+﻿## Subclasses
 
 Your Domain is chosen at **Level 3** and defines everything about your Cleric's identity — your expanded spell list, your Channel Divinity options, and your higher-level features.
 

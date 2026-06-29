@@ -1,6 +1,4 @@
-﻿# World Tree
-
-## What Is the World Tree?
+﻿## What Is the World Tree?
 
 The World Tree is a **Barbarian subclass** that channels the life force of Yggdrasil into Rage. It is the most **support-oriented** of the Subclasses — Vitality of the Tree grants Temporary HP on Rage activation and distributes more to nearby allies each turn, Branches of the Tree lets you yank creatures toward you with a Reaction, and Battering Roots extends your reach by 10 feet and adds Push or Topple mastery to every Heavy or Versatile melee attack.
 

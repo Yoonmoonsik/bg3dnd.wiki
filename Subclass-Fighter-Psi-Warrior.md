@@ -1,6 +1,4 @@
-﻿# Psi Warrior
-
-## What Is the Psi Warrior?
+﻿## What Is the Psi Warrior?
 
 The Psi Warrior is a **Fighter subclass** that channels psionic energy to enhance attacks and control the battlefield telekinetically. Psionic Power at Level 3 provides a pool of Psionic Energy Dice that fuel Protective Field (absorb incoming damage) and Psionic Strike (extra psychic damage plus telekinetic throw). Telekinetic Adept at Level 7 adds Psi-Powered Leap (bonus action flight) and Telekinetic Thrust (force a Strength save to push or prone a target after Psionic Strike). Guarded Mind at Level 10 grants Psychic resistance and immunity to Charmed and Frightened.
 

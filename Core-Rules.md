@@ -1,6 +1,4 @@
-﻿# Core Rules 2024
-
-Before touching classes or feats, this mod rebuilds the foundational mechanics that affect **every character** in the game — regardless of class, race, or build.
+﻿Before touching classes or feats, this mod rebuilds the foundational mechanics that affect **every character** in the game — regardless of class, race, or build.
 
 ## Bloodied
 

@@ -1,6 +1,4 @@
-﻿# Bard
-
-## Subclasses
+﻿## Subclasses
 
 Your Subclass is chosen at **Level 3** and defines how your Bardic Inspiration works and what secondary role you fill.
 

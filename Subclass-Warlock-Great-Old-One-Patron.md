@@ -1,6 +1,4 @@
-﻿# Great Old One
-
-## What Is the Great Old One Patron?
+﻿## What Is the Great Old One Patron?
 
 The Great Old One Patron is a **Warlock subclass** built around a pact with an entity of incomprehensible age and alien intelligence — Cthulhu, an Elder Brain, an Aboleth of cosmic proportions, or something that doesn't have a name because nothing survived the encounter to give it one.
 

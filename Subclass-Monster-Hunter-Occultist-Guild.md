@@ -1,6 +1,4 @@
-﻿# Occultist Guild
-
-## What Is the Occultist Guild?
+﻿## What Is the Occultist Guild?
 
 The Occultist Guild is a **Monster Hunter subclass** that specializes in hunting spellcasters. At Level 3, it gains limited arcane spellcasting alongside **Arcane Interference** — extending Studied Response to trigger on spellcasts, not just attacks. Mage Hunter at Level 7 grants Advantage on all spell saves and forces Disadvantage on Concentration saves when you deal damage. Occult Knowledge at Level 10 expands your spell list from the Cleric, Druid, or Wizard pools.
 

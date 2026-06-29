@@ -1,6 +1,4 @@
-﻿# Knowledge Domain
-
-## What Is the Knowledge Domain?
+﻿## What Is the Knowledge Domain?
 
 The Knowledge Domain is a **Cleric subclass** built around the divine gift of understanding — the ability to read minds, unravel secrets, and turn information into power. Where other Domains give Clerics weapons of destruction or shields of protection, the Knowledge Domain gives you something more dangerous: **clarity**.
 

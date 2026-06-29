@@ -1,6 +1,4 @@
-﻿# Oath of Devotion
-
-## What Is the Oath of Devotion?
+﻿## What Is the Oath of Devotion?
 
 The Oath of Devotion is the **archetypal Paladin subclass** — the lawful good holy warrior. Sacred Weapon at Level 3 uses Channel Oath to add Charisma modifier to attack rolls with a chosen weapon and cause it to emit bright light. The Oath of Devotion Spells provide protective and smiting options. Aura of Devotion at Level 7 makes you and nearby allies immune to the Charmed condition.
 

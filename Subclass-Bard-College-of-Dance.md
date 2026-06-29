@@ -1,6 +1,4 @@
-﻿# College of Dance
-
-## What Is the College of Dance?
+﻿## What Is the College of Dance?
 
 The College of Dance is a **Bard subclass** that channels music into movement — replacing the need for armor with an unarmored AC formula using Dexterity and Charisma, and using Bardic Inspiration to fuel powerful unarmed strikes. Inspiring Movement at Level 6 lets you and an ally both move as a Reaction, and Tandem Footwork boosts allies' Initiative through coordinated encouragement.
 
