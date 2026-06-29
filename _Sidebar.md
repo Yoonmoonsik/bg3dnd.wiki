@@ -1,6 +1,6 @@
 ## [Home](Home)
 
-## Core Content
+## Reference
 - [Backgrounds](Backgrounds)
 - [Feats](Feats)
 - [Races](Races)
