@@ -9,9 +9,9 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Blade Ward** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | 2024 PHB revision: now Concentration; forces attackers to subtract 1d4 from attack rolls against you for up to 10 turns |
 | **Booming Blade** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Melee attack; afflicts your foe with resonance that deals bonus Thunder damage when they move |
 | **Bursting Sinew** | [Cleric](Class-Cleric), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Necrotic cantrip that impedes the target's movement |
-| **Finger Guns** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Spellslinger](Subclass-Gunslinger-Spellslinger) | Ranged attack mimicking a gun; deals Force damage |
+| **Finger Guns** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Spellslinger](Subclass-Gunslinger-Spellslinger) | Ranged spell attack; Force damage; applies Weapon Mastery Slow on hit |
 | **Green-Flame Blade** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) | Melee attack; on a hit, green fire leaps from the target to a creature within 5 ft |
-| **Hellfire** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Eruption of smoldering hellfire centered on a creature within range |
+| **Hellfire** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Charisma save; deals Fire and Necrotic damage (each scaling with level) to a creature within range |
 | **Mind Sliver** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Intelligence save; Psychic damage; target subtracts 1d4 from its next saving throw on a failed save |
 | **Sorcerous Burst** | [Sorcerer](Class-Sorcerer) | Ranged spell attack; choose from 7 damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder |
 | **Starry Wisp** | [Druid](Class-Druid), [Bard](Class-Bard) | Ranged spell attack; Radiant damage; target emits Dim Light and loses Invisible benefits until end of your next turn |
@@ -33,7 +33,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | **Divine Smite** | [Paladin](Class-Paladin) | Redesigned as a prepared spell in the 2024 PHB |
 | **Healing Word** | [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid) | Now restores 2d4 + spellcasting modifier HP (up from 1d4) |
 | **Hell's Lash** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Constitution save; 4d4 fire damage and tethers target; tethered creature takes 2d4 fire damage each turn until it saves |
-| **Spellfire Flare** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Ranged spell attack dealing Radiant damage |
+| **Spellfire Flare** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Ranged spell attack; 2d10 Radiant damage |
 | **Witch Bolt** | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Initial hit now deals 2d12 Lightning damage; linked lightning deals bonus damage each subsequent turn |
 
 ## Level 2
@@ -70,23 +70,23 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
 | **Fount of Moonlight** | [Druid](Class-Druid), [Bard](Class-Bard) | Concentration; Resistance to Radiant damage; melee attacks deal bonus Radiant damage on a hit |
-| **Spellfire Storm** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | 20-ft-radius Cylinder; Constitution save for 4d10 Radiant damage; spellcasting inside requires a Constitution save or the spell is wasted |
-| **Vitriolic Sphere** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Dexterity save; acid explodes in a 20-ft Sphere; damage on a failed save and again at end of next turn; half damage on success |
+| **Spellfire Storm** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | 6m-radius area; Constitution save; 4d10 Radiant on a failed save (half on success); spellcasting inside requires a Constitution save or the spell is wasted |
+| **Vitriolic Sphere** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Dexterity save; 10d4 Acid in a 20-ft Sphere; damage on a failed save and again at end of next turn; half damage on success |
 
 ## Level 5
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
 | **Cone of Cold** | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Revised to 8d8 Cold damage in an 18m cone; Constitution save, half damage on success |
-| **Steel Wind Strike** | [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [War](Subclass-Cleric-War-Domain) | Vanish and make melee spell attacks against up to 5 creatures; teleport to one of the targets |
+| **Steel Wind Strike** | [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [War](Subclass-Cleric-War-Domain) | Vanish and make melee spell attacks (6d10 Force each) against up to 5 creatures; teleport to one of the targets |
 | **Synaptic Static** | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) | Intelligence save; 8d6 Psychic damage in a 6m sphere; applies Synaptic Static on a failed save |
 
 ## Level 6
 
 | SPELL | CLASS | NOTES |
 | :--- | :--- | :--- |
-| **Circle of Death** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Necrotic damage in a massive sphere |
-| **Disintegrate** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | Updated mechanics for the 2024 PHB version |
+| **Circle of Death** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | 8d8 Necrotic damage in an 18m-radius sphere |
+| **Disintegrate** | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) | 2024 PHB revision: creatures that succeed on the save still take 40 Force damage |
 
 ---
 
