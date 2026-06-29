@@ -1,7 +1,7 @@
 ## [Home](Home)
 
 ## Core Content
-- [Core Rules](Core-Rules)
+- [Rules](Rules)
 - [Races](Races)
 - [Backgrounds](Backgrounds)
 - [Feats](Feats)

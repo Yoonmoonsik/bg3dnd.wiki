@@ -1,4 +1,4 @@
-﻿Baldur's Gate 3 runs on the 2014 D&D 5e ruleset. This mod upgrades it to the **2024 Player's Handbook** and goes further — drawing from Xanathar's Guide, Tasha's Cauldron, Forgotten Realms supplements, Lord of the Rings Roleplaying, and original designs to overhaul classes, feats, spells, races, and core mechanics.
+﻿Baldur's Gate 3 runs on the 2014 D&D 5e ruleset. This mod upgrades it to the **2024 Player's Handbook** and goes further — drawing from Xanathar's Guide, Tasha's Cauldron, Forgotten Realms supplements, Lord of the Rings Roleplaying, and original designs to overhaul classes, feats, spells, races, and rules.
 
 ## At a Glance
 
@@ -10,7 +10,7 @@
 | [Races](Races) | All base races reworked + 4 new races via Human passive |
 | [Backgrounds](Backgrounds) | 37 backgrounds (19 PHB + 18 Forgotten Realms) with Origin Feats |
 | [Spells](Spells) | 60+ new and revised spells across all levels |
-| [Core Rules](Core-Rules) | 8 foundational mechanics updated for 5.5e |
+| [Rules](Rules) | 8 rule changes affecting every character |
 
 ## Subclasses
 
