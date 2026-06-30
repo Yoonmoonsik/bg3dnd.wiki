@@ -1,6 +1,4 @@
-All base races have been reworked with updated traits and spell progression by level. Four additional races are available as **Human subraces** — with more to come.
-
-## Standard Races
+All races have been reworked with updated traits and spell progression by level — with more to come.
 
 ### Dragonborn
 Choose a **Draconic Ancestry** at character creation to determine your Breath Weapon damage type and Damage Resistance.
@@ -80,10 +78,6 @@ Each subrace grants spells at higher levels:
 | **Asmodeus** | Poison Spray | Ray of Sickness | Hold Person |
 | **Mephistopheles** | Chill Touch | False Life | Ray of Enfeeblement |
 | **Zariel** | Fire Bolt | Hellish Rebuke | Darkness |
-
-## New Races (Human Subraces)
-
-These four races are not selectable directly at character creation. Instead, choose **Human** and select one of them as your subrace.
 
 ### Aasimar
 - **Celestial Resistance** — Resistance to necrotic and radiant damage
