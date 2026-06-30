@@ -41,9 +41,9 @@ Once per turn when you deal damage to a creature marked by your Hunter's Mark, y
 
 ## Playstyle Notes
 
-The Hunter is the **highest direct damage potential** Ranger subclass in most single-target encounters. Colossus Slayer adds 1d8 damage every turn once the target has taken any damage — with Extra Attack at Level 5, you're adding 1d8 to one attack per turn essentially every turn. Combined with Hunter's Mark, the damage bonus is 1d6 + 1d8 per turn from passives alone.
+The Hunter is a **reliable direct damage** Ranger subclass in single-target encounters. Colossus Slayer adds 1d8 damage every turn once the target has taken any damage — with Extra Attack at Level 5, you're adding 1d8 to one attack per turn essentially every turn. Combined with Hunter's Mark, the damage bonus is 1d6 + 1d8 per turn from passives alone.
 
-Horde Breaker is better in multi-enemy fights: hit two different targets with the same weapon, no additional action cost. This is strictly better than Colossus Slayer against groups and roughly equal against single targets.
+Horde Breaker is better in multi-enemy fights: hit two different targets with the same weapon, no additional action cost. Against groups it outperforms Colossus Slayer; against single targets they are comparable.
 
 Giant Killer is niche: it fires only on a Reaction, only when a Large+ enemy misses you, and only while within 5 feet. It's a free attack in the right matchup but can go unused entirely.
 

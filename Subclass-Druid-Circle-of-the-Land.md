@@ -44,7 +44,7 @@ You are immune to the Poisoned condition, and you have Resistance to a damage ty
 
 The Circle of the Land is the **flexible full spellcaster** Druid. The core identity is the daily terrain choice — each Long Rest you pick a land and access a completely different set of prepared spells, letting you tailor your preparation to the expected encounters for the day. Arid gives fire offense and battlefield fog; Polar adds crowd control and cold blasting; Temperate blends mobility and utility; Tropical focuses on poison and transformation.
 
-Natural Recovery at Level 3 is one of the most valuable features in the game for a full spellcaster — it gives a partial spell slot refund on Short Rest. A typical adventure day with two Short Rests means several recovered spell slots that other Druid subclasses don't get.
+Natural Recovery at Level 3 gives a partial spell slot refund on Short Rest — a significant advantage for a full spellcaster. A typical adventure day with two Short Rests means several recovered spell slots that other Druid subclasses don't get.
 
 The cantrip from each land type effectively gives the Circle of the Land a bonus elemental cantrip that fits the terrain. Combined with Elemental Fury at Level 7 (Potent Spellcasting adds Wisdom to cantrip damage), this cantrip becomes a notable damage source.
 

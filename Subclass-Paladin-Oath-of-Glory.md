@@ -39,6 +39,6 @@ Inspiring Glory at Level 3 converts a Channel Oath use into frontloaded Temporar
 
 Peerless Athlete gives Advantage on all Athletics and Acrobatics checks — covering grappling, climbing, jumping, and any check involving physical feats. The jump extension is a mobility bonus that can cross terrain gaps and reach elevated positions.
 
-The Oath of Glory Spells are particularly strong. *Magic Weapon* scales any weapon attack into a +1/+2/+3 bonus — stacking with Paladin's already high attack modifier. *Haste* at Level 9 doubles speed and adds an extra attack action (the most powerful combat buff in the game). *Heroism* grants temporary HP equal to Charisma modifier every turn while concentrating.
+The Oath of Glory Spells are particularly strong. *Magic Weapon* scales any weapon attack into a +1/+2/+3 bonus — stacking with Paladin's already high attack modifier. *Haste* at Level 9 doubles speed and adds an extra attack action — one of the strongest combat buffs available. *Heroism* grants temporary HP equal to Charisma modifier every turn while concentrating.
 
 Aura of Alacrity at Level 7 provides a flat speed increase to every ally in range each turn — in practice, this makes the Glory Paladin the fastest melee combatant in the party while also speeding up everyone who stays nearby.

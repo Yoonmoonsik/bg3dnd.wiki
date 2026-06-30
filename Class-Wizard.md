@@ -53,7 +53,7 @@ While studying magic, you also specialized in another field of study. Choose one
 
 The Wizard's advantage over other Intelligence casters is **spell list breadth**. Every Wizard spell ever scribed into your spellbook is accessible — you aren't limited to a fixed "spells known." Each day you prepare the right mix for the upcoming session, then swap for the next.
 
-Arcane Recovery makes the Wizard the most slot-efficient full caster: partial slot recovery on Short Rest (half Wizard level rounded up) means you can extend your spell resources across two Short Rests per Long Rest. At Level 9, that's recovering up to 5 levels of spell slots per Short Rest.
+Arcane Recovery gives the Wizard partial slot recovery on Short Rest (half Wizard level rounded up), extending spell resources across two Short Rests per Long Rest. At Level 9, that's recovering up to 5 levels of spell slots per Short Rest.
 
 Scholar's Expertise in an academic skill compounds Intelligence: Arcana checks (identify magic effects), History (research and lore), Investigation (find traps, secrets). At 20 Intelligence with Expertise, you roll +10+5=+15 on the chosen skill — approaching auto-success on most checks.
 

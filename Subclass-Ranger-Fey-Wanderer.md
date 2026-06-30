@@ -47,4 +47,4 @@ Otherworldly Glamour turns Wisdom into a double-duty stat: it's already your spe
 
 Beguiling Twist at Level 7 provides blanket Charmed and Frightened immunity — both conditions are debilitating in high-level encounters. This pairs well with running inside enemy melee range to maintain Hunter's Mark targets without being shut down by mind-affecting effects.
 
-Misty Wanderer at Level 11 gives free teleportation equal to Wisdom modifier — at 20 Wisdom, that's 5 free Misty Steps per Long Rest. Combined with Roving (+15 ft Speed) and the Ranger's medium-armor mobility, the Fey Wanderer is one of the most mobile subclasses at high levels.
+Misty Wanderer at Level 11 gives free teleportation equal to Wisdom modifier — at 20 Wisdom, that's 5 free Misty Steps per Long Rest. Combined with Roving (+15 ft Speed) and the Ranger's medium-armor mobility, the Fey Wanderer has strong mobility at high levels.

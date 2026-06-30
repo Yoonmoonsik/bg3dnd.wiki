@@ -29,7 +29,7 @@ When you are hit by a melee attack, you can use your Reaction to deal Lightning 
 
 ## Playstyle Notes
 
-The Storm Sorcery is the **mobility + reactive damage** Sorcerer subclass. Tempestuous Magic at Level 3 converts every spell cast into a reposition: fly 10 feet without Opportunity Attacks immediately before or after the spell. For a fragile d6 caster, this is the most impactful survival tool at Level 3 — you can cast at close range and immediately float 10 feet back into safety.
+The Storm Sorcery is the **mobility + reactive damage** Sorcerer subclass. Tempestuous Magic at Level 3 converts every spell cast into a reposition: fly 10 feet without Opportunity Attacks immediately before or after the spell. For a fragile d6 caster, this provides meaningful survival at Level 3 — cast at close range and immediately float 10 feet back into safety.
 
 Heart of the Storm at Level 6 deals half your Sorcerer level in Lightning or Thunder damage to all nearby enemies when you cast any Lightning/Thunder spell. At Level 9, that's 4 free damage (half of 9) to every creature within 10 feet. Combined with Lightning Bolt or Chain Lightning, this creates free area damage on top of the spell's primary effect.
 

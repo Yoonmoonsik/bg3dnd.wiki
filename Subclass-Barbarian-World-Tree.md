@@ -1,6 +1,6 @@
 ## What Is the World Tree?
 
-The World Tree is a **Barbarian subclass** that channels the life force of Yggdrasil into Rage. It is the most **support-oriented** of the Subclasses — Vitality of the Tree grants Temporary HP on Rage activation and distributes more to nearby allies each turn, Branches of the Tree lets you yank creatures toward you with a Reaction, and Battering Roots extends your reach by 10 feet and adds Push or Topple mastery to every Heavy or Versatile melee attack.
+The World Tree is a **Barbarian subclass** that channels the life force of Yggdrasil into Rage. Vitality of the Tree grants Temporary HP on Rage activation and distributes more to nearby allies each turn, Branches of the Tree lets you yank creatures toward you with a Reaction, and Battering Roots extends your reach by 10 feet and adds Push or Topple mastery to every Heavy or Versatile melee attack.
 
 ## Class Features
 
@@ -33,6 +33,6 @@ During your turn, your reach is 10 feet greater with any Melee weapon that has t
 
 ## Playstyle Notes
 
-The World Tree Barbarian is the most **party-oriented** Subclass. Vitality of the Tree at Level 3 serves two purposes: Vitality Surge gives you a Barbarian-level Temp HP buffer every time you Rage (scaling to 11 Temp HP at Level 11), and Life-Giving Force distributes Rage Damage bonus d6s as Temp HP to an ally within 10 feet every turn. In a close-quarters fight, this can keep a melee ally alive without spending any healing resources.
+The World Tree Barbarian is a **party-oriented** Subclass. Vitality of the Tree at Level 3 serves two purposes: Vitality Surge gives you a Barbarian-level Temp HP buffer every time you Rage (scaling to 11 Temp HP at Level 11), and Life-Giving Force distributes Rage Damage bonus d6s as Temp HP to an ally within 10 feet every turn. In a close-quarters fight, this can keep a melee ally alive without spending any healing resources.
 
 Branches of the Tree at Level 6 adds Reaction-based positioning — pull an enemy 20 feet toward you, then zero their Speed. This prevents kiting and repositioning while your Rage is active. Battering Roots at Level 10 extends reach by 10 feet with Heavy or Versatile weapons, converting your Reckless Attack damage into both a reach advantage and a double mastery property — push or topple on top of whatever mastery you were already applying.

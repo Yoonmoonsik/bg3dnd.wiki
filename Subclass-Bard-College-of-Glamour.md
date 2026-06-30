@@ -32,6 +32,6 @@ You always have the *Command* spell prepared. As a Bonus Action, you cast *Comma
 
 The College of Glamour is the **fey enchantment** Bard. Beguiling Magic at Level 3 turns every Enchantment or Illusion spell into a double effect — the spell fires normally, then immediately triggers a Charmed or Frightened save on a target of your choice. This stacks well with spells like *Hypnotic Pattern* or *Hold Person*, where you want the target locked down on two separate vectors.
 
-Mantle of Inspiration is one of the strongest Bardic Inspiration uses in the game: spending one die roll gives up to Charisma modifier allies both Temp HP (2× die roll each) and free movement. At Level 5 with Font of Inspiration recovering uses on Short Rest, this becomes a frequent combat opener.
+Mantle of Inspiration is a high-value Bardic Inspiration use: spending one die roll gives up to Charisma modifier allies both Temp HP (2× die roll each) and free movement. At Level 5 with Font of Inspiration recovering uses on Short Rest, this becomes a frequent combat opener.
 
 Mantle of Majesty at Level 6 converts *Command* into a sustained Bonus Action loop — one cast per turn for a minute, no spell slots required. Against Charmed creatures (which you can reliably create via Beguiling Magic), those *Command* saves auto-fail.

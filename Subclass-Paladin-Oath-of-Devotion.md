@@ -33,7 +33,7 @@ You radiate a Aura of devotion. You and allies within your Aura are immune to th
 
 ## Playstyle Notes
 
-The Oath of Devotion is the **straightforward offense and protection** Paladin. Sacred Weapon at Level 3 adds Charisma modifier to attack rolls — at 20 Charisma, that's +5 on top of the existing Strength/Dex + Proficiency bonus. This makes the Devotion Paladin one of the most accurate melee attackers at Level 3, before any Aura of Protection synergy.
+The Oath of Devotion is the **straightforward offense and protection** Paladin. Sacred Weapon at Level 3 adds Charisma modifier to attack rolls — at 20 Charisma, that's +5 on top of the existing Strength/Dex + Proficiency bonus. At Level 3, this gives the Devotion Paladin strong melee accuracy before any Aura of Protection synergy kicks in.
 
 Since Sacred Weapon uses a Channel Oath use (Short Rest recharge), you can activate it every Short Rest period. Combined with Paladin's Smite, the attack accuracy from Sacred Weapon ensures Smite spells land consistently.
 

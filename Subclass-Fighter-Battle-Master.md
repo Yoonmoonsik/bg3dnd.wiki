@@ -55,7 +55,7 @@ Your Superiority Dice change from d8s to d10s.
 
 ## Playstyle Notes
 
-The Battle Master is the **highest flexibility** Fighter. The maneuver system lets you choose different tactical tools for each encounter — a Trip Attack/Prone setup for melee allies, Precision Attack to guarantee a hit on a crucial swing, Commander's Strike to give a high-damage ally an extra attack, or Rally for emergency Temp HP.
+The Battle Master is the **tactically flexible** Fighter subclass. The maneuver system lets you choose different tactical tools for each encounter — a Trip Attack/Prone setup for melee allies, Precision Attack to guarantee a hit on a crucial swing, Commander's Strike to give a high-damage ally an extra attack, or Rally for emergency Temp HP.
 
 Superiority Dice recover on Short Rest, meaning the Battle Master plays effectively in every encounter of a day. A Fighter with Action Surge and 4 Superiority Dice per Short Rest has distinct resources for both burst turns and sustained tactical variety.
 

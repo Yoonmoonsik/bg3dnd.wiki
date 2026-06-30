@@ -43,6 +43,6 @@ The Rune Knight is the **rune magic + size manipulation** Fighter. Giant's Might
 
 Rune Carver provides both passive and active bonuses — the passives are permanent as long as you have the rune (Fire Rune's tool expertise, Stone Rune's Darkvision and Insight Advantage, etc.) and the actives are once-per-Short-Rest effects with significant tactical utility. Fire Rune's shackle is particularly strong: Restrained enemies grant Advantage to all melee attacks against them.
 
-Runic Shield at Level 7 is a Reaction that forces an attacker to reroll their hit against any ally within 60 feet. It doesn't cost any rune uses, has no daily limit, and can convert what would be a critical hit into a miss. It's strictly better than the Fighting Style Protection in range (60 feet vs. 5 feet) and triggers on hits rather than just adjacent creatures.
+Runic Shield at Level 7 is a Reaction that forces an attacker to reroll their hit against any ally within 60 feet. It doesn't cost any rune uses and has no daily limit. Compared to the Fighting Style Protection, it operates at 60 feet rather than 5 feet and triggers on hits rather than just adjacent creatures.
 
 Great Stature at Level 10 bumps the Giant's Might bonus from 1d6 to 1d8. Combined with Hill Rune's Damage Resistance while armored, the Level 10 Rune Knight is both harder to kill and dealing consistent extra damage in every fight.

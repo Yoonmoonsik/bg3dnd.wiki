@@ -32,9 +32,9 @@ When you use your Action Surge, you can choose a number of allies within a 30-fo
 
 ## Playstyle Notes
 
-The Banneret is the **party-recovery Fighter** — the most support-oriented of all martial archetypes. Group Recovery at Level 3 converts the Fighter's Short-Rest Second Wind into both a self-heal and an ally heal simultaneously. The number of allies healed scales with Charisma modifier, making Charisma a secondary stat worth investing in.
+The Banneret is the **party-recovery Fighter** — a support-oriented martial subclass. Group Recovery at Level 3 converts the Fighter's Short-Rest Second Wind into both a self-heal and an ally heal simultaneously. The number of allies healed scales with Charisma modifier, making Charisma a secondary stat worth investing in.
 
-Knightly Envoy's four Expertise boosts make the Banneret one of the most socially capable martials in the game — Expertise in Persuasion, Intimidation, and Insight covers all three major social encounters, while Performance adds versatility.
+Knightly Envoy's four Expertise boosts give the Banneret strong social utility — Expertise in Persuasion, Intimidation, and Insight covers all three major social encounters, while Performance adds versatility.
 
 Team Tactics at Level 7 adds a free Advantage buff on all D20 Tests (attacks, ability checks, saves) to every ally you heal with Group Recovery. The turn after using Group Recovery, each healed ally has Advantage on everything — potentially swinging multiple consecutive critical hits.
 

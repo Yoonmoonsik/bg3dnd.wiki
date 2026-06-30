@@ -29,6 +29,6 @@ Your hunger for your enemy allows you to partake of its essence during battle. W
 
 ## Playstyle Notes
 
-The Devourer Guild is the most **mechanically unique** of the three guilds. Transmuting Metabolism scales with Intelligence — your uses per Long Rest equal 1 + Int modifier, meaning the same stat that powers Expert Strike also determines how many mutations you can carry into combat. Synchronized Response at Level 7 layers additional Reaction damage on top of the base Studied Response counter, making every Reaction strike deal more output.
+The Devourer Guild is the most **resource-layered** of the three guilds. Transmuting Metabolism scales with Intelligence — your uses per Long Rest equal 1 + Int modifier, meaning the same stat that powers Expert Strike also determines how many mutations you can carry into combat. Synchronized Response at Level 7 layers additional Reaction damage on top of the base Studied Response counter, making every Reaction strike deal more output.
 
 Gnawing Hunger at Level 10 turns every successful melee attack into 6 Temporary HP, creating a self-sustaining combat loop: you hit, you absorb, you counter through Studied Response, and the Reaction hit also generates HP. Combined with Expert Strike adding Intelligence to every damage roll, the Devourer eventually has a continuously renewing health buffer from melee combat alone.

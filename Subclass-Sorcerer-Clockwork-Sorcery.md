@@ -35,7 +35,7 @@ You can tap into the grand equation of existence to imbue a creature with a shim
 
 ## Playstyle Notes
 
-The Clockwork Sorcery is the **support and anti-chaos** Sorcerer subclass. Restore Balance is one of the most efficient Reactions in the game: canceling Advantage on an enemy's attack roll (e.g., preventing an enemy archer from making an attack roll with Advantage against a Prone ally) doesn't cost a spell slot — only a Reaction and a Restore Balance use. Its Charisma-modifier uses per Short Rest (typically 3–5) means you can deploy it frequently.
+The Clockwork Sorcery is the **support and anti-chaos** Sorcerer subclass. Restore Balance is an efficient Reaction: canceling Advantage on an enemy's attack roll (e.g., preventing an enemy archer from making an attack roll with Advantage against a Prone ally) doesn't cost a spell slot — only a Reaction and a Restore Balance use. Its Charisma-modifier uses per Short Rest (typically 3–5) means you can deploy it frequently.
 
 Bastion of Law at Level 6 is a variable-cost damage shield. Spending 3 Sorcery Points creates a 3d8 (average 13.5 HP) absorbing ward, comparable to a Shield spell's AC effect spread over multiple hits. Because the ward absorbs damage of any type (no damage type restriction), it's universally applicable to any ally.
 

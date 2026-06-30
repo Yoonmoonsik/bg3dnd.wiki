@@ -91,7 +91,7 @@ Your Bardic Inspiration die increases to a d10.
 
 The Bard's core resource is Bardic Inspiration — a die that compounds in value based on how your Subclass applies it. Short Rest recovery at Level 5 removes conservation pressure — allocate freely and restock between encounters rather than hoarding for guaranteed moments.
 
-Magical Secrets at Level 10 is the Bard's most powerful long-term tool. By opening the prepared spell list to Cleric, Druid, and Wizard spells, you can fill any gap in your build — healing, utility, damage types, or concentration tools — without multiclassing.
+Magical Secrets at Level 10 is the Bard's strongest long-term tool. By opening the prepared spell list to Cleric, Druid, and Wizard spells, you can fill any gap in your build — healing, utility, damage types, or concentration tools — without multiclassing.
 
 College selection defines the secondary identity:
 - **Dance** — unarmored caster who hits with Bardic die rolls and moves allies for free

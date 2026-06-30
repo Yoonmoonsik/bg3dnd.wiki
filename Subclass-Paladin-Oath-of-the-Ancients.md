@@ -31,10 +31,10 @@ Ancient magic lies so heavily upon you that it forms an Aura. You and your allie
 
 ## Playstyle Notes
 
-The Oath of the Ancients is the **spell-defensive and control** Paladin. Nature's Wrath at Level 3 is one of the most reliable Channel Oath uses: Restrained enemies have Disadvantage on attacks, grant Advantage to attackers, and can't move — turning a single Channel Oath use into both offensive advantage and defensive positioning.
+The Oath of the Ancients is the **spell-defensive and control** Paladin. Nature's Wrath at Level 3 is a reliable Channel Oath use: Restrained enemies have Disadvantage on attacks, grant Advantage to attackers, and can't move — turning a single Channel Oath use into both offensive advantage and defensive positioning.
 
-The Oath Spells include *Ensnaring Strike* (Channel non-Channel Oath Restrain on hit), *Moonbeam* (sustained Radiant zone + movement debuff), and *Plant Growth* (extreme difficult terrain in 100-foot radius at Level 7 — arguably the best crowd control spell in the game).
+The Oath Spells include *Ensnaring Strike* (Channel non-Channel Oath Restrain on hit), *Moonbeam* (sustained Radiant zone + movement debuff), and *Plant Growth* (extreme difficult terrain in a 100-foot radius at Level 7, one of the broadest area control spells available).
 
-Aura of Warding at Level 7 is the defining defensive feature: Resistance to all spell damage for you and every ally within the Aura. Against spellcasting enemies (fireball, ice storm, magic missile), this halves all magical damage on your entire party. Combined with the base Aura of Protection's save bonus, the Level 7+ Ancients Paladin is the most durable spellcaster-counter in the game.
+Aura of Warding at Level 7 is the defining defensive feature: Resistance to all spell damage for you and every ally within the Aura. Against spellcasting enemies (fireball, ice storm, magic missile), this halves all magical damage on your entire party. Combined with the base Aura of Protection's save bonus, the Level 7+ Ancients Paladin provides strong passive defense against spellcasting enemies.
 
 The main tradeoff is that Nature's Wrath requires proximity (10 feet) and targets physical saves (Strength or Dex), so enemies with high physical stats may resist. Ensnaring Strike on hits provides a ranged alternative at the cost of Concentration.

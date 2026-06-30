@@ -31,7 +31,7 @@ If you hit an enemy with an Opportunity Attack, you can reduce the creature's Sp
 
 ## Playstyle Notes
 
-The Oath of Vengeance is the **highest single-target damage** Paladin. Vow of Enmity at Level 3 is the defining feature: Advantage on every attack roll against one target for 1 minute. With Extra Attack at Level 5, you're making two Advantage attack rolls per turn against the marked target, significantly increasing Critical Hit frequency. Crits double all Smite damage dice — a Critical Divine Smite at Level 5 deals up to 4d8+modifier Radiant instead of 2d8+modifier.
+The Oath of Vengeance is the **single-target damage** Paladin. Vow of Enmity at Level 3 is the defining feature: Advantage on every attack roll against one target for 1 minute. With Extra Attack at Level 5, you're making two Advantage attack rolls per turn against the marked target, significantly increasing Critical Hit frequency. Crits double all Smite damage dice — a Critical Divine Smite at Level 5 deals up to 4d8+modifier Radiant instead of 2d8+modifier.
 
 *Hunter's Mark* at Level 3 (from Oath Spells) adds 1d6 per hit and layers with Smite damage for maximum per-hit burst. *Bane* imposes Disadvantage on saves and attacks for up to 3 enemies — useful for softening enemies before focusing them down.
 

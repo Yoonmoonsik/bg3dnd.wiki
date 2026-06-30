@@ -38,7 +38,7 @@ The Champion is the **high-frequency critical hit** Fighter. Improved Critical a
 
 The value of crits scales with damage dice. A Fighter using Great Weapon Fighting style with a greatsword (2d6) rolls 4d6 on a crit. Adding extra damage sources from Brutal Strike, Power Attack, or magical weapons amplifies the doubled dice significantly.
 
-Remarkable Athlete at Level 3 also adds Initiative Advantage — pairing with the fighter's already decent Initiative to ensure consistently going first. Going first with Action Surge available is a decisive advantage.
+Remarkable Athlete at Level 3 also adds Initiative Advantage — pairing with the fighter's already decent Initiative to ensure consistently going first. Going first with Action Surge available improves burst output significantly.
 
 Heroic Warrior at Level 10 gives Heroic Inspiration every turn. Heroic Inspiration allows a d20 reroll once, making every turn's roll safe to commit to. Since it refreshes at the start of the turn, it's always available as long as you start without one — which means you'll use it every turn you can.
 

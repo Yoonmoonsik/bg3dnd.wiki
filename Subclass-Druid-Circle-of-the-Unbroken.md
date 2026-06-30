@@ -40,7 +40,7 @@ When you take the Attack action on your turn, you can replace one of the attacks
 
 ## Playstyle Notes
 
-The Circle of the Unbroken is the **melee spellcaster** Druid — the most martial of all eight circles. The core identity centers on Shillelagh, a cantrip that lets you use Wisdom (not Strength) for melee attacks. Improved Shillelagh removes two limitations: you can use any melee weapon (not just a club), and you can keep the weapon's normal damage die instead of reducing to d8.
+The Circle of the Unbroken is the **melee spellcaster** Druid — the most martially-oriented of the eight circles. The core identity centers on Shillelagh, a cantrip that lets you use Wisdom (not Strength) for melee attacks. Improved Shillelagh removes two limitations: you can use any melee weapon (not just a club), and you can keep the weapon's normal damage die instead of reducing to d8.
 
 The key mechanical consequence is that any proficient melee weapon becomes a spellcasting focus while Shillelagh is active. This means a Warden Druid (Primal Order: Warden) with a greatsword can use that same greatsword to cast Druid spells — no need to swap between weapon and focus during combat.
 

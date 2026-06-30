@@ -4,8 +4,6 @@ The Way of the Kensei is a **Monk subclass** built around weapon mastery — the
 
 This rework implements the Kensei fully: **Kensei Weapons** at Level 3 with Agile Parry and Kensei's Shot, **Magic Kensei Weapons and Deft Strike** at Level 6, and **Sharpen the Blade** at Level 11 — a Ki-powered weapon enchantment that applies a stacking accuracy and damage bonus to your Kensei weapon for 10 turns.
 
-The Kensei is the Monk subclass for players who want to fight with a blade and still feel like a Monk.
-
 ## Class Features
 
 ### Progression Overview

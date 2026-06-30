@@ -71,7 +71,7 @@ You can attack twice, instead of once, whenever you take the Attack action on yo
 
 ## Playstyle Notes
 
-The Monster Hunter's defining trait is **single-stat scaling**: Intelligence applies simultaneously to Studied Response (Reaction attack trigger), Expert Strike (attack and damage rolls), and Knowledgeable Defense (all saving throws). Every INT point increase multiplies across offense, reaction value, and survivability — tighter stat investment than any other martial class in the mod.
+The Monster Hunter's defining trait is **single-stat scaling**: Intelligence applies simultaneously to Studied Response (Reaction attack trigger), Expert Strike (attack and damage rolls), and Knowledgeable Defense (all saving throws). Every INT point increase multiplies across offense, reaction value, and survivability — a tighter stat consolidation than most martial classes.
 
 Studied Response at Level 2 changes the action economy in a specific way: when an enemy targets an ally within 60 feet, your Reaction attack fires *before* the incoming hit. A kill or condition application on that Reaction can prevent the original attack from landing at all.
 

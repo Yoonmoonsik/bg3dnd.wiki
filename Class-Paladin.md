@@ -95,7 +95,7 @@ Your strikes now carry supernatural power. When you hit a target with an attack 
 
 ## Playstyle Notes
 
-The Paladin's defining feature is **Aura of Protection at Level 6**. Adding Charisma modifier (+5 at 20 Cha) to all saving throws for every ally within 10 feet is one of the strongest passive effects in the game. In a party that clusters together, this aura raises the effective save DC floor against Wisdom and Charisma saves (which many high-level spells target) by 5 points.
+The Paladin's defining feature is **Aura of Protection at Level 6**. Adding Charisma modifier (+5 at 20 Cha) to all saving throws for every ally within 10 feet is a powerful passive effect. In a party that clusters together, this aura raises the effective save DC floor against Wisdom and Charisma saves (which many high-level spells target) by 5 points.
 
 Paladin's Smite removes the old nova-burst incentive. You have Divine Smite always prepared, and one free Long-Rest cast. After that, you spend spell slots like normal — but the key shift is that you're not dumping all your slots on turn 1 anymore, since only one slot is auto-converted to a smite per cast.
 

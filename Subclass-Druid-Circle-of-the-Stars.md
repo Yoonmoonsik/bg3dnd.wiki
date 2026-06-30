@@ -48,7 +48,7 @@ The constellations of your Starry Form improve. The 1d8 of the Archer and Chalic
 The Circle of the Stars is the **versatile utility** Druid. Where other Druid subclasses spend Wild Shape charges to transform physically, the Stars Druid uses Wild Shape to enter a 10-minute Starry Form — a buff overlay rather than a body swap. You keep your hit points, your spells, and your actions; you just gain additional abilities.
 
 The three forms serve three different party roles in the same day:
-- **Dragon form** is for survival — Resistance to all damage types is one of the strongest defensive abilities in the game, and the Concentration floor prevents spell disruption on poor rolls.
+- **Dragon form** is for survival — Resistance to all damage types is a strong defensive ability, and the Concentration floor prevents spell disruption on poor rolls.
 - **Chalice form** turns every healing spell into two heals — the spell's target and a free 1d8+Wis on a second creature within 30 feet. Pair with *Cure Wounds* or *Healing Word* for efficient party healing.
 - **Archer form** adds a free Radiant attack every turn as a Bonus Action — no spell slot required, scales with Wisdom modifier. Useful when concentration is held by a control spell and you'd otherwise have no damage output.
 

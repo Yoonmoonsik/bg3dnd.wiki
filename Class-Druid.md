@@ -82,7 +82,7 @@ You channel elemental energy into your attacks. Choose one of the following opti
 
 The Druid's defining advantage is **dual-body economy**: Wild Shape gives you a second pool of hit points that absorbs damage while your spell slots stay intact. Enter Wild Shape when under threat — take damage as the beast, return as the caster with full HP and spells ready. Concentration spells like *Entangle* and *Spike Growth* survive the transformation, letting you set up control before shifting.
 
-Primal Order at Level 1 provides an immediate identity split. Warden Druids pick up Medium Armor and Martial Weapons, pairing well with melee-range subclasses like Circle of the Moon and Circle of the Unbroken. Magician Druids add a cantrip plus Wisdom-to-Arcana/Nature, fitting pure caster builds.
+Primal Order at Level 1 provides an immediate identity split. Warden Druids pick up Medium Armor and Martial Weapons, pairing well with melee-range subclasses like Circle of the Moon and Circle of the Unbroken. Magician Druids add a cantrip plus Wisdom-to-Arcana/Nature, fitting spellcasting-focused builds.
 
 Elemental Fury at Level 7 follows the same split: Potent Spellcasting for caster builds, Primal Strike for melee and Wild Shape builds.
 
