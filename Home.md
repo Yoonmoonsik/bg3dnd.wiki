@@ -6,7 +6,7 @@
 | :--- | :--- |
 | [Backgrounds](Backgrounds) | 37 backgrounds (19 PHB + 18 Forgotten Realms) with Origin Feats |
 | Classes | 16 classes total — 12 updated, 4 new: Artificer, Gunslinger, Illrigger, Monster Hunter |
-| [Feats](Feats) | 80+ feats |
+| [Feats](Feats) | 80+ feats spanning every playstyle |
 | [Races](Races) | All base races reworked + 4 new races via Human passive |
 | [Rules](Rules) | 8 rule changes affecting every character |
 | [Spell Scroll Restrictions](Spell-Scroll-Restrictions) | Spell scrolls restricted to classes that have the spell on their list |
