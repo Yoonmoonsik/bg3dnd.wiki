@@ -1,6 +1,6 @@
-37 Backgrounds are available — 19 from the Player's Handbook and 18 from the Forgotten Realms supplement. Each grants an Origin Feat at character creation.
+37 Backgrounds are available — 19 from the Player's Handbook (5.5e) and 18 from the Forgotten Realms supplement. Each grants an Origin Feat at character creation.
 
-## Player's Handbook (19)
+## Player's Handbook (5.5e) (19)
 
 - **Acolyte** — Magic Initiate (Cleric)
 - **Charlatan** — Skilled
