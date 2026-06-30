@@ -1,3 +1,5 @@
+![ShadowGnawer](icons/class/300/완료/ShadowGnawer.png)
+
 ## What Is the Shadow Gnawer?
 
 The Shadow Gnawer is a **Barbarian subclass** that channels Rage into shadow and darkness. Where other Paths hit harder or heal, the Shadow Gnawer controls the battlefield through obscurement — Shadow Smoke blinds everything in a 10-foot radius during Rage, Creeping Fog teleports you up to 30 feet as an Action, and Consume Darkness heals you from dim light or darkness as a Bonus Action while Raging.

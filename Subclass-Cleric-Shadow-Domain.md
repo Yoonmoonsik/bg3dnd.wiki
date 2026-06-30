@@ -1,3 +1,5 @@
+![ShadowDomain](icons/class/300/완료/ShadowDomain.png)
+
 ## What Is the Shadow Domain?
 
 The Shadow Domain is a **Cleric subclass** built around darkness, stealth, and control. Its Level 3 features establish a strong identity immediately: Cover of Night turns you into a capable scout with bonus-action Hide, Lengthen Shadow extends every touch spell on your list to 15 feet, and Shadow Grasp gives you a Channel Divinity that restrains an enemy in place. At Level 6, Fade to Black adds a renewable source of bonus-action invisibility that scales with Wisdom.

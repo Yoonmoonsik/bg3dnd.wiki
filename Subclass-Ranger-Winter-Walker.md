@@ -1,3 +1,5 @@
+![WinterWalker](icons/class/300/완료/WinterWalker.png)
+
 ## What Is the Winter Walker?
 
 The Winter Walker is a **Ranger subclass** built around Cold damage identity and survivability. Frigid Explorer at Level 3 makes your Cold damage ignore Resistance and grants you Cold Resistance in return. Hunter's Rime gives Temporary Hit Points equal to 1d10 + Ranger level each time you cast Hunter's Mark. Fortifying Soul at Level 7 heals multiple allies and gives them Advantage on Frightened saves. Chilling Retribution at Level 11 adds a Reaction attack that Stuns targets on a failed Wisdom save.

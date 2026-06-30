@@ -1,3 +1,5 @@
+![Shadowmaster](icons/class/300/완료/Shadowmaster.png)
+
 ## What Is the Shadowmaster?
 
 The Shadowmaster is an **Illrigger subclass** built around stealth, shadow control, and single-target elimination. Where other Illriggers confront their enemies with authority or curses, the Shadowmaster uses invisibility, mobility denial, and guaranteed critical hits to eliminate targets.

@@ -1,3 +1,5 @@
+![Spellslinger](icons/class/300/완료/Spellslinger.png)
+
 ## What Is the Spellslinger?
 
 The Spellslinger is a **Gunslinger subclass** that fuses arcane spellcasting with firearms. It is the only Gunslinger subclass with Wizard spellcasting — channeling cantrips directly through the attack sequence and turning Critical Hits into anti-magic tools.

@@ -1,3 +1,5 @@
+![SanguineKnight](icons/class/300/완료/SanguineKnight.png)
+
 ## What Is the Sanguine Knight?
 
 The Sanguine Knight is an **Illrigger subclass** built around Sutekh's blessing. Where other Illriggers draw power from curses, fear, or authority, the Sanguine Knight draws power from HP expenditure and recovery — dealing damage to restore health, transferring HP to allies, and growing more durable as the fight extends.

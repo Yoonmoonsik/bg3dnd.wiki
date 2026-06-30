@@ -1,3 +1,5 @@
+![Spellfire](icons/class/300/완료/Spellfire.png)
+
 ## What Is the Spellfire Sorcery?
 
 The Spellfire Sorcery is a **Sorcerer subclass** built around Metamagic synergy and spell absorption. Spellfire Burst at Level 3 triggers a bonus magical effect whenever you spend Sorcery Points during a spell or as a Bonus Action — once per turn. Spellfire Spells provides an always-prepared list of healing and fire-themed spells. Absorb Spells at Level 6 lets you regain 1d4 Sorcery Points whenever a creature fails its saving throw against your Counterspell.

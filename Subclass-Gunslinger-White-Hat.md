@@ -1,3 +1,5 @@
+![WhiteHat](icons/class/300/완료/WhiteHat.png)
+
 ## What Is the White Hat?
 
 The White Hat is a **Gunslinger subclass** that trades variance and trickery for **reliability and control** — protecting allies with reactive fire, fear immunity, on-demand Frightened conditions through crits, and a capstone that Restrains targets with every hit.

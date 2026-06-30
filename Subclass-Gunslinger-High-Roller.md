@@ -1,3 +1,5 @@
+![HighRoller](icons/class/300/완료/HighRoller.png)
+
 ## What Is the High Roller?
 
 The High Roller is a **Gunslinger subclass** built around the base class's **Risk** mechanic — a double-or-nothing gamble on every shot, Risk Die regeneration, and a Level 10 capstone that makes the most defensive maneuvers free to use.

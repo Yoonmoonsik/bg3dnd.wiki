@@ -1,3 +1,5 @@
+![CircleOfDreams](icons/class/300/완료/CircleOfDreams.png)
+
 ## What Is the Circle of Dreams?
 
 The Circle of Dreams is a **Druid subclass** that draws power from the Feywild's Summer and Gloaming Courts. Balm of the Summer Court at Level 3 provides a scalable pool of healing dice — equal to your Druid level in d6s — that you can distribute to injured creatures as a Bonus Action. Hearth of Moonlight and Shadow at Level 6 lets you conjure a protective refuge and gain the benefits of a Short Rest as an Action. Hidden Paths at Level 10 grants Wisdom-modifier teleportation uses per Long Rest, plus the ability to teleport allies.

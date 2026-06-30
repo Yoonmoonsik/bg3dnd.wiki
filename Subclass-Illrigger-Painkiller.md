@@ -1,3 +1,5 @@
+![Painkiller](icons/class/300/완료/Painkiller.png)
+
 ## What Is the Painkiller?
 
 The Painkiller is an **Illrigger subclass** built around Dispater's influence. Where other Illriggers curse their enemies or drain their life force, the Painkiller **deals maximum damage** when it counts, **supports allies** as a tactical force multiplier, and expands its critical hit range as the game advances.

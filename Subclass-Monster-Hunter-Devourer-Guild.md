@@ -1,3 +1,5 @@
+![DevourerGuild](icons/class/300/완료/DevourerGuild.png)
+
 ## What Is the Devourer Guild?
 
 The Devourer Guild is a **Monster Hunter subclass** built around the practice of consuming monster remains to undergo powerful physical mutations. Instead of armor or spellcraft, the Devourer uses the monsters themselves as a resource — ingesting their parts to gain temporary abilities, amplifying those abilities with Synchronized Response, and sustaining themselves in combat through Gnawing Hunger's Temporary HP generation.

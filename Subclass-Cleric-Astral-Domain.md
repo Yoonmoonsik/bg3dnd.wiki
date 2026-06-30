@@ -1,3 +1,5 @@
+![AstralDomain](icons/class/300/완료/AstralDomain.png)
+
 ## What Is the Astral Domain?
 
 The Astral Domain is built around **control of battlefield positioning**. Where other Domains give you fire, death, trickery, or war, the Astral Domain gives you the ability to reshape the battlefield through force, displacement, and planar manipulation.

@@ -1,3 +1,5 @@
+![Hellspeaker](icons/class/300/완료/Hellspeaker.png)
+
 ## What Is the Hellspeaker?
 
 The Hellspeaker is an **Illrigger subclass** built around Moloch's authority. Where other Illriggers deal in curses and steel, the Hellspeaker uses charm and compulsion to control enemies before striking. The Interdict becomes a tool of psychological domination — creatures under it can be Charmed into submission, turned against their allies, or made to serve as unwilling agents.

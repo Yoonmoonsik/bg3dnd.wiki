@@ -1,3 +1,5 @@
+![Kensei](icons/class/300/완료/Kensei.png)
+
 ## What Is the Way of the Kensei?
 
 The Way of the Kensei is a **Monk subclass** built around weapon mastery — the philosophy that a chosen weapon, trained to perfection, is as much a part of the monk as any unarmed strike. Where other traditions abandon weapons entirely, the Kensei designates specific weapons as **Kensei weapons** and builds an entire combat identity around them.

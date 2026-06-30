@@ -1,3 +1,5 @@
+![Illrigger](icons/class/300/완료/Illrigger.png)
+
 ## Infernal Covenants
 
 Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.

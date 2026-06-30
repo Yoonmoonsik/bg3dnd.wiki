@@ -1,3 +1,5 @@
+![RuneKnight](icons/class/300/완료/RuneKnight.png)
+
 ## What Is the Rune Knight?
 
 The Rune Knight is a **Fighter subclass** that channels giant magic through carved runes. Rune Carver at Level 3 teaches four runes — Cloud, Fire, Frost, and Stone — each providing a passive bonus and an active spell. Giant's Might lets you grow Large as a Bonus Action for 1 minute, gaining Advantage on Strength checks and saves and dealing +1d6 damage. Runic Shield at Level 7 adds Hill and Storm runes, plus a Reaction to force attackers to reroll. Great Stature at Level 10 increases the bonus damage in Giant's Might from 1d6 to 1d8.

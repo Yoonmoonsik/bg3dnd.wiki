@@ -1,3 +1,5 @@
+![MindDomain](icons/class/300/완료/MindDomain.png)
+
 ## What Is the Mind Domain?
 
 The Mind Domain is a **Cleric subclass** that channels psychic and mental power through divine faith. Psychic Feedback at Level 3 uses Channel Divinity to impose Disadvantage on an enemy's saving throw — after they've already rolled a success. Psychic Force amplifies all Cleric spells dealing Radiant or Psychic damage with bonus Psychic damage equal to your Charisma modifier. Gestalt Anchor at Level 6 projects a calming psychic aura that boosts mental saves for you and your allies.

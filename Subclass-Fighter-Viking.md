@@ -1,3 +1,5 @@
+![Viking](icons/class/300/완료/Viking.png)
+
 ## What Is the Viking?
 
 The Viking is a **Fighter subclass** built around northern resilience, momentum, and the mastery of axes, swords, and spears. Seaborne at Level 3 grants Advantage on Strength and Dexterity saves against being moved, pushed, or knocked prone. Viking Weapon Mastery adds Proficiency Bonus to damage rolls with Battleaxe, Longsword, or Spear when you have Mastery with those weapons. Savage Charge at Level 7 adds a Bonus Action Dash after a single melee attack hit. Call of the Northlands at Level 10 grants Cold Resistance and Advantage against Dragons, Giants, and Large-or-bigger creatures.
