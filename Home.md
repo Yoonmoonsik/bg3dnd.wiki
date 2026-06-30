@@ -5,8 +5,8 @@
 | CATEGORY | CONTENT |
 | :--- | :--- |
 | [Backgrounds](Backgrounds) | 37 backgrounds (19 PHB + 18 Forgotten Realms) with Origin Feats |
-| Classes | 16 classes, 102 subclasses |
-| [Feats](Feats) | 80+ feats spanning every playstyle |
+| Classes | 16 classes, 102 subclasses — with more to come |
+| [Feats](Feats) | 80+ feats spanning every playstyle, with more to come |
 | [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 4 new races, with more to come |
 | [Rules](Rules) | 8 rule changes affecting every character |
 | [Spell Scroll Restrictions](Spell-Scroll-Restrictions) | Spell scrolls restricted to classes that have the spell on their list |
