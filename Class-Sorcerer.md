@@ -1,6 +1,6 @@
 ## Subclasses
 
-Your Origin is chosen at **Level 3** and defines the magical heritage that shaped your power.
+Your Subclass is chosen at **Level 3** and defines the magical heritage that shaped your power.
 
 - [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery) — Psionic Spells, Psionic Sorcery, Psychic Defenses
 - [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery) — Clockwork Spells, Restore Balance, Bastion of Law

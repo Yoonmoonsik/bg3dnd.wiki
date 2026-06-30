@@ -1,6 +1,6 @@
 ## Subclasses
 
-Your Path is chosen at **Level 3** and defines what your Rage draws from.
+Your Subclass is chosen at **Level 3** and defines what your Rage draws from.
 
 - [Berserker](Subclass-Barbarian-Berserker) — Frenzy, Mindless Rage, Retaliation
 - [Shadow Gnawer](Subclass-Barbarian-Shadow-Gnawer) — Shadow Smoke, Creeping Fog, Consume Darkness

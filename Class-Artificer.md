@@ -2,7 +2,7 @@
 
 ## Subclasses
 
-Your Specialist is chosen at **Level 3** and defines your Artificer's approach to magical invention.
+Your Subclass is chosen at **Level 3** and defines your Artificer's approach to magical invention.
 
 - [Alchemist](Subclass-Artificer-Alchemist) — Experimental Elixir, Alchemical Savant, Restorative Reagents
 - [Armorer](Subclass-Artificer-Armorer) — Arcane Armor, Armor Model, Extra Attack (Level 5), Improved Armorer

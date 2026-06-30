@@ -1,6 +1,6 @@
 ## Subclasses
 
-Your Tradition is chosen at **Level 3** and defines your Monk's combat identity — how you use Ki, what additional features you gain, and what role you fill in a party.
+Your Subclass is chosen at **Level 3** and defines your Monk's combat identity — how you use Ki, what additional features you gain, and what role you fill in a party.
 
 - [Way of the Open Hand](Subclass-Monk-Way-of-the-Open-Hand) — Control, Battlefield Dominance, Wholeness
 - [Way of Mercy](Subclass-Monk-Way-of-Mercy) — Harm and Heal, Ki as Medicine and Poison

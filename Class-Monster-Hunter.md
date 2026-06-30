@@ -1,8 +1,8 @@
 ![MonsterHunter](icons/class/300/done/MonsterHunter.png)
 
-## Hunter's Guilds
+## Subclasses
 
-Your Guild is chosen at **Level 3** and defines your Monster Hunter's professional specialization.
+Your Subclass is chosen at **Level 3** and defines your Monster Hunter's professional specialization.
 
 - [Carver Guild](Subclass-Monster-Hunter-Carver-Guild) — Heavy Armor, Close Quarters, Frightened immunity, Terrorize the Terrors
 - [Devourer Guild](Subclass-Monster-Hunter-Devourer-Guild) — Monster consumption, Transmuting Metabolism, Synchronized Response, Gnawing Hunger

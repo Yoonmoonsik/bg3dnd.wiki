@@ -1,8 +1,8 @@
 ![Illrigger](icons/class/300/done/Illrigger.png)
 
-## Infernal Covenants
+## Subclasses
 
-Your Covenant is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.
+Your Subclass is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.
 
 - [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin) — Spellblade, Axiomatic Seals, War Magic
 - [Hellspeaker](Subclass-Illrigger-Hellspeaker) — Words, Charm, Moloch's Authority
