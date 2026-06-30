@@ -1,6 +1,6 @@
 ## What Is the Life Domain?
 
-The Life Domain is the **definitive healing Cleric subclass** — rebuilt with a complete mechanical identity from Level 1. It is the subclass that makes healing worth investing in, that makes every spell slot spent on restoration feel like it actually did something, and that makes the Cleric the most reliable life insurance policy any party can have.
+The Life Domain is the **healing-focused Cleric subclass** — rebuilt with a complete mechanical identity from Level 1.
 
 This rework gives the Life Domain two new passives — **Disciple of Life** and **Blessed Healer** — and a completely new **Preserve Life** Channel Divinity with six scaling variants that distribute healing intelligently across multiple targets. This is not the passive "add 2+spell level to healing" you might remember. This is a system.
 

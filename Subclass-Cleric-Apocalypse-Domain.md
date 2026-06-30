@@ -2,7 +2,7 @@
 
 The Apocalypse Domain is a **Cleric subclass** built around one idea: total annihilation. Where other Domains give Clerics tools to support, control, or protect, the Apocalypse Domain gives you a countdown — and everything in its path gets erased.
 
-This is the most **offensive Cleric subclass in the mod**. Your spell list is a catalog of destruction. Your Channel Divinity locks enemies in place. Your Level 6 feature turns death into a chain reaction. You are not here to keep anyone alive. You are here to make sure nothing is left standing.
+This is the most **offensive Cleric subclass in the mod**. Your spell list is focused on destruction. Your Channel Divinity locks enemies in place. Your Level 6 feature triggers a chain reaction on kills.
 
 This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 9, and one of the most aggressive expanded spell lists in the entire class roster.
 
@@ -31,7 +31,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 | 7 | Blight, Ice Storm |
 | 9 | Cloudkill, Insect Plague |
 
-> **10 spells of pure destruction** — darkness, terror, poison, ice, and plague. From Level 3, you have tools that most Clerics never see. From Level 9, you're dropping Cloudkill and Insect Plague as always-prepared options.
+> 10 spells across darkness, terror, poison, ice, and plague themes. Cloudkill and Insect Plague are available from Level 9.
 
 ### Visions of Annihilation
 

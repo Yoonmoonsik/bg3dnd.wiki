@@ -1,4 +1,4 @@
-Backgrounds are available from the Player's Handbook (5.5e) and the Forgotten Realms supplement. Each grants an Origin Feat at character creation.
+Each background grants an Origin Feat at character creation.
 
 ## Player's Handbook (5.5e)
 

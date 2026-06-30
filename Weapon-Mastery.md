@@ -1,4 +1,4 @@
-Every martial character now has access to **Weapon Mastery** — a set of special properties tied to specific weapon types that add a new layer of tactical decision-making to every encounter.
+Every martial character has access to **Weapon Mastery** — a set of special properties tied to specific weapon types.
 
 Eight martial classes gain Weapon Mastery at **Level 1**: Barbarian, Fighter, Paladin, Ranger, Rogue, Gunslinger, Illrigger, and Monster Hunter. Most activate **2 weapon masteries**; **Fighter** activates **3** and gains more through class features.
 

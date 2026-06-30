@@ -1,4 +1,4 @@
-All races have been reworked with updated traits and spell progression by level — with more to come.
+All races have been reworked with updated traits and spell progression by level.
 
 ## Aasimar
 *Selectable as a Human subrace*

@@ -2,7 +2,7 @@
 
 The Knowledge Domain is a **Cleric subclass** built around the divine gift of understanding — the ability to read minds, unravel secrets, and turn information into power. Where other Domains give Clerics weapons of destruction or shields of protection, the Knowledge Domain gives you something more dangerous: **clarity**.
 
-This is the most **versatile and intellectually powerful** Cleric subclass in the mod. You gain Expertise in two skills at Level 3, access to some of the best psychic spells in the game, and at Level 6, a feature that fundamentally changes how your spells interact with enemy minds.
+You gain Expertise in two skills at Level 3, access to psychic spells, and at Level 6, a feature that changes how your spells interact with enemy minds.
 
 This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 9, and a spell list that includes two spells — **Mind Spike** and **Synaptic Static** — that no other Cleric Domain can access.
 

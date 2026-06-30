@@ -85,7 +85,6 @@ Key differences from `Trickster's Transposition` (the Trickery Domain's version)
 
 > *Spatial Exchange is one of the most powerful repositioning tools in the mod. Swap a downed ally out of danger. Swap an enemy out of cover and into the open. Swap yourself into a better flanking position. Swap the enemy's caster into melee range of your Fighter.*
 >
-> *The applications are limited only by your imagination and the number of ChannelDivinity charges you have.*
 
 ## Playstyle Summary
 
