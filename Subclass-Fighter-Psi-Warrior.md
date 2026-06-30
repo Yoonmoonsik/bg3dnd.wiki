@@ -1,4 +1,4 @@
-![PsiWarrior](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/PsiWarrior.png)
+![PsiWarrior](icons/class/300/done/PsiWarrior.png)
 
 ## What Is the Psi Warrior?
 

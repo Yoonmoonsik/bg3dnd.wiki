@@ -1,4 +1,4 @@
-![DevourerGuild](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/DevourerGuild.png)
+![DevourerGuild](icons/class/300/done/DevourerGuild.png)
 
 ## What Is the Devourer Guild?
 

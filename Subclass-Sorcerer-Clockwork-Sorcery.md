@@ -1,4 +1,4 @@
-![Clockwork](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/Clockwork.png)
+![Clockwork](icons/class/300/done/Clockwork.png)
 
 ## What Is the Clockwork Sorcery?
 

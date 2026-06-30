@@ -1,4 +1,4 @@
-![FrostSorcery](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/FrostSorcery.png)
+![FrostSorcery](icons/class/300/done/FrostSorcery.png)
 
 ## What Is the Frost Sorcery?
 

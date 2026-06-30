@@ -1,4 +1,4 @@
-![ApocalypseDomain](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/ApocalypseDomain.png)
+![ApocalypseDomain](icons/class/300/done/ApocalypseDomain.png)
 
 ## What Is the Apocalypse Domain?
 

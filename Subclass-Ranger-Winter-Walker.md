@@ -1,4 +1,4 @@
-![WinterWalker](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/WinterWalker.png)
+![WinterWalker](icons/class/300/done/WinterWalker.png)
 
 ## What Is the Winter Walker?
 

@@ -1,4 +1,4 @@
-![DanceCollege](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/DanceCollege.png)
+![DanceCollege](icons/class/300/done/DanceCollege.png)
 
 ## What Is the College of Dance?
 

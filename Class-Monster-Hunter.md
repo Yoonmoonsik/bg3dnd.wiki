@@ -1,4 +1,4 @@
-![MonsterHunter](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/MonsterHunter.png)
+![MonsterHunter](icons/class/300/done/MonsterHunter.png)
 
 ## Hunter's Guilds
 

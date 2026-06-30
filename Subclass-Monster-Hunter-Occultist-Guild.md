@@ -1,4 +1,4 @@
-![OccultistGuild](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/OccultistGuild.png)
+![OccultistGuild](icons/class/300/done/OccultistGuild.png)
 
 ## What Is the Occultist Guild?
 

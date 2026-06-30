@@ -1,4 +1,4 @@
-![Armorer](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/Armorer.png)
+![Armorer](icons/class/300/done/Armorer.png)
 
 ## What Is the Armorer?
 

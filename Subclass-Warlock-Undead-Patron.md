@@ -1,4 +1,4 @@
-![UndeadPatron](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/UndeadPatron.png)
+![UndeadPatron](icons/class/300/done/UndeadPatron.png)
 
 ## What Is the Undead Patron?
 

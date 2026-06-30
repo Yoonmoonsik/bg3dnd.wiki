@@ -1,4 +1,4 @@
-![WhiteHat](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/WhiteHat.png)
+![WhiteHat](icons/class/300/done/WhiteHat.png)
 
 ## What Is the White Hat?
 

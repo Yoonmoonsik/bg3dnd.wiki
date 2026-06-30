@@ -1,4 +1,4 @@
-![Aberrant](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/Aberrant.png)
+![Aberrant](icons/class/300/done/Aberrant.png)
 
 ## What Is the Aberrant Sorcery?
 

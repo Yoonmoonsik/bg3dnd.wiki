@@ -1,4 +1,4 @@
-![Celestial](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/Celestial.png)
+![Celestial](icons/class/300/done/Celestial.png)
 
 ## What Is the Celestial Patron?
 

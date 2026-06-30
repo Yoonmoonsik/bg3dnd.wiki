@@ -1,4 +1,4 @@
-![Spellslinger](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/Spellslinger.png)
+![Spellslinger](icons/class/300/done/Spellslinger.png)
 
 ## What Is the Spellslinger?
 

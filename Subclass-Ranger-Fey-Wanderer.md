@@ -1,4 +1,4 @@
-![FeyWanderer](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/FeyWanderer.png)
+![FeyWanderer](icons/class/300/done/FeyWanderer.png)
 
 ## What Is the Fey Wanderer?
 

@@ -1,4 +1,4 @@
-![AstralDomain](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/AstralDomain.png)
+![AstralDomain](icons/class/300/done/AstralDomain.png)
 
 ## What Is the Astral Domain?
 

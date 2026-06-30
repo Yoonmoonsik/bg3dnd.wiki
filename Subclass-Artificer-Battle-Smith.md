@@ -1,4 +1,4 @@
-![BattleSmith](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/BattleSmith.png)
+![BattleSmith](icons/class/300/done/BattleSmith.png)
 
 ## What Is the Battle Smith?
 

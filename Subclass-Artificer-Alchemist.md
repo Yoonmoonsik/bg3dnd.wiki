@@ -1,4 +1,4 @@
-![Alchemist](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/Alchemist.png)
+![Alchemist](icons/class/300/done/Alchemist.png)
 
 ## What Is the Alchemist?
 

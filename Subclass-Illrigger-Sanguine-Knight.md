@@ -1,4 +1,4 @@
-![SanguineKnight](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/SanguineKnight.png)
+![SanguineKnight](icons/class/300/done/SanguineKnight.png)
 
 ## What Is the Sanguine Knight?
 

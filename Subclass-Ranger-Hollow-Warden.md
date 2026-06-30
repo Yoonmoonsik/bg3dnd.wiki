@@ -1,4 +1,4 @@
-![HollowWarden](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/HollowWarden.png)
+![HollowWarden](icons/class/300/done/HollowWarden.png)
 
 ## What Is the Hollow Warden?
 

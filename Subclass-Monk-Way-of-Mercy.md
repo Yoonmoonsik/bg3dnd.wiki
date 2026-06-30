@@ -1,4 +1,4 @@
-![Mercy](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/Mercy.png)
+![Mercy](icons/class/300/done/Mercy.png)
 
 ## What Is the Way of Mercy?
 

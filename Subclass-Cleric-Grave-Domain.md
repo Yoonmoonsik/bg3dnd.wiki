@@ -1,4 +1,4 @@
-![GraveDomain](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/GraveDomain.png)
+![GraveDomain](icons/class/300/done/GraveDomain.png)
 
 ## What Is the Grave Domain?
 

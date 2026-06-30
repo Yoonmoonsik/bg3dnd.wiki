@@ -1,4 +1,4 @@
-![ZealotPath](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/ZealotPath.png)
+![ZealotPath](icons/class/300/done/ZealotPath.png)
 
 ## What Is the Zealot?
 

@@ -1,4 +1,4 @@
-![HighwayRider](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/HighwayRider.png)
+![HighwayRider](icons/class/300/done/HighwayRider.png)
 
 ## What Is the Highway Rider?
 

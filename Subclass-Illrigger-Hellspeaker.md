@@ -1,4 +1,4 @@
-![Hellspeaker](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/Hellspeaker.png)
+![Hellspeaker](icons/class/300/done/Hellspeaker.png)
 
 ## What Is the Hellspeaker?
 

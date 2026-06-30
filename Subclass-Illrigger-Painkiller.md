@@ -1,4 +1,4 @@
-![Painkiller](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/Painkiller.png)
+![Painkiller](icons/class/300/done/Painkiller.png)
 
 ## What Is the Painkiller?
 

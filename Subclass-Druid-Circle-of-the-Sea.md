@@ -1,4 +1,4 @@
-![CircleOfTheSea](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/CircleOfTheSea.png)
+![CircleOfTheSea](icons/class/300/done/CircleOfTheSea.png)
 
 ## What Is the Circle of the Sea?
 

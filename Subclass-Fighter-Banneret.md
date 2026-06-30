@@ -1,4 +1,4 @@
-![Banneret](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/Banneret.png)
+![Banneret](icons/class/300/done/Banneret.png)
 
 ## What Is the Banneret?
 

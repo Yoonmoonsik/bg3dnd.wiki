@@ -1,4 +1,4 @@
-![Soulknife](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/Soulknife.png)
+![Soulknife](icons/class/300/done/Soulknife.png)
 
 ## What Is the Soulknife?
 

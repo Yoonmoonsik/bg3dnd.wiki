@@ -1,4 +1,4 @@
-![ShadowGnawer](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/ShadowGnawer.png)
+![ShadowGnawer](icons/class/300/done/ShadowGnawer.png)
 
 ## What Is the Shadow Gnawer?
 

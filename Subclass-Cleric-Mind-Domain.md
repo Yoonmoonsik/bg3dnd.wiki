@@ -1,4 +1,4 @@
-![MindDomain](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/MindDomain.png)
+![MindDomain](icons/class/300/done/MindDomain.png)
 
 ## What Is the Mind Domain?
 

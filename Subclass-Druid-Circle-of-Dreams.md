@@ -1,4 +1,4 @@
-![CircleOfDreams](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/CircleOfDreams.png)
+![CircleOfDreams](icons/class/300/done/CircleOfDreams.png)
 
 ## What Is the Circle of Dreams?
 

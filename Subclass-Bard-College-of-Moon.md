@@ -1,4 +1,4 @@
-![MoonCollege](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/MoonCollege.png)
+![MoonCollege](icons/class/300/done/MoonCollege.png)
 
 ## What Is the College of Moon?
 
