@@ -2,7 +2,7 @@
 
 ## Overview
 
-| CATEGORY | CONTENT |
+| FEATURE | DESCRIPTION |
 | :--- | :--- |
 | [Backgrounds](Backgrounds) | 37 backgrounds, each granting a unique Origin Feat — with more to come |
 | Classes | 16 classes, 102 subclasses — with more to come |
