@@ -27,9 +27,9 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 
 ### Duergar
 
-### Hill Dwarf
+### Gold Dwarf
 
-### Mountain Dwarf
+### Silver Dwarf
 
 ## Elf
 - **Fey Ancestry** — Advantage on saves against being Charmed; immune to magical sleep
