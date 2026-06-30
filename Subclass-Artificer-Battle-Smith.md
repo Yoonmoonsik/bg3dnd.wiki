@@ -51,7 +51,7 @@ You can use this energy a number of times equal to your Intelligence modifier (m
 
 ## Playstyle Notes
 
-The Battle Smith is the most **self-sufficient and versatile** Subclass. Battle Ready at Level 3 means you build one stat — Intelligence — and it powers both your spells and your weapon attacks. The Steel Defender acts independently, adding pressure and triggering Arcane Jolt at Level 9. Extra Attack at Level 5 doubles your attack action output, matching the Armorer.
+The Battle Smith is the **most self-contained** Subclass. Battle Ready at Level 3 means you build one stat — Intelligence — and it powers both your spells and your weapon attacks. The Steel Defender acts independently, adding pressure and triggering Arcane Jolt at Level 9. Extra Attack at Level 5 doubles your attack action output, matching the Armorer.
 
 What defines the Battle Smith:
 - **Battle Ready** — Intelligence to all magic weapon attacks; weapon as spellcasting focus means one hand covers both

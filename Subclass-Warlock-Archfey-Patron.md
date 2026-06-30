@@ -4,7 +4,7 @@ The Archfey Patron is a **Warlock subclass** built around a pact with a powerful
 
 Where other Warlocks project raw magical force or cursed energy, the Archfey Patron Warlock moves. **Steps of the Fey** at Level 3 is a Misty Step-based system with four variants — teleport and taunt, teleport and terrify, teleport and refresh allies, or teleport and vanish. At Level 6, **Misty Escape** gives you a reaction teleport when you take damage. At Level 10, **Beguiling Defenses** protects you from charm effects and lets you turn them back on attackers.
 
-The Archfey is the most **mobile** Warlock subclass and the most **fey** in identity — every feature involves teleportation, glamour, or the unsettling beauty of fey magic.
+Every Archfey feature involves teleportation, glamour, or fey magic — the subclass is defined by mobility and repositioning.
 
 ## Class Features
 
@@ -141,7 +141,3 @@ The Archfey Patron is a **mobile controller** that fights through positioning, c
 5. **Misty Escape** — when you take a hit, teleport away before the next one
 6. **Beguiling Defenses** — immune to Charm; once per rest, reflect it back
 
-> *The Archfey Patron doesn't fight in one place.*
-> *It fights everywhere — and nowhere — at once.*
-> *Your patron gave you the ability to be somewhere else at a moment's notice.*
-> *Use it. Constantly.*

@@ -35,4 +35,4 @@ The Conjurer is the **summoning mastery** Wizard subclass. The Wizard's broad sp
 
 Benign Transposition at Level 6 provides on-demand teleportation that recharges on Conjuration spells. Since Conjurers cast Conjuration spells frequently, this essentially gives free teleportation every few turns — escape grapples, reposition mid-combat, or swap places with a summoned ally to move them to an optimal position.
 
-Focused Conjuration is one of the strongest Level 10 features in any Wizard subclass: unconditional Concentration immunity while maintaining a Conjuration spell means you never have to make Concentration checks for those spells. Conjure Elemental (Level 5), Summon Greater Demon, or Animate Objects become permanent-until-ended rather than conditional.
+Focused Conjuration provides unconditional Concentration immunity while maintaining a Conjuration spell — no Concentration checks required for those spells regardless of damage taken. Conjure Elemental (Level 5), Summon Greater Demon, or Animate Objects become permanent-until-ended rather than conditional.

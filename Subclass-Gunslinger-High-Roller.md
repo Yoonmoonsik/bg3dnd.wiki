@@ -1,8 +1,6 @@
 ## What Is the High Roller?
 
-The High Roller is a **Gunslinger subclass** built around fortune, bluffing, and calculated chaos. A gambler, a risk-taker, a manipulator of luck itself — the High Roller doesn't just fight, they **play the odds**. Whether at the card table or the battlefield, they always have one more trick up their sleeve.
-
-This archetype takes the base class's **Risk** mechanic and pushes it further — bigger potential payouts, a unique double-or-nothing gamble on every shot, and a Level 10 capstone that makes the most dangerous maneuvers free to use.
+The High Roller is a **Gunslinger subclass** built around the base class's **Risk** mechanic — a double-or-nothing gamble on every shot, Risk Die regeneration, and a Level 10 capstone that makes the most defensive maneuvers free to use.
 
 ## Class Features
 
@@ -20,7 +18,7 @@ This archetype takes the base class's **Risk** mechanic and pushes it further �
 
 You gain proficiency with all **Gaming Sets** and in **one skill of your choice**: Deception, Insight, or Perception.
 
-> *Poker Face rounds out the High Roller's out-of-combat identity — a gambler who is equally at home reading a room and winning at cards. Pick Deception to lean into the bluffer, Insight to read your opponents, or Perception to never miss a tell.*
+Pick Deception, Insight, or Perception based on which social role the character fills.
 
 ### Liar's Dice
 
@@ -29,7 +27,7 @@ By expending a **Risk Die**, you roll a **d20**.
 - On a **10 or higher**: the damage of your next ranged weapon attack is **doubled**.
 - On a **9 or lower**: the damage of your ranged weapon attacks **this turn is halved**.
 
-> *Liar's Dice is the signature gamble — a literal double-or-nothing on your main damage source. A 55% chance to double your next shot vs. a 45% chance to halve all your attacks this turn. The math is positive in expectation, but the variance is real. Use it when you need a burst of damage and can afford the risk.*
+Liar's Dice is a 55% chance to double your next shot vs. a 45% chance to halve all attacks this turn. Expected value is positive, but variance is real.
 
 ## Level 6 Features
 
@@ -37,7 +35,7 @@ By expending a **Risk Die**, you roll a **d20**.
 
 Once per turn when you make an attack roll against an enemy **without Disadvantage**, you can choose to make the roll **with Disadvantage**. When you do, you **regain one expended Risk Die**.
 
-> *Risky Business lets you convert a reliable attack into Risk Die economy. Voluntarily take Disadvantage on a turn where you have Advantage or a confident hit to recoup a spent die. Pairs well with the base class's Maverick Spirit and Skin of Your Teeth — the more Risk Dice you cycle, the more often you can use all your maneuvers.*
+Risky Business lets you recoup a spent Risk Die by voluntarily taking Disadvantage on an attack where you had a confident hit. The more dice you cycle through Liar's Dice, the more this feature keeps the pool topped up.
 
 ## Level 10 Features
 
@@ -45,7 +43,7 @@ Once per turn when you make an attack roll against an enemy **without Disadvanta
 
 You can use your **Maverick Spirit** and **Skin of Your Teeth** maneuvers without expending a Risk Die. When you do, roll a **d6** instead of a Risk Die.
 
-> *Risk Taker makes your two most defensive maneuvers free — no longer costing from your Risk Die pool at all. A d6 replacement roll instead of a full die means some reduced potency, but the key gain is decoupling your survival tools from your offensive resources. Your Risk Dice are now fully available for Liar's Dice and Risky Business.*
+Risk Taker decouples survival tools from offensive resources. The d6 replacement roll reduces potency slightly, but your Risk Dice pool is fully available for Liar's Dice and Risky Business from Level 10 onward.
 
 ## Playstyle Summary
 
@@ -57,4 +55,3 @@ The High Roller is a **variance-embracing striker** that turns the base Gunsling
 3. **Risk Taker** at Level 10 — Maverick Spirit and Skin of Your Teeth cost no dice; your full pool goes toward damage
 4. **Poker Face** — social toolkit that earns its keep outside of combat
 
-> *Other Gunslingers spend Risk Dice carefully. The High Roller spends them fast, earns them back, and doubles down every time the odds are even close to fair.*

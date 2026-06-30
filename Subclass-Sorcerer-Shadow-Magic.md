@@ -52,7 +52,7 @@ Beasts of Ill Omen at Level 6 is the defining feature: while the Hound is adjace
 
 Combined with Heightened Metamagic (target already saves with Disadvantage), the target is rolling three dice and taking the lowest against your spell. This makes Save DC 15 spells function as if the DC were much higher.
 
-## The Shadow Spells list is one of the best subclass spell lists in the game:
+## Shadow Spells List
 | SPELL | DESCRIPTION |
 |---|---|
 | Bane| Reducing enemy saves for your whole party. 

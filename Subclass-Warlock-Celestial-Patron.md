@@ -4,7 +4,7 @@ The Celestial Patron is a **Warlock subclass** built around a pact with a powerf
 
 This is the only Warlock subclass in the mod with a dedicated healing resource: **Healing Light** — a pool of charges that scales with your Warlock level and lets you heal allies or yourself as a Bonus Action. At Level 6, **Radiant Soul** adds your Charisma modifier to radiant damage. At Level 10, **Celestial Resilience** applies a protective status to allies around you once per Short Rest.
 
-The Celestial Patron is the answer to "can a Warlock support a party?" The answer is yes — without sacrificing the class's identity.
+The Celestial Patron allows a Warlock to support a party through Healing Light and Celestial Resilience without sacrificing damage output.
 
 ## Class Features
 
@@ -36,7 +36,7 @@ Your Patron grants an expanding spell list that is **always prepared** and doesn
 | 7 | Guardian of Faith, Wall of Fire |
 | 9 | Greater Restoration |
 
-> **7 spells total** — a healing and radiant toolkit that no other Warlock Patron provides. **Revivify** at Level 5 means you always have resurrection available. **Greater Restoration** at Level 9 is one of the most powerful condition-clearing spells in the game.
+> **7 spells total** — a healing and radiant toolkit that no other Warlock Patron provides. **Revivify** at Level 5 is always prepared. **Greater Restoration** at Level 9 clears the most severe conditions in the game.
 
 ### Healing Light
 
@@ -53,9 +53,7 @@ ReplenishType: Rest
 Starting charges: 4 (Level 3) +1 per level from Level 4
 ```
 
-> *Healing Light is the most efficient healing resource in the mod relative to action cost — it costs a Bonus Action, not an Action, and it scales continuously with your level. At Level 12, you have 12d6 of healing available per rest, distributed however you choose.*
->
-> *The resource panel shows your current charges, making triage decisions visible and explicit.*
+Healing Light costs a Bonus Action rather than an Action and scales continuously with level. At Level 12, you have 12d6 of healing available per rest, distributed as needed. The resource panel shows current charges.
 
 ## Level 6 Features
 
@@ -66,7 +64,7 @@ Starting charges: 4 (Level 3) +1 per level from Level 4
 - Fire spells
 - Healing spells that restore HP
 
-> *Radiant Soul stacks Charisma into every radiant spell you cast. Sacred Flame, Guiding Bolt, Wall of Fire — all gain your Charisma modifier as bonus damage. Since Charisma is already your spellcasting ability and primary stat, this is pure additive value with no extra investment required.*
+Radiant Soul adds Charisma modifier to damage for all radiant, fire, and healing spells. Sacred Flame, Guiding Bolt, and Wall of Fire all benefit — no additional stat investment required since Charisma is already the primary stat.
 
 ## Level 10 Features
 
@@ -95,6 +93,3 @@ The Celestial Patron is a **radiant support Warlock** that brings healing and pr
 5. **Celestial Resilience** — pre-combat buff to your whole party, once per Short Rest
 6. **Greater Restoration** — always prepared at Level 9; the most powerful condition-cleanse in the game
 
-> *The Celestial Patron doesn't ask you to choose between dealing damage and supporting allies.*
-> *It gives you both — and a Bonus Action economy to use them at the same time.*
-> *Your patron is a being of light. You fight like it.*

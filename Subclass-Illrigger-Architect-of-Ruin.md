@@ -57,7 +57,7 @@ Your Baleful Interdict seals gain structured magical force. Interdicted creature
 
 ### Submit
 
-Your infernal authority reaches its apex. **Submit** activates when an Interdicted creature resists your power — punishing defiance with additional magical force and reinforcing the Architect's core identity: your enemies do not overcome you. They are simply not yet broken.
+**Submit** activates when an Interdicted creature resists your power — punishing defiance with additional magical force and further reinforcing the seal's authority.
 
 ## Playstyle Summary
 

@@ -1,8 +1,8 @@
 ## What Is the Fiend Patron?
 
-The Fiend Patron is a **Warlock subclass** built around a pact with a being from the Lower Planes — a Pit Fiend, a Balor, an Archdevil, or another entity of infernal power. Where the Celestial heals and the Archfey teleports, the Fiend Patron Warlock **feeds on death** — every nearby kill strengthens you, and your patron's luck occasionally bends impossible rolls in your favor.
+The Fiend Patron is a **Warlock subclass** built around a pact with a being from the Lower Planes — a Pit Fiend, a Balor, an Archdevil, or another entity of infernal power. Where the Celestial heals and the Archfey teleports, the Fiend Patron Warlock converts nearby kills into Temporary HP.
 
-This subclass centers on **Dark One's Blessing** — a passive that grants Temporary HP whenever an enemy dies near you — alongside **Dark One's Own Luck** (a guaranteed bonus to a critical roll once per rest) and **Fiendish Resilience** (adaptive damage resistance). Together, these features make the Fiend Patron one of the most **survivable** Warlock subclasses, sustained directly by combat itself.
+This subclass centers on **Dark One's Blessing** — a passive that grants Temporary HP whenever an enemy dies near you — alongside **Dark One's Own Luck** (a guaranteed bonus added to a critical roll once per rest) and **Fiendish Resilience** (adaptive damage resistance). These features make the Fiend Patron well-suited for sustained combat in melee range.
 
 ## Class Features
 
@@ -69,5 +69,3 @@ The Fiend Patron is a **sustain-through-combat Warlock** that grows tankier the 
 4. **Dark One's Own Luck** at Level 6 — save it for the roll that actually matters
 5. **Fiendish Resilience** at Level 10 — predict the encounter's primary damage type and resist it for the whole rest period
 
-> *The Fiend Patron doesn't need careful resource management to survive.*
-> *It needs enemies to die near it. The deal handles the rest.*

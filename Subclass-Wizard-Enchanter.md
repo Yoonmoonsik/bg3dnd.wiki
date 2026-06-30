@@ -37,6 +37,6 @@ The Enchanter is the **battlefield mind-controller** Wizard subclass. Hypnotic G
 
 Instinctive Charm at Level 6 is a Reaction redirect: when attacked, force the attacker to target a different creature. On a failed Wisdom save, the nearest other creature gets hit instead of you. This can redirect attacks into enemies (if they're adjacent to each other) or into summoned creatures.
 
-Split Enchantment at Level 10 doubles all single-target Enchantment spells. Hold Person hits two targets simultaneously. Dominate Person controls two creatures for one Level 5 slot. Charm Monster hits two creatures. This is one of the highest efficiency Level 10 features — most single-target Enchantment spells are already powerful; doubling them is transformative.
+Split Enchantment at Level 10 doubles all single-target Enchantment spells. Hold Person hits two targets simultaneously. Dominate Person controls two creatures for one Level 5 slot. Charm Monster hits two creatures.
 
 The Enchanter functions best in encounters with multiple dangerous humanoids or creatures vulnerable to Wisdom saves. Against targets with low Wisdom modifiers, the Enchantment spell list is effectively auto-success territory.

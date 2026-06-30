@@ -43,7 +43,7 @@ Your Arcane Armor gains additional benefits based on its model, as detailed belo
 
 ## Playstyle Notes
 
-The Armorer is the **frontline martial Artificer**. Heavy Armor removes the Artificer's normally soft durability, and the Armor Model system at Level 3 lets you specialize immediately — toward tanking (Guardian), damage (Dreadnaught), or mobility (Infiltrator). Extra Attack at Level 5 puts the Armorer's action economy on par with Fighter and Ranger, making it one of the best multi-attack Intelligence casters in the mod.
+The Armorer is the **frontline martial Artificer**. Heavy Armor removes the Artificer's normally soft durability, and the Armor Model system at Level 3 lets you specialize immediately — toward tanking (Guardian), damage (Dreadnaught), or mobility (Infiltrator). Extra Attack at Level 5 puts the Armorer's action economy on par with Fighter and Ranger, making it the only multi-attack Intelligence caster in the mod.
 
 What defines the Armorer:
 - **Heavy Armor + no Strength requirement** — durable at any build

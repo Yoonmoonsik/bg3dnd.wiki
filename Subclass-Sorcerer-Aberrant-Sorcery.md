@@ -37,6 +37,6 @@ The Aberrant Sorcery is the **silent caster** Sorcerer subclass. Psionic Sorcery
 
 The Sorcery Point casting cost equals spell level: a Level 3 spell costs 3 Sorcery Points. This is a premium over normal slot conversion, but the component-free property and access to powerful mind-affecting spells (Dissonant Whispers, Hunger of Hadar, Detect Thoughts) makes it worth the cost for stealth casting scenarios.
 
-Psychic Defenses at Level 6 fills two immunities simultaneously: Charmed and Frightened are two of the most disabling conditions, and Psychic Resistance reduces the most common mental-attack damage type. This makes the Aberrant Sorcerer one of the hardest casters to mentally shut down.
+Psychic Defenses at Level 6 fills two immunities simultaneously: Charmed and Frightened are two of the most disabling conditions, and Psychic Resistance reduces the most common mental-attack damage type. The combined immunity to Charmed and Frightened, plus Psychic Resistance, makes the Aberrant Sorcerer resilient against mental-attack effects.
 
 The silent casting mechanic has particular value in BG3's social and stealth encounters: Psionic Sorcery lets you affect NPC minds without them seeing you cast.

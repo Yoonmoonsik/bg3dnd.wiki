@@ -39,6 +39,6 @@ The Abjurer is the **self-sustaining tank mage** Wizard subclass. Arcane Ward re
 
 The concentration ignore effect while the ward has HP is significant: in BG3, high-damage sources force Concentration saves. With Arcane Ward absorbing hits, you never make that save from spell damage — maintaining Concentration on Hypnotic Pattern, Hold Person, or other key spells.
 
-Projected Ward at Level 6 converts the personal shield into a party-wide absorb. As a Reaction, you can redirect incoming damage from any ally within 30 feet through your ward. This makes the Abjurer the strongest passive damage-reduction supporter in the game at Level 6.
+Projected Ward at Level 6 converts the personal shield into a party-wide absorb. As a Reaction, you can redirect incoming damage from any ally within 30 feet through your ward. This makes the Abjurer a strong passive damage-reduction supporter from Level 6 onward.
 
 Improved Abjuration at Level 10 makes the Short Rest ward restoration automatic — no Abjuration spell cast required. Two Short Rests per Long Rest means the ward can fully restore twice per day, providing effectively triple the ward HP value across a full adventuring day.

@@ -37,7 +37,7 @@ You gain one of the following benefits of your choice:
 
 ## Playstyle Notes
 
-The Diviner is the **guaranteed outcome** Wizard subclass. Portent dice are the most powerful feature in any Wizard subclass: replacing any d20 roll with a predetermined number is unconditional. A natural 1 Portent die guarantees failure on an enemy's death save, saving throw, or attack roll. A natural 20 Portent die guarantees success on your most important save, spell attack, or ability check of the day.
+The Diviner is the **guaranteed outcome** Wizard subclass. Portent dice replace any d20 roll with a predetermined number — unconditionally. A natural 1 Portent die guarantees failure on an enemy's death save, saving throw, or attack roll. A natural 20 Portent die guarantees success on your most important save, spell attack, or ability check of the day.
 
 The key is holding high-value Portent dice for the right moments. Rolling a 2 and a 19: the 2 goes on an enemy's Wisdom save against Hold Monster (the target automatically fails), the 19 goes on your attack roll against the toughest enemy of the day (automatic hit). Used this way, Portent effectively pre-decides the two most important rolls of each Long Rest cycle.
 

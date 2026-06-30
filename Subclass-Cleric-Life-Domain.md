@@ -2,7 +2,7 @@
 
 The Life Domain is the **healing-focused Cleric subclass** — rebuilt with a complete mechanical identity from Level 1.
 
-This rework gives the Life Domain two new passives — **Disciple of Life** and **Blessed Healer** — and a completely new **Preserve Life** Channel Divinity with six scaling variants that distribute healing intelligently across multiple targets. This is not the passive "add 2+spell level to healing" you might remember. This is a system.
+This rework gives the Life Domain two new passives — **Disciple of Life** and **Blessed Healer** — and a completely new **Preserve Life** Channel Divinity with six scaling variants that distribute healing across multiple targets.
 
 ## Class Features
 
@@ -26,7 +26,7 @@ The Life Domain is unique among Domains in that it grants Domain spells **from L
 - **Bless** — Always prepared from the moment you choose this Domain
 - **Cure Wounds** — Always prepared from the moment you choose this Domain
 
-> *Most Domains give you spells at Level 3. The Life Domain gives you two of the most useful spells in the game from character creation. Before you even have a Channel Divinity, you have more healing available than any other Cleric.*
+Most Domains give you spells at Level 3. The Life Domain gives you Bless and Cure Wounds from Level 1, before you even have a Channel Divinity.
 
 ## Level 3 Features
 
@@ -40,7 +40,7 @@ The Life Domain is unique among Domains in that it grants Domain spells **from L
 | 7 | Death Ward, Guardian of Faith |
 | 9 | Greater Restoration, Mass Cure Wounds |
 
-**9 spells total** — the most healing-focused Domain spell list in the mod. At Level 9, **Greater Restoration** and **Mass Cure Wounds** are always prepared, meaning you can dedicate your prepared spell slots to damage and control without sacrificing your party's survivability.
+**9 spells total** — a healing-focused Domain spell list. At Level 9, **Greater Restoration** and **Mass Cure Wounds** are always prepared, meaning you can dedicate your prepared spell slots to damage and control without sacrificing party survivability.
 
 ### Disciple of Life
 
@@ -53,7 +53,7 @@ Conditions: HealDoneGreaterThan(0) and (IsSpell() or IsCantrip())
 
 When you cast a healing spell, Disciple of Life adds bonus healing on top of the base amount. The bonus scales with spell level — higher slots return more.
 
-> *Disciple of Life doesn't just make your heals bigger. It makes every healing spell feel like it was worth the slot. A Cure Wounds that heals for 12 now heals for more. A Mass Cure Wounds at Level 9 becomes a full party restoration.*
+Disciple of Life adds bonus healing on top of every spell and cantrip heal cast. Higher spell slots return more bonus healing, making dedicated healing slots more efficient.
 
 ### Preserve Life — Channel Divinity
 
@@ -82,7 +82,7 @@ When you cast a healing spell that restores HP to another creature, you also **r
 
 `BlessedHealer` is a passive that triggers automatically — no action cost, no decision required. Every time you heal an ally with a spell, you receive healing as well.
 
-> *Blessed Healer changes the math of playing a healer. You no longer drain yourself to keep others alive. The act of healing others sustains you. At higher levels, in long fights, this can be the difference between staying in the battle and going down.*
+Blessed Healer returns HP to you whenever you restore HP to another creature with a spell, providing passive self-sustain during extended fights.
 
 ## Playstyle Summary
 

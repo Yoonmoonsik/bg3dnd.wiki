@@ -4,7 +4,7 @@ The Great Old One Patron is a **Warlock subclass** built around a pact with an e
 
 Where other Warlocks fight with fire, shadow, or radiant light, the Great Old One Patron Warlock **unravels the minds of enemies**. **Mortal Reminder** at Level 3 makes every kill a crowd-control event — witnesses must save or become Frightened. **Entropic Ward** at Level 6 gives you a reaction that burns a Pact slot to impose Disadvantage on an incoming attack. **Eldritch Hex** at Level 10 lets you choose which ability score to debilitate — imposing Disadvantage on all checks and saving throws for that stat. **Thought Shield** makes you resistant to psychic damage and reflects it back at attackers.
 
-This is the most **mind-focused, debilitation-oriented** Warlock subclass in the mod.
+This is a **debilitation-focused** Warlock subclass.
 
 ## Class Features
 
@@ -81,7 +81,7 @@ Boosts: Resistance(Psychic,Resistant);
 
 **Effect 2 — Psychic Reflection:** When you take Psychic damage, **1 point of that damage** is redirected back to the attacker.
 
-> *Thought Shield makes the Great Old One Patron Warlock the hardest target for psychic attacks in the game. Mindflayers, Intellect Devourers, psionic enemies — all deal halved damage and take reflected damage in return. The reflection is 1 point per hit, not per session — meaningful in fights with many psychic hits.*
+Thought Shield makes the Great Old One Patron Warlock highly resistant to psychic attacks. Psychic damage is halved and 1 point per hit is reflected back to the attacker — meaningful in fights with many psychic hits.
 
 ### Eldritch Hex
 
@@ -117,6 +117,3 @@ The Great Old One Patron is a **psychic debilitator** that wins by making enemie
 4. **Eldritch Hex** — choose your variant based on the enemy's key stat; Constitution for casters, Strength for melee, Wisdom for smart enemies
 5. **Thought Shield** — passive psychic resistance + reflection; mindflayer encounters become trivially easier
 
-> *The Great Old One Patron doesn't ask: "How much damage can I deal?"*
-> *It asks: "What can my enemy no longer do?"*
-> *By Level 10, the answer is: whatever stat you chose. Completely.*

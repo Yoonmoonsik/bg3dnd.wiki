@@ -52,6 +52,6 @@ Psionic Energy Dice are a flexible resource. Psi-Bolstered Knack prevents skill 
 
 The Short Rest restore (1 die per short rest) makes Psionic Energy Dice sustainable across a day, unlike Long-Rest-only resources.
 
-Psychic Veil at Level 9 provides 1-hour Invisibility as a Magic action — this is the strongest Cunning Action: Hide amplifier in the game. It doesn't end on movement, only on dealing damage or forcing a save. One cast gives you stealth positioning for an entire floor of a dungeon.
+Psychic Veil at Level 9 provides 1-hour Invisibility as a Magic action — it doesn't end on movement, only on dealing damage or forcing a save. One cast gives stealth positioning for an extended period.
 
 Psychic Teleportation costs a Psionic Die but provides on-demand teleportation as a Bonus Action — escape grapples, reach elevated targets, or reposition after Sneak Attack from unexpected angles.

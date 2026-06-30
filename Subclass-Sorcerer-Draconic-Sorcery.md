@@ -36,7 +36,7 @@ You can channel draconic magic to give yourself flight. As a Bonus Action, you s
 
 ## Playstyle Notes
 
-The Draconic Sorcery is the **natural armor + elemental amplifier** Sorcerer subclass and the most mechanically straightforward. Draconic Resilience eliminates the need for Mage Armor, freeing the Sorcerer from one prepared spell and giving base AC scaling with both Dexterity and Charisma — the Sorcerer's primary ability. With 20 Charisma and 16 Dexterity, you have AC 18 without any armor, spell slots, or equipment.
+The Draconic Sorcery is the **natural armor + elemental amplifier** Sorcerer subclass. Draconic Resilience eliminates the need for Mage Armor, freeing the Sorcerer from one prepared spell and giving base AC scaling with both Dexterity and Charisma — the Sorcerer's primary ability. With 20 Charisma and 16 Dexterity, you have AC 18 without any armor, spell slots, or equipment.
 
 Elemental Affinity at Level 6 adds Charisma modifier to all matching-damage spells. For a Fire dragon ancestor, every Fireball, Scorching Ray, and Fire Bolt gains +5 damage (at 20 Charisma) on top of normal dice. This applies to each instance of damage, so a Fireball hitting 5 creatures adds +5 to each creature's damage roll.
 

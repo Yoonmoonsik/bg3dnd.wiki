@@ -1,10 +1,10 @@
 ## What Is the Trickery Domain?
 
-The Trickery Domain is a **Cleric subclass** built around deception, illusion, and positional control. It is the most **mobile and elusive** of all Cleric Domains — creating illusions that enemies can't ignore, buffing allies to disappear into shadows, and at Level 6, teleporting between itself and its duplicate in a single Bonus Action.
+The Trickery Domain is a **Cleric subclass** built around deception, illusion, and positional control. It creates illusions that enemies can't ignore, buffs allies into stealth, and at Level 6 teleports between itself and its duplicate in a single Bonus Action.
 
 This rework gives the Trickery Domain a fully implemented **Invoke Duplicity** Channel Divinity, a stealth buff in **Blessing of the Trickster**, and a Level 6 feature — **Trickster's Transposition** — that allows instant positional swaps with the duplicate once per turn. The spell list covers invisibility, fear, charm, confusion, and at Level 9, Dominate Person and Seeming.
 
-The Trickery Domain is the only Cleric subclass that rewards **moving around the battlefield** rather than holding a position.
+The Trickery Domain is the only Cleric subclass oriented around repositioning rather than holding a position.
 
 ## Class Features
 
@@ -41,7 +41,7 @@ A buff spell that grants one willing ally **Advantage on Dexterity (Stealth) che
 - Duration: 1 hour (concentration)
 - Flagged as `Invisible` — the casting is subtle and doesn't reveal your position
 
-> *Blessing of the Trickster is the best stealth buff in the game for a single target. Combined with Pass Without Trace on the whole party, your designated scout becomes effectively undetectable. Reconnaissance, ambushes, bypassing encounters entirely — this is where the Trickery Domain earns its name before a single attack roll is made.*
+Combined with Pass Without Trace on the whole party, a scout with Blessing of the Trickster has strong Stealth coverage for reconnaissance or bypassing encounters entirely.
 
 ### Invoke Duplicity — Channel Divinity
 
@@ -80,15 +80,13 @@ SpellFlags: Invisible;Temporary
 - **Cooldown:** Once per turn
 - **Sound:** Uses Shadow Step monk animations — the swap is visually and audibly subtle
 
-> *Trickster's Transposition is one of the most unique mobility tools in the mod. It's not a teleport — it's a **swap**. Your duplicate stays in play. You're now somewhere else. The enemy's target just moved. Their flanking position is compromised. Their melee range is gone.*
->
-> *Used correctly, you can place the duplicate in melee with an enemy, take your turn safely at range, then swap to the duplicate's position to flank — all in the same round.*
+Trickster's Transposition swaps your position with the duplicate's — the duplicate stays in play and you move to its location. Used correctly, you can place the duplicate in melee with an enemy, take your turn at range, then swap to the duplicate's position to flank, all in the same round.
 
 ### Cloak of Shadows
 
 Gained at Level 6 via a dedicated spell list entry. Cloak of Shadows lets you cast **Invisibility** on yourself as an action without expending a spell slot — once per rest.
 
-> *Cloak of Shadows is your get-out-of-danger tool. When things go wrong, when you're targeted, when the battlefield position is untenable — disappear. The Trickery Domain always has an exit.*
+Cloak of Shadows provides a free Invisibility escape once per rest when positioning becomes untenable.
 
 ## Playstyle Summary
 

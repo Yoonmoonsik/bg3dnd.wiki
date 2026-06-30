@@ -1,6 +1,6 @@
 ## What Is the Light Domain?
 
-The Light Domain is a **Cleric subclass** built around radiant power, sacred fire, and the divine light that burns away darkness — and everything standing in it. This is the most **offensively capable** of the core Cleric Domains, with a spell list that includes Fireball, Wall of Fire, Flame Strike, and Destructive Wave alongside its unique Channel Divinity and a reaction system — **Warding Flare** — that scales directly with your Wisdom modifier.
+The Light Domain is a **Cleric subclass** built around radiant power, sacred fire, and the divine light that burns away darkness — and everything standing in it. The spell list includes Fireball, Wall of Fire, Flame Strike, and Destructive Wave alongside its unique Channel Divinity and a reaction system — **Warding Flare** — that scales directly with your Wisdom modifier.
 
 The 5.5e rework gives the Light Domain a fixed Warding Flare scaling system that rewards Wisdom investment, a Channel Divinity that pushes undead and damages them simultaneously, and a progression that turns the Cleric into a legitimate damage dealer without sacrificing the class's identity.
 
@@ -29,7 +29,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 | 7 | Guardian of Faith, Wall of Fire |
 | 9 | Flame Strike, Destructive Wave |
 
-> **10 spells total** — the most damage-focused Domain spell list in the mod. At Level 9, **Flame Strike** and **Destructive Wave** are always prepared. The Light Domain Cleric has more fire and radiant damage options than any other Cleric subclass.
+> **10 spells total** — a damage-focused Domain spell list. At Level 9, **Flame Strike** and **Destructive Wave** are always prepared.
 
 ### Warding Flare
 
@@ -47,7 +47,7 @@ A **reaction interrupt** that fires when a creature you can see within 30 feet a
 | 22–23 | 6 |
 | 24+ | 7 |
 
-> *The higher your Wisdom, the more attacks you can negate per rest. At 20 Wisdom, you have 5 Warding Flare charges — meaning 5 attacks per rest that automatically have Disadvantage. That is not a defensive feature. That is an anti-attack system.*
+The higher your Wisdom, the more attacks you can negate per rest. At 20 Wisdom, you have 5 Warding Flare charges — 5 attacks per rest that automatically have Disadvantage imposed on the roll.
 
 **Bug fix note:** Prior to patch `5d588ca`, Warding Flare charges were not being correctly generated from the passive — the interrupt unlocked but the `ActionResource(WardingFlare)` entries were missing. This has been corrected and Wisdom scaling now works as intended.
 

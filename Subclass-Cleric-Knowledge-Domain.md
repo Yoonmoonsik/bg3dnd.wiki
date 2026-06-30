@@ -1,6 +1,6 @@
 ## What Is the Knowledge Domain?
 
-The Knowledge Domain is a **Cleric subclass** built around the divine gift of understanding — the ability to read minds, unravel secrets, and turn information into power. Where other Domains give Clerics weapons of destruction or shields of protection, the Knowledge Domain gives you something more dangerous: **clarity**.
+The Knowledge Domain is a **Cleric subclass** built around the divine gift of understanding — the ability to read minds, unravel secrets, and turn information into power. Where other Domains give Clerics weapons of destruction or shields of protection, the Knowledge Domain provides **information and mental control**.
 
 You gain Expertise in two skills at Level 3, access to psychic spells, and at Level 6, a feature that changes how your spells interact with enemy minds.
 
@@ -27,7 +27,7 @@ At Level 1, before you even choose spells, you gain proficiency in two languages
 
 More importantly, you gain **Expertise** in those same two skills — doubling your proficiency bonus on those checks.
 
-> *From Level 1, you are the party's authority on arcane, historical, natural, and religious knowledge. Not just competent — expert. Before combat even starts, you've already provided value.*
+From Level 1, you have Expertise in two knowledge-based skills — doubling your proficiency bonus before combat starts.
 
 ## Level 3 Features
 
@@ -44,7 +44,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 > **12 spells total** — and two of them, **Mind Spike** and **Synaptic Static**, are exclusive to this Domain. No other Cleric subclass gets access to them as Domain spells.
 
-**Mind Spike** (Level 2) deals psychic damage and reveals the target's location — it cuts through invisibility and hiding. **Synaptic Static** (Level 5) is a psychic explosion that impairs concentration and forces a penalty die on all subsequent ability checks. These are among the best psychic spells in the game, and the Knowledge Domain Cleric is the only Cleric who has them always prepared.
+**Mind Spike** (Level 2) deals psychic damage and reveals the target's location — it cuts through invisibility and hiding. **Synaptic Static** (Level 5) is a psychic explosion that impairs concentration and forces a penalty die on all subsequent ability checks. Both are exclusive Domain spells for this subclass.
 
 ### Mind Magic
 
@@ -54,7 +54,7 @@ A passive gained at Level 3 that enhances your psychic and enchantment spells. M
 
 At Level 3, in addition to the skills from Blessings of Knowledge, you choose **2 additional skills** from any list and gain **Expertise** in them as well.
 
-> *By Level 3, a Knowledge Domain Cleric can have Expertise in 4 skills. That is more skill mastery than most dedicated skill classes achieve at this level.*
+By Level 3, a Knowledge Domain Cleric can have Expertise in 4 skills.
 
 ## Level 6 Features
 
@@ -69,7 +69,7 @@ Unfettered Mind enhances your Channel Divinity and psychic spells with a persist
 - While Charmed, you can ask questions and the creature must answer them honestly
 - If the creature passes the save, you can't use this feature on them again for 24 hours
 
-> *Unfettered Mind turns information gathering into battlefield control. A Charmed creature doesn't attack you. It answers your questions. In the right encounter, this feature ends a fight without a single spell slot spent.*
+Unfettered Mind converts the Channel Divinity into battlefield control. A Charmed creature doesn't attack you and will answer questions honestly — potentially ending a confrontation without combat.
 
 ## Playstyle Summary
 

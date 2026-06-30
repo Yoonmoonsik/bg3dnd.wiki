@@ -61,7 +61,7 @@ Once per Short Rest (scaling with level), you channel raw divine energy to fuel 
 
 When you use Channel Divinity to Turn Undead, you can simultaneously deal **Radiant damage** to every undead creature you affect. The damage scales with your Wisdom modifier.
 
-> *Turn Undead stops being crowd control and starts being damage. At Level 5, you want undead in your radius.*
+Sear Undead adds Radiant damage to Turn Undead equal to your Wisdom modifier. It converts the Channel Divinity use into both crowd control and damage simultaneously.
 
 ### Level 7 — Blessed Strikes
 
@@ -71,10 +71,10 @@ Choose one option that enhances your attacks with divine power:
 
 **Potent Spellcasting** — Add your **Wisdom modifier** to the damage of your Cleric cantrips.
 
-> *Blessed Strikes is a passive power boost that rewards your primary stat investment. Wisdom is never wasted on a Cleric.*
+Blessed Strikes adds passive damage to either weapon attacks (Domain type) or cantrips (Wisdom modifier), depending on which combat role the Cleric is filling.
 
 ## Playstyle Notes
 
 The Cleric's core advantage is **spell preparation flexibility** layered on top of a fixed Domain identity. Domain spells are always prepared — they define the floor. Every Long Rest you build around them with the remaining slots: healing into damage, utility into control, or pure redundancy for the toughest encounters.
 
-Divine Order at Level 1 creates a second fork before the Domain enters play. Protector (Martial weapons + Heavy Armor) and Thaumaturge (extra cantrip + Religion Expertise) produce fundamentally different Clerics from the same Domain — a Protector Life Cleric is a frontline anchor; a Thaumaturge Life Cleric is a pure support caster.
+Divine Order at Level 1 creates a second fork before the Domain enters play. Protector (Martial weapons + Heavy Armor) and Thaumaturge (extra cantrip + Religion Expertise) produce fundamentally different Clerics from the same Domain — a Protector Life Cleric is a frontline anchor; a Thaumaturge Life Cleric is a dedicated support caster.

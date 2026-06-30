@@ -2,7 +2,7 @@
 
 The Way of the Four Elements is a **Monk subclass** built around elemental attunement — choosing an elemental aura that reshapes your combat presence and dealing elemental damage with every strike. This rework gives the Four Elements Monk a completely new **VFX system** with distinct visual effects for each of the five elements, a scaling elemental burst at Level 6, and expanded elemental spells at Level 11.
 
-This is the most **visually dramatic** Monk subclass in the mod, and one of the most unique mechanically — your attunement choice at Level 3 defines your elemental identity for the rest of the subclass's progression.
+Your attunement choice at Level 3 defines your elemental identity for the rest of the subclass's progression.
 
 ## Class Features
 
@@ -67,7 +67,4 @@ The Way of the Four Elements is an **elemental striker** that fights in melee wh
 5. **Elemental Burst** at Level 6 — when 3+ enemies are in range, 2 Ki for area damage
 6. Level 11 disciplines — broaden your elemental toolkit with new applications
 
-> *The Four Elements Monk is the subclass that looks the most dramatic on the battlefield.*
-> *The VFX alone make it worth trying. The elemental damage on every strike makes it worth keeping.*
-
->  **Element choice is permanent.** Choose carefully at character creation — your entire subclass scales around your attunement.
+> **Element choice is permanent.** Choose carefully at character creation — your entire subclass scales around your attunement.

@@ -1,10 +1,8 @@
 ## What Is the Astral Domain?
 
-The Astral Domain is built around one concept: **control of space itself**. Where other Domains give you fire, death, trickery, or war, the Astral Domain gives you the ability to reshape the battlefield through force, displacement, and planar manipulation.
+The Astral Domain is built around **control of battlefield positioning**. Where other Domains give you fire, death, trickery, or war, the Astral Domain gives you the ability to reshape the battlefield through force, displacement, and planar manipulation.
 
 At Level 3 you gain **Create Void** — a Channel Divinity that deals force damage and pushes enemies with gravitational force — and **Planar Reach**, a dedicated action resource for spatial effects. At Level 6, **Spatial Exchange** lets you swap positions with any character on the battlefield as a Bonus Action.
-
-This is the most **tactically unique** Cleric subclass in the mod, and one of the few features in the game built entirely around repositioning rather than damage or healing.
 
 ## Class Features
 
@@ -52,7 +50,7 @@ DamageType: Force
 - Deal `(1d8 + Cleric Level) / 2` Force damage
 - No push effect
 
-> *Create Void scales with your Cleric level — at Level 10, every failed save deals 1d8+10 Force damage plus a knockback effect. In a corridor or near a ledge, the push effect is more valuable than the damage. This is a battlefield control tool first, a damage tool second.*
+Create Void scales with Cleric level — at Level 10, every failed save deals 1d8+10 Force damage plus the knockback effect. The push is most valuable in corridors or near ledges.
 
 The void uses `Spiritual Weapon` sound and animation assets — the effect is visually dramatic without requiring custom assets.
 
@@ -62,7 +60,7 @@ A new action resource — `PlanarReach` — that replenishes on rest. This resou
 
 Planar Reach charges appear on your action resource panel, giving you visible feedback on how many spatial manipulations you have available.
 
-> *Planar Reach is the engine behind the Astral Domain. Every spatial feature costs it. Managing your charges — when to use Create Void, when to hold Planar Reach for Spatial Exchange — is the core decision space of this subclass.*
+Planar Reach powers the Astral Domain's spatial features. Managing charges — when to use Create Void vs. holding them for Spatial Exchange — is the core resource decision for this subclass.
 
 ## Level 6 Features
 
@@ -83,8 +81,7 @@ Key differences from `Trickster's Transposition` (the Trickery Domain's version)
 - **Range:** Extended with `RangeIgnoreVerticalThreshold` — works across elevation differences
 - **Flags:** Includes `HasVerbalComponent` and `IsSpell` — it is a real spell, not a passive ability
 
-> *Spatial Exchange is one of the most powerful repositioning tools in the mod. Swap a downed ally out of danger. Swap an enemy out of cover and into the open. Swap yourself into a better flanking position. Swap the enemy's caster into melee range of your Fighter.*
->
+Spatial Exchange can swap a downed ally out of danger, pull an enemy out of cover, or move an enemy caster into melee range of a martial ally.
 
 ## Playstyle Summary
 
@@ -93,6 +90,6 @@ The Astral Domain is a **spatial controller** that treats the battlefield as a r
 **Your combat identity:**
 1. **Create Void** — open combat by pulling clustered enemies toward a central point, dealing force damage and disrupting their positioning
 2. **Astral Domain spells** — Blur for personal defense, Slow for multi-target speed reduction, Blink for tactical evasion
-3. **Spatial Exchange** at Level 6 — the most flexible repositioning tool in the mod; use it every time a swap would change the fight's dynamics
+3. **Spatial Exchange** at Level 6 — use it whenever a position swap would change the fight's dynamics
 4. **Dimension Door** at Level 7 — always prepared; extract yourself and an ally from any situation instantly
 5. **Wall of Stone** at Level 9 — permanently reshape the physical battlefield; create corridors, seal exits, split enemy formations

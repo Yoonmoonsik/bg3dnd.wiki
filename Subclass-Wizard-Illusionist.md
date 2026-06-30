@@ -37,4 +37,4 @@ The Illusionist is the **free summoning + automatic miss defense** Wizard subcla
 
 Phantasmal Creatures at Level 6 gives two free summons per Long Rest — no spell slot. A Summon Fey or Summon Beast from an Illusionist is a free 4th-level equivalent action without touching your slot economy. These phantasmal creatures are slightly weaker than the real versions (they're illusions) but still function as valid combat entities with HP and attacks.
 
-Illusory Self at Level 10 is the subclass's defensive centerpiece: automatic miss on one attack as a Reaction, with multiple charges. With its multiple interrupts (up to 6 based on the passive data), the Illusionist can negate 6 attacks per Long Rest. Against a boss with 4 attacks per round, this is meaningful damage negation: the Illusionist cannot be hit by those attacks without charges being expended first.
+Illusory Self at Level 10 provides automatic miss on one attack as a Reaction, with multiple charges (up to 6 based on the passive data). Against enemies with multiple attacks per round, each charge negates one hit before charges are depleted.

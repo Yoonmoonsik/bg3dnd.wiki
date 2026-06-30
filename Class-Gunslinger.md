@@ -66,10 +66,10 @@ You're adept at drawing and firing before others have time to react, granting yo
 *Initiative.* You have Advantage on Initiative rolls.
 
 **Fighting Style**
-Choose one fighting style to define your approach to combat. Your style reflects the gunfighter you are — not just how you shoot, but how you *think*.
+Choose one fighting style to define your approach to combat.
 
 **Weapon Mastery**
-Your training with firearms goes beyond mechanics — it's instinct. Choose two firearms whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest.
+Choose two firearms whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest.
 
 ### Level 2
 
@@ -97,7 +97,7 @@ Risk unlocks a set of maneuvers you can spend dice on:
 | **Maverick Spirit** | Interrupt: expend a Risk Die for a reactive benefit. |
 | **Skin of Your Teeth** | Interrupt: expend a Risk Die to survive. |
 
-> *Risk is the Gunslinger's defining resource — a dice pool available every Short Rest, fueling both offensive and defensive options.*
+Risk is the Gunslinger's primary resource — a dice pool that replenishes on Short Rest and fuels both offensive and defensive maneuvers.
 
 ### Level 3
 

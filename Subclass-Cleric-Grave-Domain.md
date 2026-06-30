@@ -39,7 +39,7 @@ When you cast a healing spell to restore HP to a creature at **0 hit points**, y
 - Triggers only when the target is at exactly 0 HP
 - No action cost — completely passive
 
-> *Stabilizing a downed ally is now maximally efficient. Every healing word, every cure wounds, every spell that brings someone back from 0 hits at full power. The margin between alive and dead just got wider.*
+Healing spells cast on creatures at 0 HP are maximally efficient — no randomness on dice that return a downed ally to consciousness.
 
 ### Path to the Grave
 
@@ -49,7 +49,7 @@ Channel Divinity option. As an action, you curse a creature you can see within 3
 - Effect: That hit automatically becomes a critical hit
 - Duration: Until end of your next turn or until a hit triggers it
 
-> *Path to the Grave turns any ally's attack into a guaranteed critical. A Rogue's Sneak Attack. A Fighter's Action Surge. A Paladin's Divine Smite. You don't deal the damage — you make sure someone else's damage counts double.*
+Path to the Grave guarantees the next hit against a target is a critical — effective on any high-damage ally attack, including Sneak Attack, Divine Smite, or Action Surge attacks.
 
 ### Pull of Death
 
@@ -73,7 +73,7 @@ A new **action resource**: `SentinelAtDeathsDoor` — replenishes on rest, scali
 - **Cost:** 1 Sentinel charge + your Reaction
 - **Effect:** The critical hit becomes a **normal hit** — halving all damage and removing any critical hit bonus effects
 
-> *Critical hits are the moments that can end a fight in one turn. A Rogue's Sneak Attack critting for 80 damage. A boss landing its legendary strike. Sentinel at Death's Door turns those moments into normal hits. The charge cost means you have to choose when to use it — but when you do, you may have just saved a life.*
+Sentinel at Death's Door converts an incoming critical hit into a normal hit, halving all damage and removing critical bonus effects. Charges scale with Wisdom modifier, so the resource is most plentiful when your primary stat is fully invested.
 
 The number of charges scales with your **Wisdom modifier**, rewarding investment in your primary stat.
 
@@ -87,4 +87,4 @@ The Grave Domain is a **battlefield controller disguised as a support Cleric**. 
 4. **Sentinel at Death's Door** — when a critical hit threatens to end the fight, spend a charge and negate it
 5. **Pull of Death** — every attack drains a little more from enemies near their end
 
-The Grave Domain rewards players who **read the battlefield** — who to mark, when to intervene, when to let death do its work naturally.
+The Grave Domain rewards players who track HP states — identifying when to mark a target, when to intercept an incoming critical, and when to concentrate healing on downed allies.

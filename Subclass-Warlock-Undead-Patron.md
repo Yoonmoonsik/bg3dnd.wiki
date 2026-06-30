@@ -2,7 +2,7 @@
 
 The Undead Patron is a **Warlock subclass** built around a pact with an ancient undead entity — a lich, a vampire, or another being that has transcended mortality. These patrons share their profane knowledge of death, fear, and necrotic power with those who serve their will among the living.
 
-Where other Warlocks project raw magical force, the Undead Patron Warlock **becomes something the living fear**. From Level 3, you project terror, ignore the resistances that protect most enemies from necrotic damage, and at Level 10 become immune to necrotic damage entirely.
+From Level 3, the Undead Patron Warlock projects Frightened conditions, ignores necrotic Resistance, and at Level 10 becomes immune to necrotic damage entirely.
 
 This is a **full progression subclass** with features at Levels 3, 6, and 10, and an expanding spell list across all odd levels through Level 9.
 
@@ -30,7 +30,7 @@ Form of Dread grants two distinct benefits that work together:
 **Frightful Avatar** — Once per turn, when you hit a creature with an attack roll, you can force it to make a **Wisdom saving throw** against your Spell Save DC.
 - **Failure:** The target has the **Frightened** condition until the end of your next turn.
 
-> *You become immune to the very condition you inflict. Your patron didn't just give you power — it gave you the shape of fear itself.*
+Form of Dread grants immunity to the same condition it inflicts — Frightened cannot affect the Undead Patron Warlock.
 
 ### Undead Spells
 
@@ -57,7 +57,7 @@ Grave Touched is a three-part passive that fundamentally changes how your necrot
 
 **Undead Endurance** — You don't need to sleep, and **magic cannot put you to sleep**. Immunity to the Sleep condition and any magical sleep effect.
 
-> *At Level 6, your necrotic damage stops being ignorable. Resistance means nothing. Your minimum rolls get better. And you stop being vulnerable to one of the most common crowd-control vectors in the game.*
+At Level 6, necrotic Resistance no longer reduces your damage, minimum necrotic dice rolls are raised, and you become immune to magical sleep effects.
 
 ## Level 10 Features
 
@@ -70,7 +70,6 @@ This is the natural endpoint of the progression:
 - Level 6: Your necrotic damage bypasses resistance and gets a minimum floor
 - Level 10: You become immune to the very damage type you specialize in
 
-> *You are no longer simply a conduit for death. You have become something adjacent to it.*
 
 ## Playstyle Notes
 
@@ -83,4 +82,3 @@ The Undead Patron is a **Charisma-based control and necrotic striker** that beco
 - Sleep and Frightened cannot affect you — two of the most common debuff vectors in the game simply don't work on you
 - At Level 10, you absorb necrotic damage entirely — enemy Warlocks, necromancers, and undead deal zero damage of their primary type to you
 
-> *Fear up. Resistance down. Death floors raised. And at the end of it all, immunity to the thing that should have killed you.*

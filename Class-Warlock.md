@@ -171,6 +171,6 @@ Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or
 
 ## Playstyle Notes
 
-The Warlock's ceiling is set by **Invocation selection**, not level. Agonizing Blast converts Eldritch Blast into the game's most consistent damage cantrip; Thirsting Blade enables dual attacks on Pact of the Blade builds; Armor of Shadows eliminates armor dependency. First-level Invocation picks shape identity for the entire campaign — choose for your Patron's playstyle.
+The Warlock's ceiling is set by **Invocation selection**, not level. Agonizing Blast converts Eldritch Blast into a reliable damage cantrip; Thirsting Blade enables dual attacks on Pact of the Blade builds; Armor of Shadows eliminates armor dependency. First-level Invocation picks shape identity for the entire campaign — choose for your Patron's playstyle.
 
 Pact Magic's Short Rest recovery changes encounter math. Two slots sounds constrained until you count the rests: two Short Rests per Long Rest means six high-level spell casts in a typical day — matching a full caster's non-nova output at the same level. At Level 11, three slots plus Mystic Arcanum adds a free 6th-level spell per Long Rest on top.

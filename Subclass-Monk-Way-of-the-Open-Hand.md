@@ -1,8 +1,8 @@
 ## What Is the Way of the Open Hand?
 
-The Way of the Open Hand is the **definitive control Monk subclass**. Where other traditions add elements, weapons, or healing, the Open Hand adds **consequences** to every unarmed strike. Your Flurry of Blows becomes a toolkit — knock prone, push away, or strip reactions — and everything else in the subclass builds on that foundation.
+The Way of the Open Hand is the **control Monk subclass**. Where other traditions add elements, weapons, or healing, the Open Hand adds **consequences** to every unarmed strike. Flurry of Blows becomes a toolkit — knock prone, push away, or strip reactions — and everything else in the subclass builds on that foundation.
 
-This rework gives the Open Hand three distinct Flurry variants at Level 3, a Wisdom-scaling heal at Level 6, and at Level 11 a passive that makes Step of the Wind completely free. It is the subclass that rewards knowing exactly where every enemy should be standing.
+This rework gives the Open Hand three distinct Flurry variants at Level 3, a Wisdom-scaling heal at Level 6, and at Level 11 a passive that makes Step of the Wind free.
 
 ## Class Features
 
@@ -59,7 +59,7 @@ The heal scales with Wisdom — the same scaling pattern as Warding Flare charge
 
 At Level 11, **Step of the Wind no longer costs a Bonus Action**. You can Disengage or Dash as part of your movement without spending your Bonus Action — freeing it for Flurry of Blows, Patient Defense, or class features.
 
-> *Fleet Step fundamentally changes your action economy at Level 11. You used to choose between movement and Flurry. Now you have both. Every turn.*
+Fleet Step removes the trade-off between movement and Flurry. From Level 11, both are available each turn.
 
 ## Playstyle Summary
 

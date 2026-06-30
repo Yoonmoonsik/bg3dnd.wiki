@@ -1,10 +1,8 @@
 ## What Is the Apocalypse Domain?
 
-The Apocalypse Domain is a **Cleric subclass** built around one idea: total annihilation. Where other Domains give Clerics tools to support, control, or protect, the Apocalypse Domain gives you a countdown — and everything in its path gets erased.
+The Apocalypse Domain is an **offense-focused Cleric subclass**. Where other Domains give Clerics tools to support, control, or protect, the Apocalypse Domain focuses on damage and lockdown — your spell list emphasizes destruction, your Channel Divinity immobilizes enemies, and your Level 6 feature triggers a chain reaction on kills.
 
-This is the most **offensive Cleric subclass in the mod**. Your spell list is focused on destruction. Your Channel Divinity locks enemies in place. Your Level 6 feature triggers a chain reaction on kills.
-
-This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 9, and one of the most aggressive expanded spell lists in the entire class roster.
+This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 9, and an expanded spell list focused on damaging and debilitating effects.
 
 ## Class Features
 
@@ -22,7 +20,7 @@ This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 
 
 ### Apocalypse Domain Spells
 
-Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit. Every spell on this list is a weapon:
+Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit:
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
@@ -31,7 +29,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 | 7 | Blight, Ice Storm |
 | 9 | Cloudkill, Insect Plague |
 
-> 10 spells across darkness, terror, poison, ice, and plague themes. Cloudkill and Insect Plague are available from Level 9.
+10 spells across darkness, terror, poison, ice, and plague themes. Cloudkill and Insect Plague are always prepared from Level 9.
 
 ### Visions of Annihilation
 
@@ -39,32 +37,28 @@ A new action resource — `VisionsOfAnnihilation` — that replenishes on rest. 
 
 ### Doom Song
 
-Your **Channel Divinity** option at Level 3. Doom Song projects the apocalyptic visions burned into your mind outward, locking enemies in place with pure terror and dread.
+Your **Channel Divinity** option at Level 3. Doom Song immobilizes enemies in range.
 
 - **Trigger:** Use Channel Divinity as an action
-- **Effect:** Creatures in range that fail their saving throw are **paralyzed** or **restrained** by visions of annihilation — they see how they die, and for a moment, they believe it
+- **Effect:** Creatures in range that fail their saving throw are **paralyzed** or **restrained**
 - **Save:** Wisdom against your Spell Save DC
-
-> *Most Channel Divinity options are support tools. Doom Song is a lockdown. In the right encounter, it ends a fight before it starts.*
 
 ## Level 6 Features
 
 ### All Will Be Dust
 
-The defining feature of the Apocalypse Domain — and one of the most powerful Level 6 features in the mod.
+The defining Level 6 feature of the Apocalypse Domain.
 
 When a creature **dies within range**, `AllWillBeDust` triggers automatically:
-- The death releases a pulse of annihilation energy
+- The death releases a pulse of energy
 - Nearby creatures take damage and may be pushed, frightened, or debilitated
 - The effect chains — if the pulse kills another creature, it triggers again
 
-> *All Will Be Dust turns a battlefield into a cascade. One kill becomes two. Two becomes four. In a fight with clustered enemies, this feature can clear a room by itself. The apocalypse isn't a single event — it's a sequence. And it starts with the first body.*
-
-This passive is **always active** — no charges, no action cost, no decisions. It simply fires every time something near you dies.
+This passive is **always active** — no charges, no action cost, no decisions. It fires every time a creature dies within range.
 
 ## Playstyle Summary
 
-The Apocalypse Domain is a **pure offense Cleric** with a chain-reaction passive that rewards aggressive positioning and kill sequencing.
+The Apocalypse Domain is an **offense-oriented Cleric** with a chain-reaction passive that rewards aggressive positioning and kill sequencing.
 
 **Your combat identity:**
 1. Open with **Doom Song** — lock down clustered enemies before they can act

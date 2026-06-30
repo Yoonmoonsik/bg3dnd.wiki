@@ -44,7 +44,7 @@ The Gloom Stalker is the **Initiative burst** Ranger subclass. Going first — a
 
 Turn 1 with Dread Ambusher: full Attack action + one additional attack + 2d6 extra Psychic damage. With Extra Attack at Level 5, that's three weapon attacks on the opening turn, with one attack dealing bonus Psychic damage.
 
-Umbral Sight is one of the most tactically versatile tools in the subclass — moving into any obscured area (smoke, darkness, fog) applies Invisibility, making Opportunity Attacks against you almost impossible and giving Advantage on your next attack. This resets once per turn, enabling a "fog to attack" pattern in environments with obscured zones.
+Umbral Sight applies Invisibility whenever you move into any obscured area (smoke, darkness, fog), making Opportunity Attacks against you almost impossible and giving Advantage on your next attack. This resets once per turn, enabling a "fog to attack" pattern in environments with obscured zones.
 
 Iron Mind at Level 7 fills one of the Ranger's natural defensive gaps: Wisdom saves. With proficiency in Strength and Dexterity saves already, Iron Mind makes the Ranger resistant to three of the six save types — particularly important for resisting Hold Person, Dominate Person, and other mental effects.
 

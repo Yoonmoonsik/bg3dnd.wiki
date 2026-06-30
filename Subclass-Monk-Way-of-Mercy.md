@@ -2,7 +2,7 @@
 
 The Way of Mercy is a **Monk subclass** built around duality — the same Ki that drives your strikes into enemies can be redirected to restore allies. The Mercy Monk is a **support-striker hybrid** that deals necrotic damage with every unarmed hit through Hand of Harm, heals with Hand of Healing at the same cost, and at Level 11 gains a full Flurry of Healing and Harm that turns a single Bonus Action into a triage + damage sequence.
 
-This is the only Monk subclass in the mod that **actively supports allies** without sacrificing martial capability. The cost is Ki — always Ki — but the return on that Ki is uniquely flexible.
+The cost is Ki — always Ki — but the return on that Ki is uniquely flexible: damage or healing, chosen per point spent.
 
 ## Class Features
 
@@ -22,19 +22,19 @@ When you hit a creature with an **unarmed strike**, you can spend **1 Ki Point**
 
 Additionally, on a **critical hit**, Hand of Harm automatically applies the **POISONED** condition to the target.
 
-> *Hand of Harm turns every unarmed strike into a necrotic drain. The Wisdom scaling means that Wisdom investment — already valuable for Ki save DC and AC — also increases your damage output. At 20 Wisdom, every Hand of Harm adds +5 necrotic on top of the Martial Arts die.*
+Wisdom already scales Ki save DC and AC — Hand of Harm adds to that by also increasing necrotic damage output. At 20 Wisdom, each use adds +5 necrotic on top of the Martial Arts die.
 
 ### Hand of Healing
 
 When you use the **Help action** or touch a willing creature, you can spend **1 Ki Point** to restore HP equal to `Martial Arts die + Wisdom modifier`.
 
-> *Hand of Healing costs the same as Hand of Harm — 1 Ki Point — and returns the same amount: Martial Arts die + Wisdom modifier. The Mercy Monk's core identity is that this cost is identical. You choose every Ki point: harm or heal.*
+Hand of Healing costs 1 Ki Point and returns Martial Arts die + Wisdom modifier in healing — the same formula as Hand of Harm. Each Ki point is a choice: damage or heal.
 
 ### Implements of Mercy
 
 Gain proficiency in **Insight** and **Medicine** skills. Additionally gain proficiency with the **Herbalism Kit**.
 
-> *Implements of Mercy makes you the party's medical authority. Medicine checks to stabilize downed allies, Insight to read enemies and NPCs, and Herbalism Kit for crafting healing items. The Mercy Monk is valuable outside of combat.*
+Implements of Mercy adds proficiency in Insight and Medicine alongside Herbalism Kit proficiency — providing out-of-combat utility for stabilizing allies and crafting healing items.
 
 ## Level 6 Features
 
@@ -50,7 +50,7 @@ Physician's Touch expands both Hand of Harm and Hand of Healing:
 
 **Hand of Harm upgrade** — when you use Hand of Harm, it automatically applies the **POISONED** condition (previously only triggered on critical hits).
 
-> *At Level 6, every Hand of Harm Poisons on hit — no critical required. And every Hand of Healing becomes a condition cleanse alongside the HP restore. The Mercy Monk becomes a full triage unit: remove conditions, restore HP, and deal necrotic damage all in the same combat sequence.*
+At Level 6, every Hand of Harm Poisons on hit without requiring a critical. Every Hand of Healing also removes a condition alongside the HP restore.
 
 ## Level 11 Features
 
@@ -62,11 +62,7 @@ Once per **Long Rest**, as a Bonus Action, you can use one of two options:
 
 **Flurry of Harm** — Spend **2 Ki Points**: trigger `HandOfHarmTurn` — a sequence of Hand of Harm applications as part of your Flurry of Blows, each dealing `Martial Arts die + Wisdom modifier` Necrotic + POISONED.
 
-> *Flurry of Healing and Harm is the Level 11 payoff for the entire subclass. In one Bonus Action:*
-> *— Two allies healed and condition-cleansed, or*
-> *— Multiple enemies taking necrotic damage and being Poisoned.*
->
-> *The once-per-Long-Rest limitation makes it a meaningful choice rather than a passive bonus. When you use it, it matters.*
+Flurry of Healing and Harm delivers either two ally heals with condition cleanses or multiple necrotic hits with Poisoned in a single Bonus Action. The once-per-Long-Rest limitation makes it a meaningful resource choice.
 
 ## Playstyle Summary
 

@@ -1,10 +1,10 @@
 ## What Is the War Domain?
 
-The War Domain is a **Cleric subclass** built for one purpose: fighting. It is the most **martially capable** of all Cleric Domains — granting an extra Bonus Action attack resource, proficiency with martial weapons and heavy armor from the start, and a Level 6 passive that rewards staying in combat and landing hits.
+The War Domain is a **Cleric subclass** built for one purpose: fighting. It provides martial weapon proficiency, heavy armor, a Bonus Action attack resource, and a Level 6 passive that rewards staying in combat and landing hits.
 
 This rework gives the War Domain a completely new resource — **War Priest Action Points** — that replenish on Short Rest, a Channel Divinity that enhances attack rolls, and a spell list that ends with **Steel Wind Strike** as an always-prepared option at Level 9.
 
-The War Domain Cleric is the answer to "what if the Cleric just hit things?" It turns out the answer is: very effectively.
+The War Domain Cleric combines a full prepared spell list with consistent melee weapon attacks.
 
 ## Class Features
 

@@ -4,12 +4,12 @@
 
 | FEATURE | DESCRIPTION |
 | :--- | :--- |
-| [Backgrounds](Backgrounds) | 37 backgrounds, each granting a unique Origin Feat — with more to come |
-| Classes | 16 overhauled and expanded classes, 102 subclasses — with more to come |
-| [Feats](Feats) | 80+ feats spanning every playstyle — with more to come |
-| [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 4 new races, with more to come |
+| [Backgrounds](Backgrounds) | 37 backgrounds, each granting a unique Origin Feat |
+| Classes | 16 overhauled and expanded classes, 102 subclasses |
+| [Feats](Feats) | 80+ feats spanning every playstyle |
+| [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 4 new races |
 | [Rules](Rules) | 8 rule changes affecting every character |
-| [Spells](Spells) | 60+ new and revised spells across all levels — with more to come |
+| [Spells](Spells) | 60+ new and revised spells across all levels |
 | [Weapon Mastery](Weapon-Mastery) | 8 combat properties tied to weapon types |
 
 ## Classes

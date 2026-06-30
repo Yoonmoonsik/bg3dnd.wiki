@@ -50,4 +50,4 @@ The Prone option at Level 3 costs 1d6 extra damage + Strength save or Prone: a g
 
 Writhing Tide at Level 7 gives flying on demand for a full turn — useful for reaching elevated enemies, escaping melee, or attacking over obstacles. It uses Proficiency Bonus, so 3 uses at Level 7 (PB +3) scaling to 4 at Level 9.
 
-Mighty Swarm at Level 11 upgrades all three options: more damage, auto-Prone on moved targets, and Restrained as a new condition on failed saves. Restrained reduces Speed to 0, imposes Disadvantage on attack rolls, and gives Advantage on attack rolls against the target — making it one of the strongest control conditions in the game.
+Mighty Swarm at Level 11 upgrades all three options: more damage, auto-Prone on moved targets, and Restrained as a new condition on failed saves. Restrained reduces Speed to 0, imposes Disadvantage on attack rolls, and gives Advantage on attack rolls against the target.

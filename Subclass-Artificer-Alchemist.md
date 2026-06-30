@@ -46,5 +46,5 @@ The Alchemist is the most **support-oriented** of the four Subclasses. Alchemica
 
 What defines the Alchemist:
 - **Experimental Elixir** provides useful consumables every Long Rest independent of spell slots
-- **Alchemist Spells** cover healing, debuff, and control — Mass Healing Word at Level 9 is one of the strongest party-wide recovery tools in the game
+- **Alchemist Spells** cover healing, debuff, and control — Mass Healing Word at Level 9 provides strong party-wide recovery
 - **Alchemical Savant** applies to healing and Acid/Fire/Poison damage, making every relevant spell roll +Int

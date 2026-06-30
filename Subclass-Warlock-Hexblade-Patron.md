@@ -4,7 +4,7 @@ The Hexblade is a **Warlock subclass** built around a pact with a powerful entit
 
 This rework gives the Hexblade a complete mechanical identity centered on a new resource: **Hexblade Manifest** — a pool of charges scaled directly to your Charisma modifier that changes how Hex works at its core.
 
-This is no longer a subclass that frontloads one good feature. It has a full progression from Level 3 to Level 10 with meaningful choices at every step.
+It has a full progression from Level 3 to Level 10 with meaningful features at every tier.
 
 ## Class Features
 
@@ -72,7 +72,7 @@ When you miss an attack against a **Hexed target**, the miss is not wasted — y
 - Trigger: `OnAttack` where the result is a **miss** and the target has Hex
 - Effect: Deal necrotic damage to the target regardless of the miss
 
-> *Missing stopped being a dead turn. The Hex persists. The drain continues.*
+A missed attack still drains the target — the Hex persists and the necrotic damage applies regardless.
 
 ### Hungering Hex *(Hidden Passive)*
 
@@ -104,7 +104,7 @@ The number of `ArmorOfHexes` charges scales identically to Hexblade Manifest:
 | 22–23 | 6 |
 | 24+ | 7 |
 
-> *At high Charisma, Armor of Hexes can absorb enormous amounts of damage over the course of a long fight. This is a melee subclass that can now survive being in melee.*
+At high Charisma, Armor of Hexes provides substantial damage absorption across a long fight — meaningful survivability for a subclass that operates in melee.
 
 ## Playstyle Notes
 
@@ -118,4 +118,3 @@ The Hexblade is a **Charisma-first melee striker** with strong curse-based debuf
 5. When a Hexed target drops, **Hungering Hex** refuels you for the next one
 6. At Level 10, use your **Reaction** to absorb punishment and stay in the fight
 
-> *The more Charisma you stack, the more Hex you cast. The more you cast, the more you drain. The more you drain, the longer you survive. Everything feeds everything.*
