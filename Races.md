@@ -1,24 +1,5 @@
 All base races have been reworked with updated traits and spell progression by level. Four additional races are available as **Human subraces** — with more to come.
 
-## All Races at a Glance
-
-| RACE | AVAILABILITY | NOTABLE TRAITS |
-| :--- | :--- | :--- |
-| **Aasimar** | Human subrace | Celestial Resistance, Healing Hands, Celestial Revelation |
-| **Dhampir** | Human subrace | Speed 35 ft, Trace of Undeath, Vampiric Bite |
-| **Dragonborn** | Standard | Draconic Ancestry, Breath Weapon, Darkvision, Draconic Flight |
-| **Dwarf** | Standard | Darkvision, Dwarven Resilience |
-| **Elf** | Standard | Fey Ancestry, Keen Senses |
-| **Githyanki** | Standard | Astral Knowledge, Githyanki Psionics, Psychic Resilience |
-| **Gnome** | Standard | Darkvision, Gnomish Cunning |
-| **Goliath** | Human subrace | Speed 35 ft, Giant Ancestry (6 options), Large Form |
-| **Half-Elf** | Standard | Fey Ancestry, Resourceful |
-| **Halfling** | Standard | Brave, Luck |
-| **Human** | Standard | Resourceful, Skillful, Versatile |
-| **Kalashtar** | Human subrace | Dual Mind, Mental Discipline, Severed from Dreams |
-| **Orc** | Standard | Adrenaline Rush, Darkvision, Relentless Endurance |
-| **Tiefling** | Standard | Darkvision, Thaumaturgy |
-
 ## Standard Races
 
 ### Dragonborn
