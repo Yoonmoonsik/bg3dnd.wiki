@@ -1,38 +1,14 @@
 These rule changes affect **every character** in the game — regardless of class, race, or build.
 
-## Bloodied
+## Blooded
 
-> *In-game status name:* **Blooded**
+Creatures whose Hit Points drop below **50% of their maximum** gain the **Blooded** condition.
 
-Creatures whose Hit Points drop below **50% of their maximum** gain the **Blooded** condition. This condition is removed when the creature is healed back above 50% HP (`RemoveEvents: OnHeal`).
+> *"This creature's Hit Points have dropped below 50%."*
 
 Many abilities, spells, and class features throughout the mod interact with this condition.
 
-## Heavy Armor Strength Requirement
-
-> *In-game passive:* **HeavyArmor** — *"Requires Strength 13 to move effectively in Heavy Armor."*
-
-Wearing Heavy Armor now imposes a movement penalty unless you meet the Strength requirement.
-
-- **Requirement:** Strength score of **13 or higher**
-- **Penalty:** Speed reduced by **3m** (applies on equip/create)
-- **Exception:** The Armorer subclass's Arcane Armor feature bypasses this penalty
-
-> *"If a creature wearing this Heavy Armor has a Strength score lower than 13, its Speed is reduced by 3m."*
-
-## One Spell Slot per Turn
-
-> *In-game passive/status:* **OneSpellWithASpellSlotPerTurn** — *"Rule: One Spell with a Spell Slot per Turn"*
-
-You can only expend **one spell slot per turn**. Applies to regular Spell Slots, Warlock Spell Slots, and Shadow Spell Slots.
-
-> *"On a turn, you can expend only one spell slot to cast a spell. This rule means you can't, for example, cast a spell with a spell slot using the Magic action and another one using a Bonus Action on the same turn."*
-
-Sorcery Point conversions are excluded from this restriction.
-
 ## Equipping Weapons
-
-> *In-game passive:* **EquippingWeapons** — *"Rule: Equipping Weapons"*
 
 You can draw or stow a weapon as part of your **Attack action**, at no additional cost.
 
@@ -40,45 +16,15 @@ You can draw or stow a weapon as part of your **Attack action**, at no additiona
 
 **Mechanic:** Equipping a weapon during an Attack action restores **1 Action Point** (once per turn). This refund is blocked once you have made your first attack, spell, or unarmed attack that turn.
 
-## Prone Rework
+## Heavy Armor Strength Requirement
 
-> *In-game status:* **PRONE**
+Wearing Heavy Armor now imposes a movement penalty unless you meet the Strength requirement.
 
-Standing up from Prone now costs **movement equal to half your Speed** instead of a full action. If your Speed is 0, you cannot stand up.
+> *"If a creature wearing this Heavy Armor has a Strength score lower than 13, its Speed is reduced by 3m."*
 
-> *"While you have the Prone condition, you experience the following effects:*
-> *Restricted Movement: You must spend an amount of movement equal to half your Speed to stand up and end the condition. If your Speed is 0, you can't stand up.*
-> *Attacks Affected: An attack roll against you has Advantage if the attacker is within 3m of you. Otherwise, that attack roll has Disadvantage."*
-
-Additional penalties on the prone creature:
-- **Disadvantage** on Strength saving throws
-- **Disadvantage** on Dexterity saving throws
-
-## Hiding Rework
-
-> *In-game status:* **SNEAKING**
-
-Hiding now follows **Player's Handbook (5.5e) rules**: successfully hiding while not in clear light grants the **Invisible** condition (for 1 turn).
-
-**Mechanic when you attempt to Hide:**
-- If you are **not** in clear/bright light: make a **Stealth check vs. DC 20** — on success, you gain **Invisible** for 1 turn
-- With the **Skulker** feat: DC reduced to **15**
-- A **Sneak Cooldown** is applied after each attempt, preventing immediate re-use within the same turn
-- In clear/bright light, hiding does **not** grant Invisible regardless of your Stealth roll
-
-## Extra Attack + War Magic
-
-> *In-game passives:* **WarMagic**, **ExtraAttack_Warmagic_2**
-
-Certain classes with the **War Magic** feature can replace one attack in their Extra Attack sequence with a cantrip (action cast time).
-
-> *"You can cast one of your cantrips that has a casting time of an action in place of one of those attacks."*
-
-**Mechanic:** After casting a cantrip using War Magic, the `WAR_MAGIC_BLOCK` status is applied — this prevents the same cantrip replacement from being used again until the block clears. Casting a leveled spell does **not** trigger the War Magic benefit for that same turn (enforced by `ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN`).
+**Mechanic:** Speed is reduced by **3m** on equip if Strength < 13. The Armorer subclass's Arcane Armor bypasses this penalty.
 
 ## Heavy Weapon Ability Requirement
-
-> *In-game passives:* **HeavyWeapon_Melee**, **HeavyWeapon_Ranged**
 
 Heavy weapons now require minimum ability scores to wield effectively.
 
@@ -87,7 +33,55 @@ Heavy weapons now require minimum ability scores to wield effectively.
 | Heavy Melee Weapon | Strength **13** | Disadvantage on attack rolls |
 | Heavy Ranged Weapon | Dexterity **13** | Disadvantage on attack rolls |
 
-> *Melee: "If a creature wielding this Heavy weapon has a Strength score lower than 13, it has Disadvantage on attack rolls made with this weapon."*
-> *Ranged: "If a creature wielding this Heavy weapon has a Dexterity score lower than 13, it has Disadvantage on attack rolls made with this weapon."*
+> Melee: *"If a creature wielding this Heavy weapon has a Strength score lower than 13, it has Disadvantage on attack rolls made with this weapon."*
+> Ranged: *"If a creature wielding this Heavy weapon has a Dexterity score lower than 13, it has Disadvantage on attack rolls made with this weapon."*
+
+## Hiding Rework
+
+Hiding now follows **Player's Handbook (5.5e) rules**: successfully hiding while not in clear light grants the **Invisible** condition (for 1 turn).
+
+**Mechanic:**
+- If you are **not** in clear/bright light: make a **Stealth check vs. DC 20** — on success, you gain **Invisible** for 1 turn
+- With the **Skulker** feat: DC reduced to **15**
+- A **Sneak Cooldown** is applied after each attempt, preventing immediate re-use within the same turn
+- In clear/bright light, hiding does **not** grant Invisible regardless of your Stealth roll
+
+## Hit Point Dice
+
+You gain **Hit Point Dice** (Hit Dice) equal to your character level, which can be spent during a **Short Rest** to recover Hit Points.
+
+> *"Your class's description tells you the die type of your character's Hit Point Dice (or Hit Dice for short). At level 1, your character has 1 Hit Die. You can spend Hit Dice to recover Hit Points."*
+
+**Mechanic:** Each character gains one `HitPointDice08` (d8) per class level. These are replenished on a Long Rest. A base of **1 Hit Point** is also recovered automatically when you take a Short Rest.
+
+## Inspiration from Background
+
+After each **Long Rest**, you have a **50% chance** to gain **1 Inspiration Point** from your Background.
+
+> *"When you finish a Long Rest, you have a 50% chance to gain 1 Inspiration Point."*
+
+## One Spell with a Spell Slot per Turn
+
+You can only expend **one spell slot per turn**. Applies to regular Spell Slots, Warlock Spell Slots, and Shadow Spell Slots.
+
+> *"On a turn, you can expend only one spell slot to cast a spell. This rule means you can't, for example, cast a spell with a spell slot using the Magic action and another one using a Bonus Action on the same turn."*
+
+Sorcery Point conversions are excluded from this restriction.
+
+## Prone
+
+Falling Prone does not break Concentration. Attack rolls against a Prone creature have Disadvantage if the attacker is more than 3m away.
+
+> *"Attacks Affected: An attack roll against you has Advantage if the attacker is within 3m of you. Otherwise, that attack roll has Disadvantage."*
+
+## Spell Scrolls
+
+Spell scrolls can only be used if the spell appears on your class or subclass spell list, and your highest spell slot must be at least one level lower than the scroll's spell level.
+
+> *"A spell scroll can be used only if the spell on the scroll appears on the spell list of one of your classes or subclasses.*
+>
+> *In addition, your highest spell slot level must be at least one level lower than the level of the spell on the scroll. When determining spell slot levels for a multiclass character, only levels in classes and subclasses that have the spell on their spell list are counted."*
+
+> *"For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-level spell slots. A character could meet this requirement with 5 levels in Wizard, or with a combination such as 4 levels in Wizard and 3 levels in Arcane Trickster. However, a character with 4 levels in Cleric and 3 levels in Arcane Trickster would not qualify, since Wall of Fire does not appear on the Cleric spell list."*
 
 *These core changes affect the entire game — every class, every build, every encounter.*
