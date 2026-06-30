@@ -1,12 +1,12 @@
-﻿Baldur's Gate 3 runs on the 2014 D&D 5e ruleset. This mod upgrades it to the **2024 Player's Handbook** and goes further — drawing from Xanathar's Guide, Tasha's Cauldron, Forgotten Realms supplements, Lord of the Rings Roleplaying, and other published sources to overhaul classes, feats, spells, races, and rules.
+﻿Baldur's Gate 3 runs on the 2014 D&D 5e ruleset. This mod upgrades it to the **Player's Handbook (5.5e)** and goes further — drawing from Xanathar's Guide, Tasha's Cauldron, Forgotten Realms supplements, Lord of the Rings Roleplaying, and other published sources to overhaul classes, feats, spells, races, and rules.
 
 ## Overview
 
 | CATEGORY | CONTENT |
 | :--- | :--- |
 | [Backgrounds](Backgrounds) | 37 backgrounds (19 PHB + 18 Forgotten Realms) with Origin Feats |
-| Classes | 16 classes total — 12 updated for 2024 PHB, 4 new: Artificer, Gunslinger, Illrigger, Monster Hunter |
-| [Feats](Feats) | 80+ feats from PHB 2024, Xanathar's, Tasha's, Forgotten Realms, and Lord of the Rings |
+| Classes | 16 classes total — 12 updated for Player's Handbook (5.5e), 4 new: Artificer, Gunslinger, Illrigger, Monster Hunter |
+| [Feats](Feats) | 80+ feats from Player's Handbook (5.5e), Xanathar's, Tasha's, Forgotten Realms, and Lord of the Rings |
 | [Races](Races) | All base races reworked + 4 new races via Human passive |
 | [Rules](Rules) | 8 rule changes affecting every character |
 | [Spell Scroll Restrictions](Spell-Scroll-Restrictions) | Spell scrolls restricted to classes that have the spell on their list |

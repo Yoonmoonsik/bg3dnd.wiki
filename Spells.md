@@ -3,7 +3,7 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 ## Cantrips
 
 - **Blade Ward** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
-  - 2024 PHB revision: now Concentration; forces attackers to subtract 1d4 from attack rolls against you for up to 10 turns
+  - Player's Handbook (5.5e) revision: now Concentration; forces attackers to subtract 1d4 from attack rolls against you for up to 10 turns
 - **Booming Blade** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
   - Melee attack; afflicts your foe with resonance that deals bonus Thunder damage when they move
 - **Bursting Sinew** — [Cleric](Class-Cleric), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
@@ -46,11 +46,11 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 - **Cloak of Shadow** — [Wizard](Class-Wizard)
   - Bonus Action; Concentration; become Invisible and gain Advantage on Stealth checks for up to 10 turns
 - **Color Spray** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
-  - 2024 PHB revision: Constitution save in a 15 ft cone; Blinded until end of next turn on a failed save
+  - Player's Handbook (5.5e) revision: Constitution save in a 15 ft cone; Blinded until end of next turn on a failed save
 - **Cure Wounds** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Artificer](Class-Artificer)
   - Now restores 2d8 + spellcasting modifier HP (up from 1d8)
 - **Divine Smite** — [Paladin](Class-Paladin)
-  - Redesigned as a prepared spell in the 2024 PHB
+  - Redesigned as a prepared spell in the Player's Handbook (5.5e)
 - **Healing Word** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid)
   - Now restores 2d4 + spellcasting modifier HP (up from 1d4)
 - **Hell's Lash** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
@@ -139,4 +139,4 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 - **Circle of Death** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - 8d8 Necrotic damage in an 18m-radius sphere
 - **Disintegrate** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
-  - 2024 PHB revision: creatures that succeed on the save still take 40 Force damage
+  - Player's Handbook (5.5e) revision: creatures that succeed on the save still take 40 Force damage

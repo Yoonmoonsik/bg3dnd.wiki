@@ -58,7 +58,7 @@ Additional penalties on the prone creature:
 
 > *In-game status:* **SNEAKING**
 
-Hiding now follows **2024 PHB rules**: successfully hiding while not in clear light grants the **Invisible** condition (for 1 turn).
+Hiding now follows **Player's Handbook (5.5e) rules**: successfully hiding while not in clear light grants the **Invisible** condition (for 1 turn).
 
 **Mechanic when you attempt to Hide:**
 - If you are **not** in clear/bright light: make a **Stealth check vs. DC 20** — on success, you gain **Invisible** for 1 turn
