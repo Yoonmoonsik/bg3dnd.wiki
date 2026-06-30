@@ -34,12 +34,10 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 
 Each subrace grants spells at higher levels:
 
-| SUBRACE | LEVEL 1 | LEVEL 3 | LEVEL 5 |
-| :--- | :--- | :--- | :--- |
-| **Drow** | Superior Darkvision, Dancing Lights | Faerie Fire | Darkness |
-| **High Elf** | Wizard Cantrip | Faerie Fire | Misty Step |
-| **Ice Elf** | Ray of Frost | Ice Knife | Gust of Wind |
-| **Wood Elf** | Speed 35 ft | Longstrider | Pass without Trace |
+- **Drow** — Level 1: Superior Darkvision, Dancing Lights / Level 3: Faerie Fire / Level 5: Darkness
+- **High Elf** — Level 1: Wizard Cantrip / Level 3: Faerie Fire / Level 5: Misty Step
+- **Ice Elf** — Level 1: Ray of Frost / Level 3: Ice Knife / Level 5: Gust of Wind
+- **Wood Elf** — Level 1: Speed 35 ft / Level 3: Longstrider / Level 5: Pass without Trace
 
 ## Githyanki
 - **Astral Knowledge** — Gain proficiency in any skill temporarily
@@ -65,11 +63,9 @@ Each subrace grants spells at higher levels:
 
 Each subrace grants spells at higher levels:
 
-| SUBRACE | LEVEL 1 | LEVEL 3 | LEVEL 5 |
-| :--- | :--- | :--- | :--- |
-| **Drow Half-Elf** | Superior Darkvision, Dancing Lights | Faerie Fire | Darkness |
-| **High Half-Elf** | Wizard Cantrip | Faerie Fire | Misty Step |
-| **Wood Half-Elf** | Speed 35 ft | Longstrider | Pass without Trace |
+- **Drow Half-Elf** — Level 1: Superior Darkvision, Dancing Lights / Level 3: Faerie Fire / Level 5: Darkness
+- **High Half-Elf** — Level 1: Wizard Cantrip / Level 3: Faerie Fire / Level 5: Misty Step
+- **Wood Half-Elf** — Level 1: Speed 35 ft / Level 3: Longstrider / Level 5: Pass without Trace
 
 ## Halfling
 - **Brave** — Advantage on saving throws against being Frightened
@@ -100,8 +96,6 @@ Each subrace grants spells at higher levels:
 
 Each subrace grants spells at higher levels:
 
-| SUBRACE | LEVEL 1 | LEVEL 3 | LEVEL 5 |
-| :--- | :--- | :--- | :--- |
-| **Asmodeus** | Poison Spray | Ray of Sickness | Hold Person |
-| **Mephistopheles** | Chill Touch | False Life | Ray of Enfeeblement |
-| **Zariel** | Fire Bolt | Hellish Rebuke | Darkness |
+- **Asmodeus** — Level 1: Poison Spray / Level 3: Ray of Sickness / Level 5: Hold Person
+- **Mephistopheles** — Level 1: Chill Touch / Level 3: False Life / Level 5: Ray of Enfeeblement
+- **Zariel** — Level 1: Fire Bolt / Level 3: Hellish Rebuke / Level 5: Darkness
