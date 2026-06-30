@@ -1,4 +1,4 @@
-![NobleGenie](icons/class/300/%EC%99%84%EB%A3%8C/NobleGenie.png)
+![NobleGenie](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/%EC%99%84%EB%A3%8C/NobleGenie.png)
 
 ## What Is the Oath of the Noble Genies?
 

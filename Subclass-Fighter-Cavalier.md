@@ -1,4 +1,4 @@
-![Cavalier](icons/class/300/%EC%99%84%EB%A3%8C/Cavalier.png)
+![Cavalier](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/%EC%99%84%EB%A3%8C/Cavalier.png)
 
 ## What Is the Cavalier?
 

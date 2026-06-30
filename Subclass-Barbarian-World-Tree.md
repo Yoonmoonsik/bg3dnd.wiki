@@ -1,4 +1,4 @@
-![WorldTreePath](icons/class/300/%EC%99%84%EB%A3%8C/WorldTreePath.png)
+![WorldTreePath](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/%EC%99%84%EB%A3%8C/WorldTreePath.png)
 
 ## What Is the World Tree?
 

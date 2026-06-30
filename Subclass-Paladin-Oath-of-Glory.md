@@ -1,4 +1,4 @@
-![Glory](icons/class/300/%EC%99%84%EB%A3%8C/Glory.png)
+![Glory](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/%EC%99%84%EB%A3%8C/Glory.png)
 
 ## What Is the Oath of Glory?
 
