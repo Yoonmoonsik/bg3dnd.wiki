@@ -43,6 +43,8 @@ Over **60 new and revised spells** have been added across all spell levels, alon
   - Now cast as a Bonus Action; surrounds with icy armor granting temporary HP and dealing Cold damage to attackers
 - **Chromatic Orb** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies)
   - Ranged spell attack; choose from Acid, Cold, Fire, Lightning, Poison, or Thunder; on hit, rolls d20 to chain to a nearby enemy (Lv1: 3d8/35%, Lv2: 4d8/60%, Lv3: 5d8/80%, Lv4: 6d8/90%)
+- **Cloak of Shadow** — [Wizard](Class-Wizard)
+  - Bonus Action; Concentration; become Invisible and gain Advantage on Stealth checks for up to 10 turns
 - **Color Spray** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - 2024 PHB revision: Constitution save in a 15 ft cone; Blinded until end of next turn on a failed save
 - **Cure Wounds** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Artificer](Class-Artificer)
@@ -62,16 +64,22 @@ Over **60 new and revised spells** have been added across all spell levels, alon
 
 ## Level 2
 
+- **Aganazzar's Scorcher** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+  - 30-ft line; Dexterity save; 3d8 Fire damage on a failed save, half on success; ignites surfaces; upcast: +1d8 Fire per slot level above 2nd
 - **Arcane Vigor** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [Artificer](Class-Artificer)
   - Expend a spell slot to tap into your life force and regain hit points
 - **Darkbolt** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Hurl three rays of dark energy (divided among targets as you choose); make a ranged spell attack per target; each ray deals 1d10 Cold damage on a hit; a target hit by one or more rays must succeed on a Constitution save or lose its reaction until the start of your next turn
+- **Dazing Blast** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+  - Constitution save; 2d6 Force damage regardless of the save result; on a failed save, the target is Stunned until the start of your next turn
 - **Death Armor** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Surround one creature with an inky aura: the target has Advantage on Death Saving Throws; once per turn, a creature within 5 ft that hits the target with a melee attack takes 2d4 Necrotic damage
 - **Elminster's Elusion** — [Wizard](Class-Wizard)
   - Concentration; Advantage on saves vs spells and magical effects; Resistance to spell damage
 - **Find Steed** — [Paladin](Class-Paladin)
   - Summon an otherworldly steed and immediately mount it; steed can Dash, Disengage, Dodge, or Attack each turn
+- **Fire Rune** — [Wizard](Class-Wizard)
+  - Bonus Action; inscribe a fire rune on a weapon; the weapon deals +1d8 Fire damage; expend the rune when you hit with the weapon to deal an additional 2d6 Fire damage
 - **Gust of Wind** — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Push direction reworked; can now be recast as a Bonus Action each turn for up to 10 turns
 - **Lesser Restoration** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Artificer](Class-Artificer)
