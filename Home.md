@@ -9,7 +9,6 @@
 | [Feats](Feats) | 80+ feats spanning every playstyle — with more to come |
 | [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 4 new races, with more to come |
 | [Rules](Rules) | 8 rule changes affecting every character |
-| [Spell Scroll Restrictions](Spell-Scroll-Restrictions) | Spell scrolls restricted to classes that have the spell on their list |
 | [Spells](Spells) | 60+ new and revised spells across all levels — with more to come |
 | [Weapon Mastery](Weapon-Mastery) | 8 combat properties tied to weapon types |
 

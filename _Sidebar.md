@@ -5,7 +5,6 @@
 - [Feats](Feats)
 - [Races](Races)
 - [Rules](Rules)
-- [Spell Scroll Restrictions](Spell-Scroll-Restrictions)
 - [Spells](Spells)
 - [Weapon Mastery](Weapon-Mastery)
 
