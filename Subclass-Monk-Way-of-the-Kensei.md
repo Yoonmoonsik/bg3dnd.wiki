@@ -1,4 +1,4 @@
-![Kensei](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/%EC%99%84%EB%A3%8C/Kensei.png)
+![Kensei](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/Kensei.png)
 
 ## What Is the Way of the Kensei?
 

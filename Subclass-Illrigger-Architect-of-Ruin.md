@@ -1,4 +1,4 @@
-![ArchitectOfRuin](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/%EC%99%84%EB%A3%8C/ArchitectOfRuin.png)
+![ArchitectOfRuin](https://raw.githubusercontent.com/Yoonmoonsik/dnd55e.wiki/master/icons/class/300/done/ArchitectOfRuin.png)
 
 ## What Is the Architect of Ruin?
 
