@@ -1,4 +1,4 @@
-All base races have been reworked with updated traits and spell progression by level. Four additional races are accessible by selecting a **Level 1 Passive as Human**.
+All base races have been reworked with updated traits and spell progression by level. Four additional races are accessible by selecting a **Level 1 Passive as Human** — with more to come.
 
 ## All Races at a Glance
 
@@ -39,7 +39,14 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Keen Senses** — Proficiency in Perception
 - **Trance** — Only need 4 hours of rest
 
-*Subraces:* Drow, High Elf, Wood Elf
+Each subrace grants spells at higher levels:
+
+| SUBRACE | LEVEL 1 | LEVEL 3 | LEVEL 5 |
+| :--- | :--- | :--- | :--- |
+| **Drow** | Superior Darkvision, Dancing Lights | Faerie Fire | Darkness |
+| **High Elf** | Wizard Cantrip | Faerie Fire | Misty Step |
+| **Ice Elf** | Ray of Frost | Ice Knife | Gust of Wind |
+| **Wood Elf** | Speed 35 ft | Longstrider | Pass without Trace |
 
 ### Githyanki
 - **Astral Knowledge** — Gain proficiency in any skill temporarily
@@ -56,7 +63,13 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Fey Ancestry** — Advantage on saves against being Charmed
 - **Resourceful** — Gain Heroic Inspiration after a Long Rest
 
-*Subraces:* Drow Half-Elf, High Half-Elf, Wood Half-Elf
+Each subrace grants spells at higher levels:
+
+| SUBRACE | LEVEL 1 | LEVEL 3 | LEVEL 5 |
+| :--- | :--- | :--- | :--- |
+| **Drow Half-Elf** | Superior Darkvision, Dancing Lights | Faerie Fire | Darkness |
+| **High Half-Elf** | Wizard Cantrip | Faerie Fire | Misty Step |
+| **Wood Half-Elf** | Speed 35 ft | Longstrider | Pass without Trace |
 
 ### Halfling
 - **Brave** — Advantage on saving throws against being Frightened

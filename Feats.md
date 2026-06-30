@@ -1,4 +1,4 @@
-Over 80 feats are available, spanning multiple sourcebooks.
+Over 80 feats are available.
 
 - Actor
 - **Alert** — +5 to Initiative. Can't be surprised while conscious.
