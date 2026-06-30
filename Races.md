@@ -60,7 +60,6 @@ Each subrace grants spells at higher levels:
 - **Resourceful** — Gain Heroic Inspiration after a Long Rest
 - **Skillful** — Proficiency in one additional skill
 - **Versatile** — One free Origin Feat at Level 1
-- **Special:** Choose a subrace to play as **Aasimar, Dhampir, Goliath, or Kalashtar**
 
 ### Orc
 - **Adrenaline Rush** — Dash as a bonus action, gaining temporary HP
@@ -80,21 +79,29 @@ Each subrace grants spells at higher levels:
 | **Zariel** | Fire Bolt | Hellish Rebuke | Darkness |
 
 ### Aasimar
+*Human subrace*
+
 - **Celestial Resistance** — Resistance to necrotic and radiant damage
 - **Healing Hands** — Touch a creature to heal HP equal to your Proficiency Bonus
 - **Celestial Revelation** — Transform at higher levels: Necrotic Shroud, Radiant Consumption, or Radiant Soul
 
 ### Dhampir
+*Human subrace*
+
 - **Speed** — 35 ft base movement
 - **Trace of Undeath** — Necrotic resistance and spider climb
 - **Vampiric Bite** — Bite attack that restores HP on a hit
 
 ### Goliath
+*Human subrace*
+
 - **Speed** — 35 ft base movement
 - **Giant Ancestry** — Choose one of 6 ancestry options for unique passive abilities
 - **Large Form** — Grow to Large size at higher levels, increasing reach and carrying capacity
 
 ### Kalashtar
+*Human subrace*
+
 - **Dual Mind** — Advantage on Wisdom saving throws
 - **Mental Discipline** — Resistance to psychic damage
 - **Severed from Dreams** — Immune to spells that require the target to dream
