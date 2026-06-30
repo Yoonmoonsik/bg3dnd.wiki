@@ -1,4 +1,4 @@
-![DanceCollege](icons/class/300/완료/DanceCollege.png)
+![DanceCollege](icons/class/300/%EC%99%84%EB%A3%8C/DanceCollege.png)
 
 ## What Is the College of Dance?
 

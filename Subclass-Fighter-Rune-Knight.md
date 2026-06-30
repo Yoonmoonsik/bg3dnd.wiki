@@ -1,4 +1,4 @@
-![RuneKnight](icons/class/300/완료/RuneKnight.png)
+![RuneKnight](icons/class/300/%EC%99%84%EB%A3%8C/RuneKnight.png)
 
 ## What Is the Rune Knight?
 

@@ -1,4 +1,4 @@
-![MoonCollege](icons/class/300/완료/MoonCollege.png)
+![MoonCollege](icons/class/300/%EC%99%84%EB%A3%8C/MoonCollege.png)
 
 ## What Is the College of Moon?
 

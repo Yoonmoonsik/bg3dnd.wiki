@@ -1,4 +1,4 @@
-![MindDomain](icons/class/300/완료/MindDomain.png)
+![MindDomain](icons/class/300/%EC%99%84%EB%A3%8C/MindDomain.png)
 
 ## What Is the Mind Domain?
 

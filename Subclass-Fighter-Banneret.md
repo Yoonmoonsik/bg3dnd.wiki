@@ -1,4 +1,4 @@
-![Banneret](icons/class/300/완료/Banneret.png)
+![Banneret](icons/class/300/%EC%99%84%EB%A3%8C/Banneret.png)
 
 ## What Is the Banneret?
 

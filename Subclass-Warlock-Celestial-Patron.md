@@ -1,4 +1,4 @@
-![Celestial](icons/class/300/완료/Celestial.png)
+![Celestial](icons/class/300/%EC%99%84%EB%A3%8C/Celestial.png)
 
 ## What Is the Celestial Patron?
 

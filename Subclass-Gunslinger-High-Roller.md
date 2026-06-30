@@ -1,4 +1,4 @@
-![HighRoller](icons/class/300/완료/HighRoller.png)
+![HighRoller](icons/class/300/%EC%99%84%EB%A3%8C/HighRoller.png)
 
 ## What Is the High Roller?
 

@@ -1,4 +1,4 @@
-![ShadowGnawer](icons/class/300/완료/ShadowGnawer.png)
+![ShadowGnawer](icons/class/300/%EC%99%84%EB%A3%8C/ShadowGnawer.png)
 
 ## What Is the Shadow Gnawer?
 

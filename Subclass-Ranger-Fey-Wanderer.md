@@ -1,4 +1,4 @@
-![FeyWanderer](icons/class/300/완료/FeyWanderer.png)
+![FeyWanderer](icons/class/300/%EC%99%84%EB%A3%8C/FeyWanderer.png)
 
 ## What Is the Fey Wanderer?
 

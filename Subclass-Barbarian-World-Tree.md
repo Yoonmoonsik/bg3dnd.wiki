@@ -1,4 +1,4 @@
-![WorldTreePath](icons/class/300/완료/WorldTreePath.png)
+![WorldTreePath](icons/class/300/%EC%99%84%EB%A3%8C/WorldTreePath.png)
 
 ## What Is the World Tree?
 

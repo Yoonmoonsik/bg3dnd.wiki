@@ -1,4 +1,4 @@
-![OccultistGuild](icons/class/300/완료/OccultistGuild.png)
+![OccultistGuild](icons/class/300/%EC%99%84%EB%A3%8C/OccultistGuild.png)
 
 ## What Is the Occultist Guild?
 

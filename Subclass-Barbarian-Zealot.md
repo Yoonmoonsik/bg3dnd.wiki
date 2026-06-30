@@ -1,4 +1,4 @@
-![ZealotPath](icons/class/300/완료/ZealotPath.png)
+![ZealotPath](icons/class/300/%EC%99%84%EB%A3%8C/ZealotPath.png)
 
 ## What Is the Zealot?
 

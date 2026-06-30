@@ -1,4 +1,4 @@
-![MonsterHunter](icons/class/300/완료/MonsterHunter.png)
+![MonsterHunter](icons/class/300/%EC%99%84%EB%A3%8C/MonsterHunter.png)
 
 ## Hunter's Guilds
 

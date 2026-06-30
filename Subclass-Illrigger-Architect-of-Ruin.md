@@ -1,4 +1,4 @@
-![ArchitectOfRuin](icons/class/300/완료/ArchitectOfRuin.png)
+![ArchitectOfRuin](icons/class/300/%EC%99%84%EB%A3%8C/ArchitectOfRuin.png)
 
 ## What Is the Architect of Ruin?
 

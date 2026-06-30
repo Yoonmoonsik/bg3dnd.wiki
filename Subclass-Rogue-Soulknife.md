@@ -1,4 +1,4 @@
-![Soulknife](icons/class/300/완료/Soulknife.png)
+![Soulknife](icons/class/300/%EC%99%84%EB%A3%8C/Soulknife.png)
 
 ## What Is the Soulknife?
 

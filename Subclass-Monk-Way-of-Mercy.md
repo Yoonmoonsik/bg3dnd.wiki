@@ -1,4 +1,4 @@
-![Mercy](icons/class/300/완료/Mercy.png)
+![Mercy](icons/class/300/%EC%99%84%EB%A3%8C/Mercy.png)
 
 ## What Is the Way of Mercy?
 

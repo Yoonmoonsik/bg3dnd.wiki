@@ -1,4 +1,4 @@
-![Kensei](icons/class/300/완료/Kensei.png)
+![Kensei](icons/class/300/%EC%99%84%EB%A3%8C/Kensei.png)
 
 ## What Is the Way of the Kensei?
 

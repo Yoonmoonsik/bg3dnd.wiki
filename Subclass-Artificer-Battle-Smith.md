@@ -1,4 +1,4 @@
-![BattleSmith](icons/class/300/완료/BattleSmith.png)
+![BattleSmith](icons/class/300/%EC%99%84%EB%A3%8C/BattleSmith.png)
 
 ## What Is the Battle Smith?
 

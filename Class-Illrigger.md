@@ -1,4 +1,4 @@
-![Illrigger](icons/class/300/완료/Illrigger.png)
+![Illrigger](icons/class/300/%EC%99%84%EB%A3%8C/Illrigger.png)
 
 ## Infernal Covenants
 

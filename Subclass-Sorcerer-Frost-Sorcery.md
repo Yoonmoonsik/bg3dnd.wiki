@@ -1,4 +1,4 @@
-![FrostSorcery](icons/class/300/완료/FrostSorcery.png)
+![FrostSorcery](icons/class/300/%EC%99%84%EB%A3%8C/FrostSorcery.png)
 
 ## What Is the Frost Sorcery?
 

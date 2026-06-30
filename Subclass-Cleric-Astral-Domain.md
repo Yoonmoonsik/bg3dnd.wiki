@@ -1,4 +1,4 @@
-![AstralDomain](icons/class/300/완료/AstralDomain.png)
+![AstralDomain](icons/class/300/%EC%99%84%EB%A3%8C/AstralDomain.png)
 
 ## What Is the Astral Domain?
 

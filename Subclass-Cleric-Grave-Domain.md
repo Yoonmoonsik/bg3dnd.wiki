@@ -1,4 +1,4 @@
-![GraveDomain](icons/class/300/완료/GraveDomain.png)
+![GraveDomain](icons/class/300/%EC%99%84%EB%A3%8C/GraveDomain.png)
 
 ## What Is the Grave Domain?
 

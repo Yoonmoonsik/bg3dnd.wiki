@@ -1,4 +1,4 @@
-![WhiteHat](icons/class/300/완료/WhiteHat.png)
+![WhiteHat](icons/class/300/%EC%99%84%EB%A3%8C/WhiteHat.png)
 
 ## What Is the White Hat?
 

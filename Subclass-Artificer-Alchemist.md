@@ -1,4 +1,4 @@
-![Alchemist](icons/class/300/완료/Alchemist.png)
+![Alchemist](icons/class/300/%EC%99%84%EB%A3%8C/Alchemist.png)
 
 ## What Is the Alchemist?
 

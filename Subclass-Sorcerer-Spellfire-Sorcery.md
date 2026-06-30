@@ -1,4 +1,4 @@
-![Spellfire](icons/class/300/완료/Spellfire.png)
+![Spellfire](icons/class/300/%EC%99%84%EB%A3%8C/Spellfire.png)
 
 ## What Is the Spellfire Sorcery?
 

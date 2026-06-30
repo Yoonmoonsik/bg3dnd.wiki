@@ -1,4 +1,4 @@
-![WinterWalker](icons/class/300/완료/WinterWalker.png)
+![WinterWalker](icons/class/300/%EC%99%84%EB%A3%8C/WinterWalker.png)
 
 ## What Is the Winter Walker?
 

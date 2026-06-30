@@ -1,4 +1,4 @@
-![Viking](icons/class/300/완료/Viking.png)
+![Viking](icons/class/300/%EC%99%84%EB%A3%8C/Viking.png)
 
 ## What Is the Viking?
 

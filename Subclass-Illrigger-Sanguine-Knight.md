@@ -1,4 +1,4 @@
-![SanguineKnight](icons/class/300/완료/SanguineKnight.png)
+![SanguineKnight](icons/class/300/%EC%99%84%EB%A3%8C/SanguineKnight.png)
 
 ## What Is the Sanguine Knight?
 

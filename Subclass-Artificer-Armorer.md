@@ -1,4 +1,4 @@
-![Armorer](icons/class/300/완료/Armorer.png)
+![Armorer](icons/class/300/%EC%99%84%EB%A3%8C/Armorer.png)
 
 ## What Is the Armorer?
 

@@ -1,4 +1,4 @@
-![Artillerist](icons/class/300/완료/Artillerist.png)
+![Artillerist](icons/class/300/%EC%99%84%EB%A3%8C/Artillerist.png)
 
 ## What Is the Artillerist?
 

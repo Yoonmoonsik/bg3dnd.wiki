@@ -1,4 +1,4 @@
-![NobleGenie](icons/class/300/완료/NobleGenie.png)
+![NobleGenie](icons/class/300/%EC%99%84%EB%A3%8C/NobleGenie.png)
 
 ## What Is the Oath of the Noble Genies?
 

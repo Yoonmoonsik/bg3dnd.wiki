@@ -1,4 +1,4 @@
-![DevourerGuild](icons/class/300/완료/DevourerGuild.png)
+![DevourerGuild](icons/class/300/%EC%99%84%EB%A3%8C/DevourerGuild.png)
 
 ## What Is the Devourer Guild?
 

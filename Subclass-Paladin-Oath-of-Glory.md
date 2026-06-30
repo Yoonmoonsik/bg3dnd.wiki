@@ -1,4 +1,4 @@
-![Glory](icons/class/300/완료/Glory.png)
+![Glory](icons/class/300/%EC%99%84%EB%A3%8C/Glory.png)
 
 ## What Is the Oath of Glory?
 

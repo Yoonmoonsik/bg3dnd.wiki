@@ -1,4 +1,4 @@
-![ShadowDomain](icons/class/300/완료/ShadowDomain.png)
+![ShadowDomain](icons/class/300/%EC%99%84%EB%A3%8C/ShadowDomain.png)
 
 ## What Is the Shadow Domain?
 
