@@ -1,21 +1,21 @@
-All base races have been reworked with updated traits and spell progression by level. Four additional races are accessible by selecting a **Level 1 Passive as Human** — with more to come.
+All base races have been reworked with updated traits and spell progression by level. Four additional races are available as **Human subraces** — with more to come.
 
 ## All Races at a Glance
 
 | RACE | AVAILABILITY | NOTABLE TRAITS |
 | :--- | :--- | :--- |
-| **Aasimar** | Via Human passive | Celestial Resistance, Healing Hands, Celestial Revelation |
-| **Dhampir** | Via Human passive | Speed 35 ft, Trace of Undeath, Vampiric Bite |
+| **Aasimar** | Human subrace | Celestial Resistance, Healing Hands, Celestial Revelation |
+| **Dhampir** | Human subrace | Speed 35 ft, Trace of Undeath, Vampiric Bite |
 | **Dragonborn** | Standard | Draconic Ancestry, Breath Weapon, Darkvision, Draconic Flight |
 | **Dwarf** | Standard | Darkvision, Dwarven Resilience |
 | **Elf** | Standard | Fey Ancestry, Keen Senses |
 | **Githyanki** | Standard | Astral Knowledge, Githyanki Psionics, Psychic Resilience |
 | **Gnome** | Standard | Darkvision, Gnomish Cunning |
-| **Goliath** | Via Human passive | Speed 35 ft, Giant Ancestry (6 options), Large Form |
+| **Goliath** | Human subrace | Speed 35 ft, Giant Ancestry (6 options), Large Form |
 | **Half-Elf** | Standard | Fey Ancestry, Resourceful |
 | **Halfling** | Standard | Brave, Luck |
 | **Human** | Standard | Resourceful, Skillful, Versatile |
-| **Kalashtar** | Via Human passive | Dual Mind, Mental Discipline, Severed from Dreams |
+| **Kalashtar** | Human subrace | Dual Mind, Mental Discipline, Severed from Dreams |
 | **Orc** | Standard | Adrenaline Rush, Darkvision, Relentless Endurance |
 | **Tiefling** | Standard | Darkvision, Thaumaturgy |
 
@@ -81,7 +81,7 @@ Each subrace grants spells at higher levels:
 - **Resourceful** — Gain Heroic Inspiration after a Long Rest
 - **Skillful** — Proficiency in one additional skill
 - **Versatile** — One free Origin Feat at Level 1
-- **Special:** Select a Level 1 Passive to play as **Aasimar, Dhampir, Goliath, or Kalashtar**
+- **Special:** Choose a subrace to play as **Aasimar, Dhampir, Goliath, or Kalashtar**
 
 ### Orc
 - **Adrenaline Rush** — Dash as a bonus action, gaining temporary HP
@@ -100,9 +100,9 @@ Each subrace grants spells at higher levels:
 | **Mephistopheles** | Chill Touch | False Life | Ray of Enfeeblement |
 | **Zariel** | Fire Bolt | Hellish Rebuke | Darkness |
 
-## New Races (Via Human Passive)
+## New Races (Human Subraces)
 
-These four races are not selectable directly at character creation. Instead, choose **Human** and select the corresponding **Level 1 Passive** to play as one of them.
+These four races are not selectable directly at character creation. Instead, choose **Human** and select one of them as your subrace.
 
 ### Aasimar
 - **Celestial Resistance** — Resistance to necrotic and radiant damage
