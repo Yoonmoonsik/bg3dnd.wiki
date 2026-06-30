@@ -1,6 +1,6 @@
-37 Backgrounds are available — 19 from the Player's Handbook (5.5e) and 18 from the Forgotten Realms supplement. Each grants an Origin Feat at character creation.
+Backgrounds are available from the Player's Handbook (5.5e) and the Forgotten Realms supplement. Each grants an Origin Feat at character creation.
 
-## Player's Handbook (5.5e) (19)
+## Player's Handbook (5.5e)
 
 - **Acolyte** — Magic Initiate (Cleric)
 - **Charlatan** — Skilled
@@ -22,7 +22,7 @@
 - **Urchin** — Lucky
 - **Wayfarer** — Lucky
 
-## Forgotten Realms: Heroes of Faerûn (18)
+## Forgotten Realms: Heroes of Faerûn
 
 - **Chondathan Freebooter** — Skilled
 - **Dead Magic Dweller** — Magic Initiate (Wizard)
