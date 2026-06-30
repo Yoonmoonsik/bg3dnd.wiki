@@ -1,5 +1,19 @@
 All races have been reworked with updated traits and spell progression by level — with more to come.
 
+### Aasimar
+*Selectable as a Human subrace*
+
+- **Celestial Resistance** — Resistance to necrotic and radiant damage
+- **Healing Hands** — Touch a creature to heal HP equal to your Proficiency Bonus
+- **Celestial Revelation** — Transform at higher levels: Necrotic Shroud, Radiant Consumption, or Radiant Soul
+
+### Dhampir
+*Selectable as a Human subrace*
+
+- **Speed** — 35 ft base movement
+- **Trace of Undeath** — Necrotic resistance and spider climb
+- **Vampiric Bite** — Bite attack that restores HP on a hit
+
 ### Dragonborn
 Choose a **Draconic Ancestry** at character creation to determine your Breath Weapon damage type and Damage Resistance.
 
@@ -11,7 +25,7 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Darkvision** — See in darkness up to 60 ft
 - **Dwarven Resilience** — Advantage on saving throws against poison; resistance to poison damage
 
-*Subraces:* Hill Dwarf, Mountain Dwarf, Duergar
+*Subraces:* Duergar, Hill Dwarf, Mountain Dwarf
 
 ### Elf
 - **Fey Ancestry** — Advantage on saves against being Charmed; immune to magical sleep
@@ -36,7 +50,14 @@ Each subrace grants spells at higher levels:
 - **Darkvision** — See in darkness up to 60 ft
 - **Gnomish Cunning** — Advantage on Intelligence, Wisdom, and Charisma saving throws against magic
 
-*Subraces:* Forest Gnome, Rock Gnome, Deep Gnome
+*Subraces:* Deep Gnome, Forest Gnome, Rock Gnome
+
+### Goliath
+*Selectable as a Human subrace*
+
+- **Speed** — 35 ft base movement
+- **Giant Ancestry** — Choose one of 6 ancestry options for unique passive abilities
+- **Large Form** — Grow to Large size at higher levels, increasing reach and carrying capacity
 
 ### Half-Elf
 - **Fey Ancestry** — Advantage on saves against being Charmed
@@ -61,6 +82,13 @@ Each subrace grants spells at higher levels:
 - **Skillful** — Proficiency in one additional skill
 - **Versatile** — One free Origin Feat at Level 1
 
+### Kalashtar
+*Selectable as a Human subrace*
+
+- **Dual Mind** — Advantage on Wisdom saving throws
+- **Mental Discipline** — Resistance to psychic damage
+- **Severed from Dreams** — Immune to spells that require the target to dream
+
 ### Orc
 - **Adrenaline Rush** — Dash as a bonus action, gaining temporary HP
 - **Darkvision** — See in darkness up to 60 ft
@@ -77,31 +105,3 @@ Each subrace grants spells at higher levels:
 | **Asmodeus** | Poison Spray | Ray of Sickness | Hold Person |
 | **Mephistopheles** | Chill Touch | False Life | Ray of Enfeeblement |
 | **Zariel** | Fire Bolt | Hellish Rebuke | Darkness |
-
-### Aasimar
-*Selectable as a Human subrace*
-
-- **Celestial Resistance** — Resistance to necrotic and radiant damage
-- **Healing Hands** — Touch a creature to heal HP equal to your Proficiency Bonus
-- **Celestial Revelation** — Transform at higher levels: Necrotic Shroud, Radiant Consumption, or Radiant Soul
-
-### Dhampir
-*Selectable as a Human subrace*
-
-- **Speed** — 35 ft base movement
-- **Trace of Undeath** — Necrotic resistance and spider climb
-- **Vampiric Bite** — Bite attack that restores HP on a hit
-
-### Goliath
-*Selectable as a Human subrace*
-
-- **Speed** — 35 ft base movement
-- **Giant Ancestry** — Choose one of 6 ancestry options for unique passive abilities
-- **Large Form** — Grow to Large size at higher levels, increasing reach and carrying capacity
-
-### Kalashtar
-*Selectable as a Human subrace*
-
-- **Dual Mind** — Advantage on Wisdom saving throws
-- **Mental Discipline** — Resistance to psychic damage
-- **Severed from Dreams** — Immune to spells that require the target to dream
