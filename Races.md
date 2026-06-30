@@ -3,31 +3,31 @@ All races have been reworked with updated traits and spell progression by level 
 ## Aasimar
 *Selectable as a Human subrace*
 
-- **Celestial Resistance** — Resistance to necrotic and radiant damage
+- **Celestial Resistance** — Resistance to Necrotic damage and Radiant damage
 - **Darkvision** — See in darkness up to 60 ft
-- **Healing Hands** — Touch a creature to heal HP equal to your Proficiency Bonus
+- **Healing Hands** — As a Magic action, touch a creature and roll a number of d4s equal to your Proficiency Bonus; the creature regains that many Hit Points. Once per Long Rest.
 - **Light Bearer** — Know the Light cantrip
-- **Celestial Revelation** — Transform at higher levels: Necrotic Shroud, Radiant Consumption, or Radiant Soul
+- **Celestial Revelation** *(Level 3)* — Transform as a Bonus Action (choose Necrotic Shroud, Heavenly Wings, or Inner Radiance). Lasts 1 minute, once per Long Rest. Each option deals extra damage equal to your Proficiency Bonus on attacks/spells.
 
 ## Dhampir
 *Selectable as a Human subrace*
 
 - **Darkvision** — See in darkness up to 60 ft
 - **Speed** — 35 ft base movement
-- **Trace of Undeath** — Necrotic resistance and spider climb
-- **Vampiric Bite** — Bite attack that restores HP on a hit
+- **Trace of Undeath** — Resistance to Necrotic damage
+- **Vampiric Bite** — Suck the blood from a living creature to regain Hit Points
 
 ## Dragonborn
 Choose a **Draconic Ancestry** at character creation to determine your Breath Weapon damage type and Damage Resistance.
 
-- **Breath Weapon** — Area attack based on ancestry (line or cone); gains additional charges at higher levels
-- **Damage Resistance** — Resistance to the damage type of your ancestry
 - **Darkvision** — See in darkness up to 60 ft
-- **Draconic Flight** — Gain a fly speed at higher levels
+- **Breath Weapon** — Area attack based on ancestry (line or cone); gains additional charges at levels 5 and 9
+- **Damage Resistance** — Resistance to the damage type of your ancestry
+- **Draconic Flight** *(Level 5)* — Sprout spectral wings as a Bonus Action, gaining a Fly Speed equal to your Speed for 10 minutes. Once per Long Rest.
 
 ## Dwarf
 - **Darkvision** — See in darkness up to 60 ft
-- **Dwarven Resilience** — Advantage on saving throws against poison; resistance to poison damage
+- **Dwarven Resilience** — Advantage on saving throws against Poison; Resistance to Poison damage
 
 ### Duergar
 
@@ -37,17 +37,19 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 
 ## Elf
 - **Darkvision** — See in darkness up to 60 ft
-- **Fey Ancestry** — Advantage on saves against being Charmed; immune to magical sleep
-- **Keen Senses** — Proficiency in Perception
+- **Fey Ancestry** — Advantage on saves against being Charmed; magic can't put you to sleep
+- **Keen Senses** — Choose proficiency in Insight, Perception, or Survival
 
 ### Drow
 - **Superior Darkvision** — See in darkness up to 120 ft
+- **Fey Ancestry** — Advantage on saves against being Charmed; magic can't put you to sleep
+- **Keen Senses** — Choose proficiency in Insight, Perception, or Survival
 - Level 1: Dancing Lights
 - Level 3: Faerie Fire
 - Level 5: Darkness
 
 ### High Elf
-- Level 1: Wizard Cantrip
+- Level 1: Wizard Cantrip (choose one)
 - Level 3: Faerie Fire
 - Level 5: Misty Step
 
@@ -62,11 +64,14 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - Level 5: Pass without Trace
 
 ## Githyanki
-- **Githyanki Psionics** — Mage Hand and Jump (Intelligence-based) at Level 1; Misty Step at Level 5
-- **Psychic Resilience** — Resistance to psychic and poison damage
+- **Martial Prodigy** — Proficiency with Light and Medium Armour, and with Shortsword, Longsword, and Greatsword
+- **Psychic Resilience** — Resistance to Psychic and Poison damage
+- Level 1: Mage Hand; Intelligence-based Psionic Leap (always prepared)
+- Level 3: Jump
+- Level 5: Misty Step
 
 ## Gnome
-- **Gnomish Cunning** — Advantage on Intelligence, Wisdom, and Charisma saving throws against magic
+- **Gnome Cunning** — Advantage on Intelligence, Wisdom, and Charisma saving throws against magic
 
 ### Deep Gnome
 
@@ -84,23 +89,22 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 *Selectable as a Human subrace*
 
 - **Speed** — 35 ft base movement
-- **Powerful Build** — Count as one size larger for carrying capacity
-- **Giant Ancestry** — Choose one of 6 ancestry options for unique passive abilities
-- **Large Form** — Grow to Large size at higher levels, increasing reach and carrying capacity
+- **Powerful Build** — Advantage on ability checks to end the Restrained condition; carrying capacity increased by 25%
+- **Giant Ancestry** *(Level 1)* — Choose one of 6 ancestry options: Cloud Giant (teleport 30 ft as Bonus Action), Fire Giant (+1d10 Fire damage), Frost Giant (+1d6 Cold damage and −10 ft Speed), Hill Giant (impose Prone), Stone Giant (Reaction: roll 1d12 + CON to reduce damage), Storm Giant (Reaction: deal 1d8 Thunder to attacker)
+- **Large Form** *(Level 5)* — Change size to Large as a Bonus Action for 10 minutes: Advantage on Strength checks, Speed +10 ft. Once per Long Rest.
 
 ## Half-Elf
 - **Darkvision** — See in darkness up to 60 ft
 - **Fey Ancestry** — Advantage on saves against being Charmed
-- **Resourceful** — Gain Heroic Inspiration after a Long Rest
+- **Resourceful** — Gain Heroic Inspiration after a Long Rest; can reroll any die when inspired
 
 ### Drow Half-Elf
-- **Superior Darkvision** — See in darkness up to 120 ft
 - Level 1: Dancing Lights
 - Level 3: Faerie Fire
 - Level 5: Darkness
 
 ### High Half-Elf
-- Level 1: Wizard Cantrip
+- Level 1: Wizard Cantrip (choose one)
 - Level 3: Faerie Fire
 - Level 5: Misty Step
 
@@ -110,29 +114,29 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - Level 5: Pass without Trace
 
 ## Halfling
-- **Brave** — Advantage on saving throws against being Frightened
-- **Luck** — Reroll 1s on attack rolls, ability checks, and saving throws
+- **Halfling Luck** — When you roll a 1 on an Attack Roll, Ability Check, or Saving Throw, you can reroll the die and must use the new roll
+- **Brave** — Advantage on saving throws against being Charmed and Frightened
 
 ### Lightfoot
 
 ### Strongheart
 
 ## Human
-- **Resourceful** — Gain Heroic Inspiration after a Long Rest
-- **Skillful** — Proficiency in one additional skill
-- **Versatile** — One free Origin Feat at Level 1
+- **Resourceful** — Gain Heroic Inspiration after a Long Rest; can reroll any die when inspired
+- **Skillful** — Proficiency in one additional skill of your choice
+- **Versatile** — One free Origin Feat at Level 1 (Alert, Healer, Lucky, Magic Initiate, Musician, Savage Attacker, Skilled, Tavern Brawler, or Tough)
 
 ## Kalashtar
 *Selectable as a Human subrace*
 
-- **Dual Mind** — Advantage on Wisdom saving throws
-- **Mental Discipline** — Resistance to psychic damage
-- **Severed from Dreams** — Immune to spells that require the target to dream
+- **Dual Mind** — Advantage on Wisdom and Charisma saving throws
+- **Mental Discipline** — Resistance to Psychic damage
+- **Severed from Dreams** — After each Long Rest, gain proficiency in one skill of your choice until your next Long Rest (uses the Dream Knowledge action to choose)
 
 ## Orc
-- **Adrenaline Rush** — Dash as a bonus action, gaining temporary HP
+- **Adrenaline Rush** — Take the Dash action as a Bonus Action, gaining Temporary Hit Points equal to your Proficiency Bonus. Uses equal to Proficiency Bonus; recharge on Short or Long Rest.
 - **Darkvision** — See in darkness up to 60 ft
-- **Relentless Endurance** — Drop to 1 HP instead of 0 once per Long Rest
+- **Relentless Endurance** — When reduced to 0 Hit Points, regain 1 Hit Point instead (not from radiant damage or a critical hit). Once per Long Rest.
 
 ## Tiefling
 - **Darkvision** — See in darkness up to 60 ft
