@@ -11,6 +11,7 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 - [Light Domain](Subclass-Cleric-Light-Domain) — Radiance, Dawn, Sacred Fire
 - [Mind Domain](Subclass-Cleric-Mind-Domain) — Psionic Power, Mental Dominance, Psychic Force
 - [Nature Domain](Subclass-Cleric-Nature-Domain) — Wilderness, Beasts, Natural Order
+- [Shadow Domain](Subclass-Cleric-Shadow-Domain) — Darkness, Stealth, Shadow Control
 - [Tempest Domain](Subclass-Cleric-Tempest-Domain) — Storm, Thunder, Lightning
 - [Trickery Domain](Subclass-Cleric-Trickery-Domain) — Deception, Stealth, Illusion
 - [War Domain](Subclass-Cleric-War-Domain) — Combat, Strength, Victory
