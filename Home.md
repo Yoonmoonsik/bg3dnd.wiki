@@ -5,7 +5,7 @@
 | FEATURE | DESCRIPTION |
 | :--- | :--- |
 | [Backgrounds](Backgrounds) | 37 backgrounds, each granting a unique Origin Feat |
-| Classes | 16 overhauled and expanded classes, 104 subclasses |
+| Classes | 16 overhauled and expanded classes, 105 subclasses |
 | [Feats](Feats) | 80+ feats spanning every playstyle |
 | [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 4 new races |
 | [Rules](Rules) | 8 rule changes affecting every character |
@@ -28,7 +28,7 @@
 | **[Monster Hunter](Class-Monster-Hunter)** | [Carver Guild](Subclass-Monster-Hunter-Carver-Guild), [Devourer Guild](Subclass-Monster-Hunter-Devourer-Guild), [Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild) |
 | **[Paladin](Class-Paladin)** | [Oath of the Ancients](Subclass-Paladin-Oath-of-the-Ancients), [Oath of the Crown](Subclass-Paladin-Oath-of-the-Crown), [Oath of Devotion](Subclass-Paladin-Oath-of-Devotion), [Oath of Glory](Subclass-Paladin-Oath-of-Glory), [Oath of the Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies), [Oath of Vengeance](Subclass-Paladin-Oath-of-Vengeance), [Oathbreaker](Subclass-Paladin-Oathbreaker) |
 | **[Ranger](Class-Ranger)** | [Beast Master](Subclass-Ranger-Beast-Master), [Fey Wanderer](Subclass-Ranger-Fey-Wanderer), [Gloom Stalker](Subclass-Ranger-Gloom-Stalker), [Hollow Warden](Subclass-Ranger-Hollow-Warden), [Hunter](Subclass-Ranger-Hunter), [Swarm Keeper](Subclass-Ranger-Swarm-Keeper), [Winter Walker](Subclass-Ranger-Winter-Walker) |
-| **[Rogue](Class-Rogue)** | [Arcane Trickster](Subclass-Rogue-Arcane-Trickster), [Assassin](Subclass-Rogue-Assassin), [Highway Rider](Subclass-Rogue-Highway-Rider), [Scion of the Three](Subclass-Rogue-Scion-of-the-Three), [Soulknife](Subclass-Rogue-Soulknife), [Swashbuckler](Subclass-Rogue-Swashbuckler), [Thief](Subclass-Rogue-Thief) |
+| **[Rogue](Class-Rogue)** | [Arcane Trickster](Subclass-Rogue-Arcane-Trickster), [Assassin](Subclass-Rogue-Assassin), [Blade of Radiance](Subclass-Rogue-Blade-of-Radiance), [Highway Rider](Subclass-Rogue-Highway-Rider), [Scion of the Three](Subclass-Rogue-Scion-of-the-Three), [Soulknife](Subclass-Rogue-Soulknife), [Swashbuckler](Subclass-Rogue-Swashbuckler), [Thief](Subclass-Rogue-Thief) |
 | **[Sorcerer](Class-Sorcerer)** | [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery), [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery), [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery), [Shadow Magic](Subclass-Sorcerer-Shadow-Magic), [Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery), [Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery), [Wild Magic Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery) |
 | **[Warlock](Class-Warlock)** | [Archfey Patron](Subclass-Warlock-Archfey-Patron), [Celestial Patron](Subclass-Warlock-Celestial-Patron), [Fiend Patron](Subclass-Warlock-Fiend-Patron), [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron), [Hexblade Patron](Subclass-Warlock-Hexblade-Patron), [Undead Patron](Subclass-Warlock-Undead-Patron) |
 | **[Wizard](Class-Wizard)** | [Abjurer](Subclass-Wizard-Abjurer), [Bladesinger](Subclass-Wizard-Bladesinger), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Transmuter](Subclass-Wizard-Transmuter) |

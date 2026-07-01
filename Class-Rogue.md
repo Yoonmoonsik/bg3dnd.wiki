@@ -4,6 +4,7 @@ Your Subclass is chosen at **Level 3** and defines your criminal specialty.
 
 - [Arcane Trickster](Subclass-Rogue-Arcane-Trickster) — Mage Hand Legerdemain, Magical Ambush
 - [Assassin](Subclass-Rogue-Assassin) — Assassinate, Assassin's Tools, Roving Aim
+- [Blade of Radiance](Subclass-Rogue-Blade-of-Radiance) — Sanctified Champion, Divine Blessings, Chains of Judgement
 - [Highway Rider](Subclass-Rogue-Highway-Rider) — Hair Trigger, Trusty Mount, Ride Them Down, Horse Lord
 - [Scion of the Three](Subclass-Rogue-Scion-of-the-Three) — Bloodthirst, Dread Allegiance, Strike Fear
 - [Soulknife](Subclass-Rogue-Soulknife) — Psionic Power, Psychic Blades, Soul Blades
@@ -93,6 +94,7 @@ Evasion at Level 7 provides extreme AOE damage reduction: full immunity to area 
 Subclass defines the secondary identity:
 - **Arcane Trickster** — Intelligence spellcasting layered on top of Rogue core, with enhanced Mage Hand
 - **Assassin** — Initiative burst and massive first-round bonus damage
+- **Blade of Radiance** — Wisdom-based holy warrior; sanctifies a weapon for Radiant damage and Finesse, and spends Divine Points on defensive and offensive reactions
 - **Soulknife** — Psionic Blades summoned at will, Psionic Energy Dice for skill and attack checks
 - **Thief** — Extra Bonus Action use via Fast Hands; bonus Throw action, stealth mastery
 - **Swashbuckler** — Charisma-based solo combatant; Sneak Attack without Advantage or ally adjacency
