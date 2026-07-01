@@ -65,7 +65,7 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 
 ## Githyanki
 - **Martial Prodigy** — Proficiency with Light and Medium Armour, and with Shortsword, Longsword, and Greatsword
-- **Psychic Resilience** — Resistance to Psychic and Poison damage
+- **Psychic Resilience** — Resistance to Psychic damage
 - Level 1: Mage Hand; Intelligence-based Psionic Leap (always prepared)
 - Level 3: Jump
 - Level 5: Misty Step
@@ -90,7 +90,7 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 
 - **Speed** — 35 ft base movement
 - **Powerful Build** — Advantage on ability checks to end the Restrained condition; carrying capacity increased by 25%
-- **Giant Ancestry** *(Level 1)* — Choose one of 6 ancestry options: Cloud Giant (teleport 30 ft as Bonus Action), Fire Giant (+1d10 Fire damage), Frost Giant (+1d6 Cold damage and −10 ft Speed), Hill Giant (impose Prone), Stone Giant (Reaction: roll 1d12 + CON to reduce damage), Storm Giant (Reaction: deal 1d8 Thunder to attacker)
+- **Giant Ancestry** *(Level 1)* — Choose one of 6 ancestry options: Cloud Giant (teleport 30 ft as Bonus Action), Fire Giant (+1d10 Fire damage), Frost Giant (+1d6 Cold damage and reduce the target's Speed by 10 ft until the start of your next turn), Hill Giant (impose Prone), Stone Giant (Reaction: roll 1d12 + CON to reduce damage), Storm Giant (Reaction: deal 1d8 Thunder to attacker)
 - **Large Form** *(Level 5)* — Change size to Large as a Bonus Action for 10 minutes: Advantage on Strength checks, Speed +10 ft. Once per Long Rest.
 
 ## Half-Elf
