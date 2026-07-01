@@ -6,6 +6,7 @@ Your Subclass is chosen at **Level 3** and defines how your Bardic Inspiration w
 - [College of Glamour](Subclass-Bard-College-of-Glamour) — Beguiling Magic, Mantle of Inspiration, Mantle of Majesty
 - [College of Lore](Subclass-Bard-College-of-Lore) — Cutting Words, Bonus Proficiencies, Magical Discoveries
 - [College of Moon](Subclass-Bard-College-of-Moon) — Moon's Inspiration, Primal Lore, Blessings of Moonlight
+- [College of Spirits](Subclass-Bard-College-of-Spirits) — Channeler, Spirits from Beyond, Empowered Channeling
 - [College of Swords](Subclass-Bard-College-of-Swords) — Blade Flourish, Fighting Style, Extra Attack
 - [College of Valor](Subclass-Bard-College-of-Valor) — Combat Inspiration, Martial Training, Extra Attack, War Magic
 
@@ -98,5 +99,6 @@ College selection defines the secondary identity:
 - **Glamour** — enchantment and illusion specialist with a Temp HP distribution engine
 - **Lore** — the knowledge Bard; Cutting Words as Reaction debuff, Magical Discoveries brings Secrets early
 - **Moon** — primal-themed; Moon's Inspiration pairs inspiration use with teleportation and healing
+- **Spirits** — channels random spirit effects off Bardic Inspiration, unleashed later as a Magic action; Empowered Channeling adds free damage/healing and an always-prepared Spirit Guardians
 - **Swords** — melee Bard with Blade Flourish maneuvers; Extra Attack at Level 6
 - **Valor** — martial Bard with full weapon and armor access; War Magic swaps attacks for cantrips
