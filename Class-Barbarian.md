@@ -3,6 +3,7 @@
 Your Subclass is chosen at **Level 3** and defines what your Rage draws from.
 
 - [Berserker](Subclass-Barbarian-Berserker) — Frenzy, Mindless Rage, Retaliation
+- [Fractured](Subclass-Barbarian-Fractured) — Face of Rage, Mask of Civility, Brains and Brawn, Cunning and Brutal
 - [Shadow Gnawer](Subclass-Barbarian-Shadow-Gnawer) — Shadow Smoke, Creeping Fog, Consume Darkness
 - [World Tree](Subclass-Barbarian-World-Tree) — Vitality of the Tree, Branches of the Tree, Battering Roots
 - [Zealot](Subclass-Barbarian-Zealot) — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
@@ -105,6 +106,7 @@ Feral Instinct (Initiative Advantage) into Reckless Attack into Brutal Strike is
 
 Subclass choice defines the secondary identity:
 - **Berserker** — damage amplification; Retaliation turns incoming hits into free Reaction attacks, rewarding a tank positioning
+- **Fractured** — dual-state Unarmed Strike specialist; strong Unarmed Strike damage, reach, and crit range while Raging, skill and Bonus Action utility while not
 - **World Tree** — party sustain engine; Vitality of the Tree distributes Temp HP to allies each turn while Raging
 - **Zealot** — divine energy on every Rage hit; Warrior of the Gods provides a healing pool that makes death nearly impossible while Enraged
 - **Shadow Gnawer** — mobility and darkness control; Creeping Fog teleports 30 ft as an action, Consume Darkness heals in dim light or darkness
