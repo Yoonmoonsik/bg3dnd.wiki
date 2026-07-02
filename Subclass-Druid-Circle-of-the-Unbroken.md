@@ -18,7 +18,7 @@ The Circle of the Unbroken is a **Druid subclass** built around the Shillelagh c
 When you cast Shillelagh, you can cause any Melee weapon you are holding to be imbued with nature's power; you can choose for the weapon to retain its normal damage die instead of becoming a d8. In addition, you can use any weapon with which you have proficiency as a Spellcasting Focus for your Druid spells.
 
 **Circle of the Unbroken Spells**
-Your connection to the Unbroken Circle ensures that you always have certain spells prepared.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Ensnaring Strike, Branding Smite, True Strike  
 *Level 5:* Haste  
@@ -26,7 +26,7 @@ Your connection to the Unbroken Circle ensures that you always have certain spel
 *Level 9:* Flame Strike
 
 **Wild Recovery**
-You gain the ability to recover using the wild, bestial magic that courses through you. As a Bonus Action, you can expend a use of your Wild Shape to regain a number of Hit Points equal to 2d6 plus your Druid level. This healing increases by 1d6 when you reach Druid levels 5 (3d6 plus your Druid level) and 10 (4d6 plus your Druid level).
+As a Bonus Action, you can expend a use of your Wild Shape to regain a number of Hit Points equal to 2d6 plus your Druid level. This healing increases by 1d6 when you reach Druid levels 5 (3d6 plus your Druid level) and 10 (4d6 plus your Druid level).
 
 ### Level 6
 

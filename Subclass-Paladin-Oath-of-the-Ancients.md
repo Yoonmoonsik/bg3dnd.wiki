@@ -14,7 +14,7 @@ The Oath of the Ancients is a **Paladin subclass** that channels ancient nature 
 ### Level 3
 
 **Oath of the Ancients Spells**
-Your connection to this divine oath ensures you always have certain spells ready.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Ensnaring Strike, Speak with Animals  
 *Level 5:* Moonbeam, Misty Step  
@@ -27,7 +27,7 @@ As an Action, you can expend one use of your Channel Oath to cause spectral vine
 ### Level 7
 
 **Aura of Warding**
-Ancient magic lies so heavily upon you that it forms an Aura. You and your allies have Resistance to spell damage while in the Aura.
+You and your allies have Resistance to spell damage while in your Aura.
 
 ## Playstyle Notes
 

@@ -2,7 +2,7 @@
 
 ## What Is the College of Spirits?
 
-Bards of the College of Spirits conjure legendary spirits to change the world. But such entities are capricious, and what a Bard summons isn't always entirely under their control. Channeler at Level 3 grants the Guidance cantrip, while Spirits from Beyond turns every use of Bardic Inspiration into a chance to channel one of ten random spirits — each with its own effect — which you then unleash on a target of your choice. Empowered Channeling at Level 6 adds a damage/healing boost to spellcasting and grants an always-prepared *Spirit Guardians*.
+The College of Spirits channels random spirit effects through Bardic Inspiration. Channeler at Level 3 grants the Guidance cantrip, while Spirits from Beyond turns every use of Bardic Inspiration into a chance to channel one of ten random spirits — each with its own effect — which you then unleash on a target of your choice. Empowered Channeling at Level 6 adds a damage/healing boost to spellcasting and grants an always-prepared *Spirit Guardians*.
 
 ## Class Features
 
@@ -20,7 +20,7 @@ Bards of the College of Spirits conjure legendary spirits to change the world. B
 **Guiding Whispers.** You know the *Guidance* cantrip. It has a range of 60 feet when you cast it.
 
 **Spirits from Beyond**
-You can call forth spirits of the dead to empower you and your allies. When you take a Bonus Action to give a creature a Bardic Inspiration die, you can call forth the powers of a random spirit. To determine the spirit you channel, roll the Bardic Inspiration die and refer to the Spirits from Beyond table. The spirit remains channeled until you unleash it or until you finish a Long Rest.
+When you take a Bonus Action to give a creature a Bardic Inspiration die, you can call forth the powers of a random spirit. To determine the spirit you channel, roll the Bardic Inspiration die and refer to the Spirits from Beyond table. The spirit remains channeled until you unleash it or until you finish a Long Rest.
 
 **Controlled Channeling.** As a Bonus Action, you can expend a use of your Bardic Inspiration and channel a specific spirit. When you do so, choose the spirit from the Spirits from Beyond table rather than rolling. The chosen spirit's corresponding number must be less than or equal to the highest number on your Bardic Inspiration die; for example, if your Bardic Inspiration die is a d8, you can choose to channel any spirit up to (and including) the Shade.
 
@@ -44,7 +44,7 @@ You can call forth spirits of the dead to empower you and your allies. When you 
 ### Level 6
 
 **Empowered Channeling**
-Your ability to channel spirits improves. You gain the following benefits.
+You gain the following benefits.
 
 **Power from Beyond.** Once per turn, when you cast a Bard spell with a spell slot that deals damage or restores Hit Points, roll 1d6. Add the number rolled to one of the spell's damage rolls or to the total Hit Points it restores.
 

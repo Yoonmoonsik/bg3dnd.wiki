@@ -1,6 +1,6 @@
 ## What Is the Death Domain?
 
-The Death Domain is a **Cleric subclass** dedicated to the power and inevitability of death — not undeath, but the final journey itself. At Level 3, Reaper extends Necromancy cantrips to two targets simultaneously, and Touch of Death deals extra Necrotic damage to a nearby creature when one of your spells kills. Inescapable Destruction at Level 6 makes your Necrotic damage bypass resistance entirely.
+The Death Domain is a **Cleric subclass** built around Necrotic damage. At Level 3, Reaper extends Necromancy cantrips to two targets simultaneously, and Touch of Death deals extra Necrotic damage to a nearby creature when one of your spells kills. Inescapable Destruction at Level 6 makes your Necrotic damage bypass resistance entirely.
 
 ## Class Features
 
@@ -14,7 +14,7 @@ The Death Domain is a **Cleric subclass** dedicated to the power and inevitabili
 ### Level 3
 
 **Death Domain Spells**
-Your connection to this divine domain ensures you always have certain spells ready.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* False Life, Ray of Sickness  
 *Level 5:* Blindness/Deafness, Ray of Enfeeblement  
@@ -30,7 +30,7 @@ When you kill a creature with a spell or Channel Divinity option, you can cause 
 ### Level 6
 
 **Inescapable Destruction**
-Your ability to channel the power of death makes Necrotic damage more potent. Necrotic damage dealt by your spells and Channel Divinity options ignores resistance to Necrotic damage.
+Necrotic damage dealt by your spells and Channel Divinity options ignores resistance to Necrotic damage.
 
 ## Playstyle Notes
 

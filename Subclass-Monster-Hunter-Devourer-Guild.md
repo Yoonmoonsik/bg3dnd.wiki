@@ -17,17 +17,17 @@ The Devourer Guild is a **Monster Hunter subclass** built around the practice of
 ### Level 3
 
 **Transmuting Metabolism**
-You gain the ability to consume the remains of monsters, allowing your body to undergo powerful and terrifying mutations. You can benefit from consumed portions a number of times equal to 1 plus your Intelligence modifier (minimum of 1). After finishing a Long Rest, you regain the ability to consume portions. You can benefit from multiple portions simultaneously, but you can't gain the same mutation more than once at the same time.
+You can consume the remains of monsters to gain temporary mutations. You can benefit from consumed portions a number of times equal to 1 plus your Intelligence modifier (minimum of 1). After finishing a Long Rest, you regain the ability to consume portions. You can benefit from multiple portions simultaneously, but you can't gain the same mutation more than once at the same time.
 
 ### Level 7
 
 **Synchronized Response**
-Your ingestion of monsters heightens your understanding of them and their behaviour. You gain this additional effect when you consume a monster portion: For 1 minute, when you make an attack as part of a Reaction, you deal an extra 1d6 damage.
+You gain this additional effect when you consume a monster portion: For 1 minute, when you make an attack as part of a Reaction, you deal an extra 1d6 damage.
 
 ### Level 10
 
 **Gnawing Hunger**
-Your hunger for your enemy allows you to partake of its essence during battle. When you deal damage to a creature with a melee attack using a weapon, you gain 6 Temporary Hit Points.
+When you deal damage to a creature with a melee attack using a weapon, you gain 6 Temporary Hit Points.
 
 ## Playstyle Notes
 

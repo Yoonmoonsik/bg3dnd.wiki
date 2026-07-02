@@ -56,7 +56,7 @@ When you reach 6th and 10th level in this class, the number of magic items you c
 
 ### Level 3
 
-You choose an **Subclass** that defines your area of invention. See [Subclasses](#artificer-specialists) below.
+You choose a **Subclass** that defines your area of invention. See [Subclasses](#artificer-specialists) below.
 
 ### Level 6
 
@@ -78,7 +78,7 @@ Your Replicate Magic Item now allows you to create up to four magic items per Lo
 ### Level 11
 
 **Spell-Storing Item**
-Your growing mastery over infusions and arcane craftsmanship deepens your well of magical power. You gain one additional spell slot of 1st, 2nd, and 3rd level each. These extra spell slots reflect the increased efficiency and stability with which you channel magic through your creations.
+You gain one additional spell slot of 1st, 2nd, and 3rd level each.
 
 ## Playstyle Notes
 

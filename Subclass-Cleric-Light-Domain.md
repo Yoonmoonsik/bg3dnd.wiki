@@ -1,6 +1,6 @@
 ## What Is the Light Domain?
 
-The Light Domain is a **Cleric subclass** built around radiant power, sacred fire, and the divine light that burns away darkness — and everything standing in it. The spell list includes Fireball, Wall of Fire, Flame Strike, and Destructive Wave alongside its unique Channel Divinity and a reaction system — **Warding Flare** — that scales directly with your Wisdom modifier.
+The Light Domain is a **Cleric subclass** built around Radiant and Fire damage. The spell list includes Fireball, Wall of Fire, Flame Strike, and Destructive Wave alongside its unique Channel Divinity and a reaction system — **Warding Flare** — that scales directly with your Wisdom modifier.
 
 The 5.5e rework gives the Light Domain a fixed Warding Flare scaling system that rewards Wisdom investment, a Channel Divinity that pushes undead and damages them simultaneously, and a progression that turns the Cleric into a legitimate damage dealer without sacrificing the class's identity.
 
@@ -33,7 +33,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ### Warding Flare
 
-A **reaction interrupt** that fires when a creature you can see within 30 feet attacks you or an ally. When triggered, you impose **Disadvantage** on that attack roll — the attacker is momentarily blinded by a burst of divine radiance.
+A **reaction interrupt** that fires when a creature you can see within 30 feet attacks you or an ally. When triggered, you impose **Disadvantage** on that attack roll.
 
 **Warding Flare charges scale with Wisdom:**
 
@@ -53,13 +53,12 @@ The higher your Wisdom, the more attacks you can negate per rest. At 20 Wisdom, 
 
 ### Radiance of the Dawn — Channel Divinity
 
-Your Channel Divinity option at Level 3. Radiance of the Dawn is both a **Turn Undead effect and an area damage spell** in one action:
+Your Channel Divinity option at Level 3. As a Magic action, you emit a flash of light in a 30-foot Emanation:
 
-- Dispels magical darkness in a 30-foot radius
-- Deals **2d10 + Cleric Level** radiant damage to all undead in range
-- Undead must make a Constitution saving throw or be turned
+- Dispels magical darkness (such as the *Darkness* spell) in the area
+- Each creature of your choice in the area makes a Constitution saving throw, taking **2d10 + Cleric Level** Radiant damage on a failure or half as much on a success
 
-> *Unlike base Turn Undead, Radiance of the Dawn always deals damage — even if the undead pass their save. You never waste the action.*
+> *Radiance of the Dawn always deals at least half damage — the action is never wasted.*
 
 ## Level 6 Features
 

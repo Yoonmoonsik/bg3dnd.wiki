@@ -24,7 +24,7 @@ Immediately after you cast a Smite Spell, you can expend one use of your Channel
 - **Marid's Surge** *(Water)* — Cold/water-based elemental effect
 
 **Genie Spells**
-When you reach the Paladin levels specified, the magic of the genie ensures you always have specific spells prepared:
+The following spells are always prepared and don't count against your prepared spell limit:
 
 *Level 3:* Chromatic Orb, Thunderous Smite  
 *Level 5:* Mirror Image, Phantasmal Force  

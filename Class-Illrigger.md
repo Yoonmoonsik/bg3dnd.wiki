@@ -4,11 +4,11 @@
 
 Your Subclass is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.
 
-- [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin) — Spellblade, Axiomatic Seals, War Magic
-- [Hellspeaker](Subclass-Illrigger-Hellspeaker) — Words, Charm, Moloch's Authority
-- [Painkiller](Subclass-Illrigger-Painkiller) — Precision, Devastation, Dispater's Strategy
-- [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight) — Blood, Sacrifice, Sutekh's Power
-- [Shadowmaster](Subclass-Illrigger-Shadowmaster) — Stealth, Assassination, Shadow Mark
+- [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin) — Spellblade, Hellish Versatility, Axiomatic Seals, Submit
+- [Hellspeaker](Subclass-Illrigger-Hellspeaker) — Charm Enemy, Honey-Sweet Blades, Incontrovertible
+- [Painkiller](Subclass-Illrigger-Painkiller) — Devastator, Grand Strategist, You Die on My Command!
+- [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight) — Exsanguinate, Embolden Allies, Bloodstroke
+- [Shadowmaster](Subclass-Illrigger-Shadowmaster) — Marked for Death, Strike from the Dark, Umbral Killer
 
 ## Core Illrigger Traits
 
@@ -26,7 +26,7 @@ Your Subclass is chosen at **Level 3** and defines your Illrigger's approach to 
 ### Level 1
 
 **Baleful Interdict**
-You gain the ability to censure creatures with the power of Hell. Once on your turn, you can place a magical seal on a creature within 30 feet of you. You can either place this seal when you hit that target with a weapon attack (no action required), or you can use a bonus action to place this seal on a target you can see within range. This seal lasts until burned. A creature with one or more of your seals is referred to as an interdicted creature.
+Once on your turn, you can place a magical seal on a creature within 30 feet of you. You can either place this seal when you hit that target with a weapon attack (no action required), or you can use a bonus action to place this seal on a target you can see within range. This seal lasts until burned. A creature with one or more of your seals is referred to as an interdicted creature.
 
 You can place only a limited number of seals before resting, and you regain all expended seals when you finish a short or long rest. You can have a maximum of three seals at 1st level, four seals at 3rd level, and five seals at 7th level.
 
@@ -63,12 +63,12 @@ You can strengthen your allies at the cost of yourself—or drain your enemy's l
 ### Level 10
 
 **Blood Price**
-You can strengthen your defenses at the cost of your vitality. Whenever you fail a saving throw, you can spend one of your Hit Dice, rolling it and adding the number rolled to the result of the save.
+Whenever you fail a saving throw, you can spend one of your Hit Dice, rolling it and adding the number rolled to the result of the save.
 
 ### Level 11
 
 **Terrorizing Force**
-Your attacks are empowered with devastating might. When you hit with a weapon attack, you deal an extra 1d8 damage of the chosen type.
+When you hit with a weapon attack, you deal an extra 1d8 damage of the chosen type.
 
 Choose one damage type: Cold, Fire, Necrotic, or Poison.
 

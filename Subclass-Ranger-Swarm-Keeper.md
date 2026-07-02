@@ -15,14 +15,14 @@ The Swarm Keeper is a **Ranger subclass** built around a magical swarm of creatu
 ### Level 3
 
 **Gathered Swarm**
-A swarm of nature spirits has bonded itself to you and can assist you in battle. Whenever you hit a creature with an attack roll, you can invoke the swarm in one of the following ways (choose each time):
+A swarm of nature spirits assists you in battle. Whenever you hit a creature with an attack roll, you can invoke the swarm in one of the following ways (choose each time):
 
 - The target must succeed on a Strength saving throw against your spell save DC or be moved by the swarm up to 15 feet horizontally in a direction of your choice.
 - The swarm deals 1d6 extra Piercing damage to the target, and the target must succeed on a Strength saving throw or be knocked Prone.
 - The swarm moves you up to 5 feet horizontally in a direction of your choice. This movement doesn't provoke Opportunity Attacks.
 
 **Swarm Keeper Spells**
-Your connection to the swarm ensures you always have certain spells prepared.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Faerie Fire  
 *Level 5:* Web  

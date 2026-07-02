@@ -17,10 +17,10 @@ The College of Swords is a **Bard subclass** that trades the usual Bard support 
 You gain proficiency with Medium Armor, Daggers, Sickles, Shortswords, and Scimitars.
 
 **Fighting Style**
-Choose one Fighting Style to define your combat approach.
+Choose one Fighting Style.
 
 **Blade Flourish**
-You learn to conduct impressive displays of skill with your weapons. When you take the Attack action on your turn, your walking speed increases by 10 feet until the end of the turn, and if a weapon attack that you make as part of this action hits a creature, you can use one of the following Blade Flourish options of your choice. You can use each Blade Flourish option only once per turn.
+When you take the Attack action on your turn, your walking speed increases by 10 feet until the end of the turn, and if a weapon attack that you make as part of this action hits a creature, you can use one of the following Blade Flourish options of your choice. You can use each Blade Flourish option only once per turn.
 
 - **Defensive Flourish.** You can expend one use of your Bardic Inspiration to cause the weapon to deal extra damage to the target you hit. The damage equals the number you roll on the Bardic Inspiration die. You also add the number rolled to your AC until the start of your next turn.
 - **Mobile Flourish.** You can expend one use of your Bardic Inspiration to cause the weapon to deal extra damage to the target you hit. The damage equals the number you roll on the Bardic Inspiration die. You can also push the target up to 5 feet plus a number of feet equal to the number you rolled. You can then move up to your walking speed toward the target without provoking Opportunity Attacks.

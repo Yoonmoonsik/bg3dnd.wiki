@@ -6,7 +6,7 @@ Your Subclass is chosen at **Level 3** and defines everything about your Warlock
 - [Celestial Patron](Subclass-Warlock-Celestial-Patron) — Sacred flame, Healing light, Radiant power
 - [Fiend Patron](Subclass-Warlock-Fiend-Patron) — Dark One's Blessing, Hellish power, Fire and darkness
 - [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron) — Eldritch Hex, Entropic Ward, Thought Shield
-- [Hexblade Patron](Subclass-Warlock-Hexblade-Patron) — Shadow pact, Cursed blade, Void Manifest
+- [Hexblade Patron](Subclass-Warlock-Hexblade-Patron) — Hexblade Manifest, Mark Effects, Armor of Hexes
 - [Undead Patron](Subclass-Warlock-Undead-Patron) — Form of Dread, Grave Touched, Necrotic Husk
 
 ## Core Warlock Traits

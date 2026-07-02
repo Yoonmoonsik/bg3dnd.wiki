@@ -23,10 +23,8 @@ This rework gives the Life Domain two new passives — **Disciple of Life** and 
 
 The Life Domain is unique among Domains in that it grants Domain spells **from Level 1**, not Level 3:
 
-- **Bless** — Always prepared from the moment you choose this Domain
-- **Cure Wounds** — Always prepared from the moment you choose this Domain
-
-Most Domains give you spells at Level 3. The Life Domain gives you Bless and Cure Wounds from Level 1, before you even have a Channel Divinity.
+- **Bless** — Always prepared from Level 1
+- **Cure Wounds** — Always prepared from Level 1
 
 ## Level 3 Features
 
@@ -52,8 +50,6 @@ Conditions: HealDoneGreaterThan(0) and (IsSpell() or IsCantrip())
 ```
 
 When you cast a healing spell, Disciple of Life adds bonus healing on top of the base amount. The bonus scales with spell level — higher slots return more.
-
-Disciple of Life adds bonus healing on top of every spell and cantrip heal cast. Higher spell slots return more bonus healing, making dedicated healing slots more efficient.
 
 ### Preserve Life — Channel Divinity
 
@@ -88,9 +84,9 @@ Blessed Healer returns HP to you whenever you restore HP to another creature wit
 
 The Life Domain is a **dedicated healer** that makes every healing action return more value than any other Cleric subclass. Your core loop:
 
-1. **Bless** from Level 1 — the single best buff in the game, always prepared
-2. **Preserve Life** — when multiple allies are Bloodied, distribute the healing pool strategically across targets
-3. **Disciple of Life** — every healing spell returns bonus HP automatically; never think about it, just benefit
-4. **Blessed Healer** — stay alive by keeping others alive; the more you heal, the longer you last
-5. **Revivify** at Level 5 — always prepared, always available; no ally needs to stay dead
+1. **Bless** from Level 1 — a strong party buff, always prepared
+2. **Preserve Life** — when multiple allies are Bloodied, distribute the healing pool across targets
+3. **Disciple of Life** — every healing spell returns bonus HP automatically
+4. **Blessed Healer** — healing others also heals you
+5. **Revivify** at Level 5 — always prepared
 6. **Greater Restoration + Mass Cure Wounds** at Level 9 — your entire Domain spell list frees up prepared slots for damage and control

@@ -1,6 +1,6 @@
 ## What Is the Way of the Open Hand?
 
-The Way of the Open Hand is the **control Monk subclass**. Where other traditions add elements, weapons, or healing, the Open Hand adds **consequences** to every unarmed strike. Flurry of Blows becomes a toolkit — knock prone, push away, or strip reactions — and everything else in the subclass builds on that foundation.
+The Way of the Open Hand is the **control Monk subclass**. Flurry of Blows becomes a toolkit — knock prone, push away, or strip reactions — and everything else in the subclass builds on that foundation.
 
 This rework gives the Open Hand three distinct Flurry variants at Level 3, a Wisdom-scaling heal at Level 6, and at Level 11 a passive that makes Step of the Wind free.
 
@@ -23,12 +23,12 @@ When you use **Flurry of Blows**, each hit can apply one of three effects. You c
 **Knock** — `OpenHandTechnique_Knock`
 The target must make a **Dexterity saving throw** against your Ki save DC. On failure: knocked **Prone**.
 
-> *Prone targets are attacked with Advantage from melee. A Rogue's Sneak Attack. A Fighter's Great Weapon. A Paladin's Divine Smite. You don't set up the kill — you set up whoever does it best.*
+> *Prone targets are attacked with Advantage from melee — a strong setup for a Rogue's Sneak Attack, a Fighter's heavy weapon, or a Paladin's Smite.*
 
 **Push** — `OpenHandTechnique_Push`
 The target must make a **Strength saving throw** against your Ki save DC. On failure: pushed back with `Force(5, EntityForward, Neutral)` — 5 meters directly away from you.
 
-> *Push creates distance, breaks grapples, removes enemies from advantage positions, and sends targets off ledges. The terrain does the rest.*
+> *Push creates distance, breaks grapples, removes enemies from advantage positions, and can send targets off ledges.*
 
 **No Reactions** — `OpenHandTechnique_NoReactions`
 The target is inflicted with `OPEN_HAND_NO_REACTIONS` — they **cannot use reactions** until the start of your next turn.

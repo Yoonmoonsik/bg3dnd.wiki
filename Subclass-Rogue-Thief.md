@@ -1,6 +1,6 @@
 ## What Is the Thief?
 
-The Thief is the **simplest and most action-efficient Rogue subclass** — it multiplies Bonus Action options. Fast Hands at Level 3 adds Throw as a Bonus Action and enables using items, picking locks, and searching as Bonus Actions (in addition to the normal Cunning Action options). Second-Story Work grants a Climb Speed equal to your Speed. Supreme Sneak at Level 9 provides Advantage on Stealth checks when you Dash and allows using the Stealth action as a Bonus Action.
+The Thief is the **simplest and most action-efficient Rogue subclass** — it multiplies Bonus Action options. Fast Hands at Level 3 adds Throw as a Bonus Action and enables using items, picking locks, and searching as Bonus Actions (in addition to the normal Cunning Action options). Second-Story Work grants a Climb Speed equal to your Speed. Supreme Sneak at Level 9 provides Advantage on Stealth checks when you move no more than half your Speed and allows taking the Hide action as a Bonus Action.
 
 ## Class Features
 
@@ -17,7 +17,7 @@ The Thief is the **simplest and most action-efficient Rogue subclass** — it mu
 You can use your Cunning Action to make a Dexterity (Sleight of Hand) check, use your thieves' tools to pick a lock or disarm a trap, or take the Use an Object action. Additionally, you can use **Throw** as a Bonus Action.
 
 **Second-Story Work**
-You've developed a particular skill at climbing. You gain a Climb Speed equal to your Speed.
+You gain a Climb Speed equal to your Speed.
 
 ### Level 9
 

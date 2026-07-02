@@ -30,7 +30,7 @@ Each attunement has been given completely new visual effects in the VFX update c
 | **Lightning** | Lightning | Yellow-white arc sparks, electric discharge |
 | **Thunder** | Thunder | Purple-grey shockwave pulses, concussive rings |
 
-> *The attunement is permanent once chosen. Your entire subclass identity flows from this decision. A Fire Monk and a Lightning Monk play very differently in terms of which enemies they're effective against.*
+> *The attunement is permanent once chosen. A Fire Monk and a Lightning Monk differ mainly in which enemy resistances they run into.*
 
 Each attunement adds the corresponding damage type to your unarmed strikes — synergizing with **Ki-Empowered Strikes** (which ignores Bludgeoning resistance) to create a character that bypasses multiple resistance categories simultaneously.
 

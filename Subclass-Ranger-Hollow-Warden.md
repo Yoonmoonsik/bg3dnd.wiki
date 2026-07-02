@@ -2,7 +2,7 @@
 
 ## What Is the Hollow Warden?
 
-The Hollow Warden is a **Ranger subclass** that draws power from ancient eldritch horrors of the wild. Wrath of the Wild at Level 3 allows you to expend a Favored Enemy use to transform into a ghastly form — sprouting unnatural growths like bloody antlers or putrid fangs — for 1 minute. Hungering Might at Level 7 adds Wisdom modifier to Constitution saves and triggers a Hungering Might status when you take damage while Blooded in Wrath form. Rot and Violence at Level 11 adds Wisdom modifier damage to weapon attacks against Frightened targets and spreads a Menacing Aura on applying Frightened.
+The Hollow Warden is a **transformation Ranger subclass**. Wrath of the Wild at Level 3 allows you to expend a Favored Enemy use to transform into a ghastly form — sprouting unnatural growths like bloody antlers or putrid fangs — for 1 minute. Hungering Might at Level 7 adds Wisdom modifier to Constitution saves and triggers a Hungering Might status when you take damage while Blooded in Wrath form. Rot and Violence at Level 11 adds Wisdom modifier damage to weapon attacks against Frightened targets and spreads a Menacing Aura on applying Frightened.
 
 ## Class Features
 
@@ -17,14 +17,14 @@ The Hollow Warden is a **Ranger subclass** that draws power from ancient eldritc
 ### Level 3
 
 **Hollow Warden Spells**
-Your pact with eldritch powers ensures you always have certain spells prepared.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Wrathful Smite  
 *Level 5:* Find Steed  
 *Level 9:* Spirit Guardians
 
 **Wrath of the Wild**
-You draw power from the strange and ancient horrors of the land, causing you to sprout unnatural growths, such as bloody antlers or putrid fangs, or causing your shadow to lengthen or twist around you. As a Bonus Action, you can expend a use of Favored Enemy to transform into a ghastly form, gaining eldritch benefits for 1 minute or until you have the Incapacitated condition, die, or end the transformation (no action required).
+As a Bonus Action, you can expend a use of Favored Enemy to transform into a ghastly form, gaining eldritch benefits for 1 minute or until you have the Incapacitated condition, die, or end the transformation (no action required).
 
 ### Level 7
 
@@ -34,7 +34,7 @@ You gain a bonus to Constitution saving throws equal to your Wisdom modifier (mi
 ### Level 11
 
 **Rot and Violence**
-Your dedication to wild eldritch beings alters you further. When transformed using Wrath of the Wild, you gain the following additional benefits:
+When transformed using Wrath of the Wild, you gain the following additional benefits:
 - Your weapon attacks deal bonus damage equal to your Wisdom modifier against Frightened targets.
 - When a creature becomes Frightened, you radiate a Menacing Aura.
 

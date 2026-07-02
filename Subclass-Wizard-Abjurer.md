@@ -15,7 +15,7 @@ The Abjurer is a **Wizard subclass** specialized in protection magic. Arcane War
 ### Level 3
 
 **Arcane Ward**
-You can weave magic around yourself for protection. When you cast an Abjuration spell with a spell slot, you can simultaneously use a strand of the spell's magic to create a magical ward on yourself that lasts until you finish a Long Rest. The ward has a Hit Point maximum equal to twice your Wizard level plus your Intelligence modifier.
+When you cast an Abjuration spell with a spell slot, you can simultaneously use a strand of the spell's magic to create a magical ward on yourself that lasts until you finish a Long Rest. The ward has a Hit Point maximum equal to twice your Wizard level plus your Intelligence modifier.
 
 Whenever you take damage, the ward takes the damage instead. Your resistances and vulnerabilities apply before reducing the ward's Hit Points. If the damage reduces the ward to 0 Hit Points, you take any remaining damage.
 

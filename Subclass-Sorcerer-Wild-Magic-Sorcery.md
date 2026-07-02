@@ -15,22 +15,22 @@ The Wild Magic Sorcery is a **Sorcerer subclass** where casting spells risks tri
 ### Level 3
 
 **Wild Magic Surge**
-Your spellcasting can unleash surges of untamed magic. Once per turn, you can roll 1d20 immediately after you cast a Sorcerer spell with a spell slot. If you roll a 20, roll on the Wild Magic Surge table to create a magical effect.
+Once per turn, you can roll 1d20 immediately after you cast a Sorcerer spell with a spell slot. If you roll a 20, roll on the Wild Magic Surge table to create a magical effect.
 
 *Additionally: if you have the Tides of Chaos feature active when you cast a spell, the Wild Magic Surge check becomes automatic and the Tides of Chaos recharges.*
 
 **Tides of Chaos**
-You can manipulate chaos itself to give yourself Advantage on one D20 Test before you roll the d20. Once you do so, you must cast a Sorcerer spell with a spell slot or finish a Long Rest before you can use this feature again.
+You can give yourself Advantage on one D20 Test before you roll the d20. Once you do so, you must cast a Sorcerer spell with a spell slot or finish a Long Rest before you can use this feature again.
 
 ### Level 6
 
 **Bend Luck**
-You have the ability to twist fate using your wild magic. When another creature you can see makes an attack roll, an ability check, or a saving throw, you can use your Reaction and spend 2 Sorcery Points to roll 1d4 and apply the number rolled as a bonus or penalty (your choice) to the creature's roll.
+When another creature you can see makes an attack roll, an ability check, or a saving throw, you can use your Reaction and spend 2 Sorcery Points to roll 1d4 and apply the number rolled as a bonus or penalty (your choice) to the creature's roll.
 
 ### Level 11
 
 **Controlled Chaos**
-You gain a modicum of control over the surges of your wild magic. Whenever you roll on the Wild Magic Surge table, you can roll twice and use either number.
+Whenever you roll on the Wild Magic Surge table, you can roll twice and use either number.
 
 ## Playstyle Notes
 

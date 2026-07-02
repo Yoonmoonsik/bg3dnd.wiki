@@ -2,9 +2,9 @@
 
 ## What Is the Architect of Ruin?
 
-The Architect of Ruin is an **Illrigger subclass** that marries infernal seal mechanics with arcane spellcasting. Where other Illrigger covenants operate through brute force or deception, the Architect of Ruin **designs destruction systematically** — layering Abjuration and Evocation spells on top of Baleful Interdict to control the battlefield before dismantling it.
+The Architect of Ruin is an **Illrigger subclass** that combines seal mechanics with arcane spellcasting — layering Abjuration and Evocation spells on top of Baleful Interdict.
 
-At Level 3, **Spellblade** grants access to a limited arcane spell list and spell slots, functioning like an Illrigger variant of an Eldritch Knight. At Level 7, **War Magic** replaces the standard Extra Attack, allowing you to cast a spell and then strike as a bonus action. **Axiomatic Seals** imbues your seals with structured magical force. At Level 11, **Submit** punishes targets who resist your infernal authority.
+At Level 3, **Spellblade** grants access to a limited arcane spell list and spell slots, functioning like an Illrigger variant of an Eldritch Knight. At Level 7, **Hellish Versatility** lets you cast a cantrip in place of an Extra Attack attack, and **Axiomatic Seals** adds your Charisma modifier to seal damage. At Level 11, **Submit** burns seals to impose Disadvantage on saves against your spells.
 
 ## Class Features
 
@@ -13,7 +13,7 @@ At Level 3, **Spellblade** grants access to a limited arcane spell list and spel
 | LEVEL | FEATURE |
 |---|---|
 | 3 | Spellblade, Spellcasting |
-| 7 | Hellish Versatility, Axiomatic Seals, War Magic |
+| 7 | Hellish Versatility, Axiomatic Seals |
 | 11 | Submit |
 
 ## Level 3 Features
@@ -41,33 +41,29 @@ As an Architect of Ruin, your Intelligence fuels your spellcasting. You prepare 
 
 ## Level 7 Features
 
-### War Magic
-
-At Level 7, your Extra Attack is replaced by **War Magic**: when you take the Attack action and cast a spell, you can make one weapon attack as a Bonus Action.
-
-This fundamentally changes your action structure — instead of attacking twice, you cast a spell and then strike once, combining arcane output with martial pressure in a single turn.
-
 ### Hellish Versatility
 
-You can fluidly transition between casting and melee in ways other Illriggers cannot. Hellish Versatility reduces the action cost overhead of mixing spells and weapon attacks during your infernal authority.
+Once on each of your turns, you can cast one of your Illrigger cantrips in place of one of the attacks granted by your Extra Attack feature.
+
+This blends casting into the Attack action — one weapon attack plus one cantrip per turn without giving up the attack sequence.
 
 ### Axiomatic Seals
 
-Your Baleful Interdict seals gain structured magical force. Interdicted creatures are more susceptible to the magical effects you impose — Axiomatic Seals amplifies the interaction between your spells and your seal mechanics.
+When you burn one or more seals to deal damage to a creature, you can activate this boon (no action required) to add your **Charisma modifier** (minimum of 1) to **each seal's damage roll**.
 
 ## Level 11 Features
 
 ### Submit
 
-**Submit** activates when an Interdicted creature resists your power — punishing defiance with additional magical force and further reinforcing the seal's authority.
+When you cast an Illrigger spell you know, you can burn **two seals** on an Interdicted creature (no action required) to impose **Disadvantage on its saving throw** against the spell. Submit is a toggle that requires at least 2 seals available.
 
 ## Playstyle Summary
 
-The Architect of Ruin is a **spell-and-seal hybrid** that uses magic to extend the reach of its infernal judgment across the battlefield.
+The Architect of Ruin is a **spell-and-seal hybrid**.
 
 **Your combat identity:**
 1. **Baleful Interdict** — mark targets; your spells and seals reinforce each other
 2. **Spellblade** at Level 3 — Abjuration spells for defense, Evocation spells for damage; always-prepared spells provide reliable options
-3. **War Magic** at Level 7 — cast and strike in the same turn; your action economy shifts from double-strike to spell-plus-hit
-4. **Axiomatic Seals** — seals amplify magical targeting against Interdicted creatures
-5. **Submit** at Level 11 — punishes enemies who attempt to resist your authority
+3. **Hellish Versatility** at Level 7 — one weapon attack plus one cantrip per Attack action
+4. **Axiomatic Seals** — burned seals each deal +Charisma modifier damage
+5. **Submit** at Level 11 — burn two seals to impose Disadvantage on a save against your spell; pair with your strongest save-or-suck cast

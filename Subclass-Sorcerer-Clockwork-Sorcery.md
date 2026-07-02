@@ -2,7 +2,7 @@
 
 ## What Is the Clockwork Sorcery?
 
-The Clockwork Sorcery is a **Sorcerer subclass** attuned to Mechanus — the plane of absolute order. Clockwork Spells at Level 3 provides an always-prepared list of protective and restorative spells. Restore Balance lets you use a Reaction to cancel Advantage or Disadvantage on any d20 roll within 60 feet. Bastion of Law at Level 6 lets you spend Sorcery Points to create a damage-absorbing ward on any creature — a layered shield measured in d8s.
+The Clockwork Sorcery is a **support-oriented Sorcerer subclass**. Clockwork Spells at Level 3 provides an always-prepared list of protective and restorative spells. Restore Balance lets you use a Reaction to cancel Advantage or Disadvantage on any d20 roll within 60 feet. Bastion of Law at Level 6 lets you spend Sorcery Points to create a damage-absorbing ward on any creature — a layered shield measured in d8s.
 
 ## Class Features
 
@@ -24,14 +24,14 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 *Level 9:* Greater Restoration
 
 **Restore Balance**
-Your connection to the plane of absolute order allows you to equalize chaotic moments. When a creature you can see within 60 feet of yourself is about to roll a d20 with Advantage or Disadvantage, you can take a Reaction to prevent the roll from being affected by Advantage and Disadvantage.
+When a creature you can see within 60 feet of yourself is about to roll a d20 with Advantage or Disadvantage, you can take a Reaction to prevent the roll from being affected by Advantage and Disadvantage.
 
 *Uses per Short Rest equal your Charisma modifier (minimum 1).*
 
 ### Level 6
 
 **Bastion of Law**
-You can tap into the grand equation of existence to imbue a creature with a shimmering shield of order. As a Magic action, you can expend 1 to 5 Sorcery Points to create a magical ward around yourself or another creature you can see within 30 feet of yourself. The ward is represented by a number of d8s equal to the number of Sorcery Points spent to create it. When the warded creature takes damage, it can expend a number of those dice, roll them, and reduce the damage taken by the total rolled on those dice.
+As a Magic action, you can expend 1 to 5 Sorcery Points to create a magical ward around yourself or another creature you can see within 30 feet of yourself. The ward is represented by a number of d8s equal to the number of Sorcery Points spent to create it. When the warded creature takes damage, it can expend a number of those dice, roll them, and reduce the damage taken by the total rolled on those dice.
 
 *Example: spending 5 Sorcery Points creates a 5d8 ward (average 22.5 damage reduction). The ward dice are consumed as damage is taken.*
 

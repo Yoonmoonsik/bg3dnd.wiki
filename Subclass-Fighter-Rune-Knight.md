@@ -32,7 +32,7 @@ As a Bonus Action, you gain giant-like power for 1 minute. You become Large, hav
 ### Level 7
 
 **Runic Shield**
-You learn to invoke your rune magic to protect your allies. When another creature you can see within 60 feet of you is hit by an attack roll, you can use your Reaction to force the attacker to reroll the d20 and use the new roll.
+When another creature you can see within 60 feet of you is hit by an attack roll, you can use your Reaction to force the attacker to reroll the d20 and use the new roll.
 
 ### Level 10
 

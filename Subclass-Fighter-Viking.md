@@ -2,7 +2,7 @@
 
 ## What Is the Viking?
 
-The Viking is a **Fighter subclass** built around northern resilience, momentum, and the mastery of axes, swords, and spears. Seaborne at Level 3 grants Advantage on Strength and Dexterity saves against being moved, pushed, or knocked prone. Viking Weapon Mastery adds Proficiency Bonus to damage rolls with Battleaxe, Longsword, or Spear when you have Mastery with those weapons. Savage Charge at Level 7 adds a Bonus Action Dash after a single melee attack hit. Call of the Northlands at Level 10 grants Cold Resistance and Advantage against Dragons, Giants, and Large-or-bigger creatures.
+The Viking is a **Fighter subclass** built around mobility and mastery of axes, swords, and spears. Seaborne at Level 3 grants Advantage on Strength and Dexterity saves against being moved, pushed, or knocked prone. Viking Weapon Mastery adds Proficiency Bonus to damage rolls with Battleaxe, Longsword, or Spear when you have Mastery with those weapons. Savage Charge at Level 7 adds a Bonus Action Dash after a single melee attack hit. Call of the Northlands at Level 10 grants Cold Resistance and Advantage against Dragons, Giants, and Large-or-bigger creatures.
 
 ## Class Features
 
@@ -17,7 +17,7 @@ The Viking is a **Fighter subclass** built around northern resilience, momentum,
 ### Level 3
 
 **Seaborne**
-You are used to being aboard rocking ships and other vehicles. You have Advantage on all Strength and Dexterity saving throws and checks to avoid being pushed, having the Prone condition, or otherwise being moved against your will.
+You have Advantage on all Strength and Dexterity saving throws and checks to avoid being pushed, having the Prone condition, or otherwise being moved against your will.
 
 **Viking Weapon Mastery**
 If you have Weapon Mastery with a Battleaxe, Longsword, or Spear, you can add your Proficiency Bonus to a damage roll with that weapon.
@@ -30,7 +30,7 @@ As an Attack action, make a single melee attack. If the attack hits, you can use
 ### Level 10
 
 **Call of the Northlands**
-You are accustomed to the harsh conditions and vicious monsters of the Northlands. You have Resistance to Cold damage. You have Advantage on attack rolls against Dragons, Giants, and Large or bigger creatures.
+You have Resistance to Cold damage. You have Advantage on attack rolls against Dragons, Giants, and Large or bigger creatures.
 
 ## Playstyle Notes
 

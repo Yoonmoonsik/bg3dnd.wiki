@@ -2,7 +2,7 @@
 
 ## What Is the World Tree?
 
-The World Tree is a **Barbarian subclass** that channels the life force of Yggdrasil into Rage. Vitality of the Tree grants Temporary HP on Rage activation and distributes more to nearby allies each turn, Branches of the Tree lets you yank creatures toward you with a Reaction, and Battering Roots extends your reach by 10 feet and adds Push or Topple mastery to every Heavy or Versatile melee attack.
+The World Tree is a **Barbarian subclass** built around Temporary HP support and forced movement. Vitality of the Tree grants Temporary HP on Rage activation and distributes more to nearby allies each turn, Branches of the Tree lets you yank creatures toward you with a Reaction, and Battering Roots extends your reach by 10 feet and adds Push or Topple mastery to every Heavy or Versatile melee attack.
 
 ## Class Features
 
@@ -17,7 +17,7 @@ The World Tree is a **Barbarian subclass** that channels the life force of Yggdr
 ### Level 3
 
 **Vitality of the Tree**
-Your Rage taps into the life force of the World Tree. You gain the following benefits.
+You gain the following benefits.
 
 **Vitality Surge.** When you activate your Rage, you gain a number of Temporary Hit Points equal to your Barbarian level.
 
@@ -31,7 +31,7 @@ While your Rage is active, you can use your Reaction to lash out with spectral b
 ### Level 10
 
 **Battering Roots**
-During your turn, your reach is 10 feet greater with any Melee weapon that has the Heavy or Versatile property, as tendrils of the World Tree extend from you. When you hit with such a weapon on your turn, you can activate the Push or Topple mastery property in addition to a different mastery property you're using with that weapon.
+During your turn, your reach is 10 feet greater with any Melee weapon that has the Heavy or Versatile property. When you hit with such a weapon on your turn, you can activate the Push or Topple mastery property in addition to a different mastery property you're using with that weapon.
 
 ## Playstyle Notes
 

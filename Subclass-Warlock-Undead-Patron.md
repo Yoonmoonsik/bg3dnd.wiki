@@ -2,9 +2,7 @@
 
 ## What Is the Undead Patron?
 
-The Undead Patron is a **Warlock subclass** built around a pact with an ancient undead entity — a lich, a vampire, or another being that has transcended mortality. These patrons share their profane knowledge of death, fear, and necrotic power with those who serve their will among the living.
-
-From Level 3, the Undead Patron Warlock projects Frightened conditions, ignores necrotic Resistance, and at Level 10 becomes immune to necrotic damage entirely.
+The Undead Patron is a **fear and Necrotic damage Warlock subclass**. From Level 3, the Undead Patron Warlock projects Frightened conditions, ignores necrotic Resistance, and at Level 10 becomes immune to necrotic damage entirely.
 
 This is a **full progression subclass** with features at Levels 3, 6, and 10, and an expanding spell list across all odd levels through Level 9.
 
@@ -27,7 +25,7 @@ This is a **full progression subclass** with features at Levels 3, 6, and 10, an
 
 Form of Dread grants two distinct benefits that work together:
 
-**Fearless Form** — You have full **Immunity to the Frightened condition**. Whatever your patron might project outward, it cannot touch you inward.
+**Fearless Form** — You have full **Immunity to the Frightened condition**.
 
 **Frightful Avatar** — Once per turn, when you hit a creature with an attack roll, you can force it to make a **Wisdom saving throw** against your Spell Save DC.
 - **Failure:** The target has the **Frightened** condition until the end of your next turn.

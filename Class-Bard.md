@@ -39,14 +39,13 @@ Your Subclass is chosen at **Level 3** and defines how your Bardic Inspiration w
 ### Level 1
 
 **Bardic Inspiration**
-You can supernaturally inspire others through words, music, or dance. As a Bonus Action, you can inspire one creature within 60 feet of yourself (not yourself). That creature gains one Bardic Inspiration die, a d6.
+As a Bonus Action, you can inspire one creature within 60 feet of yourself (not yourself). That creature gains one Bardic Inspiration die, a d6.
 
 A creature can have only one Bardic Inspiration die at a time. Once within the next hour when the creature fails a D20 Test, it can roll the Bardic Inspiration die and add the number rolled to the d20, potentially turning the failure into a success. A Bardic Inspiration die is expended when it's rolled.
 
 You can confer a Bardic Inspiration die a number of times equal to your Charisma modifier (minimum once), and you regain all expended uses when you finish a Long Rest.
 
 **Spellcasting**
-You have learned to untangle and reshape the fabric of reality in harmony with your wishes and music. Your spells are part of your vast repertoire, magic that you can tune to different situations.
 
 - **Cantrips:** 2 cantrips known at Level 1
 - **Spell List:** Bard spell list (Charisma-based)
@@ -78,12 +77,12 @@ Your Bardic Inspiration die increases to a d8.
 ### Level 7
 
 **Countercharm**
-You can use musical notes or words of power to disrupt mind-influencing effects. If you or a creature within 30 feet of you fails a saving throw against an effect that applies the Charmed or Frightened condition, you can take a Reaction to cause the save to be rerolled, and the new roll has Advantage.
+If you or a creature within 30 feet of you fails a saving throw against an effect that applies the Charmed or Frightened condition, you can take a Reaction to cause the save to be rerolled, and the new roll has Advantage.
 
 ### Level 10
 
 **Magical Secrets**
-You've learned secrets from various magical traditions. Whenever you reach a Bard level and the number of prepared spells increases, you can choose any of your new prepared spells from the Bard, Cleric, Druid, and Wizard spell lists, and the chosen spells count as Bard spells for you. In addition, whenever you replace a prepared spell for this class, you can replace it with a spell from those lists.
+Whenever you reach a Bard level and the number of prepared spells increases, you can choose any of your new prepared spells from the Bard, Cleric, Druid, and Wizard spell lists, and the chosen spells count as Bard spells for you. In addition, whenever you replace a prepared spell for this class, you can replace it with a spell from those lists.
 
 **Bardic Inspiration (d10)**
 Your Bardic Inspiration die increases to a d10.

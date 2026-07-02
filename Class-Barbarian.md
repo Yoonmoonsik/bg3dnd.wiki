@@ -37,7 +37,7 @@ Your Subclass is chosen at **Level 3** and defines what your Rage draws from.
 ### Level 1
 
 **Rage**
-In battle, you fight with primal ferocity. As a Bonus Action, you can enter a Rage that lasts for 1 minute. While raging, you gain the following benefits:
+As a Bonus Action, you can enter a Rage that lasts for 1 minute. While raging, you gain the following benefits:
 
 - Advantage on Strength checks and saves
 - Bonus damage on Strength-based weapon attacks (+2 at Level 1, increasing with level)
@@ -55,17 +55,17 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 ### Level 2
 
 **Danger Sense**
-You gain an uncanny sense of when things nearby aren't as they should be, giving you an edge when you dodge away. You have Advantage on Dexterity saving throws, unless you are Incapacitated.
+You have Advantage on Dexterity saving throws, unless you are Incapacitated.
 
 **Reckless Attack**
-You can throw aside all concern for defense to attack with fierce desperation. When you make your first attack roll on your turn, you can decide to attack recklessly. Doing so gives you Advantage on attack rolls using Strength until the start of your next turn, but attack rolls against you have Advantage during that time.
+When you make your first attack roll on your turn, you can decide to attack recklessly. Doing so gives you Advantage on attack rolls using Strength until the start of your next turn, but attack rolls against you have Advantage during that time.
 
 ### Level 3
 
 **Primal Knowledge**
 You gain proficiency in another skill of your choice from the skill list available to Barbarians at level 1.
 
-In addition, while your Rage is active, you can channel primal power when you attempt certain tasks; whenever you make an ability check using one of the following skills, you can make it as a Strength check even if it normally uses a different ability: Acrobatics, Intimidation, Perception, Stealth, or Survival. When you use this ability, your Strength represents primal power coursing through you, honing your agility, bearing, and senses.
+In addition, while your Rage is active, you can channel primal power when you attempt certain tasks; whenever you make an ability check using one of the following skills, you can make it as a Strength check even if it normally uses a different ability: Acrobatics, Intimidation, Perception, Stealth, or Survival.
 
 **Subclass**
 Choose a subclass. See **Subclasses** below.
@@ -81,7 +81,7 @@ Your speed increases by 10 feet while you aren't wearing Heavy Armor.
 ### Level 7
 
 **Feral Instinct**
-Your instincts are so honed that you have Advantage on Initiative rolls.
+You have Advantage on Initiative rolls.
 
 **Instinctive Pounce**
 As part of the Bonus Action you take to enter your Rage, you can move up to half your Speed.

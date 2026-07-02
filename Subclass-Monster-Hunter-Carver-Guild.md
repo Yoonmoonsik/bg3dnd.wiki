@@ -2,7 +2,7 @@
 
 ## What Is the Carver Guild?
 
-The Carver Guild is a **Monster Hunter subclass** representing the oldest tradition of monster hunting — proper armor, direct combat, and the willingness to stand between a settlement and whatever is trying to eat it. Carvers are heavy-armored frontline hunters who use a devastating Reaction attack to punish every melee hit they land, grow immune to fear at Level 7, and at Level 10 can Frighten enemies with every Reaction strike.
+The Carver Guild is a **Monster Hunter subclass** of heavy-armored frontline hunters who use a devastating Reaction attack to punish every melee hit they land, grow immune to fear at Level 7, and at Level 10 can Frighten enemies with every Reaction strike.
 
 ## Class Features
 
@@ -20,7 +20,7 @@ The Carver Guild is a **Monster Hunter subclass** representing the oldest tradit
 You gain training with Heavy armor.
 
 **Close Quarters**
-Your skill in close combat enables you to inflict crushing blows while keeping your opponent off balance. When you hit a creature with an attack roll using a Melee weapon, you can take a Reaction to deal an extra 2d6 damage of the same type dealt by the weapon. That creature has Disadvantage on its next attack roll before the start of your next turn.
+When you hit a creature with an attack roll using a Melee weapon, you can take a Reaction to deal an extra 2d6 damage of the same type dealt by the weapon. That creature has Disadvantage on its next attack roll before the start of your next turn.
 
 ### Level 7
 
@@ -30,7 +30,7 @@ You are immune to the Frightened condition.
 ### Level 10
 
 **Terrorize the Terrors**
-Your reputation has become such that monsters preying on the fearful have come to fear you. When you hit a creature with an attack as part of a Reaction, you can force the creature to make a Wisdom saving throw or have the Frightened condition until the end of your next turn. The DC for the saving throw equals 8 plus your Intelligence modifier and your Proficiency Bonus.
+When you hit a creature with an attack as part of a Reaction, you can force the creature to make a Wisdom saving throw or have the Frightened condition until the end of your next turn. The DC for the saving throw equals 8 plus your Intelligence modifier and your Proficiency Bonus.
 
 ## Playstyle Notes
 

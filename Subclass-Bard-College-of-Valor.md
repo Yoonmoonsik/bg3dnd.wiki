@@ -17,7 +17,7 @@ The College of Valor is a **Bard subclass** that turns the Bard into a martial s
 You gain proficiency with Medium Armor, Shields, and Martial Weapons.
 
 **Combat Inspiration**
-You can use your Bardic Inspiration to inspire others in battle. A creature that has a Bardic Inspiration die from you can use it in one of the following ways:
+A creature that has a Bardic Inspiration die from you can use it in one of the following ways:
 
 - **Defense.** Immediately after the creature is hit by an attack roll, the creature can expend the Bardic Inspiration die and add the number rolled to its AC against that attack, potentially causing it to miss.
 - **Offense.** Immediately before the creature makes an attack roll or a damage roll, the creature can expend the Bardic Inspiration die and add the number rolled to that roll.

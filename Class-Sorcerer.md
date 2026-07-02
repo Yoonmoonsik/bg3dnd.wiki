@@ -37,7 +37,7 @@ Your Subclass is chosen at **Level 3** and defines the magical heritage that sha
 ### Level 1
 
 **Innate Sorcery**
-As a Bonus Action, you tap into the well of magic within yourself. For 1 minute, the spell save DC of your Sorcerer spells increases by 1, and you have Advantage on the attack rolls of Sorcerer spells you cast.
+As a Bonus Action, you can activate Innate Sorcery. For 1 minute, the spell save DC of your Sorcerer spells increases by 1, and you have Advantage on the attack rolls of Sorcerer spells you cast.
 
 You can use this feature twice, and you regain all expended uses of it when you finish a Long Rest.
 
@@ -47,7 +47,7 @@ You cast spells using Charisma as your spellcasting ability. You know a fixed nu
 ### Level 2
 
 **Font of Magic**
-You tap into your inner reserve of mystical power. You have Sorcery Points equal to your Sorcerer level. You can use Sorcery Points to create spell slots, and you can convert spell slots into Sorcery Points.
+You have Sorcery Points equal to your Sorcerer level. You can use Sorcery Points to create spell slots, and you can convert spell slots into Sorcery Points.
 
 *Creating a spell slot costs: 2 Points (Lv1), 3 (Lv2), 5 (Lv3). Converting a spell slot gives: 1 Point (Lv1), 2 (Lv2), 3 (Lv3).*
 
@@ -68,7 +68,7 @@ You gain two Metamagic options. You gain additional options as you level.
 ### Level 3
 
 **Subclass**
-At Level 3, you choose a Subclass — the source of the innate magic that runs through you. Your Origin defines your bonus spell list, passive features, and identity. See **Subclasses** below.
+At Level 3, you choose a Subclass, which defines your bonus spell list and passive features. See **Subclasses** below.
 
 ### Level 5
 

@@ -20,10 +20,10 @@ The Winter Walker is a **Ranger subclass** built around Cold damage identity and
 Biting Cold. Damage from your weapon attacks, Ranger spells, and Ranger features ignores Resistance to Cold damage. You also gain Resistance to Cold damage yourself.
 
 **Hunter's Rime**
-Ice rimes you and your prey, protecting you and hindering them. When you cast Hunter's Mark, you gain Temporary Hit Points equal to 1d10 plus your Ranger level.
+When you cast Hunter's Mark, you gain Temporary Hit Points equal to 1d10 plus your Ranger level.
 
 **Winter Walker Spells**
-Your affinity for winter ensures you always have certain spells prepared.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Ice Knife  
 *Level 5:* Hold Person  
@@ -32,7 +32,7 @@ Your affinity for winter ensures you always have certain spells prepared.
 ### Level 7
 
 **Fortifying Soul**
-Your experience surviving harrowing environments allows you to bolster your allies in addition to yourself. As a Magic action, choose a number of creatures you can see equal to your Wisdom modifier (minimum of one). Each chosen creature regains Hit Points equal to 1d10 plus your Ranger level and has Advantage on saving throws to avoid or end the Frightened condition for 1 hour.
+As a Magic action, choose a number of creatures you can see equal to your Wisdom modifier (minimum of one). Each chosen creature regains Hit Points equal to 1d10 plus your Ranger level and has Advantage on saving throws to avoid or end the Frightened condition for 1 hour.
 
 ### Level 11
 

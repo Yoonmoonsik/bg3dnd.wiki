@@ -34,15 +34,15 @@ Choose 2 Arcane Shot options when you gain this feature, and choose 2 more at Le
 ### Level 7
 
 **Magic Arrow**
-You gain the ability to infuse arrows with magic. Whenever you fire a nonmagical arrow from a shortbow or longbow, you can make it magical for the purpose of overcoming Resistance and Immunity to nonmagical damage.
+Whenever you fire a nonmagical arrow from a shortbow or longbow, you can make it magical for the purpose of overcoming Resistance and Immunity to nonmagical damage.
 
 **Curving Shot**
-You learn how to direct an errant arrow toward a new target. When you make an attack roll with a magic arrow and miss, you can use a Bonus Action to reroll the attack roll against a different target within 60 feet of the original target.
+When you make an attack roll with a magic arrow and miss, you can use a Bonus Action to reroll the attack roll against a different target within 60 feet of the original target.
 
 ### Level 10
 
 **Ever-Ready Shot**
-Your magical archery is available whenever combat starts. If you roll Initiative and have no uses of Arcane Shot remaining, you regain 1 use of it.
+If you roll Initiative and have no uses of Arcane Shot remaining, you regain 1 use of it.
 
 ## Playstyle Notes
 

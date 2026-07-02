@@ -1,6 +1,6 @@
 ## What Is the Swashbuckler?
 
-The Swashbuckler is a **Rogue subclass** built around Charisma, solo combat, and theatrical fighting style. Fancy Footwork at Level 3 prevents Opportunity Attacks from creatures you've attacked on the same turn. Rakish Audacity removes the Sneak Attack's ally adjacency requirement — you deal Sneak Attack whenever you're in one-on-one combat. Panache at Level 9 lets you use Charisma to charm or taunt enemies.
+The Swashbuckler is a **Rogue subclass** built around Charisma and solo melee combat. Fancy Footwork at Level 3 prevents Opportunity Attacks from creatures you've attacked on the same turn. Rakish Audacity removes the Sneak Attack's ally adjacency requirement — you deal Sneak Attack whenever you're in one-on-one combat. Panache at Level 9 lets you use Charisma to charm or taunt enemies.
 
 ## Class Features
 
@@ -14,17 +14,17 @@ The Swashbuckler is a **Rogue subclass** built around Charisma, solo combat, and
 ### Level 3
 
 **Fancy Footwork**
-When you choose this subclass at Level 3, you learn how to land a strike and then slip away without reprisal. During your turn, if you make a melee attack against a creature, that creature can't make Opportunity Attacks against you for the rest of your turn.
+During your turn, if you make a melee attack against a creature, that creature can't make Opportunity Attacks against you for the rest of your turn.
 
 **Rakish Audacity**
-Your confidence propels you into battle. You can add your Charisma modifier to your Initiative rolls.
+You can add your Charisma modifier to your Initiative rolls.
 
 In addition, you don't need Advantage on your attack roll to use Sneak Attack against a creature if you are within 5 feet of it, no other creatures are within 5 feet of you, and you don't have Disadvantage on the attack roll. All the other rules for Sneak Attack still apply to you.
 
 ### Level 9
 
 **Panache**
-Your charm becomes extraordinarily beguiling. As an Action, you can make a Charisma (Persuasion) check contested by a creature's Wisdom (Insight) check. The creature must be able to hear you, and the two of you must share a language.
+As an Action, you can make a Charisma (Persuasion) check contested by a creature's Wisdom (Insight) check. The creature must be able to hear you, and the two of you must share a language.
 
 If you succeed on the check and the creature is hostile to you, it has Disadvantage on attack rolls against targets other than you, and it can't make Opportunity Attacks against targets other than you. This effect lasts for 1 minute, until one of your companions attacks the target or affects it with a spell, or until you and the target are more than 60 feet apart.
 

@@ -14,7 +14,7 @@ The Tempest Domain is a **Cleric subclass** that channels storm power into both 
 ### Level 3
 
 **Tempest Domain Spells**
-Your connection to this divine domain ensures you always have certain spells ready.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Thunderwave, Fog Cloud  
 *Level 5:* Shatter, Gust of Wind  
@@ -25,7 +25,7 @@ Your connection to this divine domain ensures you always have certain spells rea
 You gain proficiency with Martial Weapons and Heavy Armor.
 
 **Wrath of the Storm**
-You can thunderously rebuke attackers. When a creature within 5 feet of you that you can see hits you with an attack roll, you can take a Reaction to cause the creature to make a Dexterity saving throw. On a failed save, the creature takes 2d8 Lightning or Thunder damage (your choice); on a successful save, it takes half as much damage.
+When a creature within 5 feet of you that you can see hits you with an attack roll, you can take a Reaction to cause the creature to make a Dexterity saving throw. On a failed save, the creature takes 2d8 Lightning or Thunder damage (your choice); on a successful save, it takes half as much damage.
 
 You can use this feature a number of times equal to your Wisdom modifier (minimum once), and you regain all expended uses when you finish a Long Rest.
 
@@ -39,7 +39,7 @@ When you deal Lightning damage to a Large or smaller creature, you can push it u
 
 ## Playstyle Notes
 
-The Tempest Domain is the **storm-damage martial** Cleric. Heavy Armor and Martial Weapons at Level 3 make the Tempest Cleric as durable as a Fighter in melee while retaining full Cleric spellcasting. Wrath of the Storm punishes any melee attack on you — firing as a free Reaction (up to Wisdom mod times per Long Rest), it deals 2d8 Lightning or Thunder on failed Dex save.
+The Tempest Domain is the **storm-damage martial** Cleric. Heavy Armor and Martial Weapons at Level 3 make the Tempest Cleric as durable as a Fighter in melee while retaining full Cleric spellcasting. Wrath of the Storm punishes melee attacks on you — as a Reaction (up to Wisdom modifier times per Long Rest), it deals 2d8 Lightning or Thunder on a failed Dexterity save.
 
 Destructive Wrath pairs perfectly with *Shatter* (3d8 Thunder in a 10-foot sphere) or *Call Lightning* (3d10 Lightning per bolt) — maximizing the damage dice without extra spell slots. Thunderbolt Strike at Level 6 adds 10-foot forced movement to every Lightning damage instance, enabling repeated repositioning that complements *Call Lightning*'s sustained bolt attacks.
 

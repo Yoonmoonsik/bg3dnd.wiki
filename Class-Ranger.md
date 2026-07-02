@@ -47,7 +47,7 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 ### Level 2
 
 **Deft Explorer**
-You have developed the skills of a seasoned explorer. You gain Expertise in one of your skill proficiencies, and you learn two languages of your choice.
+You gain Expertise in one of your skill proficiencies, and you learn two languages of your choice.
 
 **Spellcasting**
 You have learned to cast spells using Wisdom as your spellcasting ability. You prepare a number of Ranger spells equal to half your Ranger level (rounded down) + your Wisdom modifier.
@@ -70,7 +70,7 @@ You gain Expertise in another one of your skill proficiencies.
 ### Level 10
 
 **Tireless**
-Primal forces now help fuel you on your journeys. As a Magic action, you can give yourself a number of Temporary Hit Points equal to 1d8 plus your Wisdom modifier (minimum of 1). You can use this action a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
+As a Magic action, you can give yourself a number of Temporary Hit Points equal to 1d8 plus your Wisdom modifier (minimum of 1). You can use this action a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
 
 ## Playstyle Notes
 

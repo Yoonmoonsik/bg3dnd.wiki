@@ -14,7 +14,7 @@ The Oath of Devotion is the **archetypal Paladin subclass** — the lawful good 
 ### Level 3
 
 **Oath of Devotion Spells**
-Your connection to this divine oath ensures you always have certain spells ready.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Protection from Evil and Good, Shield of Faith  
 *Level 5:* Aid, Zone of Truth  
@@ -29,7 +29,7 @@ You can end this effect early as a Bonus Action. The effect ends if you sheathe 
 ### Level 7
 
 **Aura of Devotion**
-You radiate a Aura of devotion. You and allies within your Aura are immune to the Charmed condition.
+You and allies within your Aura are immune to the Charmed condition.
 
 ## Playstyle Notes
 

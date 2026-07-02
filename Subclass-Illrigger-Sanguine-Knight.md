@@ -2,7 +2,7 @@
 
 ## What Is the Sanguine Knight?
 
-The Sanguine Knight is an **Illrigger subclass** built around Sutekh's blessing. Where other Illriggers draw power from curses, fear, or authority, the Sanguine Knight draws power from HP expenditure and recovery — dealing damage to restore health, transferring HP to allies, and growing more durable as the fight extends.
+The Sanguine Knight is an **Illrigger subclass** built around blood magic as party support — converting burned seals into ally Temporary Hit Points, mass-healing as a Bonus Action, and punishing enemies that strike your protected allies.
 
 ## Class Features
 
@@ -18,47 +18,41 @@ The Sanguine Knight is an **Illrigger subclass** built around Sutekh's blessing.
 
 ### Sutekh's Blessing
 
-Whenever you deal damage that **reduces a creature below half its maximum hit points** for the first time, you gain **temporary HP** equal to your Charisma modifier + your Illrigger level.
-
-Sutekh's Blessing fires once per creature per fight when they drop below half HP. At higher levels, Charisma modifier + Illrigger level can reach 15–17 temporary HP per proc. Against multiple enemies, the passive accumulates across the encounter.
+You gain proficiency in the **Religion** skill.
 
 ### Exsanguinate
 
-When you hit an **Interdicted creature**, you can drain their vitality — dealing extra **necrotic damage** and **healing yourself** for half the amount. Once per turn.
+Whenever you **burn one or more seals** on a creature, you can choose an ally you can see within 30 feet of you. That ally gains **Temporary Hit Points equal to the number rolled on one Seal damage die**.
 
-Exsanguinate is a sustain engine. Every turn, one hit against the Interdicted target deals bonus necrotic damage and heals for half. Combined with Sutekh's Blessing, the Sanguine Knight generates healing from the act of attacking — making sustained fights favorable rather than costly.
+Exsanguinate makes every seal burn do double duty: damage to the target, Temporary HP to an ally. It also sets up Bloodstroke at Level 11.
 
 ### Embolden Allies
 
-As a **Bonus Action**, you can sacrifice **HP equal to your level** to grant one ally **temporary HP equal to twice the amount sacrificed**.
+As a Bonus Action, you restore a total number of **Hit Points equal to five times your Illrigger level**, divided however you choose between yourself and other creatures within 30 feet of you.
 
-Embolden Allies is a 2:1 exchange: you lose HP equal to your level, the ally gains double as TempHP. Exsanguinate partially offsets the self-damage, making the trade roughly neutral in a sustained fight.
+At Level 11 that is a 55-HP pool per use, distributed freely — a strong Bonus Action heal for a non-caster subclass.
 
 ## Level 7 Features
 
 ### Blood for Blood
 
-When you are hit by an attack, you can use your **Reaction** to mark the attacker with your **Interdict** and immediately make one **weapon attack** against them.
+Whenever an **ally takes damage from an Interdicted creature**, that creature takes **Necrotic damage equal to your Proficiency Bonus**.
 
-Blood for Blood applies the Interdict reactively — an enemy's attack triggers the mark instead of requiring your action. The immediate weapon attack can also proc Exsanguinate, generating sustain on the same trigger.
+Blood for Blood makes your marked target pay for every attack it lands on your party — no action or Reaction required.
 
 ## Level 11 Features
 
 ### Bloodstroke
 
-When you **reduce a creature to 0 HP**, you erupt in infernal energy — every creature within 15 feet must make a **Constitution saving throw** or take **necrotic damage** equal to your level + Charisma modifier, and be **Stunned** until the end of their next turn.
-
-Bloodstroke converts a kill into an area-of-effect stun. Every creature within 15 feet either takes necrotic damage and is Stunned, or succeeds the save and takes half. A Stunned creature loses its turn — effective for disabling clustered enemies after a kill.
+When an ally who has **Temporary Hit Points from your Exsanguinate feature** is hit by a **melee attack**, the attacker takes **11 Necrotic damage**.
 
 ## Playstyle Summary
 
-The Sanguine Knight is a **self-sustaining frontliner** that becomes progressively more durable and more dangerous as the fight extends.
+The Sanguine Knight is a **support frontliner** whose seals protect the party as much as they hurt the enemy.
 
 **Your combat identity:**
-1. **Baleful Interdict** — mark the primary target; Exsanguinate keys off it every turn
-2. **Exsanguinate** — drain HP from the Interdicted target and heal yourself on every hit
-3. **Sutekh's Blessing** — passive temp HP whenever you crack a target below half health
-4. **Embolden Allies** — spend your own HP to give allies double; Exsanguinate offsets the cost
-5. **Blood for Blood** at Level 7 — take a hit, automatically apply Interdict and counter-attack
-6. **Bloodstroke** at Level 11 — kill a target and stun everything within 15 feet of the corpse
-
+1. **Baleful Interdict** — mark the enemy that threatens your allies most; Blood for Blood punishes it automatically
+2. **Exsanguinate** — every seal burn also grants an ally Temporary HP
+3. **Embolden Allies** — a 5×level HP pool as a Bonus Action, split freely
+4. **Blood for Blood** at Level 7 — the marked target takes Proficiency Bonus Necrotic damage every time it damages an ally
+5. **Bloodstroke** at Level 11 — enemies that melee your Exsanguinate-protected allies take 11 Necrotic per hit

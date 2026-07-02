@@ -14,7 +14,7 @@ The Oath of Vengeance is a **Paladin subclass** built around relentless single-t
 ### Level 3
 
 **Oath of Vengeance Spells**
-Your connection to this divine oath ensures you always have certain spells ready.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Bane, Hunter's Mark  
 *Level 5:* Hold Person, Misty Step  

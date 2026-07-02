@@ -1,6 +1,6 @@
 ## What Is the Oathbreaker?
 
-The Oathbreaker is a **Paladin subclass** for Paladins who have abandoned their sacred oath and fallen to dark powers. It is necromantic in nature, replacing the protective Paladin auras with offensive ones. Control Undead at Level 3 uses Channel Oath to take control of undead creatures. Dreadful Aspect uses Channel Oath to Frighten nearby enemies. Aura of Hate at Level 7 adds Charisma modifier to damage rolls for yourself, nearby undead, and nearby fiends.
+The Oathbreaker is a **necromantic Paladin subclass** that replaces the protective Paladin auras with offensive ones. Control Undead at Level 3 uses Channel Oath to take control of undead creatures. Dreadful Aspect uses Channel Oath to Frighten nearby enemies. Aura of Hate at Level 7 adds Charisma modifier to damage rolls for yourself, nearby undead, and nearby fiends.
 
 ## Class Features
 
@@ -14,7 +14,7 @@ The Oathbreaker is a **Paladin subclass** for Paladins who have abandoned their 
 ### Level 3
 
 **Oathbreaker Spells**
-Your corruption ensures you always have certain spells ready.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Hellish Rebuke, Inflict Wounds  
 *Level 5:* Crown of Madness, Darkness  

@@ -2,7 +2,7 @@
 
 ## What Is the Celestial Patron?
 
-The Celestial Patron is a **Warlock subclass** built around a pact with a powerful being from the Upper Planes — a solar, a ki-rin, a unicorn, or another radiant entity. Where other Warlocks wield darkness, necrotic energy, or eldritch horror, the Celestial Patron Warlock channels **healing light and radiant power**.
+The Celestial Patron is a **Warlock subclass** built around **healing and Radiant damage**.
 
 This is the only Warlock subclass in the mod with a dedicated healing resource: **Healing Light** — a pool of charges that scales with your Warlock level and lets you heal allies or yourself as a Bonus Action. At Level 6, **Radiant Soul** adds your Charisma modifier to radiant damage. At Level 10, **Celestial Resilience** applies a protective status to allies around you once per Short Rest.
 
@@ -91,7 +91,7 @@ The Celestial Patron is a **radiant support Warlock** that brings healing and pr
 1. **Healing Light** — every Short Rest you have a pool of Bonus Action heals; use them when allies drop, not preemptively
 2. **Sacred Flame + Guiding Bolt** — always prepared radiant damage options boosted by Radiant Soul at Level 6
 3. **Eldritch Blast** — your primary damage cantrip, enhanced by Invocations as normal
-4. **Revivify** — always prepared from Level 5; no ally needs to stay down
+4. **Revivify** — always prepared from Level 5
 5. **Celestial Resilience** — pre-combat buff to your whole party, once per Short Rest
 6. **Greater Restoration** — always prepared at Level 9; the most powerful condition-cleanse in the game
 

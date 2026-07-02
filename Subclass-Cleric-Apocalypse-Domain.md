@@ -2,7 +2,7 @@
 
 ## What Is the Apocalypse Domain?
 
-The Apocalypse Domain is an **offense-focused Cleric subclass**. Where other Domains give Clerics tools to support, control, or protect, the Apocalypse Domain focuses on damage and lockdown — your spell list emphasizes destruction, your Channel Divinity immobilizes enemies, and your Level 6 feature triggers a chain reaction on kills.
+The Apocalypse Domain is an **offense-focused Cleric subclass** built on damage and lockdown — its spell list emphasizes damaging effects, its Channel Divinity immobilizes enemies, and its Level 6 feature triggers a chain reaction on kills.
 
 This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 9, and an expanded spell list focused on damaging and debilitating effects.
 
@@ -35,7 +35,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ### Visions of Annihilation
 
-A new action resource — `VisionsOfAnnihilation` — that replenishes on rest. This resource powers your Channel Divinity and other Apocalypse features, representing the overwhelming psychic weight of the end you've witnessed.
+A new action resource — `VisionsOfAnnihilation` — that replenishes on rest. This resource powers your Channel Divinity and other Apocalypse features.
 
 ### Doom Song
 
@@ -64,7 +64,7 @@ The Apocalypse Domain is an **offense-oriented Cleric** with a chain-reaction pa
 
 **Your combat identity:**
 1. Open with **Doom Song** — lock down clustered enemies before they can act
-2. Blast with Domain spells — Hunger of Hadar at Level 5 creates a zone of terror and blindness, Fear at the same level pushes enemies into your kill zone
-3. Land the first kill — **All Will Be Dust** fires and the cascade begins
-4. Control the sequence — position yourself so each death triggers the next
-5. At Level 9, drop **Cloudkill** or **Insect Plague** into a locked-down cluster and watch All Will Be Dust chain through the aftermath
+2. Blast with Domain spells — Hunger of Hadar at Level 5 creates a blinding damage zone, Fear at the same level scatters enemies
+3. **All Will Be Dust** fires on the first kill and can chain if the pulse kills again
+4. Position so each death triggers the next
+5. At Level 9, Cloudkill or Insect Plague into a locked-down cluster maximizes the All Will Be Dust chain

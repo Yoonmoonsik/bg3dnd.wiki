@@ -45,14 +45,12 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 Choose one fighting style to define your combat approach.
 
 **Studied Response**
-You have learned the most effective way to slay a monster is to strike its most vulnerable area at the right moment. Too early, and your attack glances away. Too late, and the monster may eviscerate you.
-
 When a creature you can see within 60 feet of you targets you or another creature with a melee or ranged attack, you can take a Reaction before the attack roll to make one attack with a weapon or an Unarmed Strike against that creature.
 
 ### Level 5
 
 **Expert Strike**
-You learn the weaknesses of monsters so that you know exactly where to strike to inflict the most damage. You can add your Intelligence modifier to the attack and damage rolls of your weapons and Unarmed Strikes.
+You can add your Intelligence modifier to the attack and damage rolls of your weapons and Unarmed Strikes.
 
 ### Level 6
 
@@ -62,8 +60,6 @@ Your attack rolls with weapons and Unarmed Strikes score a Critical Hit on a rol
 ### Level 9
 
 **Knowledgeable Defense**
-You can rely on your knowledge to anticipate a monster's actions and muster your best defense.
-
 Whenever a creature forces you to make a saving throw, you can add your Intelligence modifier to that saving throw.
 
 ### Level 11

@@ -15,7 +15,7 @@ The Beast Master is a **Ranger subclass** built around an animal companion. Prim
 ### Level 3
 
 **Primal Companion**
-You magically summon a primal beast, which draws from the magical energy of the Feywild and Shadowfell. The beast is friendly to you and your companions and obeys your commands. Choose its stat block — Beast of the Land, Beast of the Sea, or Beast of the Sky. The beast vanishes if it drops to 0 Hit Points or when you die.
+You magically summon a primal beast. The beast is friendly to you and your companions and obeys your commands. Choose its stat block — Beast of the Land, Beast of the Sea, or Beast of the Sky. The beast vanishes if it drops to 0 Hit Points or when you die.
 
 The beast acts on your turn. On your turn, you can command the beast to take an action (no action required by you). If you don't issue a command, the beast takes the Dodge action. Once you have the Extra Attack feature, you can make one weapon attack yourself when you command the beast to take the Attack action.
 
@@ -24,7 +24,7 @@ You can summon the beast once per Long Rest without expending a spell slot, or b
 ### Level 7
 
 **Exceptional Training**
-The bond with your beast deepens. Your beast companion can now take any action, not just Attack, without requiring a command from you on your turn. The beast's attacks now count as magical for the purpose of overcoming Resistance and Immunity to nonmagical attacks and damage.
+Your beast companion can now take any action, not just Attack, without requiring a command from you on your turn. The beast's attacks now count as magical for the purpose of overcoming Resistance and Immunity to nonmagical attacks and damage.
 
 ### Level 11
 

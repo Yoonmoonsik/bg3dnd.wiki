@@ -15,12 +15,12 @@ The Diviner is a **Wizard subclass** that bends fate using foreknowledge. Porten
 ### Level 3
 
 **Portent**
-Glimpses of the future begin to press in on your awareness. When you finish a Long Rest, roll two d20s and record the numbers rolled. You can replace any attack roll, saving throw, or ability check made by you or a creature that you can see with one of these foretelling rolls. You must choose to do so before the roll, and you can replace a roll in this way only once per turn. Each foretelling roll can be used only once. When you finish a Long Rest, you lose any unused foretelling rolls.
+When you finish a Long Rest, roll two d20s and record the numbers rolled. You can replace any attack roll, saving throw, or ability check made by you or a creature that you can see with one of these foretelling rolls. You must choose to do so before the roll, and you can replace a roll in this way only once per turn. Each foretelling roll can be used only once. When you finish a Long Rest, you lose any unused foretelling rolls.
 
 ### Level 6
 
 **Expert Divination**
-Casting Divination spells comes so easily that it expends only a fraction of your spellcasting efforts. When you cast a Divination spell of Level 2 or higher using a spell slot, you regain one expended spell slot. The slot you regain must be of a level lower than the spell you cast.
+When you cast a Divination spell of Level 2 or higher using a spell slot, you regain one expended spell slot. The slot you regain must be of a level lower than the spell you cast.
 
 ### Level 10
 

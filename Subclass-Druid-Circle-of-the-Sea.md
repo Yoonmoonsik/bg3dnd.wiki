@@ -17,7 +17,7 @@ The Circle of the Sea is a **Druid subclass** that channels ocean storms as a co
 ### Level 3
 
 **Circle of the Sea Spells**
-Your connection to the sea ensures you always have certain spells prepared.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Ray of Frost (cantrip), Fog Cloud, Thunderwave, Gust of Wind, Shatter  
 *Level 5:* Lightning Bolt  

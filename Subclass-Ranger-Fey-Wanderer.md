@@ -17,10 +17,10 @@ The Fey Wanderer is a **Ranger subclass** that channels Feywild magic into weapo
 ### Level 3
 
 **Dreadful Strikes**
-You can augment your weapon strikes with mind-scarring magic drawn from the murky hollows of the Feywild. When you hit a creature with a weapon, you can deal an extra 1d4 Psychic damage to the target, which can take this extra damage only once per turn. The extra damage increases to 1d6 when you reach Ranger Level 11.
+When you hit a creature with a weapon, you can deal an extra 1d4 Psychic damage to the target, which can take this extra damage only once per turn. The extra damage increases to 1d6 when you reach Ranger Level 11.
 
 **Fey Wanderer Spells**
-Your connection to the Feywild ensures you always have certain spells prepared.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Charm Person  
 *Level 5:* Misty Step  
@@ -34,7 +34,7 @@ Whenever you make a Charisma check, you gain a bonus to the check equal to your 
 ### Level 7
 
 **Beguiling Twist**
-The magic of the Feywild guards your mind. You are immune to the Charmed and Frightened conditions.
+You are immune to the Charmed and Frightened conditions.
 
 ### Level 11
 

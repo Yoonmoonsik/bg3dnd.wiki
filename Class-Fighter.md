@@ -42,7 +42,7 @@ Your Subclass is chosen at **Level 3** and defines what approach to combat you'v
 Choose a Fighting Style at Level 1. Options include Archery, Defense, Dueling, Great Weapon Fighting, Protection, Thrown Weapon, Two-Weapon Fighting, and Unarmed Fighting.
 
 **Second Wind**
-You have a limited well of physical and mental stamina that you can draw on. As a Bonus Action, you can use it to regain Hit Points equal to 1d10 plus your Fighter level.
+As a Bonus Action, you can use it to regain Hit Points equal to 1d10 plus your Fighter level.
 
 You can use Second Wind once, regaining the use when you finish a Short or Long Rest.
 
@@ -55,7 +55,7 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 Once per Short Rest, on your turn, you can take one additional action beyond your normal actions for the turn.
 
 **Tactical Mind**
-You have a mind for tactics on and off the battlefield. You can expend a use of your Second Wind to push yourself toward success. You roll 1d10 and add the number rolled to the ability check, potentially turning it into a success.
+You can expend a use of your Second Wind to push yourself toward success. You roll 1d10 and add the number rolled to the ability check, potentially turning it into a success.
 
 ### Level 3
 

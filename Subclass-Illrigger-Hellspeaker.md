@@ -2,7 +2,7 @@
 
 ## What Is the Hellspeaker?
 
-The Hellspeaker is an **Illrigger subclass** built around Moloch's authority. Where other Illriggers deal in curses and steel, the Hellspeaker uses charm and compulsion to control enemies before striking. The Interdict becomes a tool of psychological domination — creatures under it can be Charmed into submission, turned against their allies, or made to serve as unwilling agents.
+The Hellspeaker is an **Illrigger subclass** built around the Charmed condition. Its seals charm the creatures they mark, its attacks against Charmed creatures gain Advantage and upgrade to Critical Hits, and its Level 11 feature weakens Interdicted creatures' mental saving throws.
 
 ## Class Features
 
@@ -18,46 +18,45 @@ The Hellspeaker is an **Illrigger subclass** built around Moloch's authority. Wh
 
 ### Moloch's Blessing
 
-You gain proficiency in **Persuasion** and **Deception**, and can add your Charisma modifier to **Intimidation** checks.
+You gain **Expertise** in **Persuasion** and **Deception** checks.
 
-Three social skills, all fueled by the same stat. Every out-of-combat interaction — negotiation, interrogation, intimidation — benefits from Charisma without splitting investment.
+Both skills are fueled by Charisma — every out-of-combat negotiation, interrogation, or deception benefits without splitting stat investment.
 
 ### Charm Enemy
 
-Force a creature under your **Interdict** to make a **Wisdom saving throw** against your spell save DC. On a failure, they are **Charmed** by you until the Interdict ends or they take damage from your allies.
+When you use your Bonus Action to place a seal on a creature, you can **Charm it for 10 turns**.
 
-Charm Enemy converts the Interdict into a Charm setup. A Charmed creature can't attack you and may redirect aggression toward other enemies. Combined with Honey-Sweet Blades, every attack against the Charmed target also deals bonus psychic damage.
+Charm Enemy converts Baleful Interdict into a Charm setup: the seal you were placing anyway now also neutralizes the target. A Charmed creature can't attack you, and it becomes the ideal target for Honey-Sweet Blades.
 
 ### Honey-Sweet Blades
 
-When you attack a creature **Charmed** by you, you deal extra **psychic damage** equal to your **Charisma modifier**.
+When you make a weapon attack against a **Charmed** creature, you can gain **Advantage** on the attack roll (no action required). If the attack hits, it becomes a **Critical Hit**.
 
-Honey-Sweet Blades rewards the full loop: Interdict → Charm Enemy → attack the Charmed target for bonus psychic damage per hit. Charisma modifier scales this bonus throughout the entire game.
+The full loop: place a seal (Bonus Action) → the target is Charmed → attack it with Advantage → any hit is a guaranteed Critical. This pairs directly with burning seals for damage, since Critical Hits double the seal damage dice as well.
 
 ## Level 7 Features
 
 ### Intransigent
 
-You are **immune to the Charmed condition** and have **advantage on saving throws** against mind-affecting magic.
+You are **immune to the Charmed condition**. When you make a Charisma check, you can expend a seal to treat a d20 roll of 9 or lower as a 10. The same floor applies to your Charisma saving throws.
 
-Intransigent makes the Hellspeaker immune to the same condition it inflicts. Advantage on all mind-affecting saves significantly raises the effective save floor against the most common disabling effects.
+Intransigent makes the Hellspeaker immune to the condition it inflicts, and puts a reliability floor under its Charisma-based checks and saves.
 
 ## Level 11 Features
 
 ### Incontrovertible
 
-Every creature that hears it and fails a **Charisma saving throw** must obey the command as if affected by *Dominate Monster* for **1 minute**.
+**Interdicted creatures have Disadvantage on Wisdom and Charisma saving throws for 2 turns.**
 
-Incontrovertible is an area-of-effect compulsion. Every creature that hears you and fails the save is dominated. In multi-enemy encounters, dominated creatures turn on each other and fight for you for the duration.
+Incontrovertible makes your seals a debuff platform for the whole party: any spellcaster targeting Wisdom or Charisma saves (Hold Person, Fear, Command, Banishment) gets Disadvantage on the marked target for free.
 
 ## Playstyle Summary
 
-The Hellspeaker is a **social-combat hybrid** that wins fights before they fully begin and controls the battlefield through compulsion rather than brute force.
+The Hellspeaker is a **Charm-loop striker** that neutralizes a priority target and then executes it with guaranteed Critical Hits.
 
 **Your combat identity:**
-1. **Baleful Interdict** — mark the most dangerous target; your Interdict sets up everything that follows
-2. **Charm Enemy** — convert the marked target from a threat into a non-threat or temporary asset
-3. **Honey-Sweet Blades** — every hit on a Charmed creature deals extra psychic damage; the Charm does double duty
-4. **Intransigent** at Level 7 — you cannot be Charmed back; the psychological battlefield is entirely yours
-5. **Incontrovertible** at Level 11 — one word ends fights; use it on the first turn against clusters of high-value targets
-
+1. **Baleful Interdict + Charm Enemy** — place a seal as a Bonus Action; the target is Charmed for 10 turns
+2. **Honey-Sweet Blades** — attack the Charmed target with Advantage; hits become Critical Hits
+3. **Burn seals on the Critical** — seal damage dice benefit from the Critical Hit as well
+4. **Intransigent** at Level 7 — you cannot be Charmed back, and your Charisma checks and saves have a floor of 10
+5. **Incontrovertible** at Level 11 — Interdicted creatures take Disadvantage on Wisdom and Charisma saves; coordinate with party casters

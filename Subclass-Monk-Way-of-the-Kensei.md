@@ -2,7 +2,7 @@
 
 ## What Is the Way of the Kensei?
 
-The Way of the Kensei is a **Monk subclass** built around weapon mastery — the philosophy that a chosen weapon, trained to perfection, is as much a part of the monk as any unarmed strike. Where other traditions abandon weapons entirely, the Kensei designates specific weapons as **Kensei weapons** and builds an entire combat identity around them.
+The Way of the Kensei is a **Monk subclass** built around designated **Kensei weapons** — specific weapons that count as Monk weapons and gain subclass-exclusive abilities.
 
 This rework implements the Kensei fully: **Kensei Weapons** at Level 3 with Agile Parry and Kensei's Shot, **Magic Kensei Weapons and Deft Strike** at Level 6, and **Sharpen the Blade** at Level 11 — a Ki-powered weapon enchantment that applies a stacking accuracy and damage bonus to your Kensei weapon for 10 turns.
 
@@ -68,7 +68,7 @@ Effect: DealDamage(MartialArts, weapon damage type)
 
 Spend **1 Ki Point** when you hit to deal **additional damage equal to your Martial Arts die** in your weapon's damage type.
 
-> *Deft Strike is a Ki sink that rewards hit confirmation — you only spend the Ki when the attack lands. At Monk Level 6-10 (d8 Martial Arts), this adds 1d8 of your weapon's damage type on a confirmed hit. Efficient and precise — exactly what the Kensei should be.*
+> *Deft Strike only spends the Ki when the attack lands. At Monk Level 6-10 (d8 Martial Arts), this adds 1d8 of your weapon's damage type on a confirmed hit.*
 
 ## Level 11 Features
 

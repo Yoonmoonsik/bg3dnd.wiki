@@ -15,7 +15,7 @@ The Draconic Sorcery is a **Sorcerer subclass** descended from a draconic bloodl
 ### Level 3
 
 **Draconic Resilience**
-Parts of you are covered by dragon-like scales. While you aren't wearing armor, your base Armor Class equals 10 plus your Dexterity modifier plus your Charisma modifier.
+While you aren't wearing armor, your base Armor Class equals 10 plus your Dexterity modifier plus your Charisma modifier.
 
 Additionally, your Hit Point maximum increases by your Sorcerer level.
 
@@ -32,7 +32,7 @@ Additionally, you can spend 1 Sorcery Point to gain Resistance to the damage typ
 ### Level 11
 
 **Dragon Wings**
-You can channel draconic magic to give yourself flight. As a Bonus Action, you sprout spectral wings on your back that last for 10 minutes or until you retract them (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Once you use this feature, you can't use it again until you finish a Long Rest.
+As a Bonus Action, you sprout spectral wings on your back that last for 10 minutes or until you retract them (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Once you use this feature, you can't use it again until you finish a Long Rest.
 
 ## Playstyle Notes
 

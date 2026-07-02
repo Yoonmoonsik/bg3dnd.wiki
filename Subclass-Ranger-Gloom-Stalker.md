@@ -15,10 +15,10 @@ The Gloom Stalker is a **Ranger subclass** built around ambush, Initiative contr
 ### Level 3
 
 **Dread Ambusher**
-You have mastered the art of creating fearsome ambushes. You gain a bonus to your Initiative rolls equal to your Wisdom modifier. On your first turn of combat, your Speed increases by 15 feet, and if you take the Attack action, you can make one additional weapon attack as part of that action. That additional attack deals an extra 2d6 Psychic damage on a hit.
+You gain a bonus to your Initiative rolls equal to your Wisdom modifier. On your first turn of combat, your Speed increases by 15 feet, and if you take the Attack action, you can make one additional weapon attack as part of that action. That additional attack deals an extra 2d6 Psychic damage on a hit.
 
 **Gloom Stalker Spells**
-Your connection to darkness ensures you always have certain spells prepared.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Disguise Self  
 *Level 5:* Rope Trick  
@@ -31,7 +31,7 @@ Once per turn, when you move into a Heavily or Lightly Obscured area, you gain t
 ### Level 7
 
 **Iron Mind**
-You have honed your ability to resist mind-altering powers. You gain Proficiency in Wisdom saving throws.
+You gain Proficiency in Wisdom saving throws.
 
 ### Level 11
 

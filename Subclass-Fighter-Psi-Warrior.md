@@ -17,7 +17,7 @@ The Psi Warrior is a **Fighter subclass** that channels psionic energy to enhanc
 ### Level 3
 
 **Psionic Power**
-You harbor a wellspring of psionic energy within yourself, represented by your Psionic Energy Dice, which fuel the powers granted by this subclass.
+You have a pool of Psionic Energy Dice, which fuel the powers granted by this subclass.
 
 At Level 3: four d6s. At Level 5: six d8s. At Level 9: eight d8s. At Level 11: eight d10s.
 
@@ -25,17 +25,17 @@ You regain 1 Psionic Energy Die when you finish a Short Rest, and all expended d
 
 You can use these dice for the following features:
 
-**Protective Field.** When you or another creature you can see within 30 feet of you takes damage, you can use your Reaction to expend one Psionic Energy Die, roll it, and reduce the damage taken by the number rolled plus your Intelligence modifier (minimum reduction of 1), as you create a momentary shield of telekinetic force.
+**Protective Field.** When you or another creature you can see within 30 feet of you takes damage, you can use your Reaction to expend one Psionic Energy Die, roll it, and reduce the damage taken by the number rolled plus your Intelligence modifier (minimum reduction of 1).
 
-**Psionic Strike.** You can propel your attacks with psionic force. Once on each of your turns, immediately after you hit a target within 30 feet of you with an attack and deal damage to it, you can expend one Psionic Energy Die, rolling it and dealing Force damage to the target equal to the number rolled plus your Intelligence modifier.
+**Psionic Strike.** Once on each of your turns, immediately after you hit a target within 30 feet of you with an attack and deal damage to it, you can expend one Psionic Energy Die, rolling it and dealing Force damage to the target equal to the number rolled plus your Intelligence modifier.
 
-**Telekinetic Movement.** You can move an object or a creature with your mind. As an Action, you target one loose object that is Large or smaller or one willing creature, other than yourself. If you can see the target and it is within 30 feet of you, you can move it up to 30 feet to an unoccupied space you can see. Alternatively, if it is a Tiny object, you can move it to or from your hand. You can't move the object through other objects.
+**Telekinetic Movement.** As an Action, you target one loose object that is Large or smaller or one willing creature, other than yourself. If you can see the target and it is within 30 feet of you, you can move it up to 30 feet to an unoccupied space you can see. Alternatively, if it is a Tiny object, you can move it to or from your hand. You can't move the object through other objects.
 
 ### Level 7
 
 **Telekinetic Adept**
 
-**Psi-Powered Leap.** As a Bonus Action, you can propel your body with your mind, flying to a position using only 10 feet of movement. Once you use this Bonus Action, you can't do so again until you finish a Short or Long Rest, unless you expend a Psionic Energy Die (no action required) to regain its use.
+**Psi-Powered Leap.** As a Bonus Action, you can fly to a position using only 10 feet of movement. Once you use this Bonus Action, you can't do so again until you finish a Short or Long Rest, unless you expend a Psionic Energy Die (no action required) to regain its use.
 
 **Telekinetic Thrust.** When you deal damage to a target with your Psionic Strike, you can force the target to make a Strength saving throw (DC 8 plus your Intelligence modifier and Proficiency Bonus). On a failed save, you can give the target the Prone condition or transport it up to 10 feet horizontally.
 

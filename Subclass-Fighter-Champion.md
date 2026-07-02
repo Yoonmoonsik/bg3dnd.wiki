@@ -18,7 +18,7 @@ The Champion is a **Fighter subclass** built around critical hits and athletic e
 Your weapon attacks score a Critical Hit on a roll of 19 or 20 on the d20.
 
 **Remarkable Athlete**
-Thanks to your athleticism, you have Advantage on Initiative rolls and Strength (Athletics) checks.
+You have Advantage on Initiative rolls and Strength (Athletics) checks.
 
 In addition, when you score a Critical Hit with a weapon attack, you gain an additional effect tied to your athletic prowess.
 
@@ -30,7 +30,7 @@ You gain another Fighting Style from the Fighter list. Choosing Interception all
 ### Level 10
 
 **Heroic Warrior**
-The thrill of battle drives you toward victory. During combat, you can give yourself Heroic Inspiration whenever you start your turn without it.
+During combat, you can give yourself Heroic Inspiration whenever you start your turn without it.
 
 ## Playstyle Notes
 

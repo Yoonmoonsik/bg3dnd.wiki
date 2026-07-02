@@ -24,7 +24,7 @@ Lay Down the Law does double duty — return fire against the attacker and THP f
 
 ### Steely-Eyed
 
-You gain a stoic confidence that bolsters your resolve. You are **immune to the Frightened condition**. This benefit is inactive while you have the Incapacitated condition.
+You are **immune to the Frightened condition**. This benefit is inactive while you have the Incapacitated condition.
 
 Steely-Eyed is complete immunity to the Frightened condition. Fear-based encounters, undead auras, and abilities that rely on Frightened have no effect. The only exception is Incapacitation, which suspends the immunity.
 

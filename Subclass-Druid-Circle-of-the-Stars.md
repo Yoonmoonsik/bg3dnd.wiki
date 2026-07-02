@@ -15,7 +15,7 @@ The Circle of the Stars is a **Druid subclass** built around **Starry Form** —
 ### Level 3
 
 **Star Map**
-You've created a star chart as part of your Druidic studies. It is a Tiny object, and you can use it as a Spellcasting Focus for your Druid spells. While holding this map, you have the *Guidance* cantrip if you don't already know it, and you always have *Guiding Bolt* prepared.
+You have a Star Map — a Tiny object you can use as a Spellcasting Focus for your Druid spells. While holding this map, you have the *Guidance* cantrip if you don't already know it, and you always have *Guiding Bolt* prepared.
 
 You can create a new Star Map whenever you finish a Long Rest.
 

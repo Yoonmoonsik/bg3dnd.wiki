@@ -2,9 +2,7 @@
 
 ## What Is the Grave Domain?
 
-The Grave Domain is a **Cleric subclass** built around the idea that death is not evil — it is inevitable, sacred, and necessary. Grave Clerics don't raise undead or revel in destruction. They ensure that life ends when it should, that the dying find peace, and that those who cling to life beyond their time are **pulled back into balance**.
-
-This is a **support and control hybrid** with a unique mechanic: **Path to the Grave** marks an enemy for doubled damage, and **Sentinel at Death's Door** protects allies from critical hits. At every level, the Grave Domain rewards positioning, timing, and reading the battlefield.
+The Grave Domain is a **support and control hybrid Cleric subclass**: **Path to the Grave** marks an enemy so the next hit becomes a critical, **Circle of Mortality** maximizes healing on downed allies, and **Sentinel at Death's Door** protects allies from critical hits.
 
 ## Class Features
 
@@ -31,7 +29,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 | 7 | Blight, Death Ward |
 | 9 | Dispel Evil and Good, Mass Cure Wounds |
 
-> **10 spells total** — a toolkit that spans healing, protection, debuffing, and resurrection. Every level brings something useful.
+> **11 spells total** — a toolkit that spans healing, protection, debuffing, and resurrection.
 
 ### Circle of Mortality
 
@@ -62,7 +60,7 @@ A passive that scales with level:
 | 3–10 | 1d4 necrotic |
 | 11+ | 1d6 necrotic |
 
-When you hit a creature with a weapon attack or spell, you can trigger Pull of Death to deal additional necrotic damage. This represents the Grave Domain's constant pressure — every attack drains a little more life from those already close to death.
+When you hit a creature with a weapon attack or spell, you can trigger Pull of Death to deal additional necrotic damage.
 
 ## Level 6 Features
 
@@ -75,9 +73,7 @@ A new **action resource**: `SentinelAtDeathsDoor` — replenishes on rest, scali
 - **Cost:** 1 Sentinel charge + your Reaction
 - **Effect:** The critical hit becomes a **normal hit** — halving all damage and removing any critical hit bonus effects
 
-Sentinel at Death's Door converts an incoming critical hit into a normal hit, halving all damage and removing critical bonus effects. Charges scale with Wisdom modifier, so the resource is most plentiful when your primary stat is fully invested.
-
-The number of charges scales with your **Wisdom modifier**, rewarding investment in your primary stat.
+Sentinel at Death's Door converts an incoming critical hit into a normal hit, halving all damage and removing critical bonus effects. The number of charges scales with your **Wisdom modifier**.
 
 ## Playstyle Summary
 
@@ -87,6 +83,6 @@ The Grave Domain is a **battlefield controller disguised as a support Cleric**. 
 2. **Signal your party** — let your Rogue, Fighter, or Paladin land the hit
 3. **Circle of Mortality** — when allies drop, your healing brings them back at maximum efficiency
 4. **Sentinel at Death's Door** — when a critical hit threatens to end the fight, spend a charge and negate it
-5. **Pull of Death** — every attack drains a little more from enemies near their end
+5. **Pull of Death** — adds necrotic damage to your hits
 
-The Grave Domain rewards players who track HP states — identifying when to mark a target, when to intercept an incoming critical, and when to concentrate healing on downed allies.
+The Grave Domain rewards tracking HP states — when to mark a target, when to intercept an incoming critical, and when to concentrate healing on downed allies.

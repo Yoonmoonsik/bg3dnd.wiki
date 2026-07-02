@@ -15,7 +15,7 @@ The Eldritch Knight is a **Fighter subclass** that combines martial combat with 
 ### Level 3
 
 **Spellcasting**
-You augment your martial prowess with the ability to cast spells. Your spellcasting ability is Intelligence.
+You can cast spells. Your spellcasting ability is Intelligence.
 
 You know cantrips from the Wizard spell list. For spells, you primarily learn Abjuration and Evocation spells from the Wizard list, with some flexibility to choose spells from any school.
 
@@ -32,7 +32,7 @@ When you take the Attack action on your turn, you can replace one of the attacks
 ### Level 10
 
 **Eldritch Strike**
-You learn how to make your weapon strikes undercut a creature's resistance to your spells. When you hit a creature with an attack using a weapon, that creature has Disadvantage on the next saving throw it makes against a spell you cast before the end of your next turn.
+When you hit a creature with an attack using a weapon, that creature has Disadvantage on the next saving throw it makes against a spell you cast before the end of your next turn.
 
 ## Playstyle Notes
 

@@ -16,7 +16,7 @@ The Soulknife is a **Rogue subclass** built around Psionic Energy Dice — a res
 ### Level 3
 
 **Psionic Power**
-You harbor a wellspring of psionic energy within yourself, represented by your Psionic Energy Dice, which fuel certain powers granted by this subclass.
+You have a pool of Psionic Energy Dice, which fuel certain powers granted by this subclass.
 
 | ROGUE LEVEL | DICE COUNT | DIE SIZE |
 |---|---|---|
@@ -34,7 +34,7 @@ If you fail an ability check using a skill or tool with which you have proficien
 If you make an attack roll with your Psychic Blade and miss the target, you can roll one Psionic Energy Die and add the number rolled to the attack roll.
 
 **Psychic Blades**
-You can manifest shimmering blades of psychic energy. As part of the Attack action, you manifest a psychic blade from your free hand and make a ranged attack with it. The blade has a range of 60 feet, deals 1d6 Psychic damage on a hit, and vanishes immediately after.
+As part of the Attack action, you manifest a psychic blade from your free hand and make a ranged attack with it. The blade has a range of 60 feet, deals 1d6 Psychic damage on a hit, and vanishes immediately after.
 
 When you take the Attack action and make a Psychic Blade attack, you can make a second Psychic Blade attack as a Bonus Action. The second blade deals 1d4 Psychic damage instead of 1d6.
 
@@ -44,7 +44,7 @@ When you take the Attack action and make a Psychic Blade attack, you can make a 
 As a Bonus Action, you manifest a Psychic Blade, expend one Psionic Energy Die and roll it, and throw the blade at an unoccupied space you can see up to 30 feet away. You then teleport to that space, and the blade vanishes.
 
 **Soul Blades: Psychic Veil**
-You can weave a veil of psychic static to mask yourself. As a Magic action, you gain the Invisible condition for 1 hour. This invisibility ends early immediately after you deal damage to a creature or you force a creature to make a saving throw.
+As a Magic action, you gain the Invisible condition for 1 hour. This invisibility ends early immediately after you deal damage to a creature or you force a creature to make a saving throw.
 
 ## Playstyle Notes
 

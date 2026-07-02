@@ -22,20 +22,18 @@ You gain proficiency in one of the following skills of your choice: Animal Handl
 **Born to the Saddle**
 You always have the Find Steed spell prepared. With this feature, you can cast it without a spell slot or components, and your spellcasting ability for it is Intelligence. You can do so once per Short or Long Rest.
 
-You also always have Hunter's Mark prepared.
-
 **Unwavering Mark**
 You always have the Hunter's Mark spell prepared. You can cast it a number of times equal to your Strength modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
 
 ### Level 7
 
 **Warding Maneuver**
-You learn to fend off strikes directed at you, your mount, or other creatures nearby. If you or a creature you can see within 5 feet of you is hit by an attack, you can use your Reaction to roll 1d8 if you're wielding a melee weapon or a Shield. Add the number rolled to the target's AC against that attack, potentially causing it to miss.
+If you or a creature you can see within 5 feet of you is hit by an attack, you can use your Reaction to roll 1d8 if you're wielding a melee weapon or a Shield. Add the number rolled to the target's AC against that attack, potentially causing it to miss.
 
 ### Level 10
 
 **Hold the Line**
-You become a master of locking down your enemies. Creatures provoke an Opportunity Attack from you when they move 5 feet or more while within your reach, and if you hit a creature with an Opportunity Attack, the target's Speed is reduced to 0 until the end of the current turn.
+Creatures provoke an Opportunity Attack from you when they move 5 feet or more while within your reach, and if you hit a creature with an Opportunity Attack, the target's Speed is reduced to 0 until the end of the current turn.
 
 ## Playstyle Notes
 

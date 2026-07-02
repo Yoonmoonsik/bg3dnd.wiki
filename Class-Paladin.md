@@ -39,7 +39,7 @@ Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 ### Level 1
 
 **Lay on Hands**
-Your blessed touch can heal wounds. You have a pool of healing power that replenishes when you finish a Long Rest. With that pool, you can restore a total number of Hit Points equal to five times your Paladin level.
+You have a pool of healing power that replenishes when you finish a Long Rest. With that pool, you can restore a total number of Hit Points equal to five times your Paladin level.
 
 As a Bonus Action, you can touch a creature and draw power from the pool to restore a number of Hit Points to that creature, up to the maximum amount remaining in your pool.
 
@@ -60,7 +60,7 @@ You cast Paladin spells using Charisma as your spellcasting modifier.
 ### Level 3
 
 **Channel Oath**
-You can channel oath energy directly from the Outer Planes, using it to fuel magical effects. You start with Divine Sense and gain more Channel Oath options from your subclass. You regain one expended use when you finish a Short Rest.
+You gain Channel Oath uses that fuel magical effects. You start with Divine Sense and gain more Channel Oath options from your subclass. You regain one expended use when you finish a Short Rest.
 
 **Subclass**
 Choose a subclass. See **Subclasses** below.
@@ -71,7 +71,7 @@ Choose a subclass. See **Subclasses** below.
 You can attack twice, instead of once, whenever you take the Attack action on your turn.
 
 **Faithful Steed**
-You can call on the aid of an otherworldly steed. You always have the Find Steed spell prepared.
+You always have the Find Steed spell prepared.
 
 ### Level 6
 
@@ -91,7 +91,7 @@ You radiate a courageous Aura in a 10-foot Emanation. You and creatures in the A
 ### Level 11
 
 **Radiant Strikes**
-Your strikes now carry supernatural power. When you hit a target with an attack roll using a Melee weapon or an Unarmed Strike, the target takes an extra 1d8 Radiant damage.
+When you hit a target with an attack roll using a Melee weapon or an Unarmed Strike, the target takes an extra 1d8 Radiant damage.
 
 ## Playstyle Notes
 

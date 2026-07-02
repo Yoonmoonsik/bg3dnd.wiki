@@ -2,9 +2,7 @@
 
 ## What Is the Shadowmaster?
 
-The Shadowmaster is an **Illrigger subclass** built around stealth, shadow control, and single-target elimination. Where other Illriggers confront their enemies with authority or curses, the Shadowmaster uses invisibility, mobility denial, and guaranteed critical hits to eliminate targets.
-
-The Shadowmaster's Interdict becomes a Shadow Mark — stripping targets of their ability to hide, flee, or escape.
+The Shadowmaster is an **Illrigger subclass** built around single-target elimination. Its Interdict grants Advantage on every attack against the marked target, converts that Advantage into bonus damage, and at higher levels adds damage rerolls, a garrote, and full darkness mastery.
 
 ## Class Features
 
@@ -20,52 +18,43 @@ The Shadowmaster's Interdict becomes a Shadow Mark — stripping targets of thei
 
 ### Marked for Death
 
-When you apply your **Interdict**, you also **Shadow-Mark** the target. Shadow-Marked creatures:
-- Cannot benefit from **invisibility** or **Hiding**
-- Allies who attack them deal **additional damage** equal to your Charisma modifier
-
-Marked for Death transforms the Interdict into a denial package. The target cannot go invisible or hide, and every ally hitting the Shadow-Marked target deals extra damage equal to your Charisma modifier.
+You have **Advantage on attack rolls against Interdicted creatures**.
 
 ### Strike from the Dark
 
-When you attack a creature that **cannot see you**, or that is **Frightened**, you deal extra **necrotic damage** equal to **2d6 + your Charisma modifier**.
+Once per turn, when you hit an **Interdicted creature** with a **melee weapon attack** and you have **Advantage** on the attack roll, you can roll a number of **d4s equal to your Proficiency Bonus** and deal extra damage equal to the total.
 
-Strike from the Dark rewards attacking from stealth or against Frightened targets. With Hell's Assassin available at Level 7, this bonus becomes consistently available from invisibility — triggering 2d6 + Charisma in bonus necrotic damage on each attack.
+Marked for Death supplies the Advantage, so against your marked target this bonus is effectively always available once per turn.
 
 ### No Escape
 
-Shadow-Marked creatures:
-- Cannot use the **Dash** or **Disengage** action
-- If they attempt to **teleport**, they must first succeed on a **Charisma saving throw** against your spell save DC or the teleportation fails
-
-No Escape locks down the Shadow-Marked target's mobility: no Dash, no Disengage, and teleportation requires beating your spell save DC. Combined with Marked for Death's stealth denial, the target fights where you position them.
+As a Bonus Action, you wrap a shadow rope around a creature's throat and begin **Garrotting** it.
 
 ## Level 7 Features
 
 ### Hell's Assassin
 
-You can cast **Invisibility** on yourself as a **Bonus Action**, without expending a spell slot, a number of times equal to your **Charisma modifier**. The invisibility lasts until you attack or cast a spell.
-
-Hell's Assassin gives repeatable Bonus Action invisibility with no slot cost. Going invisible on the same turn as an attack activates Strike from the Dark on that and subsequent attacks. At Charisma modifier 4–5, this is available four or five times per rest.
+Whenever you roll a **1 or 2** on a die to determine the damage of your **weapon attacks against Interdicted creatures**, you can **reroll the die**.
 
 ## Level 11 Features
 
 ### Umbral Killer
 
-You can designate a **Shadow-Marked target** as **Condemned**. For the next minute:
-- Your attacks against them **automatically score a Critical Hit** if they hit
-- The target **cannot regain hit points** from any source
+You gain the following benefits:
 
-Umbral Killer guarantees critical hits on every attack against the Condemned target, doubling all damage dice — and healing denial prevents recovery through allies, potions, or regeneration. The combination gives a Condemned creature a fixed lifespan for the duration.
+- **Darkvision** out to 60 feet (or +60 feet if you already have it)
+- You can **see normally in darkness**, both magical and nonmagical
+- Your **Speed increases by 10 feet**
+- **Advantage on Dexterity (Stealth) checks** made to hide
+- When you make a Dexterity saving throw to take only half damage, you instead take **no damage on a success and half damage on a failure**
 
 ## Playstyle Summary
 
-The Shadowmaster is a **single-target elimination specialist** that locks down its mark completely before executing it from the shadows.
+The Shadowmaster is a **single-target elimination specialist**: the Interdict is both the mark and the payload.
 
 **Your combat identity:**
-1. **Marked for Death** — Interdict becomes Shadow Mark; target cannot hide, go invisible, or flee
-2. **No Escape** — target cannot Dash, Disengage, or teleport; it fights where you want it to die
-3. **Strike from the Dark** — attack from stealth or against Frightened targets for 2d6 + Charisma bonus necrotic
-4. **Hell's Assassin** at Level 7 — go invisible as a Bonus Action up to Charisma-modifier times per rest
-5. **Umbral Killer** at Level 11 — declare a target Condemned; guaranteed crits + no healing for one minute
-
+1. **Baleful Interdict** — mark the kill target; every other feature keys off it
+2. **Marked for Death** — permanent Advantage against the mark, which also feeds Sneak-Attack-style reliability into seal burns
+3. **Strike from the Dark** — once per turn, Proficiency Bonus d4s of extra damage on a melee hit with Advantage
+4. **Hell's Assassin** at Level 7 — reroll 1s and 2s on damage dice against the mark
+5. **Umbral Killer** at Level 11 — darkness vision, +10 Speed, Stealth Advantage, and Evasion-style Dexterity saves

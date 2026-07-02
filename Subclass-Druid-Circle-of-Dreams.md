@@ -2,7 +2,7 @@
 
 ## What Is the Circle of Dreams?
 
-The Circle of Dreams is a **Druid subclass** that draws power from the Feywild's Summer and Gloaming Courts. Balm of the Summer Court at Level 3 provides a scalable pool of healing dice — equal to your Druid level in d6s — that you can distribute to injured creatures as a Bonus Action. Hearth of Moonlight and Shadow at Level 6 lets you conjure a protective refuge and gain the benefits of a Short Rest as an Action. Hidden Paths at Level 10 grants Wisdom-modifier teleportation uses per Long Rest, plus the ability to teleport allies.
+The Circle of Dreams is a **Druid subclass** focused on healing and mobility. Balm of the Summer Court at Level 3 provides a scalable pool of healing dice — equal to your Druid level in d6s — that you can distribute to injured creatures as a Bonus Action. Hearth of Moonlight and Shadow at Level 6 lets you conjure a protective refuge and gain the benefits of a Short Rest as an Action. Hidden Paths at Level 10 grants Wisdom-modifier teleportation uses per Long Rest, plus the ability to teleport allies.
 
 ## Class Features
 
@@ -17,7 +17,7 @@ The Circle of Dreams is a **Druid subclass** that draws power from the Feywild's
 ### Level 3
 
 **Balm of the Summer Court**
-You become imbued with the blessings of the Summer Court. You are a font of energy that offers respite from injuries. You have a pool of fey energy represented by a number of d6s equal to your Druid level.
+You have a pool of fey energy represented by a number of d6s equal to your Druid level.
 
 As a Bonus Action, you can expend a number of those dice to restore Hit Points to one creature you can see within 120 feet of yourself. The maximum number of dice you can expend at once equals your Wisdom modifier (minimum 1 die). Roll the expended dice and restore a number of Hit Points equal to the roll. A creature can benefit from this feature only once per turn.
 
@@ -26,12 +26,12 @@ You regain all expended dice when you finish a Long Rest.
 ### Level 6
 
 **Hearth of Moonlight and Shadow**
-Home can be wherever you are. You draw upon the Gloaming Court's quiet dominion over shadow and secrecy, wrapping yourself and your allies in its subtle protection. As an Action, you invoke this power to conjure a protective refuge and immediately gain the benefits of a Short Rest.
+As an Action, you conjure a protective refuge and immediately gain the benefits of a Short Rest.
 
 ### Level 10
 
 **Hidden Paths**
-You can use the hidden, magical pathways that some fey use to traverse space in the blink of an eye. As a Bonus Action on your turn, you can teleport up to 30 feet to an unoccupied space you can see. Alternatively, you can use your Action to teleport one willing creature you touch up to 30 feet to an unoccupied space you can see.
+As a Bonus Action on your turn, you can teleport up to 30 feet to an unoccupied space you can see. Alternatively, you can use your Action to teleport one willing creature you touch up to 30 feet to an unoccupied space you can see.
 
 You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
 

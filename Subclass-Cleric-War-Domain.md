@@ -1,6 +1,6 @@
 ## What Is the War Domain?
 
-The War Domain is a **Cleric subclass** built for one purpose: fighting. It provides martial weapon proficiency, heavy armor, a Bonus Action attack resource, and a Level 6 passive that rewards staying in combat and landing hits.
+The War Domain is a **martial Cleric subclass**. It provides martial weapon proficiency, heavy armor, a Bonus Action attack resource, and a Level 6 passive that rewards staying in combat and landing hits.
 
 This rework gives the War Domain a completely new resource — **War Priest Action Points** — that replenish on Short Rest, a Channel Divinity that enhances attack rolls, and a spell list that ends with **Steel Wind Strike** as an always-prepared option at Level 9.
 
@@ -48,7 +48,7 @@ Conditions: not HasPassive('ExtraAttack')
             and not HasPassive('ExtraAttack_3')
 ```
 
-> *War Priest gives you an extra attack without requiring Extra Attack. If you multiclass into a martial class and gain Extra Attack, War Priest deactivates — the system checks for it explicitly. No stacking, no exploits. Just clean martial Cleric identity.*
+> *War Priest gives you a Bonus Action attack without requiring Extra Attack. If you gain Extra Attack from a multiclass, War Priest deactivates — the two don't stack.*
 
 **War Priest Action Points scale with Wisdom:**
 
@@ -80,7 +80,7 @@ Your Channel Divinity option at Level 3. When you make an attack roll, you can u
 
 When an ally within range makes an attack roll, you can use your **Reaction** to grant them the +10 bonus from Guided Strike — spending a Channel Divinity charge on their behalf.
 
-> *War God's Blessing doubles the value of your Channel Divinity. You're no longer just boosting your own attacks — you're the party's guaranteed hit insurance. A Rogue's Sneak Attack. A Paladin's Divine Smite setup. A Fighter's Action Surge. Any of these can be turned into a guaranteed hit with your reaction.*
+> *War God's Blessing extends Guided Strike to allies — a Rogue's Sneak Attack, a Paladin's Smite setup, or a Fighter's Action Surge attack can each be pushed to a near-guaranteed hit with your Reaction.*
 
 ## Level 8 Features
 
@@ -92,7 +92,7 @@ At Level 8, your weapon attacks deal an extra **1d8 damage** of your deity's dam
 
 ## Playstyle Summary
 
-The War Domain is a **frontline martial Cleric** that fights alongside its party rather than behind it.
+The War Domain is a **frontline martial Cleric**.
 
 **Your combat identity:**
 1. **War Priest** — every Short Rest, spend Wisdom-modifier Bonus Action attacks; stay in melee and use them all

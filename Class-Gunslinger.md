@@ -37,15 +37,13 @@ Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity be
 ### Level 1
 
 **Firearm Expert**
-You are a firearm expert. You can add your ability modifier to the damage rolls of weapon attacks made with firearms.
+You can add your ability modifier to the damage rolls of weapon attacks made with firearms.
 
 **Quick Draw**
-You're adept at drawing and firing before others have time to react, granting you the following benefits.
-
-*Initiative.* You have Advantage on Initiative rolls.
+You have Advantage on Initiative rolls.
 
 **Fighting Style**
-Choose one fighting style to define your approach to combat.
+Choose one Fighting Style.
 
 **Weapon Mastery**
 Choose two firearms whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest.

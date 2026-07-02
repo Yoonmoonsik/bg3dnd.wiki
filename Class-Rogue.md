@@ -1,6 +1,6 @@
 ## Subclasses
 
-Your Subclass is chosen at **Level 3** and defines your criminal specialty.
+Your Subclass is chosen at **Level 3** and defines your specialty.
 
 - [Arcane Trickster](Subclass-Rogue-Arcane-Trickster) — Mage Hand Legerdemain, Magical Ambush
 - [Assassin](Subclass-Rogue-Assassin) — Assassinate, Assassin's Tools, Roving Aim
@@ -51,7 +51,7 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 ### Level 2
 
 **Cunning Action**
-Your quick thinking and agility allow you to move and act quickly. On your turn, you can take one of the following actions as a Bonus Action: Dash, Disengage, or Hide.
+On your turn, you can take one of the following actions as a Bonus Action: Dash, Disengage, or Hide.
 
 ### Level 3
 
@@ -61,7 +61,7 @@ As a Bonus Action, you give yourself Advantage on your next attack roll on the c
 ### Level 5
 
 **Cunning Strike**
-You've developed cunning ways to use your Sneak Attack. When you deal Sneak Attack damage, you can add one of the following Cunning Strike effects. Each effect costs 1d6 of Sneak Attack damage (minimum 1d6 Sneak Attack damage must remain).
+When you deal Sneak Attack damage, you can add one of the following Cunning Strike effects. Each effect costs 1d6 of Sneak Attack damage (minimum 1d6 Sneak Attack damage must remain).
 
 **Cunning Strike: Poison** — You add a toxin to your strike, forcing the target to make a Constitution saving throw. On a failed save, the target has the Poisoned condition for 1 minute. At the end of each of its turns, the Poisoned target repeats the save, ending the effect on itself on a success.
 
@@ -75,10 +75,10 @@ When an attacker that you can see hits you with an attack roll, you can use your
 ### Level 7
 
 **Evasion**
-You can nimbly dodge out of the way of certain dangers. When you're subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail. You can't use this feature if you have the Incapacitated condition.
+When you're subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail. You can't use this feature if you have the Incapacitated condition.
 
 **Reliable Talent**
-By Level 7, your skill expertise has become reliable. Whenever you make an ability check that uses a skill or tool proficiency, treat a d20 roll of 9 or lower as a 10.
+Whenever you make an ability check that uses a skill or tool proficiency, treat a d20 roll of 9 or lower as a 10.
 
 ### Level 11
 

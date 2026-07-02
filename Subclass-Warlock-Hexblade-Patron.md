@@ -1,6 +1,6 @@
 ## What Is the Hexblade?
 
-The Hexblade is a **Warlock subclass** built around a pact with a powerful entity from the Shadowfell — a sentient weapon of immense power. Where other Warlocks blast enemies from range, the Hexblade steps into melee, applies **Hex**, and turns every attack into a layered curse that dismantles whatever stands in front of it.
+The Hexblade is a **melee Warlock subclass** that applies **Hex** and layers curse effects onto every attack.
 
 This rework gives the Hexblade a complete mechanical identity centered on a new resource: **Hexblade Manifest** — a pool of charges scaled directly to your Charisma modifier that changes how Hex works at its core.
 
@@ -58,7 +58,7 @@ When you hit a Hexed target, force a **Constitution saving throw** against your 
 #### Harrowing Blade
 When you hit a Hexed target, force a **Wisdom saving throw** against your Spell Save DC.
 - **Failure:** The target is inflicted with `HARROWING_BLADE`.
-- **Additionally:** If you attack a target that does **not** have Hex on them, you still deal **1d6 necrotic damage** as your blade hungers.
+- **Additionally:** If you attack a target that does **not** have Hex on them, you still deal **1d6 necrotic damage**.
 
 #### Stymying Mark
 When you hit a Hexed target, apply `STYMYING_MARK` — a status that impairs their ability to act effectively.
@@ -67,7 +67,7 @@ When you hit a Hexed target, apply `STYMYING_MARK` — a status that impairs the
 
 ### Life Stealer
 
-When you miss an attack against a **Hexed target**, the miss is not wasted — your blade still draws from the shadow bond.
+When you miss an attack against a **Hexed target**, the miss still deals damage.
 
 - Trigger: `OnAttack` where the result is a **miss** and the target has Hex
 - Effect: Deal necrotic damage to the target regardless of the miss
@@ -113,8 +113,8 @@ The Hexblade is a **Charisma-first melee striker** with strong curse-based debuf
 **Your combat loop:**
 1. Apply **Hex** — consuming a Manifest charge instead of a spell slot
 2. Choose your **Mark Effect** toggle based on the fight
-3. Attack. Let the curse work.
-4. If you miss at Level 6+, **Life Stealer** ensures the turn wasn't wasted
+3. Attack the Hexed target to apply the chosen mark effect
+4. If you miss at Level 6+, **Life Stealer** still deals necrotic damage
 5. When a Hexed target drops, **Hungering Hex** refuels you for the next one
 6. At Level 10, use your **Reaction** to absorb punishment and stay in the fight
 

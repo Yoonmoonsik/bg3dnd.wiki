@@ -1,10 +1,6 @@
 ## What Is the Archfey Patron?
 
-The Archfey Patron is a **Warlock subclass** built around a pact with a powerful being from the Feywild — a Summer Queen, an Archdruid of the Green, or another ancient fey entity that bends reality through charm, fear, and the beauty of terrible things.
-
-Where other Warlocks project raw magical force or cursed energy, the Archfey Patron Warlock moves. **Steps of the Fey** at Level 3 is a Misty Step-based system with four variants — teleport and taunt, teleport and terrify, teleport and refresh allies, or teleport and vanish. At Level 6, **Misty Escape** gives you a reaction teleport when you take damage. At Level 10, **Beguiling Defenses** protects you from charm effects and lets you turn them back on attackers.
-
-Every Archfey feature involves teleportation, glamour, or fey magic — the subclass is defined by mobility and repositioning.
+The Archfey Patron is a **Warlock subclass** defined by mobility and repositioning. **Steps of the Fey** at Level 3 is a Misty Step-based system with four variants — teleport and taunt, teleport and terrify, teleport and refresh allies, or teleport and vanish. At Level 6, **Misty Escape** gives you a reaction teleport when you take damage. At Level 10, **Beguiling Defenses** protects you from charm effects and lets you turn them back on attackers.
 
 ## Class Features
 

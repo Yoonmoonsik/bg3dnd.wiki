@@ -16,7 +16,7 @@ The Highway Rider is a **Rogue subclass** built around firearms, mounted combat,
 ### Level 3
 
 **Firearm Expert**
-You have trained extensively with firearms. You gain proficiency with all firearms.
+You gain proficiency with all firearms.
 
 **Hair Trigger**
 You gain Expertise with Firearms. In addition, you can make one weapon attack on the first turn of combat without using an action.

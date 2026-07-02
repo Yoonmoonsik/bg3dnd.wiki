@@ -90,7 +90,7 @@ Cloak of Shadows provides a free Invisibility escape once per rest when position
 
 ## Playstyle Summary
 
-The Trickery Domain is a **mobile illusionist** that wins fights by controlling information — what the enemy sees, where you are, and what they think they can hit.
+The Trickery Domain is a **mobile illusionist** built around the duplicate and repositioning.
 
 **Your combat identity:**
 1. **Pre-combat** — Blessing of the Trickster on your scout + Pass Without Trace on the party; approach the encounter without being detected

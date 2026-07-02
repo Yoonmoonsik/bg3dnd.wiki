@@ -2,7 +2,7 @@
 
 ## What Is the Painkiller?
 
-The Painkiller is an **Illrigger subclass** built around Dispater's influence. Where other Illriggers curse their enemies or drain their life force, the Painkiller **deals maximum damage** when it counts, **supports allies** as a tactical force multiplier, and expands its critical hit range as the game advances.
+The Painkiller is an **Illrigger subclass** built around battlefield command — granting allies extra attacks and free movement, expanding its own critical range against Interdicted targets, and saving allies from death with a shouted order.
 
 ## Class Features
 
@@ -18,46 +18,39 @@ The Painkiller is an **Illrigger subclass** built around Dispater's influence. W
 
 ### Dispater's Blessing
 
-You gain proficiency with all **martial weapons** and ignore the **two-handed property** of weapons when you have a free hand.
-
-Ignoring the two-handed property with a free hand means you can wield a two-handed weapon and still carry a shield, use a reaction, or hold an object without losing the weapon's damage.
+You gain proficiency with **Heavy Armor**.
 
 ### Devastator
 
-When you hit an **Interdicted creature**, you can choose to **Devastate** them — dealing **maximum damage** instead of rolling. Once you use this, you cannot use it again until the start of your next turn.
+As an Action, you make a weapon attack and choose a number of willing creatures up to your **Proficiency Bonus** that you can see within 30 feet of you. Each chosen creature can use its **Reaction** to make a weapon attack or cast a damage-dealing cantrip with a casting time of 1 action.
 
-Devastator delivers maximum damage instead of a roll — no variance on the most important attack each turn. Combined with Dispater's Supremacy at Level 7, the expanded crit range increases how often Devastator triggers on critical hits.
+Devastator multiplies the party's action economy: one of your Actions can generate up to Proficiency Bonus extra attacks from allies in the same moment.
 
 ### Grand Strategist
 
-You can take the **Help action** as a **Bonus Action**. When you Help an ally, they also gain a bonus to their **damage roll** equal to your **Charisma modifier**.
+You can order your allies to follow your formation (no action required). Choose a number of creatures within 60 feet of you that can hear you, up to your **Proficiency Bonus**. Each target can immediately **move up to its Speed without provoking Opportunity Attacks**.
 
-Grand Strategist gives an ally Advantage plus a flat Charisma modifier damage bonus every turn at no resource cost.
+Grand Strategist is free repositioning for the whole party — escape a bad engagement, collapse onto a priority target, or spread out before an AoE.
 
 ## Level 7 Features
 
 ### Dispater's Supremacy
 
-Your Interdict now causes the target to have **disadvantage on Constitution saving throws**. Additionally, your **critical hit range** with weapons expands by 1 (crits on 19–20).
-
-Dispater's Supremacy provides two upgrades: Disadvantage on Constitution saves makes concentration spells on the marked target more likely to hold, and the expanded crit range increases Devastator's frequency.
+Your attacks against **Interdicted creatures** score a **critical hit on a roll of 19–20**.
 
 ## Level 11 Features
 
 ### You Die on My Command!
 
-When a creature under your Interdict is **reduced to 0 HP**, you can use your **Reaction** to have them make one final action — a single attack against a target of your choice — before falling. Even in death, they serve.
-
-You Die on My Command! converts a kill into a free Reaction attack. The dying creature attacks a target of your choice before falling — useful for chaining pressure onto a second target when the marked creature dies.
+When an ally within 30 feet of you who can hear you drops to 0 Hit Points without being killed outright, you can use your **Reaction** to shout an order at them, causing them to **drop to 1 Hit Point instead**. Once you use this Reaction, you can't do so again until you finish a Short or Long Rest.
 
 ## Playstyle Summary
 
-The Painkiller is a **precision striker and party accelerator** that maximizes single-target damage while pulling the entire party's output upward.
+The Painkiller is a **battlefield commander** that spends its own actions to multiply the party's.
 
 **Your combat identity:**
-1. **Baleful Interdict** — mark your primary target; Devastator and Dispater's Supremacy both key off it
-2. **Devastator** — once per turn, deal maximum damage instead of rolling; no variance when it matters
-3. **Grand Strategist** — Help as a Bonus Action every turn; your allies hit harder because you exist
-4. **Dispater's Supremacy** at Level 7 — expanded crit range and Constitution disadvantage on your marked target
-5. **You Die on My Command!** at Level 11 — kill the marked target, redirect their final act at the next threat
-
+1. **Baleful Interdict** — mark your primary target; Dispater's Supremacy keys off it
+2. **Devastator** — your Action triggers up to Proficiency Bonus ally Reactions; use it when allies have high-damage attacks ready
+3. **Grand Strategist** — free party-wide repositioning with no Opportunity Attacks, every time it's needed
+4. **Dispater's Supremacy** at Level 7 — 19–20 crit range against the marked target
+5. **You Die on My Command!** at Level 11 — once per rest, an ally that would go down stays at 1 HP

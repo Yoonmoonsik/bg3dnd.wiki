@@ -1,6 +1,6 @@
 ## What Is the Nature Domain?
 
-The Nature Domain is a **Cleric subclass** that draws divine power from the natural world — plants, animals, and storms. Acolyte of Nature at Level 3 expands the Cleric's toolkit with a Druid cantrip and a skill from the nature expertise list. Domain Spells cover nature's full range: animal friendship, growth, weather, and domination. Dampen Elements at Level 6 provides elemental protection for allies within 60 feet as a Reaction.
+The Nature Domain is a **Cleric subclass** with a Druid-flavored toolkit. Acolyte of Nature at Level 3 expands the Cleric's toolkit with a Druid cantrip and a skill from the nature expertise list. Domain Spells cover nature's full range: animal friendship, growth, weather, and domination. Dampen Elements at Level 6 provides elemental protection for allies within 60 feet as a Reaction.
 
 ## Class Features
 
@@ -14,7 +14,7 @@ The Nature Domain is a **Cleric subclass** that draws divine power from the natu
 ### Level 3
 
 **Nature Domain Spells**
-Your connection to this divine domain ensures you always have certain spells ready.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Animal Friendship, Speak with Animals  
 *Level 5:* Barkskin, Spike Growth  

@@ -1,6 +1,6 @@
 ## What Is the College of Glamour?
 
-The College of Glamour is a **Bard subclass** that draws power from the Feywild to enchant and support allies. Beguiling Magic at Level 3 makes every Enchantment or Illusion spell carry a follow-up Charmed or Frightened effect. Mantle of Inspiration distributes Temporary HP and free movement to multiple allies with a single Bonus Action. Mantle of Majesty at Level 6 lets you command creatures repeatedly while appearing otherworldly.
+The College of Glamour is a **Bard subclass** focused on enchantment and ally support. Beguiling Magic at Level 3 makes every Enchantment or Illusion spell carry a follow-up Charmed or Frightened effect. Mantle of Inspiration distributes Temporary HP and free movement to multiple allies with a single Bonus Action. Mantle of Majesty at Level 6 lets you command creatures repeatedly while appearing otherworldly.
 
 ## Class Features
 
@@ -19,7 +19,7 @@ You always have the *Charm Person* and *Mirror Image* spells prepared.
 In addition, immediately after you cast an Enchantment or Illusion spell using a spell slot, you can cause a creature you can see within 60 feet of yourself to make a Wisdom saving throw against your spell save DC. On a failed save, the target has the Charmed or Frightened condition (your choice) for 1 minute.
 
 **Mantle of Inspiration**
-You can weave fey magic into a song or dance to fill others with vigor. As a Bonus Action, you can expend one use of Bardic Inspiration and roll your Bardic Inspiration die. When you do so, choose a number of other creatures within 60 feet of yourself, up to your Charisma modifier (minimum of one creature).
+As a Bonus Action, you can expend one use of Bardic Inspiration and roll your Bardic Inspiration die. When you do so, choose a number of other creatures within 60 feet of yourself, up to your Charisma modifier (minimum of one creature).
 
 Each of those creatures gains Temporary Hit Points equal to twice the number rolled on the Bardic Inspiration die, and each can move without provoking Opportunity Attacks until the end of its next turn.
 

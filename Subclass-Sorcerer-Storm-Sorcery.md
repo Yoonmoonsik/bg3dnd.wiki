@@ -1,6 +1,6 @@
 ## What Is the Storm Sorcery?
 
-The Storm Sorcery is a **Sorcerer subclass** whose magic was born from elemental air and lightning. Tempestuous Magic at Level 3 lets you fly 10 feet as a free Bonus Action movement after casting a spell, triggering without provoking Opportunity Attacks. Heart of the Storm at Level 6 grants Resistance to Lightning and Thunder damage and deals automatic Lightning or Thunder damage to nearby creatures when you cast a spell of Level 1 or higher that deals that damage type. Storm's Fury at Level 11 retaliates against melee attackers with Lightning damage and a forced push.
+The Storm Sorcery is a **Lightning/Thunder Sorcerer subclass**. Tempestuous Magic at Level 3 lets you fly 10 feet as a free Bonus Action movement after casting a spell, triggering without provoking Opportunity Attacks. Heart of the Storm at Level 6 grants Resistance to Lightning and Thunder damage and deals automatic Lightning or Thunder damage to nearby creatures when you cast a spell of Level 1 or higher that deals that damage type. Storm's Fury at Level 11 retaliates against melee attackers with Lightning damage and a forced push.
 
 ## Class Features
 
@@ -15,12 +15,12 @@ The Storm Sorcery is a **Sorcerer subclass** whose magic was born from elemental
 ### Level 3
 
 **Tempestuous Magic**
-You can use a Bonus Action on your turn to cause whirling gusts of elemental air to briefly surround you, immediately before or after you cast a spell of Level 1 or higher. Doing so allows you to fly up to 10 feet without provoking Opportunity Attacks.
+As a Bonus Action immediately before or after you cast a spell of Level 1 or higher, you can fly up to 10 feet without provoking Opportunity Attacks.
 
 ### Level 6
 
 **Heart of the Storm**
-You have Resistance to Lightning and Thunder damage. In addition, whenever you start casting a spell of Level 1 or higher that deals Lightning or Thunder damage, stormy magic erupts from you. This eruption causes each creature of your choice that you can see within 10 feet of you to take Lightning or Thunder damage (your choice) equal to half your Sorcerer level.
+You have Resistance to Lightning and Thunder damage. In addition, whenever you cast a spell of Level 1 or higher that deals Lightning or Thunder damage, each creature of your choice that you can see within 10 feet of you takes Lightning or Thunder damage (your choice) equal to half your Sorcerer level.
 
 ### Level 11
 

@@ -2,7 +2,7 @@
 
 ## What Is the Shadow Gnawer?
 
-The Shadow Gnawer is a **Barbarian subclass** that channels Rage into shadow and darkness. Where other Paths hit harder or heal, the Shadow Gnawer controls the battlefield through obscurement — Shadow Smoke blinds everything in a 10-foot radius during Rage, Creeping Fog teleports you up to 30 feet as an Action, and Consume Darkness heals you from dim light or darkness as a Bonus Action while Raging.
+The Shadow Gnawer is a **Barbarian subclass** that controls the battlefield through obscurement — Shadow Smoke blinds everything in a 10-foot radius during Rage, Creeping Fog teleports you up to 30 feet as an Action, and Consume Darkness heals you from dim light or darkness as a Bonus Action while Raging.
 
 Shadow Gnawers also gain Blindsight within 12 feet and immunity to the Blinded condition at Level 3.
 
@@ -26,12 +26,12 @@ You also gain immunity to the Blinded condition and Darkvision with a minimum ra
 ### Level 6
 
 **Creeping Fog**
-You can burst into a mist of raw shadow and then reassemble yourself somewhere else. As an action, you magically teleport, along with any equipment you are wearing or carrying, up to 30 feet to an unoccupied and obscured space you can see. Before or after teleporting, you can make one attack.
+As an action, you magically teleport, along with any equipment you are wearing or carrying, up to 30 feet to an unoccupied and obscured space you can see. Before or after teleporting, you can make one attack.
 
 ### Level 10
 
 **Consume Darkness**
-While raging, you can feed on the shadows around you to restore your vitality. While in dim light or darkness, you can use a bonus action to regain hit points equal to 1d12 + your Constitution modifier.
+While raging, in dim light or darkness, you can use a bonus action to regain hit points equal to 1d12 + your Constitution modifier.
 
 ## Playstyle Notes
 

@@ -2,7 +2,7 @@
 
 ## What Is the Mind Domain?
 
-The Mind Domain is a **Cleric subclass** that channels psychic and mental power through divine faith. Psychic Feedback at Level 3 uses Channel Divinity to impose Disadvantage on an enemy's saving throw — after they've already rolled a success. Psychic Force amplifies all Cleric spells dealing Radiant or Psychic damage with bonus Psychic damage equal to your Charisma modifier. Gestalt Anchor at Level 6 projects a calming psychic aura that boosts mental saves for you and your allies.
+The Mind Domain is a **Cleric subclass** built around Psychic damage and saving-throw manipulation. Psychic Feedback at Level 3 uses Channel Divinity to impose Disadvantage on an enemy's saving throw — after they've already rolled a success. Psychic Force amplifies all Cleric spells dealing Radiant or Psychic damage with bonus Psychic damage equal to your Charisma modifier. Gestalt Anchor at Level 6 projects a calming psychic aura that boosts mental saves for you and your allies.
 
 ## Class Features
 
@@ -16,18 +16,23 @@ The Mind Domain is a **Cleric subclass** that channels psychic and mental power 
 ### Level 3
 
 **Mind Domain Spells**
-Your connection to this divine domain ensures you always have certain spells ready. When you reach a Cleric level specified in the Mind Domain Spells table, you thereafter always have the listed spells prepared.
+The following spells are always prepared and don't count against your prepared spell limit.
+
+*Level 3:* Command, Detect Thoughts, Dissonant Whispers, Mind Spike  
+*Level 5:* Counterspell, Fear  
+*Level 7:* Confusion, Phantasmal Killer  
+*Level 9:* Synaptic Static, Telekinesis
 
 **Psychic Feedback**
-When a creature you can see within 30 feet of yourself succeeds on a saving throw, you can take a Reaction and expend a use of your Channel Divinity to impose Disadvantage on the saving throw, prying into their mind before they succeed or fail.
+When a creature you can see within 30 feet of yourself succeeds on a saving throw, you can take a Reaction and expend a use of your Channel Divinity to impose Disadvantage on the saving throw.
 
 **Psychic Force**
-You learn to buffet your foes with mental power. When you cast a Cleric spell that deals Radiant or Psychic damage, each target of that spell takes extra Psychic damage equal to your Charisma modifier.
+When you cast a Cleric spell that deals Radiant or Psychic damage, each target of that spell takes extra Psychic damage equal to your Charisma modifier.
 
 ### Level 6
 
 **Gestalt Anchor**
-Your mental power increases, allowing you to project a sense of calm in a 10-foot Emanation that originates from you. The projection is inactive if you have the Incapacitated condition.
+You project a calming aura in a 10-foot Emanation that originates from you. The projection is inactive if you have the Incapacitated condition.
 
 You and your allies in the projection gain a +2 bonus to Intelligence, Wisdom, and Charisma saving throws.
 

@@ -1,8 +1,6 @@
 ## What Is the Great Old One Patron?
 
-The Great Old One Patron is a **Warlock subclass** built around a pact with an entity of incomprehensible age and alien intelligence — Cthulhu, an Elder Brain, an Aboleth of cosmic proportions, or something that doesn't have a name because nothing survived the encounter to give it one.
-
-Where other Warlocks fight with fire, shadow, or radiant light, the Great Old One Patron Warlock **unravels the minds of enemies**. **Mortal Reminder** at Level 3 makes every kill a crowd-control event — witnesses must save or become Frightened. **Entropic Ward** at Level 6 gives you a reaction that burns a Pact slot to impose Disadvantage on an incoming attack. **Eldritch Hex** at Level 10 lets you choose which ability score to debilitate — imposing Disadvantage on all checks and saving throws for that stat. **Thought Shield** makes you resistant to psychic damage and reflects it back at attackers.
+The Great Old One Patron is a **debuff-focused Warlock subclass**. **Mortal Reminder** at Level 3 makes every kill a crowd-control event — witnesses must save or become Frightened. **Entropic Ward** at Level 6 gives you a reaction that burns a Pact slot to impose Disadvantage on an incoming attack. **Eldritch Hex** at Level 10 lets you choose which ability score to debilitate — imposing Disadvantage on all checks and saving throws for that stat. **Thought Shield** makes you resistant to psychic damage and reflects it back at attackers.
 
 This is a **debilitation-focused** Warlock subclass.
 
@@ -100,11 +98,7 @@ Additionally at Level 10, **Hex** is added to your always-prepared spell list vi
 
 > *Eldritch Hex is a surgical debilitation tool. Every variant targets both ability checks AND saving throws for that stat — not one or the other, both.*
 >
-> *Constitution Hex: the enemy has Disadvantage on Concentration saves. Your party's spells last longer.*
-> *Wisdom Hex: Disadvantage on Perception, Insight, and Wisdom saves. Charm and Fear effects become dramatically more reliable.*
-> *Strength Hex: Disadvantage on Athletics and Strength saves. Grapples fail. Shoves fail.*
->
-> *Choose based on the enemy. Every fight has a right answer.*
+> *Constitution Hex: the enemy has Disadvantage on Concentration saves. Wisdom Hex: Charm and Fear effects become more reliable. Strength Hex: grapples and shoves become much harder for the target. Choose based on the enemy.*
 
 ## Playstyle Notes
 

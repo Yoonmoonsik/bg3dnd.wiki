@@ -27,7 +27,7 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 *Level 9:* Cone of Cold, Conjure Elemental
 
 **Frozen Body**
-Your skin takes on a faintly ice-like, crystalline glow. Your Hit Point maximum increases by 3, and it increases by 1 whenever you gain another Sorcerer level. In addition, Difficult Terrain composed of ice or snow doesn't cost you extra movement, and when you walk on ice, you only spend 1 foot of movement for every 2 feet you move.
+Your Hit Point maximum increases by 3, and it increases by 1 whenever you gain another Sorcerer level. In addition, Difficult Terrain composed of ice or snow doesn't cost you extra movement, and when you walk on ice, you only spend 1 foot of movement for every 2 feet you move.
 
 ### Level 6
 

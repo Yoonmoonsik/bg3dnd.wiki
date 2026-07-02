@@ -19,7 +19,7 @@ The Oath of Glory is a **Paladin subclass** built around inspiring physical exce
 You can expend one use of your Channel Oath and distribute Temporary Hit Points to creatures of your choice within 30 feet of yourself, which can include you. The total number of Temporary Hit Points equals 2d8 plus your Paladin level, divided among the chosen creatures however you like.
 
 **Oath of Glory Spells**
-The magic of your oath ensures that you always have certain spells ready.
+The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Guiding Bolt, Heroism  
 *Level 5:* Enhance Ability, Magic Weapon  

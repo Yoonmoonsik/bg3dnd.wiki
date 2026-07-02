@@ -1,6 +1,6 @@
 ## What Is the Circle of the Spores?
 
-The Circle of the Spores is a **Druid subclass** that embraces the necromantic side of nature — the cycle of decay, fungus, and rebirth. At Level 3, Symbiotic Entity lets you expend Wild Shape to supercharge your spore abilities, gaining Temporary Hit Points and adding necrotic damage to melee attacks. Fungal Infestation at Level 6 animates slain humanoids and beasts as fungal zombies that fight for you. Spreading Spores at Level 10 extends your spore cloud into a persistent zone.
+The Circle of the Spores is a **Druid subclass** built around Necrotic damage and Wild Shape-powered buffs. At Level 3, Symbiotic Entity lets you expend Wild Shape to supercharge your spore abilities, gaining Temporary Hit Points and adding necrotic damage to melee attacks. Fungal Infestation at Level 6 animates slain humanoids and beasts as fungal zombies that fight for you. Spreading Spores at Level 10 extends your spore cloud into a persistent zone.
 
 ## Class Features
 
@@ -36,7 +36,7 @@ You can use this feature a number of times equal to your Wisdom modifier (minimu
 ### Level 10
 
 **Spreading Spores**
-You gain the ability to seed an area with deadly spores. As a Bonus Action while your Symbiotic Entity feature is active, you can hurl spores up to 30 feet away, where they swirl in a 10-foot cube for 1 minute. The spores disappear early if you use this feature again, if you dismiss them as a Bonus Action, or if your Symbiotic Entity feature is no longer active.
+As a Bonus Action while your Symbiotic Entity feature is active, you can hurl spores up to 30 feet away, where they swirl in a 10-foot cube for 1 minute. The spores disappear early if you use this feature again, if you dismiss them as a Bonus Action, or if your Symbiotic Entity feature is no longer active.
 
 Whenever a creature moves into the cube or starts its turn there, that creature must succeed on a Constitution saving throw against your spell save DC or take your Halo of Spores damage; the creature can take this damage no more than once per turn. While the cube of spores persists, you can't use your Halo of Spores Reaction.
 

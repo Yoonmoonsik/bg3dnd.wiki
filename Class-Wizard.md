@@ -47,7 +47,7 @@ You cast spells using Intelligence as your spellcasting ability. You maintain a 
 At Wizard levels 2, 4, and 7, you add one Ritual spell of your choice to your spellbook, and it is always prepared.
 
 **Scholar**
-While studying magic, you also specialized in another field of study. Choose one of the following skills in which you have proficiency: Arcana, History, Investigation, Medicine, Nature, or Religion. You have Expertise in the chosen skill.
+Choose one of the following skills in which you have proficiency: Arcana, History, Investigation, Medicine, Nature, or Religion. You have Expertise in the chosen skill.
 
 ## Playstyle Notes
 

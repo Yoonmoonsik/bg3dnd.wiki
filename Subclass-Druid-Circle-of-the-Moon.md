@@ -15,8 +15,6 @@ The Circle of the Moon is a **Druid subclass** built around maximizing Wild Shap
 ### Level 3
 
 **Circle Forms**
-You can channel lunar magic when you assume a Wild Shape form, granting you the benefits below.
-
 When you enter Wild Shape, you gain Temporary Hit Points equal to **three times** your Druid level (compared to the base once per Druid level).
 
 ### Level 6
@@ -27,7 +25,7 @@ While in a Wild Shape form, you can add your Wisdom modifier to your Constitutio
 ### Level 10
 
 **Moonlight Step**
-You magically transport yourself, reappearing amid a burst of moonlight. As a Bonus Action, you teleport up to 30 feet to an unoccupied space you can see. You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
+As a Bonus Action, you teleport up to 30 feet to an unoccupied space you can see. You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
 
 ## Playstyle Notes
 

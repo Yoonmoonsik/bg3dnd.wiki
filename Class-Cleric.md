@@ -48,9 +48,9 @@ The Cleric is a **full spellcaster** — you prepare spells from the entire Cler
 
 Before you choose a Domain, you define what kind of Cleric you are. Choose one:
 
-**Protector** — You gain proficiency with **Martial weapons** and training in **Heavy Armor**. You are built to stand between your god's enemies and everything else.
+**Protector** — You gain proficiency with **Martial weapons** and training in **Heavy Armor**.
 
-**Thaumaturge** — You learn one additional **Cleric cantrip** and gain **Expertise** in the Religion skill. You are built to know, to understand, and to wield that knowledge.
+**Thaumaturge** — You learn one additional **Cleric cantrip** and gain **Expertise** in the Religion skill.
 
 > *This choice is made at Level 1 and defines your combat identity before your Domain does. A Thaumaturge Life Cleric and a Protector Life Cleric are fundamentally different characters.*
 

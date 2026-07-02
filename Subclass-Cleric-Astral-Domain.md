@@ -2,7 +2,7 @@
 
 ## What Is the Astral Domain?
 
-The Astral Domain is built around **control of battlefield positioning**. Where other Domains give you fire, death, trickery, or war, the Astral Domain gives you the ability to reshape the battlefield through force, displacement, and planar manipulation.
+The Astral Domain is built around **control of battlefield positioning** — force damage, displacement, and teleportation.
 
 At Level 3 you gain **Create Void** — a Channel Divinity that deals force damage and pushes enemies with gravitational force — and **Planar Reach**, a dedicated action resource for spatial effects. At Level 6, **Spatial Exchange** lets you swap positions with any character on the battlefield as a Bonus Action.
 
@@ -58,11 +58,7 @@ The void uses `Spiritual Weapon` sound and animation assets — the effect is vi
 
 ### Planar Reach
 
-A new action resource — `PlanarReach` — that replenishes on rest. This resource powers the Astral Domain's spatial manipulation features and serves as the mechanical foundation for the Domain's identity.
-
-Planar Reach charges appear on your action resource panel, giving you visible feedback on how many spatial manipulations you have available.
-
-Planar Reach powers the Astral Domain's spatial features. Managing charges — when to use Create Void vs. holding them for Spatial Exchange — is the core resource decision for this subclass.
+A new action resource — `PlanarReach` — that replenishes on rest and powers the Astral Domain's spatial features. Managing charges — when to use Create Void vs. holding them for Spatial Exchange — is the core resource decision for this subclass.
 
 ## Level 6 Features
 
@@ -87,7 +83,7 @@ Spatial Exchange can swap a downed ally out of danger, pull an enemy out of cove
 
 ## Playstyle Summary
 
-The Astral Domain is a **spatial controller** that treats the battlefield as a resource to be spent rather than a static environment to fight in.
+The Astral Domain is a **spatial controller** built around repositioning both allies and enemies.
 
 **Your combat identity:**
 1. **Create Void** — open combat by pulling clustered enemies toward a central point, dealing force damage and disrupting their positioning
