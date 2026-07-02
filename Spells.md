@@ -51,6 +51,8 @@
   - Now restores 2d8 + spellcasting modifier HP (up from 1d8)
 - **Divine Smite** — [Paladin](Class-Paladin)
   - Redesigned as a prepared spell in the Player's Handbook (5.5e)
+- **False Life** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock) (Fiendish Vigor), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
+  - Player's Handbook (5.5e) revision: now grants 2d4 + 4 temporary hit points (up from 1d4 + 4), plus 5 additional temporary HP per spell slot level above 1st
 - **Healing Word** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid)
   - Now restores 2d4 + spellcasting modifier HP (up from 1d4)
 - **Hell's Lash** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
