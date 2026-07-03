@@ -3,11 +3,11 @@
 ## Cantrips
 
 - **Blade Ward** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
-  - Player's Handbook (5.5e) revision: now Concentration; forces attackers to subtract 1d4 from attack rolls against you for up to 10 turns
+  - Now Concentration; forces attackers to subtract 1d4 from attack rolls against you for up to 10 turns
 - **Booming Blade** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
   - Melee attack; afflicts your foe with resonance that deals bonus Thunder damage when they move
 - **Bursting Sinew** — [Cleric](Class-Cleric), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
-  - Necrotic cantrip that impedes the target's movement
+  - Explode a nearby corpse, impaling creatures around it; Dexterity save; Piercing damage (scales with level)
 - ![Finger Guns](icons/action/4_Readme_48/Spell_Evocation_FingerGuns.png) **Finger Guns** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Spellslinger](Subclass-Gunslinger-Spellslinger)
   - Ranged spell attack; Force damage; applies Weapon Mastery Slow on hit
 - ![Frightful Start](icons/action/4_Readme_48/Spell_FrightfulStart.png) **Frightful Start** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
@@ -31,7 +31,7 @@
 - **Toll the Dead** — [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Necrotic damage; deals more to injured targets
 - **True Strike** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
-  - Melee spell attack using your spellcasting ability; can deal Radiant or weapon damage type
+  - Melee or ranged weapon attack using your spellcasting ability for the attack and damage rolls instead of Strength/Dexterity; deals your weapon's damage plus bonus Radiant damage (scales with level)
 - ![Vengeful Blade](icons/action/4_Readme_48/Spell_Evocation_VengefulBlade.png) **Vengeful Blade** — [Illrigger](Class-Illrigger), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Melee attack; on a hit, target radiates a dark aura — if it attacks or casts a spell before your next turn, it takes Necrotic damage
 - ![Word of Radiance](icons/action/4_Readme_48/Spell_Evocation_WordOfRadiance.png) **Word of Radiance** — [Cleric](Class-Cleric)
@@ -46,13 +46,13 @@
 - ![Cloak of Shadow](icons/action/4_Readme_48/Spell_CloakOfShadow.png) **Cloak of Shadow** — [Wizard](Class-Wizard)
   - Bonus Action; Concentration; become Invisible and gain Advantage on Stealth checks for up to 10 turns
 - **Color Spray** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
-  - Player's Handbook (5.5e) revision: Constitution save in a 15 ft cone; Blinded until end of next turn on a failed save
+  - Constitution save in a 15 ft cone; Blinded until end of next turn on a failed save
 - **Cure Wounds** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Artificer](Class-Artificer)
   - Now restores 2d8 + spellcasting modifier HP (up from 1d8)
 - **Divine Smite** — [Paladin](Class-Paladin)
-  - Redesigned as a prepared spell in the Player's Handbook (5.5e)
+  - Redesigned as a prepared spell
 - **False Life** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock) (Fiendish Vigor), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
-  - Player's Handbook (5.5e) revision: now grants 2d4 + 4 temporary hit points (up from 1d4 + 4), plus 5 additional temporary HP per spell slot level above 1st
+  - Now grants 2d4 + 4 temporary hit points (up from 1d4 + 4), plus 5 additional temporary HP per spell slot level above 1st
 - **Healing Word** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid)
   - Now restores 2d4 + spellcasting modifier HP (up from 1d4)
 - ![Hell's Lash](icons/action/4_Readme_48/Spell_Evocation_HellsLash.png) **Hell's Lash** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
@@ -149,4 +149,4 @@
 - **Circle of Death** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - 8d8 Necrotic damage in an 18m-radius sphere
 - **Disintegrate** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
-  - Player's Handbook (5.5e) revision: creatures that succeed on the save still take 40 Force damage
+  - Creatures that succeed on the save still take 40 Force damage
