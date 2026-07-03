@@ -90,6 +90,8 @@
   - Wisdom save; Psychic damage; on a failed save, you always know the target's location until the spell ends
 - **Prayer of Healing** — [Cleric](Class-Cleric)
   - Now also triggers a Short Rest effect (once per rest) when used out of combat
+- ![Searing Orb](icons/action/4_Readme_48/Spell_SearingOrb.png) **Searing Orb** — [Cleric](Class-Cleric), [Paladin](Class-Paladin)
+  - Ranged spell attack; 3d4 Radiant damage; the target and creatures within 10 ft of it that fail a Constitution save are Blinded until the end of their next turn
 - **Shadow Blade** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Create a psychic weapon from shadow
 - ![Snilloc's Snowball Swarm](icons/action/4_Readme_48/Spell_Evocation_SnowballSwarm.png) **Snilloc's Snowball Swarm** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
@@ -115,6 +117,8 @@
   - Aura that adds radiant damage to allies' attacks
 - **Lightning Arrow** — [Ranger](Class-Ranger), [Artillerist](Subclass-Artificer-Artillerist)
   - Transform a weapon attack: 4d8 Lightning on a hit (half on a miss); creatures within 10 ft of target take 2d8 Lightning
+- ![Murmurs of Doom](icons/action/4_Readme_48/Spell_MurmursOfDoom.png) **Murmurs of Doom** — [Bard](Class-Bard), [Warlock](Class-Warlock)
+  - Concentration; creates a 30-ft aura; on cast and at the start of each of your turns, choose a creature in the aura to make a Constitution save or take 3d8 Necrotic damage
 - ![Summon Fey](icons/action/4_Readme_48/Spell_Conjuration_SummonFey.png) **Summon Fey** — [Druid](Class-Druid), [Ranger](Class-Ranger), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Conjure a fey spirit with multiple mood options
 - ![Tidal Wave](icons/action/4_Readme_48/Spell_TidalWave.png) **Tidal Wave** — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
