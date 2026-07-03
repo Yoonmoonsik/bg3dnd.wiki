@@ -121,6 +121,8 @@
   - New: conjure a wave of water crashing down on a 30x10x10 ft area; Dexterity save; 4d8 Bludgeoning damage and Prone on a failed save, half damage on success; douses fire and removes Burning
 - **Trollblood Infusion** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Warlock](Class-Warlock)
   - New: touch a creature to infuse it with regenerative troll blood; it regains 5 HP at the start of each of its turns and has Advantage on Death Saving Throws
+- **Void Strike** — [Wizard](Class-Wizard)
+  - New: ranged spell attack with Advantage; 5d8 Necrotic damage and the target is Frightened of you until the start of your next turn
 
 ## Level 4
 
