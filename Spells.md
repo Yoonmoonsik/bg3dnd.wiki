@@ -104,7 +104,7 @@
 ## Level 3
 
 - ![Astral Flood](icons/action/4_Readme_48/Spell_Evocation_AstralFlood.png) **Astral Flood** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
-  - New: 30-ft Cone of Radiant energy; Dexterity save; failed save also limits vision to 15 ft (Blinded beyond that) until end of your next turn
+  - 30-ft Cone of Radiant energy; Dexterity save; failed save also limits vision to 15 ft (Blinded beyond that) until end of your next turn
 - **Aura of Vitality** — [Paladin](Class-Paladin), [Cleric](Class-Cleric), [Druid](Class-Druid)
   - Concentration; grants a Bonus Action each turn to cast Restore Vitality and heal yourself or nearby allies
 - **Bestow Curse** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
@@ -118,18 +118,18 @@
 - ![Summon Fey](icons/action/4_Readme_48/Spell_Conjuration_SummonFey.png) **Summon Fey** — [Druid](Class-Druid), [Ranger](Class-Ranger), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Conjure a fey spirit with multiple mood options
 - ![Tidal Wave](icons/action/4_Readme_48/Spell_TidalWave.png) **Tidal Wave** — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
-  - New: conjure a wave of water crashing down on a 30x10x10 ft area; Dexterity save; 4d8 Bludgeoning damage and Prone on a failed save, half damage on success; douses fire and removes Burning
+  - Conjure a wave of water crashing down on a 30x10x10 ft area; Dexterity save; 4d8 Bludgeoning damage and Prone on a failed save, half damage on success; douses fire and removes Burning
 - ![Trollblood Infusion](icons/action/4_Readme_48/Spell_TrollbloodInfusion.png) **Trollblood Infusion** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Warlock](Class-Warlock)
-  - New: touch a creature to infuse it with regenerative troll blood; it regains 5 HP at the start of each of its turns and has Advantage on Death Saving Throws
+  - Touch a creature to infuse it with regenerative troll blood; it regains 5 HP at the start of each of its turns and has Advantage on Death Saving Throws
 - ![Void Strike](icons/action/4_Readme_48/Spell_VoidStrike.png) **Void Strike** — [Wizard](Class-Wizard)
-  - New: ranged spell attack with Advantage; 5d8 Necrotic damage and the target is Frightened of you until the start of your next turn
+  - Ranged spell attack with Advantage; 5d8 Necrotic damage and the target is Frightened of you until the start of your next turn
 
 ## Level 4
 
 - ![Fount of Moonlight](icons/action/4_Readme_48/Spell_Evocation_FountOfMoonlight.png) **Fount of Moonlight** — [Druid](Class-Druid), [Bard](Class-Bard)
   - Concentration; Resistance to Radiant damage; melee attacks deal bonus Radiant damage on a hit
 - ![Murder of Crows](icons/action/4_Readme_48/Spell_MurderOfCrows.png) **Murder of Crows** — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
-  - New: summon a 30-ft Cone of crows; Dexterity save; 5d6 Force damage and Blinded on a failed save (half damage on success), Blinded creature repeats the save each turn
+  - Summon a 30-ft Cone of crows; Dexterity save; 5d6 Force damage and Blinded on a failed save (half damage on success), Blinded creature repeats the save each turn
 - ![Spellfire Storm](icons/action/4_Readme_48/Spell_Evocation_SpellfireStorm.png) **Spellfire Storm** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - 6m-radius area; Constitution save; 4d10 Radiant on a failed save (half on success); spellcasting inside requires a Constitution save or the spell is wasted
 - ![Vitriolic Sphere](icons/action/4_Readme_48/Spell_Evocation_VitriolicSphere.png) **Vitriolic Sphere** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
