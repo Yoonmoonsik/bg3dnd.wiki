@@ -117,6 +117,10 @@
   - Transform a weapon attack: 4d8 Lightning on a hit (half on a miss); creatures within 10 ft of target take 2d8 Lightning
 - **Summon Fey** — [Druid](Class-Druid), [Ranger](Class-Ranger), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Conjure a fey spirit with multiple mood options
+- **Tidal Wave** — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+  - New: conjure a wave of water crashing down on a 30x10x10 ft area; Dexterity save; 4d8 Bludgeoning damage and Prone on a failed save, half damage on success; douses fire and removes Burning
+- **Trollblood Infusion** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Warlock](Class-Warlock)
+  - New: touch a creature to infuse it with regenerative troll blood; it regains 5 HP at the start of each of its turns and has Advantage on Death Saving Throws
 
 ## Level 4
 
