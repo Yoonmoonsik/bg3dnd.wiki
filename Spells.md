@@ -128,6 +128,8 @@
 
 - **Fount of Moonlight** — [Druid](Class-Druid), [Bard](Class-Bard)
   - Concentration; Resistance to Radiant damage; melee attacks deal bonus Radiant damage on a hit
+- **Murder of Crows** — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+  - New: summon a 30-ft Cone of crows; Dexterity save; 5d6 Force damage and Blinded on a failed save (half damage on success), Blinded creature repeats the save each turn
 - **Spellfire Storm** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - 6m-radius area; Constitution save; 4d10 Radiant on a failed save (half on success); spellcasting inside requires a Constitution save or the spell is wasted
 - **Vitriolic Sphere** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
