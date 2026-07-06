@@ -30,7 +30,7 @@ You gain two benefits.
 
 **Arcane Empowerment.** When you attack with a magic weapon, you can use your Intelligence modifier, instead of your Strength or Dexterity modifier, for the attack and damage rolls.
 
-**Weapon Knowledge.** You gain proficiency with Martial weapons. You can use a weapon with which you have proficiency as a Spellcasting Focus for your Artificer spells.
+**Weapon Knowledge.** You gain proficiency with Martial weapons (which covers firearms) and the **Firearm Expert** passive, letting you add your ability modifier to damage rolls made with firearms. You can use a weapon with which you have proficiency as a Spellcasting Focus for your Artificer spells.
 
 **Steel Defender**
 You have a mechanical companion: a Steel Defender. It is friendly to you and your companions, and it obeys your commands. If it has died, you can use your smith's tools as an action and expend a spell slot of 1st level or higher to revive it.

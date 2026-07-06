@@ -2,7 +2,7 @@
 
 ## What Is the Artillerist?
 
-The Artillerist is an **Artificer subclass** built around magical artillery — creating an Eldritch Cannon that acts as an autonomous weapon or support turret. The Artillerist also gains crossbow proficiencies and the Firearm Expert passive, making it the ranged-combat specialist of the four Artificer subclasses. At Level 5, Arcane Firearm amplifies every spell cast through a designated weapon with a free d8 damage bonus.
+The Artillerist is an **Artificer subclass** built around magical artillery — creating an Eldritch Cannon that acts as an autonomous weapon or support turret. The Artillerist also gains crossbow and longbow proficiencies and the Firearm Expert passive, making it the ranged-combat specialist of the four Artificer subclasses. At Level 5, Arcane Firearm amplifies every spell cast through a designated weapon with a free d8 damage bonus.
 
 ## Class Features
 
@@ -25,7 +25,7 @@ When you reach certain Artificer levels, you always have specific spells prepare
 | 5 | Scorching Ray, Shatter |
 | 9 | Fireball, Conjure Barrage |
 
-You also gain proficiency with **Hand Crossbows**, **Heavy Crossbows**, and the **Firearm Expert** passive.
+You also gain proficiency with **Hand Crossbows**, **Heavy Crossbows**, **Longbows**, and the **Firearm Expert** passive.
 
 **Eldritch Cannon**
 You can create a Tiny Eldritch Cannon in your hand. You determine its appearance and whether you carry it, including its form, such as having legs or wheels.
