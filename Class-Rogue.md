@@ -96,7 +96,7 @@ Subclass defines the secondary identity:
 - **Assassin** — Initiative burst and massive first-round bonus damage
 - **Blade of Radiance** — Wisdom-based holy warrior; sanctifies a weapon for Radiant damage and Finesse, and spends Divine Points on defensive and offensive reactions
 - **Soulknife** — Psionic Blades summoned at will, Psionic Energy Dice for skill and attack checks
-- **Thief** — Extra Bonus Action use via Fast Hands; bonus Throw action, stealth mastery
+- **Thief** — Extra Bonus Action use via Fast Hands; bonus Throw and Spell Scroll use, stealth mastery
 - **Swashbuckler** — Charisma-based solo combatant; Sneak Attack without Advantage or ally adjacency
 - **Scion of the Three** — Intelligence-based death god affiliation; Frightened synergy
 - **Highway Rider** — Firearms + mounted combat; Intelligence-based steed and ranged dominance
