@@ -32,6 +32,49 @@ When another creature you can see makes an attack roll, an ability check, or a s
 **Controlled Chaos**
 Whenever you roll on the Wild Magic Surge table, you can roll twice and use either number.
 
+## Wild Magic Surge Table
+
+When a Wild Magic Surge triggers, roll 1d100 and apply the matching effect:
+
+| d100 | Effect |
+|---|---|
+| 1–4 | For the next minute, this Wild Magic Surge effect triggers again at the start of each of your turns. |
+| 5 | A Dog familiar, friendly toward you, appears next to you and disappears 1 minute later. |
+| 6 | An Imp familiar, friendly toward you, appears next to you and disappears 1 minute later. |
+| 7 | An Intellect Devourer, friendly toward you, appears next to you and disappears 1 minute later. |
+| 8 | A Hollyphant, friendly toward you, appears next to you and disappears 1 minute later. |
+| 9–12 | For the next minute, you regain 5 Hit Points at the start of each of your turns. |
+| 13–16 | Creatures have Disadvantage on saving throws against the next spell you cast before the end of your next turn that involves a saving throw. |
+| 17 | Your size increases by one size category for 1 minute. |
+| 18 | Your size decreases by one size category for 1 minute. |
+| 19 | For the next minute, you can cast spells even while you have the Silenced condition. |
+| 20 | Clown makeup appears on your face and remains until you finish a Long Rest. |
+| 21–24 | For the next minute, all your spells with a casting time of an action have a casting time of a Bonus Action. |
+| 25–28 | You are transported to the Ethereal Plane until the end of your next turn, as if by the Blink spell. You then return to the space you previously occupied or the nearest unoccupied space if that space is occupied. |
+| 29–32 | Until the end of your next turn, roll each damage die twice for spells that deal damage, and use the higher result for each die. |
+| 33–36 | You have Resistance to all damage for the next minute. |
+| 37–40 | You turn into a Sheep until the start of your next turn. While you're a Sheep, you have the Incapacitated condition and have Vulnerability to all damage. If you drop to 0 Hit Points, your form reverts immediately. |
+| 41–44 | For the next minute, you can teleport up to 30 feet as a Bonus Action on each of your turns. |
+| 45–48 | You have the Invisible condition for 1 minute. This invisibility ends immediately after you make an attack roll, deal damage, or cast a spell. |
+| 49–52 | A spectral shield hovers near you for the next minute, granting you a +2 bonus to AC and immunity to Magic Missile. |
+| 53–56 | You can take one extra action on this turn. |
+| 57–60 | You cast Mirror Image on yourself. |
+| 61–64 | Each creature and item within a radius around you starts burning and takes fire damage per turn. |
+| 65–68 | You gain the effects of the Death Ward spell until you finish a Long Rest. |
+| 69–72 | You have the Frightened condition until the end of your next turn. |
+| 73–76 | You cast Blur on yourself. |
+| 77–80 | Create a cloud of fog around yourself. Creatures within are Heavily Obscured and Blinded. |
+| 81–84 | Until the end of your next turn, each spell you cast restores Sorcery Points equal to its spell slot level. |
+| 85–88 | Shape a piece of ground around yourself into hard spikes. A creature walking on the spikes takes damage for every few feet it moves. |
+| 89–91 | Swap positions with a target each time you cast a spell or cantrip. |
+| 92 | Enchant the weapon of each creature within a radius around you. Their next attack is a Critical Hit and deals additional damage. |
+| 93–95 | Able to lift and throw objects and creatures with your mind until the end of your turn. |
+| 96 | You can Fly until the end of the turn. |
+| 97 | When you hit a target with a spell, heal all creatures within a radius for an amount per spell slot level used. |
+| 98 | Each creature within a radius is randomly transformed into either a cat or a dog. |
+| 99 | Enclose yourself in an arcane sphere. You cannot be damaged by attacks or effects from outside the sphere, nor can you damage anything outside it. Movement speed is halved. |
+| 100 | Summon a Cambion from the fiery nexus of the Nine Hells. It is hostile to everyone. |
+
 ## Playstyle Notes
 
 The Wild Magic Sorcery is the **high-risk, high-reward** Sorcerer subclass. Wild Magic Surge can fire every spell cast (on a d20 roll of 20) or every spell cast after Tides of Chaos — with effects ranging from beneficial (automatic Fireball centered on the nearest enemy, gain 5d10 TempHP) to disruptive (random teleportation, polymorph into a sheep). The unpredictability is the design.
