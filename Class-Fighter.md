@@ -17,7 +17,7 @@ Your Subclass is chosen at **Level 3** and defines what approach to combat you'v
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Strength or Dexterity |
-| **Hit Point Die** | D10 per Fighter level |
+| **Hit Point Die** | ![D10](icons/action/4_Readme_48/HitPointDice10.png) D10 per Fighter level |
 | **Saving Throw Proficiencies** | Strength and Constitution |
 | **Skill Proficiencies** | *Choose 2:* Acrobatics, Animal Handling, Athletics, History, Insight, Intimidation, Perception, or Survival |
 | **Weapon Proficiencies** | Simple and Martial weapons |

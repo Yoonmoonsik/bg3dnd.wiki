@@ -15,7 +15,7 @@ Your Subclass is chosen at **Level 3** and defines your hunting specialization.
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Dexterity or Strength |
-| **Hit Point Die** | D10 per Ranger level |
+| **Hit Point Die** | ![D10](icons/action/4_Readme_48/HitPointDice10.png) D10 per Ranger level |
 | **Saving Throw Proficiencies** | Strength and Dexterity |
 | **Skill Proficiencies** | *Choose 3:* Animal Handling, Athletics, Insight, Investigation, Nature, Perception, Stealth, or Survival |
 | **Weapon Proficiencies** | Simple and Martial weapons |

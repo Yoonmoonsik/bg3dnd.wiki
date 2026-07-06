@@ -16,7 +16,7 @@ Your Subclass is chosen at **Level 3** and defines your specialty.
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Dexterity |
-| **Hit Point Die** | D8 per Rogue level |
+| **Hit Point Die** | ![D8](icons/action/4_Readme_48/HitPointDice08.png) D8 per Rogue level |
 | **Saving Throw Proficiencies** | Dexterity and Intelligence |
 | **Skill Proficiencies** | *Choose 4:* Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Performance, Persuasion, Sleight of Hand, or Stealth |
 | **Weapon Proficiencies** | Simple weapons, Hand Crossbows, Rapiers, Scimitars, and Shortswords |

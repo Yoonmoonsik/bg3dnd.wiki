@@ -14,7 +14,7 @@ Your Subclass is chosen at **Level 3** and defines your Artificer's approach to 
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Intelligence |
-| **Hit Point Die** | D8 per Artificer level |
+| **Hit Point Die** | ![D8](icons/action/4_Readme_48/HitPointDice08.png) D8 per Artificer level |
 | **Saving Throw Proficiencies** | Constitution and Intelligence |
 | **Skill Proficiencies** | *Choose 2:* Arcana, History, Investigation, Medicine, Nature, Perception, or Sleight of Hand |
 | **Weapon Proficiencies** | Simple weapons |
