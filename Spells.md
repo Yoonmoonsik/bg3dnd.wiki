@@ -43,6 +43,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
 
 - **Armor of Agathys** — [Warlock](Class-Warlock)
   - Now cast as a Bonus Action; surrounds with icy armor granting temporary HP and dealing Cold damage to attackers
+- ![Ballistic Smite](icons/action/4_Readme_48/Spell_BallisticSmite.png) **Ballistic Smite** — [Paladin](Class-Paladin), [Spellslinger](Subclass-Gunslinger-Spellslinger)
+  - Ranged weapon attack; choose Acid, Cold, Fire, Lightning, Poison, or Thunder; on a hit, deals an extra 2d6 damage of the chosen type (upcast: +1d6 per slot level above 1st)
 - **Chromatic Orb** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies)
   - Ranged spell attack; choose from Acid, Cold, Fire, Lightning, Poison, or Thunder; on hit, rolls d20 to chain to a nearby enemy (Lv1: 3d8/35%, Lv2: 4d8/60%, Lv3: 5d8/80%, Lv4: 6d8/90%)
 - ![Cloak of Shadow](icons/action/4_Readme_48/Spell_CloakOfShadow.png) **Cloak of Shadow** — [Wizard](Class-Wizard)

@@ -27,6 +27,7 @@ Spellcasting gives the Spellslinger access to Wizard cantrips and levelled spell
 You can use magic in place of guns:
 
 - **Finger Guns.** You learn the **Finger Guns** cantrip.
+- **Ballistic Smite.** You also learn the **Ballistic Smite** spell, always prepared. On a ranged weapon hit, choose Acid, Cold, Fire, Lightning, Poison, or Thunder damage to add to the attack.
 - **Arcane Shot.** When you hit a target with a Finger Guns attack, you can expend one **Risk Die** and add it to the damage roll.
 
 Bang, You're Dead! integrates Finger Guns into the Risk economy and sets up the Counter-Mage synergy at Level 10.
