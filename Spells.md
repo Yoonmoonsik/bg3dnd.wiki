@@ -1,5 +1,7 @@
 **60+ new and revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
+For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scrolls).
+
 ## Cantrips
 
 - **Blade Ward** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
