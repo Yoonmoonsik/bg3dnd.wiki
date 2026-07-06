@@ -2,7 +2,7 @@
 
 ## What Is the Architect of Ruin?
 
-The Architect of Ruin is an **Illrigger subclass** that combines seal mechanics with arcane spellcasting — layering Abjuration and Evocation spells on top of Baleful Interdict.
+The Architect of Ruin is an **Illrigger subclass** that combines seal mechanics with arcane spellcasting — layering Wizard spells on top of Baleful Interdict.
 
 At Level 3, **Spellblade** grants access to a limited arcane spell list and spell slots, functioning like an Illrigger variant of an Eldritch Knight. At Level 7, **Hellish Versatility** lets you cast a cantrip in place of an Extra Attack attack, and **Axiomatic Seals** adds your Charisma modifier to seal damage. At Level 11, **Submit** burns seals to impose Disadvantage on saves against your spells.
 
@@ -20,13 +20,13 @@ At Level 3, **Spellblade** grants access to a limited arcane spell list and spel
 
 ### Spellblade
 
-You gain access to an arcane spell list focused on **Abjuration and Evocation** schools. You gain **2 first-level spell slots** and can learn spells from this restricted list — expanding as you level.
+You gain access to the Wizard spell list. You gain **2 first-level spell slots** and can learn spells from this list — expanding as you level.
 
-You also gain the **WIZARD_PROXY** designation for the purpose of certain spell interactions, and you select **2 spells** that are always prepared at no cost.
+You're also treated as having Wizard spellcasting ability for certain spell interactions, and you select **2 spells** that are always prepared at no cost.
 
 ### Spellcasting
 
-As an Architect of Ruin, your Intelligence fuels your spellcasting. You prepare and cast spells from a focused Abjuration/Evocation pool — not the full Wizard list, but enough to shape the battlefield around your seals.
+As an Architect of Ruin, your Intelligence fuels your spellcasting. You prepare and cast spells from the Wizard list, giving you tools to shape the battlefield around your seals.
 
 **Spell Slots by Level:**
 
@@ -63,7 +63,7 @@ The Architect of Ruin is a **spell-and-seal hybrid**.
 
 **Your combat identity:**
 1. **Baleful Interdict** — mark targets; your spells and seals reinforce each other
-2. **Spellblade** at Level 3 — Abjuration spells for defense, Evocation spells for damage; always-prepared spells provide reliable options
+2. **Spellblade** at Level 3 — Wizard spellcasting; always-prepared spells provide reliable options
 3. **Hellish Versatility** at Level 7 — one weapon attack plus one cantrip per Attack action
 4. **Axiomatic Seals** — burned seals each deal +Charisma modifier damage
 5. **Submit** at Level 11 — burn two seals to impose Disadvantage on a save against your spell; pair with your strongest save-or-suck cast

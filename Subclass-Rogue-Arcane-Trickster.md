@@ -1,6 +1,6 @@
 ## What Is the Arcane Trickster?
 
-The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spellcasting onto the Rogue's core. Mage Hand Legerdemain at Level 3 upgrades Mage Hand with invisible action options — picking locks, disarming traps, and sleight of hand checks from a distance. Spellcasting gives access to Wizard spells (Enchantment and Illusion specialties). Magical Ambush at Level 9 applies Disadvantage on saving throws against your spells when you're hidden or Invisible.
+The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spellcasting onto the Rogue's core. Mage Hand Legerdemain at Level 3 upgrades Mage Hand with invisible action options — picking locks, disarming traps, and sleight of hand checks from a distance. Spellcasting gives access to the Wizard spell list. Magical Ambush at Level 9 applies Disadvantage on saving throws against your spells when you're hidden or Invisible.
 
 ## Class Features
 
@@ -22,7 +22,7 @@ When you cast Mage Hand, you can make the spectral hand invisible. You can use t
 You can perform one of these tasks without being noticed by a creature if you succeed on a Dexterity (Sleight of Hand) check contested by the creature's Wisdom (Perception) check.
 
 **Spellcasting**
-You augment your Rogue skills with the ability to cast spells using Intelligence as your spellcasting ability. You can prepare spells from the Wizard spell list, with emphasis on Enchantment and Illusion schools.
+You augment your Rogue skills with the ability to cast spells using Intelligence as your spellcasting ability. You can prepare spells from the Wizard spell list. You're treated as having Wizard spellcasting ability for this purpose.
 
 ### Level 9
 
@@ -39,4 +39,4 @@ Magical Ambush at Level 9 creates a powerful loop: Hide (Cunning Action Bonus Ac
 
 The Intelligence-based spellcasting creates a stat split: Rogues typically maximize Dexterity, but the Arcane Trickster also benefits from high Intelligence for spell save DC and Mage Hand Legerdemain checks. This can be managed by prioritizing Dexterity first and Intelligence second.
 
-Enchantment spells like Charm Person and Hold Person pair well with Sneak Attack: a charmed or paralyzed target creates automatic Advantage on melee attacks, guaranteeing Sneak Attack without needing an ally adjacent.
+Enchantment spells like Hold Person pair well with Sneak Attack: a paralyzed target creates automatic Advantage on melee attacks, guaranteeing Sneak Attack without needing an ally adjacent.

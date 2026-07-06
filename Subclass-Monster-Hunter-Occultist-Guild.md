@@ -20,7 +20,7 @@ The Occultist Guild is a **Monster Hunter subclass** that specializes in hunting
 You gain proficiency in the Arcana skill.
 
 **Spellcasting**
-You gain the ability to cast spells, primarily from the Abjuration and Evocation schools. You learn spells from the Wizard list and gain 2 first-level spell slots at Level 3. Your spell slots scale as you gain Occultist Guild levels.
+You gain the ability to cast spells. You learn spells from the Wizard list and gain 2 first-level spell slots at Level 3. Your spell slots scale as you gain Occultist Guild levels. You're treated as having Wizard spellcasting ability for this purpose.
 
 > Spellcasting ability: **Intelligence** — the same stat that powers Studied Response and Expert Strike.
 
@@ -41,4 +41,4 @@ You learn two spells of your choice. These spells can come from the Cleric, Drui
 
 The Occultist Guild is the **anti-caster specialist** of the three guilds. Arcane Interference is the defining feature — it extends Studied Response beyond physical attacks to cover all spellcasting. Any spellcaster within 60 feet who tries to cast now triggers your Reaction counter before the spell resolves. Combined with Mage Hunter's Concentration Disadvantage, a single melee or ranged hit from an Occultist can both interrupt the current spell and threaten the enemy caster's next one.
 
-Mage Hunter at Level 7 also gives personal resilience: Advantage on all spell saving throws makes the Occultist notably durable against magical enemies. The limited spellcasting (Intelligence-based, Abjuration/Evocation focused) provides utility and defense while staying true to the martial identity.
+Mage Hunter at Level 7 also gives personal resilience: Advantage on all spell saving throws makes the Occultist notably durable against magical enemies. The limited spellcasting (Intelligence-based, drawn from the Wizard list) provides utility and defense while staying true to the martial identity.

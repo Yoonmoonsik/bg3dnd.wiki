@@ -20,7 +20,7 @@ The Spellslinger is a **Gunslinger subclass** that fuses arcane spellcasting wit
 
 You gain the ability to cast spells using the **Wizard spell list**.
 
-Spellcasting gives the Spellslinger access to Wizard cantrips and levelled spells that interact with the attack sequence from Level 6 onward.
+Spellcasting gives the Spellslinger access to Wizard cantrips and levelled spells that interact with the attack sequence from Level 6 onward. You're treated as having Wizard spellcasting ability for this purpose.
 
 ### Bang, You're Dead!
 
