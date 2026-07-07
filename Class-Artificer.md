@@ -41,11 +41,12 @@ The Artificer is a half-caster. You prepare spells from the Artificer spell list
 
 | ARTIFICER LEVEL | SPELL SLOTS |
 |---|---|
-| 2–4 | 2 × 1st |
+| 2 | 2 × 1st |
+| 3–4 | 3 × 1st |
 | 5–6 | 4 × 1st, 2 × 2nd |
 | 7–8 | 4 × 1st, 3 × 2nd |
 | 9–10 | 4 × 1st, 3 × 2nd, 2 × 3rd |
-| 11+ | 4 × 1st, 3 × 2nd, 3 × 3rd + Bonus |
+| 11+ | 5 × 1st, 4 × 2nd, 4 × 3rd (Spell-Storing Item adds one of each) |
 
 **Replicate Magic Item**
 You have learned arcane plans that you use to make magic items.
