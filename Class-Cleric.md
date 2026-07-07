@@ -50,7 +50,7 @@ Before you choose a Domain, you define what kind of Cleric you are. Choose one:
 
 **Protector** — You gain proficiency with **Martial weapons** and training in **Heavy Armor**.
 
-**Thaumaturge** — You learn one additional **Cleric cantrip** and gain **Expertise** in the Religion skill.
+**Thaumaturge** — You learn the **Guidance** cantrip, and you add your Wisdom modifier to Arcana and Religion checks (on top of normal proficiency, not Expertise).
 
 > *This choice is made at Level 1 and defines your combat identity before your Domain does. A Thaumaturge Life Cleric and a Protector Life Cleric are fundamentally different characters.*
 
@@ -60,9 +60,9 @@ Once per Short Rest (scaling with level), you channel raw divine energy to fuel 
 
 ### Level 5 — Sear Undead
 
-When you use Channel Divinity to Turn Undead, you can simultaneously deal **Radiant damage** to every undead creature you affect. The damage scales with your Wisdom modifier.
+When you use Channel Divinity to Turn Undead, you can simultaneously deal **4d8 Radiant damage** to every undead creature you affect, and that damage bypasses Undead Fortitude (the trait that lets some undead avoid dropping to 0 HP).
 
-Sear Undead adds Radiant damage to Turn Undead equal to your Wisdom modifier. It converts the Channel Divinity use into both crowd control and damage simultaneously.
+Sear Undead converts the Channel Divinity use into both crowd control and damage simultaneously.
 
 ### Level 7 — Blessed Strikes
 
