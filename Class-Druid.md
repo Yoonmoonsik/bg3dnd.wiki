@@ -30,9 +30,10 @@ Your Subclass is chosen at **Level 3** and defines what natural force you draw p
 |---|---|
 | 1 | Spellcasting, Druidic, Primal Order |
 | 2 | Wild Shape, Wild Companion |
-| 3 | Subclass |
-| 5 | Wild Resurgence |
+| 3 | Subclass, Melee Unarmed Attack Bonus |
+| 5 | Wild Resurgence, Wild Strike |
 | 7 | Elemental Fury |
+| 10 | Wild Strike (upgraded) |
 
 ### Level 1
 
@@ -64,10 +65,16 @@ You can summon a Familiar using Find Familiar as a ritual.
 **Druid Circle**
 Choose a subclass. See **Druid Circles** below.
 
+**Melee Unarmed Attack Bonus**
+A passive granted to all Druids at Level 3 that adds half your Proficiency Bonus to melee unarmed attack rolls.
+
 ### Level 5
 
 **Wild Resurgence**
 You can restore one use of Wild Shape by expending a spell slot (no action required).
+
+**Wild Strike**
+An automatic passive granted at Level 5 (upgraded at Level 10 to `WildStrike_2`) — unlike Elemental Fury, this is not a choice. It is unmodified base-game content; exact effect not yet verified against in-game tooltips.
 
 ### Level 7
 
