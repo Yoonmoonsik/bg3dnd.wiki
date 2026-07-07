@@ -4,7 +4,7 @@
 
 The Shadow Gnawer is a **Barbarian subclass** that controls the battlefield through obscurement — Shadow Smoke blinds everything in a 10-foot radius during Rage, Creeping Fog teleports you up to 30 feet as an Action, and Consume Darkness heals you from dim light or darkness as a Bonus Action while Raging.
 
-Shadow Gnawers also gain Blindsight within 12 feet and immunity to the Blinded condition at Level 3.
+Shadow Gnawers also gain Darkvision (minimum range 12 meters) and immunity to the Blinded condition at Level 3.
 
 ## Class Features
 
@@ -21,12 +21,12 @@ Shadow Gnawers also gain Blindsight within 12 feet and immunity to the Blinded c
 **Shadow Smoke**
 While you are raging, once per turn, you can emit tendrils of shadow smoke. The smoke extends 10 feet from you in every direction. Any creature other than you that is within the smoke is Blinded.
 
-You also gain immunity to the Blinded condition and Darkvision with a minimum range of 12 feet.
+You also gain immunity to the Blinded condition and Darkvision with a minimum range of 12 meters.
 
 ### Level 6
 
 **Creeping Fog**
-As an action, you magically teleport, along with any equipment you are wearing or carrying, up to 30 feet to an unoccupied and obscured space you can see. Before or after teleporting, you can make one attack.
+While raging, as an action, you magically teleport, along with any equipment you are wearing or carrying, up to 30 feet to an unoccupied and obscured space you can see. Before or after teleporting, you can make one attack.
 
 ### Level 10
 
