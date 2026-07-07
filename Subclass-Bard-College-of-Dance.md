@@ -24,7 +24,7 @@ While you aren't wearing armor or wielding a Shield, you gain the following bene
 
 **Agile Strikes.** When you expend a use of your Bardic Inspiration as part of an action, a Bonus Action, or a Reaction, you can make one Unarmed Strike as part of that action, Bonus Action, or Reaction.
 
-**Bardic Damage.** You can use Dexterity instead of Strength for the attack rolls of your Unarmed Strikes. When you deal damage with an Unarmed Strike, you can deal Bludgeoning damage equal to a roll of your Bardic Inspiration die plus your Dexterity modifier, instead of the strike's normal damage. This roll doesn't expend the die.
+**Bardic Damage.** You can use Dexterity instead of Strength for the attack and damage rolls of your Unarmed Strikes. When you deal damage with an Unarmed Strike, you can deal Bludgeoning damage equal to a roll of your Bardic Inspiration die plus your Proficiency Bonus plus your Dexterity modifier, instead of the strike's normal damage. This roll doesn't expend the die.
 
 ### Level 6
 
@@ -39,6 +39,6 @@ You can expend one use of your Bardic Inspiration to encourage allies within 30 
 
 ## Playstyle Notes
 
-The College of Dance is the **mobile melee Bard**. Dazzling Footwork at Level 3 creates a complete unarmored identity — using 10+Dex+Cha as AC means a Bard with 18 Dex and 18 Cha has AC 18 without any armor investment. Agile Strikes and Bardic Damage turn Bardic Inspiration into an unarmed attack trigger — whenever you spend Inspiration for any purpose, you also punch something. The damage uses your Bardic die (d6 → d8 → d10) plus Dex, scaling well.
+The College of Dance is the **mobile melee Bard**. Dazzling Footwork at Level 3 creates a complete unarmored identity — using 10+Dex+Cha as AC means a Bard with 18 Dex and 18 Cha has AC 18 without any armor investment. Agile Strikes and Bardic Damage turn Bardic Inspiration into an unarmed attack trigger — whenever you spend Inspiration for any purpose, you also punch something. The damage uses your Bardic die (d6 → d8 → d10) plus your Proficiency Bonus plus your Dexterity modifier, scaling well.
 
 Extra Attack at Level 6 gives the Dance Bard two attacks plus Agile Strikes, creating a hybrid casting-and-melee turn structure. Inspiring Movement turns movement into a group benefit: spend one Inspiration die to move you and an ally simultaneously without Opportunity Attacks.
