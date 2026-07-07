@@ -2,7 +2,7 @@
 
 ## What Is the Grave Domain?
 
-The Grave Domain is a **support and control hybrid Cleric subclass**: **Path to the Grave** marks an enemy so the next hit becomes a critical, **Circle of Mortality** maximizes healing on downed allies, and **Sentinel at Death's Door** protects allies from critical hits.
+The Grave Domain is a **support and control hybrid Cleric subclass**: **Path to the Grave** curses an enemy with Disadvantage on saves and attacks, and lets an ally's hit against it detonate for bonus damage; **Circle of Mortality** adds flat healing to downed allies and gives Spare the Dying a Bonus Action; and **Sentinel at Death's Door** halves an incoming hit against anyone below half HP.
 
 ## Class Features
 
@@ -33,56 +33,52 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ### Circle of Mortality
 
-When you cast a healing spell to restore HP to a creature at **0 hit points**, you can treat any dice rolled as if they had rolled their **maximum value**.
+When you heal a creature that is **Downed** (at 0 HP), it regains an extra **HP equal to your Cleric level**, on top of whatever the healing spell itself restores. This also unlocks **Spare the Dying** as a **Bonus Action** spell.
 
-- Applies to all healing spells
-- Triggers only when the target is at exactly 0 HP
-- No action cost — completely passive
-
-Healing spells cast on creatures at 0 HP are maximally efficient — no randomness on dice that return a downed ally to consciousness.
+- Applies whenever you heal a Downed creature — no dice are maximized, it's a flat bonus HP amount
+- Completely passive; no action cost for the bonus healing itself
 
 ### Path to the Grave
 
-Channel Divinity option. As an action, you curse a creature you can see within 30 feet. Until the end of your next turn, the next hit that creature takes is treated as a **critical hit**, regardless of the actual roll.
+Channel Divinity option. As a **Bonus Action**, you curse a creature you can see within 9 meters (~30 ft).
 
-- Trigger: Any hit against the cursed creature before the end of your next turn
-- Effect: That hit automatically becomes a critical hit
-- Duration: Until end of your next turn or until a hit triggers it
+- **Effect:** The cursed creature has **Disadvantage on all saving throws and all its own attack rolls** for as long as the curse lasts.
+- **Payoff:** The first time a nearby ally's attack hits the cursed creature, you get a Reaction prompt to detonate the curse for a burst of extra damage (your choice of **Radiant** or **Necrotic**, equal to your Cleric level) on that hit. This consumes the curse.
 
-Path to the Grave guarantees the next hit against a target is a critical — effective on any high-damage ally attack, including Sneak Attack, Divine Smite, or Action Surge attacks.
+Path to the Grave is a debuff-then-detonate tool, not a guaranteed-critical button — it weakens the target's defenses first, then lets you convert your allies' follow-up hit into bonus damage.
 
 ### Pull of Death
 
-A passive that scales with level:
+A fully passive, automatic effect — there's nothing to activate. Once per turn, when you deal damage to a creature at or below **50% of its max HP**, you deal bonus Necrotic damage:
 
 | CLERIC LEVEL | PULL OF DEATH DAMAGE |
 |---|---|
 | 3–10 | 1d4 necrotic |
 | 11+ | 1d6 necrotic |
 
-When you hit a creature with a weapon attack or spell, you can trigger Pull of Death to deal additional necrotic damage.
+Because it triggers on any damage you deal (weapon or spell) against a bloodied target, it rewards focusing damage on enemies you've already worn down rather than spreading it around.
 
 ## Level 6 Features
 
 ### Sentinel at Death's Door
 
-A new **action resource**: `SentinelAtDeathsDoor` — replenishes on rest, scaling with Wisdom modifier.
+A new **action resource**: `SentinelAtDeathsDoor`. You start with 1 charge, plus 1 more for each Wisdom score breakpoint you cross (14, 16, 18, 20, 22, 24), for up to 7 total at 24 Wisdom. Charges refresh on a Short Rest.
 
 **Interrupt — Sentinel at Death's Door:**
-- **Trigger:** A creature you can see within 30 feet is hit by a critical hit
+- **Trigger:** You or an ally within 18 meters (~60 ft), already at or below **50% HP**, is about to be hit by *any* attack — not specifically a critical hit
 - **Cost:** 1 Sentinel charge + your Reaction
-- **Effect:** The critical hit becomes a **normal hit** — halving all damage and removing any critical hit bonus effects
+- **Effect:** That hit's damage is **halved**
 
-Sentinel at Death's Door converts an incoming critical hit into a normal hit, halving all damage and removing critical bonus effects. The number of charges scales with your **Wisdom modifier**.
+This isn't a crit-negation tool — it's a general damage-mitigation Reaction for anyone already bloodied, usable against any hit (crit or not) that could push them closer to death.
 
 ## Playstyle Summary
 
 The Grave Domain is a **battlefield controller disguised as a support Cleric**. Your core loop:
 
-1. **Path to the Grave** — mark a priority target for guaranteed critical
-2. **Signal your party** — let your Rogue, Fighter, or Paladin land the hit
-3. **Circle of Mortality** — when allies drop, your healing brings them back at maximum efficiency
-4. **Sentinel at Death's Door** — when a critical hit threatens to end the fight, spend a charge and negate it
-5. **Pull of Death** — adds necrotic damage to your hits
+1. **Path to the Grave** — curse a priority target so its saves and attacks suffer Disadvantage
+2. **Let your party hit it** — the first ally attack that lands lets you detonate the curse for bonus Radiant or Necrotic damage
+3. **Pull of Death** — passively adds necrotic damage whenever you hit a target that's already below half HP, once per turn, no activation needed
+4. **Circle of Mortality** — when allies drop, your healing brings back extra flat HP, and Spare the Dying becomes a Bonus Action
+5. **Sentinel at Death's Door** — when any hit threatens an already-bloodied ally, spend a charge to halve that hit's damage
 
-The Grave Domain rewards tracking HP states — when to mark a target, when to intercept an incoming critical, and when to concentrate healing on downed allies.
+The Grave Domain rewards tracking HP states — who's below 50% for Pull of Death and Sentinel, and who's cursed and ready to be detonated.
