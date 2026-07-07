@@ -43,7 +43,7 @@ Your unarmed strikes and monk weapons deal damage based on your Martial Arts die
 | 5–10 | 1d8 |
 | 11–12 | 1d10 |
 
-You can use Dexterity instead of Strength for attack and damage rolls with unarmed strikes and monk weapons.
+You can use Dexterity instead of Strength for attack and damage rolls with unarmed strikes and monk weapons. When you use the Shove or Grapple option of your Unarmed Strike, you can also use your Dexterity modifier instead of Strength to set the save DC (only if your Dexterity is at least as high as your Strength).
 
 ### Ki
 

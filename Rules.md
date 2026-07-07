@@ -40,6 +40,10 @@ You can only expend one spell slot per turn — for example, you can't cast a sp
 
 Falling Prone does not break Concentration. Attack rolls against a Prone creature have Disadvantage if the attacker is more than 10 feet away.
 
+## Shove
+
+Shoving to knock a creature Prone (Topple) is resolved as a saving throw instead of a contested skill check. The target makes a Strength or Dexterity saving throw, whichever is better, against a DC of 8 + the shover's Proficiency Bonus + their Strength modifier (or Dexterity modifier instead, if the shover has Martial Arts and their Dexterity is at least as high as their Strength).
+
 ## Spell Scrolls
 
 See [Spell Scrolls](Spell-Scrolls) for the full restriction rules and list of restricted spells.

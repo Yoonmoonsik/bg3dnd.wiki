@@ -2,7 +2,7 @@
 
 The Way of the Four Elements is a **Monk subclass** built around elemental attunement — choosing an elemental aura that reshapes your combat presence and dealing elemental damage with every strike. This rework gives the Four Elements Monk a completely new **VFX system** with distinct visual effects for each of the five elements, a scaling elemental burst at Level 6, and expanded elemental spells at Level 11.
 
-Your attunement choice at Level 3 defines your elemental identity for the rest of the subclass's progression.
+At Level 3 you gain access to all five elemental attunements at once, and can freely switch which one is active between attacks — your elemental identity isn't locked in.
 
 ## Class Features
 
@@ -18,7 +18,7 @@ Your attunement choice at Level 3 defines your elemental identity for the rest o
 
 ### Elemental Attunement
 
-At Level 3, choose one of five elemental attunements. Your choice grants a persistent **elemental aura** with unique VFX and adds elemental damage to your unarmed strikes and monk weapon attacks.
+At Level 3, you gain Elemental Attunement, unlocking five toggle abilities on your hotbar — one per element. Only one can be active at a time, but you can switch between them freely at any point, including between attacks. Whichever is active grants a matching **elemental aura** with unique VFX and adds that damage type to your unarmed strikes and monk weapon attacks.
 
 Each attunement has been given completely new visual effects in the VFX update commit — distinct particle systems, color palettes, and animation timings for each element.
 
@@ -30,9 +30,9 @@ Each attunement has been given completely new visual effects in the VFX update c
 | **Lightning** | Lightning | Yellow-white arc sparks, electric discharge |
 | **Thunder** | Thunder | Purple-grey shockwave pulses, concussive rings |
 
-> *The attunement is permanent once chosen. A Fire Monk and a Lightning Monk differ mainly in which enemy resistances they run into.*
+> *Nothing is locked in — swap elements mid-fight to answer whatever resistance the enemy in front of you happens to have.*
 
-Each attunement adds the corresponding damage type to your unarmed strikes — synergizing with **Ki-Empowered Strikes** (which ignores Bludgeoning resistance) to create a character that bypasses multiple resistance categories simultaneously.
+Whichever attunement is active adds its damage type to your unarmed strikes — synergizing with **Ki-Empowered Strikes** (which ignores Bludgeoning resistance) to create a character that bypasses multiple resistance categories simultaneously, one attack at a time.
 
 ## Level 6 Features
 
