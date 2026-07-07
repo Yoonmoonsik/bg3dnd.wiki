@@ -41,6 +41,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
 
 ## Level 1
 
+- **Absorb Elements** — [Druid](Class-Druid), [Ranger](Class-Ranger), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
+  - Reaction to taking Acid, Cold, Fire, Lightning, or Thunder damage; gain resistance to that damage type until the start of your next turn; the first melee hit you land before then deals an extra 1d6 damage of that type (upcast: +1d6 per slot level above 1st)
 - **Armor of Agathys** — [Warlock](Class-Warlock)
   - Now cast as a Bonus Action; surrounds with icy armor granting temporary HP and dealing Cold damage to attackers
 - ![Ballistic Smite](icons/action/4_Readme_48/Spell_BallisticSmite.png) **Ballistic Smite** — [Paladin](Class-Paladin), [Artificer](Class-Artificer), [Spellslinger](Subclass-Gunslinger-Spellslinger)
