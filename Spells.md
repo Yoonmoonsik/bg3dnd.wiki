@@ -67,6 +67,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Ranged spell attack; 2d10 Radiant damage
 - ![Tide of Darkness](icons/action/4_Readme_48/Spell_TideOfDarkness.png) **Tide of Darkness** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Wisdom save; each creature in a 10-ft Cube of Darkness originating from you takes 2d8 Psychic damage and is Blinded until the start of your next turn on a failed save, half damage and no Blind on success; upcast: cube grows 5 ft per slot level above 1st
+- ![Umbral Tendril](icons/action/4_Readme_48/Spell_UmbralTendril.png) **Umbral Tendril** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+  - Ranged spell attack; 2d8 Necrotic damage on a hit, then roll the damage dice again and gain that much Temporary HP; upcast: +1d8 per slot level above 1st (applies to both the damage and the Temporary HP roll)
 - ![Wardaway](icons/action/4_Readme_48/Spell_Wardaway.png) **Wardaway** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Paladin](Class-Paladin), [Wizard](Class-Wizard)
   - Constitution save; 2d4 Force damage (scales +2d4 per slot level above 1st); on a failed save, target's Speed is halved and it can take only an Action or Bonus Action (not both) until the start of your next turn
 - **Witch Bolt** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
