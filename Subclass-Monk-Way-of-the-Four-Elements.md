@@ -1,70 +1,46 @@
 ## What Is the Way of the Four Elements?
 
-The Way of the Four Elements is a **Monk subclass** built around elemental attunement — choosing an elemental aura that reshapes your combat presence and dealing elemental damage with every strike. This rework gives the Four Elements Monk a completely new **VFX system** with distinct visual effects for each of the five elements, a scaling elemental burst at Level 6, and expanded elemental spells at Level 11.
+The Way of the Four Elements is a Monk subclass built around elemental attunement — freely switching which element you deal damage with and dealing elemental damage with every strike. This rework gives the Four Elements Monk a scaling elemental burst at Level 6 and Fly/Swim Speed at Level 11.
 
 At Level 3 you gain access to all five elemental attunements at once, and can freely switch which one is active between attacks — your elemental identity isn't locked in.
 
-## Class Features
+## Level 3: Elemental Attunement
 
-### Progression Overview
+At Level 3, you gain Elemental Attunement, which grants several hotbar toggles at once:
 
-| LEVEL | FEATURE |
-|---|---|
-| 3 | Elemental Attunement (5 auras) |
-| 6 | Elemental Burst |
-| 11 | Elemental Disciplines (expanded) |
-
-## Level 3 Features
-
-### Elemental Attunement
-
-At Level 3, you gain Elemental Attunement, unlocking five toggle abilities on your hotbar — one per element. Only one can be active at a time, but you can switch between them freely at any point, including between attacks. Whichever is active grants a matching **elemental aura** with unique VFX and adds that damage type to your unarmed strikes and monk weapon attacks.
-
-Each attunement has been given completely new visual effects in the VFX update commit — distinct particle systems, color palettes, and animation timings for each element.
-
-| ATTUNEMENT | DAMAGE TYPE | VFX |
-|---|---|---|
-| **Acid** | Acid | Green corrosive particles, dissolving effect |
-| **Cold** | Cold | Blue-white frost wisps, crystalline shards |
-| **Fire** | Fire | Orange-red flame trails, ember cascade |
-| **Lightning** | Lightning | Yellow-white arc sparks, electric discharge |
-| **Thunder** | Thunder | Purple-grey shockwave pulses, concussive rings |
+- **Element toggles** — five toggles, one for each of Acid, Cold, Fire, Lightning, and Thunder. Only one can be active at a time, but you can switch between them freely at any point, including between attacks. Whichever is active replaces the normal Bludgeoning damage of your unarmed strikes and monk weapon attacks with that element.
+- **Reach** — a toggle (on by default) that extends your Unarmed Strike's reach to 15 feet.
+- **Push / Pull** — two more toggles, mutually exclusive with each other. While either is active, a melee Unarmed Strike that hits forces the target to make a Strength saving throw or be pushed or pulled 3 meters.
 
 > *Nothing is locked in — swap elements mid-fight to answer whatever resistance the enemy in front of you happens to have.*
 
-Whichever attunement is active adds its damage type to your unarmed strikes — synergizing with **Ki-Empowered Strikes** (which ignores Bludgeoning resistance) to create a character that bypasses multiple resistance categories simultaneously, one attack at a time.
+This synergizes with Ki-Empowered Strikes (which ignores Bludgeoning resistance) — between the two, your unarmed strikes can bypass multiple resistance categories depending on which element you have active.
 
-## Level 6 Features
+## Level 6: Elemental Burst
 
-### Elemental Burst
+Spend 2 Ki Points as an Action to target a point within 18 meters and release a burst there. Choose the element (Acid, Cold, Fire, Lightning, or Thunder) independently each time you cast it — it isn't tied to whichever attunement toggle is currently active on your unarmed strikes.
 
-Spend **2 Ki Points** as an Action to release a burst of your attuned element in an area centered on you.
+- **Range:** 18 meters
+- **Area:** 6-meter radius around the targeted point
+- **Damage:** 3 × your Martial Arts die — half on a successful save
+- **Type:** Your choice of Acid, Cold, Fire, Lightning, or Thunder
+- **Save:** Dexterity against 8 + your Proficiency Bonus + your Wisdom modifier
 
-- **Area:** 3-meter radius around you
-- **Damage:** Scales with Monk level
-- **Type:** Matches your elemental attunement
-- **Save:** Dexterity against your Ki save DC — half damage on success
+> *Elemental Burst is a targeted radius AoE, not something that goes off around you — pick a cluster of enemies at range and hit that spot instead.*
 
-> *Elemental Burst is a radius AoE that uses your own position as the center. It rewards fighting in melee where the Four Elements Monk naturally operates. Surround yourself with enemies and detonate.*
+## Level 11: Stride of the Elements
 
-## Level 11 Features
-
-### Elemental Disciplines (Expanded)
-
-At Level 11, your elemental mastery expands with new disciplines that apply your element in broader ways — area effects, sustained auras, and interactions with the environment.
-
-> *The specific disciplines available depend on your chosen attunement. Each element gains unique Level 11 options that no other attunement shares.*
+While your Elemental Attunement is active, you gain a Fly Speed and a Swim Speed equal to your Speed.
 
 ## Playstyle Summary
 
-The Way of the Four Elements is an **elemental striker** that fights in melee while projecting elemental energy outward.
+The Way of the Four Elements is a melee Monk build that deals elemental damage instead of Bludgeoning.
 
-**Your combat loop:**
-1. Choose your position carefully — you want to be surrounded for Elemental Burst
-2. Attack with unarmed strikes — your attunement adds elemental damage to every hit
-3. Flurry of Blows — 2-3 additional hits all carrying elemental damage
-4. **Stunning Strike** — still your most powerful Ki spend at Level 5
-5. **Elemental Burst** at Level 6 — when 3+ enemies are in range, 2 Ki for area damage
-6. Level 11 disciplines — broaden your elemental toolkit with new applications
+Your combat loop:
+1. Attack with unarmed strikes — your active attunement replaces the Bludgeoning damage with that element
+2. Flurry of Blows — 2-3 additional hits, same element applied
+3. **Stunning Strike** — still your most powerful Ki spend at Level 5
+4. **Elemental Burst** at Level 6 — target a cluster of enemies within 18m, choose an element, 2 Ki for area damage
+5. **Stride of the Elements** at Level 11 — Fly and Swim Speed while attuned, for repositioning
 
-> **Element choice is permanent.** Choose carefully at character creation — your entire subclass scales around your attunement.
+> *Your element isn't locked in — switch freely between Acid, Cold, Fire, Lightning, and Thunder to answer whatever's in front of you.*
