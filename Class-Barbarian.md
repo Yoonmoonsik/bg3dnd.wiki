@@ -93,7 +93,7 @@ As part of the Bonus Action you take to enter your Rage, you can move up to half
 If you use Reckless Attack, the target takes an extra 1d10 damage of the same type dealt by the weapon or Unarmed Strike, and you can cause one Brutal Strike effect of your choice.
 
 - **Forceful Blow.** The target is pushed 15 feet straight away from you. You can then move up to half your Speed straight toward the target without provoking Opportunity Attacks.
-- **Hamstring Blow.** The target's Speed is reduced by 20 feet until the start of your next turn. A target can be affected by only one Hamstring Blow at a time — the most recent one.
+- **Hamstring Blow.** The target's Speed is reduced by 15 feet until the start of your next turn. A target can be affected by only one Hamstring Blow at a time — the most recent one.
 
 ### Level 11
 
