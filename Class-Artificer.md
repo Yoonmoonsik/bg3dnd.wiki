@@ -89,6 +89,6 @@ Spell-Storing Item at Level 11 adds a flat expansion to the spell slot pool — 
 
 Subclass defines the combat identity:
 - **Alchemist** — Experimental Elixir produces a random potion effect each Long Rest; Alchemical Savant adds INT modifier to healing and damage spells
-- **Armorer** — Arcane Armor with two distinct models (Guardian melee, Infiltrator stealth/ranged); Extra Attack at Level 5
+- **Armorer** — Arcane Armor with three distinct models (Dreadnaught melee damage, Guardian tanking, Infiltrator stealth/ranged); Extra Attack at Level 5
 - **Artillerist** — Eldritch Cannon summon provides persistent damage independent of your action; Arcane Firearm adds a bonus die to any spell cast through it
 - **Battle Smith** — Steel Defender companion acts independently each turn; Arcane Jolt converts hits into healing for allies or bonus damage
