@@ -2,7 +2,7 @@
 
 ## What Is the Alchemist?
 
-The Alchemist is an **Artificer subclass** built around elixirs, healing, and Acid/Fire/Poison spell amplification. This is the Artificer's dedicated support and healer specialization, built around Alchemist's Supplies as both a tool and a spellcasting focus.
+The Alchemist is an **Artificer subclass** built around elixirs, healing, and Acid/Fire/Necrotic/Poison spell amplification. This is the Artificer's dedicated support and healer specialization, built around Alchemist's Supplies as both a tool and a spellcasting focus.
 
 ## Class Features
 
@@ -23,7 +23,7 @@ When you reach certain Artificer levels, you thereafter always have specific spe
 |---|---|
 | 3 | Healing Word, Ray of Sickness |
 | 5 | Flaming Sphere, Melf's Acid Arrow |
-| 9 | Gaseous Form, Mass Healing Word |
+| 9 | Gaseous Form, Mass Healing Word, Lesser Restoration |
 
 **Experimental Elixir**
 Whenever you finish a Long Rest while holding Alchemist's Supplies, you can use that tool to magically produce two elixirs.
@@ -35,7 +35,7 @@ When you reach certain Artificer levels, you can make an additional elixir at th
 ### Level 5
 
 **Alchemical Savant**
-Whenever you cast a spell using your Alchemist's Supplies as the Spellcasting Focus, you gain a bonus to one roll of the spell. That roll must restore Hit Points or be a damage roll that deals Acid, Fire, or Poison damage. The bonus equals your Intelligence modifier (minimum bonus of +1).
+Whenever you cast a spell using your Alchemist's Supplies as the Spellcasting Focus, you gain a bonus to one roll of the spell. That roll must restore Hit Points or be a damage roll that deals Acid, Fire, Necrotic, or Poison damage. The bonus equals your Intelligence modifier (minimum bonus of +1).
 
 ### Level 9
 
@@ -49,4 +49,4 @@ The Alchemist is the most **support-oriented** of the four Artificer subclasses.
 What defines the Alchemist:
 - **Experimental Elixir** provides useful consumables every Long Rest independent of spell slots
 - **Alchemist Spells** cover healing, debuff, and control — Mass Healing Word at Level 9 provides strong party-wide recovery
-- **Alchemical Savant** applies to healing and Acid/Fire/Poison damage, making every relevant spell roll +Int
+- **Alchemical Savant** applies to healing and Acid/Fire/Necrotic/Poison damage, making every relevant spell roll +Int
