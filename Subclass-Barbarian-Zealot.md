@@ -17,7 +17,7 @@ The Zealot is a **Barbarian subclass** that channels divine energy through Rage.
 ### Level 3
 
 **Divine Fury**
-On each of your turns while your Rage is active, the first creature you hit with a weapon or an Unarmed Strike takes extra damage equal to 1d6 plus half your Barbarian level (rounded down). The extra damage is Necrotic or Radiant; you choose the type each time you deal the damage.
+On each of your turns while your Rage is active, the first creature you hit with a weapon or an Unarmed Strike takes extra damage equal to 1d6 plus half your Barbarian level (rounded down). The extra damage is Radiant or Necrotic, set via a hotbar toggle (Radiant by default) rather than chosen per hit — switch it whenever you like, it just isn't a per-attack choice.
 
 **Warrior of the Gods**
 You have a pool of four d12s that you can spend to heal yourself. As a Bonus Action, you can expend dice from the pool, roll them, and regain a number of Hit Points equal to the roll's total.
