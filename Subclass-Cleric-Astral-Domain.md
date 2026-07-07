@@ -4,7 +4,7 @@
 
 The Astral Domain is built around **control of battlefield positioning** — force damage, displacement, and teleportation.
 
-At Level 3 you gain **Create Void** — a Channel Divinity that deals force damage and pushes enemies with gravitational force — and **Planar Reach**, a dedicated action resource for spatial effects. At Level 6, **Spatial Exchange** lets you swap positions with any character on the battlefield as a Bonus Action.
+At Level 3 you gain **Create Void** — a Channel Divinity that deals force damage and pushes enemies with gravitational force — and **Planar Reach**, a toggle that lets your touch-range spells be cast at range instead. At Level 6, **Spatial Exchange** lets you swap positions with any character on the battlefield as a Bonus Action, but it draws from the same Channel Divinity pool as Create Void.
 
 ## Class Features
 
@@ -58,7 +58,9 @@ The void uses `Spiritual Weapon` sound and animation assets — the effect is vi
 
 ### Planar Reach
 
-A new action resource — `PlanarReach` — that replenishes on rest and powers the Astral Domain's spatial features. Managing charges — when to use Create Void vs. holding them for Spatial Exchange — is the core resource decision for this subclass.
+A hotbar toggle, not a resource that fuels Create Void or Spatial Exchange (both of those cost Channel Divinity, not Planar Reach). While toggled on, any touch-range spell you know is cast as a 9-meter ranged spell instead, at the cost of one `PlanarReach` charge in addition to the spell's normal costs.
+
+Planar Reach lets you use touch spells from range instead of having to walk into melee to deliver them.
 
 ## Level 6 Features
 
@@ -88,6 +90,7 @@ The Astral Domain is a **spatial controller** built around repositioning both al
 **Your combat identity:**
 1. **Create Void** — open combat by pulling clustered enemies toward a central point, dealing force damage and disrupting their positioning
 2. **Astral Domain spells** — Blur for personal defense, Slow for multi-target speed reduction, Blink for tactical evasion
-3. **Spatial Exchange** at Level 6 — use it whenever a position swap would change the fight's dynamics
-4. **Dimension Door** at Level 7 — always prepared; extract yourself and an ally from any situation instantly
-5. **Wall of Stone** at Level 9 — permanently reshape the physical battlefield; create corridors, seal exits, split enemy formations
+3. **Spatial Exchange** at Level 6 — use it whenever a position swap would change the fight's dynamics, but remember it shares your Channel Divinity pool with Create Void, so you can't spam both every turn
+4. **Planar Reach** — toggle on when you need to deliver a touch-range spell without walking into melee first
+5. **Dimension Door** at Level 7 — always prepared; extract yourself and an ally from any situation instantly
+6. **Wall of Stone** at Level 9 — permanently reshape the physical battlefield; create corridors, seal exits, split enemy formations
