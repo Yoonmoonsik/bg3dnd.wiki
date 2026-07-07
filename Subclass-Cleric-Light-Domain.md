@@ -33,7 +33,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ### Warding Flare
 
-A **reaction interrupt** that fires when a creature you can see within 30 feet attacks you or an ally. When triggered, you impose **Disadvantage** on that attack roll.
+A **reaction interrupt** that fires when a creature you can see within 30 feet attacks you or an ally. When triggered, you impose **Disadvantage** on that attack roll. Two interrupt variants unlock together at Level 3 — a basic version and an "Improved" version that additionally casts a bonus retaliation spell against the attacker — so you already choose between them on every trigger, well before Level 6.
 
 **Warding Flare charges scale with Wisdom:**
 
@@ -64,14 +64,12 @@ Your Channel Divinity option at Level 3. As a Magic action, you emit a flash of 
 
 ### Improved Warding Flare
 
-At Level 6, Warding Flare upgrades to `WardingFlare_Improved` — the same reaction now applies an additional effect beyond Disadvantage:
+At Level 6, you gain `WardingFlare_Improved`, which upgrades your existing Warding Flare reaction in two ways — it does **not** add radiant damage to the attacker:
 
-- The attacker takes **radiant damage** equal to your Wisdom modifier
-- The Disadvantage effect remains
+- **Faster recharge:** Your Warding Flare charges now refresh on a **Short Rest** instead of a Long Rest.
+- **Temporary HP:** Whenever you trigger either Warding Flare interrupt, the protected creature (you or the ally you defended) gains **Temporary HP equal to 2d6 + your Wisdom modifier**.
 
-> *Improved Warding Flare turns a defensive reaction into a punishing one. Every attack you negate now hurts the attacker. At higher Wisdom scores with multiple charges, you're dealing meaningful radiant damage every round just from reactions.*
-
-The interrupt system unlocks both `Interrupt_WardingFlare` and `Interrupt_WardingFlare_Improved` simultaneously at Level 6 — you choose which version fires based on your current charges and the situation.
+> *Improved Warding Flare turns Warding Flare from a once-or-twice-a-day defensive option into a per-encounter one, and each use now also cushions the creature you protected against the next hit that gets through.*
 
 ## Playstyle Summary
 
@@ -81,6 +79,6 @@ The Light Domain is a **radiant damage dealer with a reaction-based defensive sy
 1. **Warding Flare** — every rest, negate Wisdom-modifier attacks. At 20 Wisdom, that's 5 per rest
 2. **Radiance of the Dawn** — open against undead encounters with damage + turn in one action
 3. **Fireball** at Level 5 — always prepared, no slot tax on a core offensive spell
-4. **Improved Warding Flare** at Level 6 — reactions now deal radiant damage; defensive turns offensive
+4. **Improved Warding Flare** at Level 6 — charges refresh on Short Rest instead of Long Rest, and every trigger now grants the protected creature Temporary HP
 5. **Wall of Fire** at Level 7 — area denial always prepared; lock down chokepoints for free
 6. **Flame Strike + Destructive Wave** at Level 9 — two of the strongest AoE spells in the game, always available
