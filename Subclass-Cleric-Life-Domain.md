@@ -1,8 +1,8 @@
 ## What Is the Life Domain?
 
-The Life Domain is the **healing-focused Cleric subclass** — rebuilt with a complete mechanical identity from Level 1.
+The Life Domain is the **healing-focused Cleric subclass**, built around two passives — **Disciple of Life** and **Blessed Healer** — and a **Preserve Life** Channel Divinity with six scaling variants that distribute healing across multiple targets.
 
-This rework gives the Life Domain two new passives — **Disciple of Life** and **Blessed Healer** — and a completely new **Preserve Life** Channel Divinity with six scaling variants that distribute healing across multiple targets.
+Like every other Domain, all of its Domain spells (including Bless and Cure Wounds) are granted starting at Level 3, when the Domain itself is chosen — there is no separate Level 1 tier.
 
 ## Class Features
 
@@ -10,30 +10,19 @@ This rework gives the Life Domain two new passives — **Disciple of Life** and 
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Life Domain Spells (Bless, Cure Wounds) |
-| 3 | Life Domain Spells (expanded), Disciple of Life, Preserve Life |
+| 3 | Life Domain Spells, Disciple of Life, Preserve Life |
 | 5 | Life Domain Spells (expanded) |
 | 6 | Blessed Healer |
 | 7 | Life Domain Spells (expanded) |
 | 9 | Life Domain Spells (expanded) |
 
-## Level 1 Features
-
-### Life Domain Spells (Level 1)
-
-The Life Domain is unique among Domains in that it grants Domain spells **from Level 1**, not Level 3:
-
-- **Bless** — Always prepared from Level 1
-- **Cure Wounds** — Always prepared from Level 1
-
 ## Level 3 Features
 
-### Life Domain Spells (Expanded)
+### Life Domain Spells
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
-| 1 | Bless, Cure Wounds |
-| 3 | Aid, Lesser Restoration, Preserve Life |
+| 3 | Aid, Bless, Cure Wounds, Lesser Restoration, Preserve Life |
 | 5 | Mass Healing Word, Revivify |
 | 7 | Death Ward, Guardian of Faith |
 | 9 | Greater Restoration, Mass Cure Wounds |
@@ -84,7 +73,7 @@ Blessed Healer returns HP to you whenever you restore HP to another creature wit
 
 The Life Domain is a **dedicated healer** that makes every healing action return more value than any other Cleric subclass. Your core loop:
 
-1. **Bless** from Level 1 — a strong party buff, always prepared
+1. **Bless** from Level 3 — a strong party buff, always prepared
 2. **Preserve Life** — when multiple allies are Bloodied, distribute the healing pool across targets
 3. **Disciple of Life** — every healing spell returns bonus HP automatically
 4. **Blessed Healer** — healing others also heals you
