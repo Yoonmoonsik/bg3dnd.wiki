@@ -2,7 +2,7 @@
 
 ## What Is the Apocalypse Domain?
 
-The Apocalypse Domain is an **offense-focused Cleric subclass** built on damage and lockdown — its spell list emphasizes damaging effects, its Channel Divinity immobilizes enemies, and its Level 6 feature triggers a chain reaction on kills.
+The Apocalypse Domain is an **offense-focused Cleric subclass** built on damage and debuffing — its spell list emphasizes damaging effects, and it has three separate target-marking tools (Visions of Annihilation, Doom Song, and All Will Be Dust) to make your attacks and follow-up spells land harder.
 
 This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 9, and an expanded spell list focused on damaging and debilitating effects.
 
@@ -35,36 +35,39 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ### Visions of Annihilation
 
-A new action resource — `VisionsOfAnnihilation` — that replenishes on rest. This resource powers your Channel Divinity and other Apocalypse features.
+A separate Bonus Action spell with its own resource pool — it does **not** cost Channel Divinity.
+
+- **Resource:** You have 1 Visions of Annihilation charge, plus 1 additional charge for each Wisdom breakpoint you cross (14, 16, 18, 20, 22, 24), for up to 7 total at 24 Wisdom. Charges refresh on a Short Rest.
+- **Trigger:** As a Bonus Action, spend one charge to target an enemy you can see. No saving throw.
+- **Effect:** All attack rolls against the marked target have Advantage, ticking at the start of each of your turns for as long as the mark lasts.
+
+This gives you a third target-marking tool at Level 3 alongside Doom Song, usable independently of your two Channel Divinity uses.
 
 ### Doom Song
 
-Your **Channel Divinity** option at Level 3. Doom Song immobilizes enemies in range.
+Your **Channel Divinity** option at Level 3. Doom Song doesn't lock anyone down directly — it marks a target and makes everyone near that target easier to land critical hits on.
 
-- **Trigger:** Use Channel Divinity as an action
-- **Effect:** Creatures in range that fail their saving throw are **paralyzed** or **restrained**
-- **Save:** Wisdom against your Spell Save DC
+- **Trigger:** Spend Channel Divinity as a Bonus Action to mark one creature you can see with Doom Song. No saving throw.
+- **Effect:** Every non-ally creature within 30 meters of the marked target has its critical hit threshold reduced by 1 (crits on a 19 or 20 against it), for as long as the mark lasts.
 
 ## Level 6 Features
 
 ### All Will Be Dust
 
-The defining Level 6 feature of the Apocalypse Domain.
+A second **Channel Divinity** option, gained at Level 6. This isn't a death-triggered passive — it's a debuff you cast directly.
 
-When a creature **dies within range**, `AllWillBeDust` triggers automatically:
-- The death releases a pulse of energy
-- Nearby creatures take damage and may be pushed, frightened, or debilitated
-- The effect chains — if the pulse kills another creature, it triggers again
+- **Trigger:** Spend Channel Divinity as a Bonus Action to target one creature you can see.
+- **Effect:** The target has Disadvantage on all saving throws against spells until the effect ends.
 
-This passive is **always active** — no charges, no action cost, no decisions. It fires every time a creature dies within range.
+This stacks with your save-or-suffer Domain spells (Hunger of Hadar, Fear, Cloudkill, Insect Plague) — mark a target with All Will Be Dust first, then land the follow-up spell against a much weaker save.
 
 ## Playstyle Summary
 
-The Apocalypse Domain is an **offense-oriented Cleric** with a chain-reaction passive that rewards aggressive positioning and kill sequencing.
+The Apocalypse Domain is an **offense-oriented Cleric** built around three independent marking tools that set up its attacks and damage spells.
 
 **Your combat identity:**
-1. Open with **Doom Song** — lock down clustered enemies before they can act
-2. Blast with Domain spells — Hunger of Hadar at Level 5 creates a blinding damage zone, Fear at the same level scatters enemies
-3. **All Will Be Dust** fires on the first kill and can chain if the pulse kills again
-4. Position so each death triggers the next
-5. At Level 9, Cloudkill or Insect Plague into a locked-down cluster maximizes the All Will Be Dust chain
+1. Open with **Visions of Annihilation** (free of Channel Divinity, several charges per Short Rest) — mark a target so every attack against it, from you or your party, rolls with Advantage
+2. Or open with **Doom Song** (Channel Divinity) — mark a target in the enemy cluster so everyone near it becomes easier to crit
+3. Or open with **All Will Be Dust** (Channel Divinity, Level 6+) — mark a target so it has Disadvantage on saves against your spells
+4. Blast with Domain spells — Hunger of Hadar at Level 5 creates a blinding damage zone, Fear at the same level scatters enemies
+5. At Level 9, Cloudkill or Insect Plague against an All Will Be Dust-marked target is much more likely to land its full effect
