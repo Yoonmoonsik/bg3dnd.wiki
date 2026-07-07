@@ -1,6 +1,6 @@
 ## What Is the Circle of the Moon?
 
-The Circle of the Moon is a **Druid subclass** built around maximizing Wild Shape survivability and mobility. Circle Forms at Level 3 triples the Temporary Hit Points you gain when entering Wild Shape — turning every transformation into a massive HP buffer. Improved Circle Forms at Level 6 adds your Wisdom modifier to Constitution saving throws while transformed. Moonlight Step at Level 10 grants Wisdom-modifier-per-Long-Rest teleportation as a Bonus Action.
+The Circle of the Moon is a **Druid subclass** built around maximizing Wild Shape survivability and mobility. Circle Forms at Level 3 triples the Temporary Hit Points you gain when entering Wild Shape — turning every transformation into a massive HP buffer. Improved Circle Forms at Level 6 adds your Wisdom modifier to Constitution saving throws while transformed. Moonlight Step at Level 10 grants Wisdom-modifier-per-Short-Rest teleportation as a Bonus Action.
 
 ## Class Features
 
@@ -25,7 +25,7 @@ While in a Wild Shape form, you can add your Wisdom modifier to your Constitutio
 ### Level 10
 
 **Moonlight Step**
-As a Bonus Action, you teleport up to 30 feet to an unoccupied space you can see. You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
+As a Bonus Action, you teleport up to 30 feet to an unoccupied space you can see. You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a **Short Rest** (not Long Rest) — the same fast-recharging resource pattern used elsewhere in this mod.
 
 ## Playstyle Notes
 
@@ -35,6 +35,6 @@ Wild Shape's core rules still apply: Concentration spells survive the transforma
 
 Improved Circle Forms at Level 6 adds Wisdom-to-Constitution saves while transformed — covering Concentration checks and Constitution-based effects inside the beast form. Since the Moon Druid often sits in Wild Shape for entire combats, this passive applies broadly.
 
-Moonlight Step at Level 10 adds positioning utility: teleport as a Bonus Action up to Wisdom-modifier times per Long Rest. With a 20 Wisdom (+5 modifier), that's 5 teleports. Useful for repositioning in and out of melee, jumping gaps, or escaping grapples.
+Moonlight Step at Level 10 adds positioning utility: teleport as a Bonus Action up to Wisdom-modifier times, refreshing on a Short Rest rather than a Long Rest. With a 20 Wisdom (+5 modifier), that's 5 teleports available again after every Short Rest. Useful for repositioning in and out of melee, jumping gaps, or escaping grapples.
 
 Pair with Primal Order: Warden for Medium Armor access. In human form the Warden Moon Druid has solid AC; in Wild Shape the Circle Forms Temp HP absorbs the rest.
