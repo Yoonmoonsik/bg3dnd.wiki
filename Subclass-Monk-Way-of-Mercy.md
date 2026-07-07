@@ -2,75 +2,45 @@
 
 ## What Is the Way of Mercy?
 
-The Way of Mercy is a **support-striker hybrid Monk subclass**: Hand of Harm deals bonus Necrotic damage on unarmed hits, Hand of Healing restores HP at the same Ki cost, and at Level 11 Flurry of Healing and Harm turns a single Bonus Action into a multi-target heal or damage sequence. Every Ki point is a choice between damage and healing.
+The Way of Mercy is a support-striker hybrid Monk subclass built around one shared choice: Hand of Harm spends a Ki Point to add Necrotic damage to an unarmed hit, Hand of Healing spends the same Ki Point to heal instead, and at Level 11 Flurry of Healing and Harm turns a Bonus Action into a multi-target version of either.
 
-## Class Features
+## Level 3: Hand of Harm
 
-### Progression Overview
+After you hit with an unarmed strike, you can spend 1 Ki Point to deal an extra `Martial Arts die + Wisdom modifier` Necrotic damage.
 
-| LEVEL | FEATURE |
-|---|---|
-| 3 | Hand of Harm, Hand of Healing, Implements of Mercy |
-| 6 | Physician's Touch |
-| 11 | Flurry of Healing and Harm |
+This does not apply Poisoned on its own — not even on a critical hit. Poisoned is added at Level 6 by Physician's Touch.
 
-## Level 3 Features
+## Level 3: Hand of Healing
 
-### Hand of Harm
+Spend 1 Action and 1 Ki Point to touch a living creature (not Undead or Construct) within reach and restore `Martial Arts die + Wisdom modifier` HP.
 
-When you hit a creature with an **unarmed strike**, you can spend **1 Ki Point** to deal additional **Necrotic damage** equal to `Martial Arts die + Wisdom modifier`.
+Condition removal is added at Level 6 by Physician's Touch.
 
-Additionally, on a **critical hit**, Hand of Harm automatically applies the **POISONED** condition to the target.
+## Level 3: Implements of Mercy
 
-Wisdom already scales Ki save DC and AC — Hand of Harm adds to that by also increasing necrotic damage output. At 20 Wisdom, each use adds +5 necrotic on top of the Martial Arts die.
+Gain proficiency in Insight and Medicine, and your Alchemy is doubled — potions you brew are more potent.
 
-### Hand of Healing
+## Level 6: Physician's Touch
 
-When you use the **Help action** or touch a willing creature, you can spend **1 Ki Point** to restore HP equal to `Martial Arts die + Wisdom modifier`.
+Physician's Touch upgrades both of your Level 3 features:
 
-Hand of Healing costs 1 Ki Point and returns Martial Arts die + Wisdom modifier in healing — the same formula as Hand of Harm. Each Ki point is a choice: damage or heal.
+- **Hand of Harm** now also applies Poisoned on hit.
+- **Hand of Healing** now also removes Poisoned, Diseased, Paralyzed, and Blinded from the target — all of these that are present, not a choice of one.
 
-### Implements of Mercy
+## Level 11: Flurry of Healing and Harm
 
-Gain proficiency in **Insight** and **Medicine** skills. Additionally gain proficiency with the **Herbalism Kit**.
+Once per Long Rest, as a Bonus Action, spend 2 Ki Points to use one of:
 
-Implements of Mercy adds proficiency in Insight and Medicine alongside Herbalism Kit proficiency — providing out-of-combat utility for stabilizing allies and crafting healing items.
-
-## Level 6 Features
-
-### Physician's Touch
-
-Physician's Touch expands both Hand of Harm and Hand of Healing:
-
-**Hand of Healing upgrade** — when you use Hand of Healing, it also **removes one of the following conditions** from the target:
-- Poisoned
-- Diseased
-- Paralyzed
-- Blinded
-
-**Hand of Harm upgrade** — when you use Hand of Harm, it automatically applies the **POISONED** condition (previously only triggered on critical hits).
-
-At Level 6, every Hand of Harm Poisons on hit without requiring a critical. Every Hand of Healing also removes a condition alongside the HP restore.
-
-## Level 11 Features
-
-### Flurry of Healing and Harm
-
-Once per **Long Rest**, as a Bonus Action, you can use one of two options:
-
-**Flurry of Healing** — Spend **2 Ki Points**: make two Hand of Healing touches as a Bonus Action, each restoring `Martial Arts die + Wisdom modifier` HP without spending additional Ki per touch.
-
-**Flurry of Harm** — Spend **2 Ki Points**: trigger `HandOfHarmTurn` — a sequence of Hand of Harm applications as part of your Flurry of Blows, each dealing `Martial Arts die + Wisdom modifier` Necrotic + POISONED.
-
-Flurry of Healing and Harm delivers either two ally heals with condition cleanses or multiple necrotic hits with Poisoned in a single Bonus Action. The once-per-Long-Rest limitation makes it a meaningful resource choice.
+- **Flurry of Healing** — the same number of Hand of Healing touches as Flurry of Blows currently grants you, each restoring `Martial Arts die + Wisdom modifier` HP, with no extra Ki cost per touch.
+- **Flurry of Harm** — the same number of unarmed strikes as Flurry of Blows, each adding `Martial Arts die + Wisdom modifier` Necrotic damage (and Poisoned, if you have Physician's Touch).
 
 ## Playstyle Summary
 
-The Way of Mercy is a **Ki-economy hybrid** that gives you genuine flexibility every combat turn.
+The Way of Mercy is a Ki-economy hybrid — every Ki point is a choice between damage and healing.
 
-**Your combat loop:**
-1. **Attack** — standard unarmed strikes with Stunning Strike available
-2. **Hand of Harm** — spend 1 Ki on a hit for Necrotic + Poison (guaranteed after Level 6)
-3. **Flurry of Blows** — 2-3 unarmed strikes as Bonus Action
-4. **Hand of Healing** — when allies need it, spend 1 Ki to heal + cleanse conditions
-5. **Flurry of Healing and Harm** — once per Long Rest, triage multiple allies or devastate clustered enemies
+Your combat loop:
+1. Attack with unarmed strikes — Stunning Strike is available at Level 5
+2. Hand of Harm — spend 1 Ki on a hit for bonus Necrotic (plus Poisoned at Level 6+)
+3. Flurry of Blows — 2-3 unarmed strikes as a Bonus Action
+4. Hand of Healing — spend 1 Action and 1 Ki to heal an ally, plus condition removal at Level 6+
+5. Flurry of Healing and Harm — once per Long Rest, a Bonus Action for a multi-touch heal or a multi-hit Necrotic burst

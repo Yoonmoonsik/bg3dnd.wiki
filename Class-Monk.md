@@ -24,14 +24,15 @@ Your Subclass is chosen at **Level 3** and defines your Monk's combat identity �
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Martial Arts, Unarmored Defense, Unarmored Movement I |
-| 2 | Ki, Flurry of Blows, Patient Defense, Step of the Wind |
-| 3 | Deflect Missiles |
+| 1 | Martial Arts, Unarmored Defense |
+| 2 | Ki, Flurry of Blows, Patient Defense, Step of the Wind, Unarmored Movement I, Uncanny Metabolism |
+| 3 | Deflect Missiles, Melee Unarmed Attack Bonus |
 | 4 | Slow Fall |
-| 5 | Stunning Strike, Extra Attack, Ki-Empowered Strikes |
-| 7 | Evasion, Stillness of Mind |
-| 9 | Acrobatic Movement, Unarmored Movement II |
-| 10 | Heightened Focus, Purity of Body, Self-Restoration, Unarmored Movement III |
+| 5 | Stunning Strike, Extra Attack |
+| 6 | Ki-Empowered Strikes, Unarmored Movement II |
+| 7 | Evasion |
+| 9 | Acrobatic Movement |
+| 10 | Heightened Focus, Purity of Body, Stillness of Mind, Unarmored Movement III |
 
 ### Martial Arts
 
@@ -59,11 +60,15 @@ At Level 2, you gain **Ki Points** equal to your Monk level. Ki powers your core
 
 ### Deflect Missiles
 
-Gained at Level 3. When a ranged weapon attack hits you, use your **Reaction** to reduce the damage by `1d10 + Dexterity modifier + Monk level`.
+Gained at Level 3. When an attack (melee or ranged, weapon or unarmed — anything that isn't a spell attack) hits you, use your **Reaction** to reduce the damage by `1d10 + Dexterity modifier + Monk level`.
 
 If you reduce the damage to 0, you can spend 1 Ki to **catch the projectile and immediately throw it back** as a ranged attack. The return attack uses `2 × Martial Arts die + Dexterity modifier`.
 
 > *Deflect Missiles is both a defensive reaction and a potential offensive counterattack. The return throw requires a separate Ki spend but turns a hit against you into a hit against your attacker.*
+
+### Melee Unarmed Attack Bonus
+
+Gained at Level 3. Your melee unarmed attack rolls get a bonus equal to half your Proficiency Bonus (rounded down).
 
 ### Uncanny Metabolism
 
@@ -85,13 +90,13 @@ Your speed increases progressively as you level:
 
 | MONK LEVEL | SPEED BONUS |
 |---|---|
-| 1–8 | +10 ft |
-| 9–11 | +15 ft |
-| 12+ | +20 ft |
+| 2–5 | +10 ft |
+| 6–9 | +15 ft |
+| 10+ | +20 ft |
 
 ### Ki-Empowered Strikes
 
-Gained at Level 5. Your unarmed strikes count as magical for the purpose of overcoming resistance. Specifically: your barehanded, unarmored strikes **ignore Bludgeoning resistance**.
+Gained at Level 6. Your unarmed strikes count as magical for the purpose of overcoming resistance. Specifically: your barehanded, unarmored strikes **ignore Bludgeoning resistance**. Like other Monk unarmored features, this requires not wearing armor or a shield.
 
 ## Playstyle Notes
 
@@ -100,7 +105,7 @@ The Monk's engine is **Ki decisions per turn**. Flurry of Blows (1 Ki → 2 stri
 Patient Defense and Step of the Wind cost the same 1 Ki — spending on either means no Flurry that turn. The decision each turn: does the defensive value or repositioning outweigh the extra strikes?
 
 Subclass defines the combat identity:
-- **Open Hand** — Flurry knockdowns, shoves, and disarms; peak Stunning Strike platform
+- **Open Hand** — Flurry knockdowns, shoves, and reaction denial; peak Stunning Strike platform
 - **Mercy** — healing and Poisoned application; Ki as medicine and poison simultaneously
 - **Four Elements** — elemental attacks convert Ki into spell-like ranged and area damage
-- **Kensei** — weapon-based Monk with attack and damage bonuses on chosen weapons
+- **Kensei** — weapon-based Monk with Rapier/Longsword/Longbow proficiency plus Ki-fueled weapon techniques
