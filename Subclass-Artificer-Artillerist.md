@@ -23,7 +23,7 @@ When you reach certain Artificer levels, you always have specific spells prepare
 |---|---|
 | 3 | Shield, Thunderwave |
 | 5 | Scorching Ray, Shatter |
-| 9 | Fireball, Conjure Barrage |
+| 9 | Fireball, Lightning Arrow |
 
 You also gain proficiency with **Hand Crossbows**, **Heavy Crossbows**, **Longbows**, and the **Firearm Expert** passive.
 
@@ -42,10 +42,10 @@ The Eldritch Cannon you create is now more destructive, granting additional bene
 
 ## Playstyle Notes
 
-The Artillerist is the **blaster and area-control Artificer**. Eldritch Cannon provides a persistent threat or defensive tool that acts independently — while you continue casting. Arcane Firearm at Level 5 turns every spell you cast into a slightly stronger spell, requiring no action cost beyond using your weapon as a focus. The spell list leans into damage and disruption: Fireball and Conjure Barrage at Level 9 are among the highest-output area spells available.
+The Artillerist is the **blaster and area-control Artificer**. Eldritch Cannon provides a persistent threat or defensive tool that acts independently — while you continue casting. Arcane Firearm at Level 5 turns every spell you cast into a slightly stronger spell, requiring no action cost beyond using your weapon as a focus. The spell list leans into damage and disruption: Fireball and Lightning Arrow at Level 9 are among the highest-output damage spells available.
 
 What defines the Artillerist:
 - **Eldritch Cannon** — autonomous turret that deals damage or provides support, freeing your actions for spells
 - **Arcane Firearm** — free +1d8 to one damage roll per spell cast through the firearm
 - **Explosive Cannon** at Level 9 — escalates cannon output significantly
-- **Artillerist Spells** emphasize raw damage: Scorching Ray, Fireball, Conjure Barrage
+- **Artillerist Spells** emphasize raw damage: Scorching Ray, Fireball, Lightning Arrow
