@@ -14,7 +14,7 @@ The College of Swords is a **Bard subclass** that trades the usual Bard support 
 ### Level 3
 
 **Weapon Proficiencies**
-You gain proficiency with Medium Armor, Daggers, Sickles, Shortswords, and Scimitars.
+You gain proficiency with Medium Armor, Daggers, Sickles, Shortswords, Rapiers, Scimitars, and Longswords.
 
 **Fighting Style**
 Choose one Fighting Style.
