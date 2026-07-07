@@ -19,12 +19,14 @@ The Fractured is a **Barbarian subclass** that splits its kit between two states
 **Face of Rage**
 When you activate your Rage, your countenance distorts and your body swells; creatures that haven't witnessed your transformation, now or previously, don't recognize you. While your Rage is active, you gain the following benefits:
 
-- You can roll 1d8 in place of the normal damage of your Unarmed Strike.
-- When you hit a creature with an Unarmed Strike, you can choose to push it 10 feet, or force it to make a Constitution saving throw (DC 8 plus your Strength modifier and your Proficiency Bonus) and take the Prone condition on a failed save.
-- Your Unarmed Strike reach is 5 feet greater than normal.
+- Your Unarmed Strike deals your Proficiency Bonus + 1d8 damage in place of its normal damage.
+- When you hit a creature with an Unarmed Strike, you can choose to push it 10 feet, or force it to make a Constitution saving throw (DC 8 + your Proficiency Bonus + the better of your Strength or Dexterity modifier) and take the Prone condition on a failed save.
+- Your Unarmed Strike reach is 50% greater than normal.
 
 **Mask of Civility**
 You are proficient in one of the following skills of your choice: Arcana, History, Investigation, Medicine, Nature, Persuasion, or Religion.
+
+You also gain a bonus to melee unarmed attack rolls equal to half your Proficiency Bonus (rounded down), same as a Monk's Martial Arts.
 
 ### Level 6
 
