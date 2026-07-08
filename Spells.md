@@ -49,6 +49,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Ranged weapon attack; choose Acid, Cold, Fire, Lightning, Poison, or Thunder; on a hit, deals an extra 2d6 damage of the chosen type (upcast: +1d6 per slot level above 1st)
 - ![Body Warping of Gorgoroth](icons/action/4_Readme_48/Spell_BodyWarpingOfGorgoroth.png) **Body Warping of Gorgoroth** *(Transmutation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Concentration; choose a Humanoid of your size that you can see; physically transform into an exact duplicate of that creature for the duration, defeating physical examination
+- ![Catapult](icons/action/4_Readme_48/Spell_Catapult.png) **Catapult** *(Transmutation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
+  - Hurl a nearby unattended 1-5 lb object up to 60 ft at a target; Dexterity save; 3d8 Bludgeoning damage to both the target and the object on a failed save (upcast: +1d8 per slot level above 1st)
 - **Chromatic Orb** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies)
   - Ranged spell attack; choose from Acid, Cold, Fire, Lightning, Poison, or Thunder; on hit, rolls d20 to chain to a nearby enemy (Lv1: 3d8/35%, Lv2: 4d8/60%, Lv3: 5d8/80%, Lv4: 6d8/90%)
 - ![Cloak of Shadow](icons/action/4_Readme_48/Spell_CloakOfShadow.png) **Cloak of Shadow** *(Illusion)* — [Wizard](Class-Wizard)
