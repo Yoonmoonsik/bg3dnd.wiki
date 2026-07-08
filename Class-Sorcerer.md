@@ -73,7 +73,7 @@ At Level 3, you choose a Subclass, which defines your bonus spell list and passi
 ### Level 5
 
 **Sorcerous Restoration**
-When you finish a Short Rest, you regain a number of expended Sorcery Points equal to your Sorcerer level divided by five (rounded down, minimum 1).
+*Not currently implemented.* Tabletop 5e grants partial Sorcery Point recovery on a Short Rest at this level, but Sorcery Points in this mod use the "Rest" (Long Rest only) replenish type with no Short Rest recovery mechanism anywhere in the data — there is no Level 5 passive granting this feature.
 
 ### Level 7
 
@@ -84,7 +84,7 @@ If you have no uses of Innate Sorcery left, you can use it if you spend 2 Sorcer
 
 The Sorcerer's defining advantage is **Metamagic** — Quickened (Bonus Action cast), Twinned (second target), Heightened (Disadvantage on saves), Empowered (reroll damage dice) — each reshaping a spell's output at Sorcery Point cost. Innate Sorcery's +1 DC and attack Advantage run for a full minute per activation; the key window is Heightened save-or-suck spells like Hold Person or Banishment, where DC+1 plus Disadvantage compounds into near-guaranteed control.
 
-Sorcerous Restoration at Level 5 extends effective capacity: Short Rest partial SP recovery, and since slots convert to SP and back, this functionally grants partial spell recovery between Long Rests.
+Sorcery Points only recover on a Long Rest in this mod — Sorcerous Restoration's Short Rest partial recovery from tabletop 5e isn't implemented, so plan Metamagic and slot conversion spending around a single daily pool rather than expecting a mid-day top-up.
 
 Subclass defines the secondary identity:
 - **Draconic** — Natural armor without a shield; elemental affinity adds Cha mod to matching damage
