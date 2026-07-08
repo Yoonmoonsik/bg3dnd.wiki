@@ -1,46 +1,44 @@
 Each background grants an Origin Feat at character creation.
 
-## Player's Handbook (5.5e)
-
 - **Acolyte** — Magic Initiate (Cleric)
 - **Charlatan** — Skilled
+- **Chondathan Freebooter** — Skilled
 - **Criminal** — Alert
+- **Dead Magic Dweller** — Healer
+- **Dragon Cultist** — Cult of the Dragon Initiate
+- **Emerald Enclave Caretaker** — Emerald Enclave Fledgling
 - **Entertainer** — Musician
+- **Experiment** — Altered
 - **Farmer** — Tough
-- **Folk Hero** — Savage Attacker
+- **Flaming Fist Mercenary** — Tough
+- **Folk Hero** — Tough
+- **Genie Touched** — Magic Initiate (Wizard)
 - **Guide** — Magic Initiate (Druid)
 - **Guild Artisan** — Skilled
-- **Haunted One** — Magic Initiate (Wizard)
-- **Hermit** — Magic Initiate (Druid)
+- **Harper** — Harper Agent
+- **Haunted One** — Alert
+- **Hermit** — Healer
+- **Ice Fisher** — Alert
+- **Knight of the Gauntlet** — Tyro of the Gauntlet
+- **Lords' Alliance Vassal** — Lords' Alliance Agent
 - **Merchant** — Lucky
+- **Moonwell Pilgrim** — Magic Initiate (Druid)
+- **Mulhorandi Tomb Raider** — Lucky
+- **Mythalkeeper** — Lucky
 - **Noble** — Skilled
 - **Outlander** — Tough
+- **Purple Dragon Squire** — Purple Dragon Rook
+- **Rashemi Wanderer** — Tough
+- **Rest Warden** — Grave Keeper
 - **Sage** — Magic Initiate (Wizard)
 - **Sailor** — Tavern Brawler
 - **Scribe** — Skilled
+- **Shadowmasters Exile** — Savage Attacker
 - **Soldier** — Savage Attacker
-- **Urchin** — Lucky
-- **Wayfarer** — Lucky
-
-## Forgotten Realms: Heroes of Faerûn
-
-- **Chondathan Freebooter** — Skilled
-- **Dead Magic Dweller** — Magic Initiate (Wizard)
-- **Dragon Cultist** — Cult of the Dragon Initiate
-- **Emerald Enclave Caretaker** — Emerald Enclave Fledgling
-- **Flaming Fist Mercenary** — Savage Attacker
-- **Genie Touched** — Genie Magic
-- **Harper** — Harper Agent
-- **Ice Fisher** — Tough
-- **Knight of the Gauntlet** — Tyro of the Gauntlet
-- **Lords' Alliance Vassal** — Lords' Alliance Agent
-- **Moonwell Pilgrim** — Magic Initiate (Druid)
-- **Mulhorandi Tomb Raider** — Alert
-- **Mythalkeeper** — Mythal Touched
-- **Purple Dragon Squire** — Purple Dragon Rook
-- **Rashemi Wanderer** — Tough
-- **Shadowmasters Exile** — Alert
 - **Spellfire Initiate** — Spellfire Spark
+- **Urchin** — Savage Attacker
+- **Wayfarer** — Lucky
+- **Wicker Weaver** — Charm Twister
 - **Zhentarim Mercenary** — Zhentarim Ruffian
 
 ## How Origin Feats Work
