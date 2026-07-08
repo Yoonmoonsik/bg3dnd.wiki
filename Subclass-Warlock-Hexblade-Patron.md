@@ -58,7 +58,7 @@ When you hit a Hexed target, force a **Constitution saving throw** against your 
 #### Harrowing Blade
 When you hit a Hexed target, force a **Wisdom saving throw** against your Spell Save DC.
 - **Failure:** The target is inflicted with `HARROWING_BLADE`.
-- **Additionally:** If you attack a target that does **not** have Hex on them, you still deal **1d6 necrotic damage**.
+- **Additionally:** If you attack a target that does **not** have Hex on them, the underlying data (`DealDamage(SELF,1d6,Necrotic)`) targets *yourself* — this reads as a 1d6 Necrotic self-penalty for attacking an unhexed target while this toggle is active, not bonus damage to the enemy. Verify in-game before relying on this as a damage source.
 
 #### Stymying Mark
 When you hit a Hexed target, apply `STYMYING_MARK` — a status that impairs their ability to act effectively.
@@ -67,12 +67,10 @@ When you hit a Hexed target, apply `STYMYING_MARK` — a status that impairs the
 
 ### Life Stealer
 
-When you miss an attack against a **Hexed target**, the miss still deals damage.
+When you miss an attack against a **Hexed target**, the miss triggers a damage instance — but the amount dealt is `DealDamage(0,Necrotic)`, i.e. **zero Necrotic damage** in the current data. This may be a bug, or the 0-damage instance may exist purely to satisfy some other synergy's "damage dealt" trigger condition; either way, don't expect Life Stealer to meaningfully drain a missed target as written.
 
-- Trigger: `OnAttack` where the result is a **miss** and the target has Hex
-- Effect: Deal necrotic damage to the target regardless of the miss
-
-A missed attack still drains the target — the Hex persists and the necrotic damage applies regardless.
+- Trigger: `OnAttack` where the result is a **miss** and the target has Hex, once per turn
+- Effect: `DealDamage(0,Necrotic)` — confirmed zero damage
 
 ### Hungering Hex *(Hidden Passive)*
 
@@ -114,7 +112,7 @@ The Hexblade is a **Charisma-first melee striker** with strong curse-based debuf
 1. Apply **Hex** — consuming a Manifest charge instead of a spell slot
 2. Choose your **Mark Effect** toggle based on the fight
 3. Attack the Hexed target to apply the chosen mark effect
-4. If you miss at Level 6+, **Life Stealer** still deals necrotic damage
+4. If you miss at Level 6+, **Life Stealer** triggers but currently deals 0 Necrotic damage in the data — don't count on it as a damage source
 5. When a Hexed target drops, **Hungering Hex** refuels you for the next one
 6. At Level 10, use your **Reaction** to absorb punishment and stay in the fight
 
