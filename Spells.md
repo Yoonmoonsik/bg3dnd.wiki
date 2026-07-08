@@ -67,6 +67,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Now restores 2d4 + spellcasting modifier HP (up from 1d4)
 - ![Hell's Lash](icons/action/4_Readme_48/Spell_Evocation_HellsLash.png) **Hell's Lash** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Constitution save; 4d4 fire damage and tethers target; tethered creature takes 2d4 fire damage each turn until it saves
+- ![Hungering Blade](icons/action/4_Readme_48/Spell_HungeringBlade.png) **Hungering Blade** *(Necromancy)* — [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Warlock](Class-Warlock)
+  - Bonus Action; imbue your weapon or Unarmed Strikes with negative energy for 10 turns; the first hit each turn deals extra Necrotic damage equal to your spellcasting ability modifier and grants that much Temporary HP
 - ![Spellfire Flare](icons/action/4_Readme_48/Spell_Evocation_SpellfireFlare.png) **Spellfire Flare** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Ranged spell attack; 2d10 Radiant damage
 - ![Tide of Darkness](icons/action/4_Readme_48/Spell_TideOfDarkness.png) **Tide of Darkness** *(Conjuration)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
