@@ -37,7 +37,9 @@ Liar's Dice is a 55% chance to double your next shot vs. a 45% chance to halve a
 
 Once per turn when you make an attack roll against an enemy **without Disadvantage**, you can choose to make the roll **with Disadvantage**. When you do, you **regain one expended Risk Die**.
 
-Risky Business lets you recoup a spent Risk Die by voluntarily taking Disadvantage on an attack where you had a confident hit. The more dice you cycle through Liar's Dice, the more this feature keeps the pool topped up.
+This is gated by its own separate resource — a **single Risky Business charge**, independent of your Risk Dice pool — so despite the "once per turn" wording, you can't use it on every turn of every fight; once that one charge is spent, it's gone until it refreshes.
+
+Risky Business lets you recoup a spent Risk Die by voluntarily taking Disadvantage on an attack where you had a confident hit. Because the charge is limited, save it for a turn where you can afford the Disadvantage risk and actually need the Risk Die back.
 
 ## Level 10 Features
 
@@ -53,7 +55,7 @@ The High Roller is a **variance-embracing striker** that turns the base Gunsling
 
 **Your combat loop:**
 1. **Liar's Dice** — spend a Risk Die before a high-value shot to double the damage; 55% chance to pay off big
-2. **Risky Business** — voluntarily take Disadvantage on a favourable attack to recover the spent die
+2. **Risky Business** — voluntarily take Disadvantage on a favourable attack to recover a spent die, but only once per rest since it's gated by its own single-charge resource
 3. **Risk Taker** at Level 10 — Maverick Spirit and Skin of Your Teeth cost no dice; your full pool goes toward damage
 4. **Poker Face** — social toolkit that earns its keep outside of combat
 
