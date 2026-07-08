@@ -22,12 +22,12 @@ The following spells are always prepared and don't count against your prepared s
 *Level 9:* Banishment, Dimension Door
 
 **Vow of Enmity**
-As a Bonus Action, you can expend one use of your Channel Oath to make a vow of enmity against a creature you can see within 10 feet of you. You gain Advantage on attack rolls against the creature for 1 minute or until it drops to 0 Hit Points or falls Unconscious.
+As a Bonus Action, you can expend one use of your Channel Oath to make a vow of enmity against a creature you can see within 30 feet of you. You gain Advantage on attack rolls against the creature for 1 minute or until it drops to 0 Hit Points or falls Unconscious.
 
 ### Level 7
 
 **Relentless Avenger**
-If you hit an enemy with an Opportunity Attack, you can reduce the creature's Speed to 0 until the end of the current turn. And your movement speed increases on your next turn.
+If you hit an enemy with an Opportunity Attack, you reduce the creature's Speed to 0 until the end of the current turn, and you gain 15 feet of extra movement.
 
 ## Playstyle Notes
 
