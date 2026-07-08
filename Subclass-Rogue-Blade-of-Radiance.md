@@ -16,10 +16,10 @@ The Blade of Radiance sanctifies a weapon with divine power and channels a pool 
 ### Level 3
 
 **Sanctified Champion**
-You gain proficiency with martial weapons and training with medium armor. Whenever you finish a Short Rest, you can perform a ritual on a melee weapon you are proficient with, sanctifying it. It becomes your sanctified blade, and you can only have one such blade at a time — the blade gains the Finesse property and deals Radiant damage.
+You gain proficiency with martial weapons and training with medium armor. Whenever you finish a Short Rest, you can perform a ritual on a melee weapon you are proficient with, sanctifying it. It becomes your sanctified blade, and you can only have one such blade at a time — the blade gains the Finesse property and deals Radiant damage that ignores Resistance.
 
 **Divine Blessings**
-You have a pool of Divine Points equal to 1 plus your Wisdom modifier (minimum of 1). You regain all expended Divine Points when you finish a Short or Long Rest. In addition, whenever you kill certain enemies with your sanctified blade, you regain 1 expended Divine Point.
+You have a pool of Divine Points: 2 at minimum, plus 1 more at each of Wisdom 14, 16, 18, 20, 22, and 24 (so a Wisdom of 10-13 still gives you 2 points, not the 1 a straight "Wisdom modifier" formula would suggest). You regain all expended Divine Points when you finish a Short or Long Rest. In addition, whenever you kill an Aberration, Fiend, Beast, or Undead enemy with your sanctified blade, you regain 1 expended Divine Point.
 
 **Armor of the Faithful**
 As a Reaction when a creature targets you with an attack, you can expend 1 Divine Point to force it to make a Wisdom saving throw. On a failed save, the attacker must choose a new target or the attack has no effect, and it can't target you again until the start of your next turn. This feature does not protect you from areas of effect.
@@ -33,13 +33,13 @@ After you take the Attack action with your sanctified blade, you can take a Bonu
 ### Level 9
 
 **Chains of Judgement**
-When you hit a creature with your sanctified blade, you can expend 1 Divine Point to bind it in holy chains. The target must succeed on a Strength saving throw or take Radiant damage equal to your Wisdom modifier and gain the Restrained condition until the end of your next turn.
+You can expend 1 Divine Point to make a melee weapon attack with your sanctified blade that binds the target in holy chains. On a hit, it deals your normal weapon damage plus Radiant damage equal to your Wisdom modifier, and unless it succeeds on a Strength saving throw, it gains the Restrained condition until the end of your next turn.
 
 **Divine Retaliation**
 As a Reaction when a creature damages you with a melee attack, you can expend 1 Divine Point to make a melee attack against it. You gain a bonus to the damage roll equal to your Wisdom modifier.
 
 **Erupting Blades**
-You can expend 2 Divine Points to call down radiant blades in a 45-foot-long, 5-foot-wide Line. Each creature in the Line must make a Dexterity saving throw, taking Radiant damage equal to your Sneak Attack damage on a failed save, or half as much damage on a successful one.
+You can expend 2 Divine Points and a Sneak Attack use (so it shares Sneak Attack's once-per-turn limit) to call down radiant blades in a 40-foot-long Line. Each creature in the Line must make a Dexterity saving throw, taking Radiant damage equal to your Sneak Attack damage on a failed save, or half as much damage on a successful one.
 
 ## Playstyle Notes
 
