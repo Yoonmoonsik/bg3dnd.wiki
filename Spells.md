@@ -79,7 +79,7 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
 - ![Aganazzar's Scorcher](icons/action/4_Readme_48/Spell_AganazzarsScorcher.png) **Aganazzar's Scorcher** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - 30-ft line; Dexterity save; 3d8 Fire damage on a failed save, half on success; ignites surfaces; upcast: +1d8 Fire per slot level above 2nd
 - ![Arcane Vigor](icons/action/4_Readme_48/Spell_Abjuration_ArcaneVigor.png) **Arcane Vigor** *(Abjuration)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [Artificer](Class-Artificer)
-  - Expend a spell slot to tap into your life force and regain hit points
+  - Bonus Action; expend a spell slot and roll 2 of your unexpended Hit Point Dice (choose die size: d6/d8/d10/d12), regaining HP equal to the roll plus your spellcasting ability modifier; those Hit Dice are expended; upcast: roll 1 additional Hit Die per spell slot level above 2nd
 - ![Darkbolt](icons/action/4_Readme_48/Spell_Darkbolt.png) **Darkbolt** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Hurl three rays of dark energy (divided among targets as you choose); make a ranged spell attack per target; each ray deals 1d10 Cold damage on a hit; a target hit by one or more rays must succeed on a Constitution save or lose its reaction until the start of your next turn
 - ![Dazing Blast](icons/action/4_Readme_48/Spell_DazingBlast.png) **Dazing Blast** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
