@@ -39,9 +39,9 @@ Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 ### Level 1
 
 **Lay on Hands**
-You have a pool of healing power that replenishes when you finish a Long Rest. With that pool, you can restore a total number of Hit Points equal to five times your Paladin level.
+Unlike tabletop 5e's flowing HP pool, this mod implements Lay on Hands as a set of **discrete charges** (the `LayOnHandsCharge` resource) spent on fixed-size heal spells rather than a pool you draw an arbitrary amount from. You start with **3 charges** at Level 1, gaining a 4th at Level 4 and a 5th at Level 10 (capping there), all restored on Long Rest.
 
-As a Bonus Action, you can touch a creature and draw power from the pool to restore a number of Hit Points to that creature, up to the maximum amount remaining in your pool.
+As a Bonus Action, you touch a creature and spend charges on one of several Lay on Hands variants (a small heal and a "Big Heal" that costs 2 charges instead of 1, among others) — you're choosing from a menu of fixed heals, not freely allocating HP from a shared pool.
 
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them.
@@ -60,7 +60,7 @@ You cast Paladin spells using Charisma as your spellcasting modifier.
 ### Level 3
 
 **Channel Oath**
-You gain Channel Oath uses that fuel magical effects. You start with Divine Sense and gain more Channel Oath options from your subclass. You regain one expended use when you finish a Short Rest.
+You gain Channel Oath uses that fuel magical effects — 2 charges at Level 3, growing to 3 at Level 11. You start with Divine Sense and gain more Channel Oath options from your subclass. You regain one expended use when you finish a Short Rest.
 
 **Subclass**
 Choose a subclass. See **Subclasses** below.
