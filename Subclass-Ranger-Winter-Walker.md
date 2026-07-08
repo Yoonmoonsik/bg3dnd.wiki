@@ -2,7 +2,7 @@
 
 ## What Is the Winter Walker?
 
-The Winter Walker is a **Ranger subclass** built around Cold damage identity and survivability. Frigid Explorer at Level 3 makes your Cold damage ignore Resistance and grants you Cold Resistance in return. Hunter's Rime gives Temporary Hit Points equal to 1d10 + Ranger level each time you cast Hunter's Mark. Fortifying Soul at Level 7 heals multiple allies and gives them Advantage on Frightened saves. Chilling Retribution at Level 11 adds a Reaction attack that Stuns targets on a failed Wisdom save.
+The Winter Walker is a **Ranger subclass** built around Cold damage identity and survivability. Frigid Explorer at Level 3 adds bonus Cold weapon damage (once per turn per target), makes your Cold damage ignore Resistance, and grants you Cold Resistance in return. Hunter's Rime gives Temporary Hit Points equal to 1d8 + Ranger level each time you cast Hunter's Mark. Fortifying Soul at Level 7 heals multiple allies and gives them Advantage on Frightened saves. Chilling Retribution at Level 11 adds a Reaction attack that Stuns targets on a failed Wisdom save.
 
 ## Class Features
 
@@ -17,10 +17,10 @@ The Winter Walker is a **Ranger subclass** built around Cold damage identity and
 ### Level 3
 
 **Frigid Explorer**
-Biting Cold. Damage from your weapon attacks, Ranger spells, and Ranger features ignores Resistance to Cold damage. You also gain Resistance to Cold damage yourself.
+Biting Cold. Once per turn, when you hit a creature with a weapon attack, you deal an extra 1d4 Cold damage (increasing to 1d6 at Ranger Level 11). Damage from your weapon attacks, Ranger spells, and Ranger features ignores Resistance to Cold damage. You also gain Resistance to Cold damage yourself.
 
 **Hunter's Rime**
-When you cast Hunter's Mark, you gain Temporary Hit Points equal to 1d10 plus your Ranger level.
+When you cast Hunter's Mark, you gain Temporary Hit Points equal to 1d8 plus your Ranger level.
 
 **Winter Walker Spells**
 The following spells are always prepared and don't count against your prepared spell limit.
@@ -43,9 +43,9 @@ You can use this Reaction a number of times equal to your Wisdom modifier (minim
 
 ## Playstyle Notes
 
-The Winter Walker is the **sustained durability + Cold synergy** Ranger subclass. Hunter's Rime is the subclass's defining feature at Level 3: every Hunter's Mark cast — including Favored Enemy's free casts — generates TempHP equal to 1d10 + Ranger level. At Level 3, that's 1d10+3 TempHP per Hunter's Mark. With Favored Enemy's two free casts per Long Rest (three at Level 5), you generate substantial TempHP across a day without touching spell slots.
+The Winter Walker is the **sustained durability + Cold synergy** Ranger subclass. Hunter's Rime is the subclass's defining feature at Level 3: every Hunter's Mark cast — including Favored Enemy's free casts — generates TempHP equal to 1d8 + Ranger level. At Level 3, that's 1d8+3 TempHP per Hunter's Mark. With Favored Enemy's two free casts per Long Rest (three at Level 5), you generate substantial TempHP across a day without touching spell slots.
 
-Frigid Explorer pairs Hunter's Rime with Cold damage penetration: any Cold damage you deal (from Ice Knife, Cone of Cold, or weapon attacks modified by Winter Walker features) ignores Resistance. Combined with your own Cold Resistance, this creates a Cold damage-giver/taker asymmetry.
+Frigid Explorer pairs Hunter's Rime with Cold damage: it adds its own 1d4 (→1d6 at Level 11) Cold damage to weapon hits once per turn, and any Cold damage you deal (from Ice Knife, Cone of Cold, or that bonus weapon damage) ignores Resistance. Combined with your own Cold Resistance, this creates a Cold damage-giver/taker asymmetry.
 
 Fortifying Soul at Level 7 is a party heal scaled to Wisdom modifier: at 20 Wisdom, you heal five creatures for 1d10+7 HP each as a Magic action. The Frightened Advantage rider for 1 hour makes this particularly valuable before encounters with enemies that apply Frightened en masse.
 
