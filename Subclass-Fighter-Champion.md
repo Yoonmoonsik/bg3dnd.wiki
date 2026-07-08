@@ -1,6 +1,6 @@
 ## What Is the Champion?
 
-The Champion is a **Fighter subclass** built around critical hits and athletic excellence. Improved Critical at Level 3 expands the critical hit range from 20 to 19-20. Remarkable Athlete adds Advantage on Initiative and Athletics checks, plus an additional effect on critical hits. Additional Fighting Style at Level 7 grants a second Fighting Style from the Fighter list. Heroic Warrior at Level 10 grants a new Heroic Inspiration at the start of each turn, ensuring consistent access to the d20 reroll mechanic.
+The Champion is a **Fighter subclass** built around critical hits and athletic excellence. Improved Critical at Level 3 expands the critical hit range from 20 to 19-20. Remarkable Athlete adds a flat +5 Initiative bonus and Advantage on Athletics checks, plus a jump-distance boost that triggers on critical hits. Additional Fighting Style at Level 7 grants a second Fighting Style from the Fighter list. **Level 10 grants nothing in this mod** — the Progressions data has no feature entry at Level 10 for this subclass at all, so a "Heroic Warrior" feature (as described in real 5e 2024 rules) does not currently exist here.
 
 ## Class Features
 
@@ -10,7 +10,7 @@ The Champion is a **Fighter subclass** built around critical hits and athletic e
 |---|---|
 | 3 | Improved Critical, Remarkable Athlete |
 | 7 | Additional Fighting Style |
-| 10 | Heroic Warrior |
+| 10 | *(no feature currently implemented)* |
 
 ### Level 3
 
@@ -18,9 +18,9 @@ The Champion is a **Fighter subclass** built around critical hits and athletic e
 Your weapon attacks score a Critical Hit on a roll of 19 or 20 on the d20.
 
 **Remarkable Athlete**
-You have Advantage on Initiative rolls and Strength (Athletics) checks.
+You gain a **flat +5 bonus to Initiative rolls** (not Advantage) and Advantage on Strength (Athletics) checks.
 
-In addition, when you score a Critical Hit with a weapon attack, you gain an additional effect tied to your athletic prowess.
+In addition, whenever you score a Critical Hit, you gain a status that boosts your jump distance — the real-world 5e "long jump exceeds your Strength score" clause.
 
 ### Level 7
 
@@ -29,8 +29,7 @@ You gain another Fighting Style from the Fighter list. Choosing Interception all
 
 ### Level 10
 
-**Heroic Warrior**
-During combat, you can give yourself Heroic Inspiration whenever you start your turn without it.
+No passive, spell, or other feature is granted at Level 10 for the Champion in the current mod data — the Progressions.lsx node for Champion Level 10 has no `PassivesAdded` entry. If you're playing a Champion, don't expect a Level 10 feature to appear; this looks like unfinished/missing content rather than an intentional design choice, since every other Fighter subclass has a Level 10 capstone.
 
 ## Playstyle Notes
 
@@ -38,8 +37,8 @@ The Champion is the **high-frequency critical hit** Fighter. Improved Critical a
 
 The value of crits scales with damage dice. A Fighter using Great Weapon Fighting style with a greatsword (2d6) rolls 4d6 on a crit. Adding extra damage sources from Brutal Strike, Power Attack, or magical weapons amplifies the doubled dice significantly.
 
-Remarkable Athlete at Level 3 also adds Initiative Advantage — pairing with the fighter's already decent Initiative to ensure consistently going first. Going first with Action Surge available improves burst output significantly.
-
-Heroic Warrior at Level 10 gives Heroic Inspiration every turn. Heroic Inspiration allows a d20 reroll once, making every turn's roll safe to commit to. Since it refreshes at the start of the turn, it's always available as long as you start without one — which means you'll use it every turn you can.
+Remarkable Athlete at Level 3 also adds a flat +5 to Initiative rolls — pairing with the fighter's already decent Initiative to ensure consistently going first. Going first with Action Surge available improves burst output significantly.
 
 Additional Fighting Style at Level 7 doubles the passive bonuses from the Fighting Style system. Common picks: Defense (+1 AC while armored) or Protection (Reaction shield for nearby allies).
+
+There is currently no Level 10 feature for this subclass in the mod's data, so the Champion tops out mechanically at Level 7 until that gap is filled.
