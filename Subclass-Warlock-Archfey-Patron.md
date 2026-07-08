@@ -1,6 +1,6 @@
 ## What Is the Archfey Patron?
 
-The Archfey Patron is a **Warlock subclass** defined by mobility and repositioning. **Steps of the Fey** at Level 3 is a Misty Step-based system with four variants — teleport and taunt, teleport and terrify, teleport and refresh allies, or teleport and vanish. At Level 6, **Misty Escape** gives you a reaction teleport when you take damage. At Level 10, **Beguiling Defenses** protects you from charm effects and lets you turn them back on attackers.
+The Archfey Patron is a **Warlock subclass** defined by mobility and repositioning. **Steps of the Fey** at Level 3 is a Misty Step-based system with four variants — teleport and taunt, teleport and terrify, teleport and refresh allies, or teleport and vanish. At Level 6, **Misty Escape** gives you a reaction teleport plus 2 turns of Invisibility when you take damage, spending a Steps of the Fey charge. At Level 10, **Beguiling Defenses** grants Charm immunity and a Protection-style damage-reduction Reaction (not a charm-reflection ability as in tabletop 5e).
 
 ## Class Features
 
@@ -102,10 +102,10 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 `Archfey_6_MistyEscape` — a **reaction interrupt** that triggers when you take damage.
 
 - **Trigger:** You take damage from any source
-- **Cost:** Reaction
-- **Effect:** Immediately teleport up to 60 feet to an unoccupied space you can see
+- **Cost:** Reaction **and 1 Steps of the Fey (MistyStep) charge** — it draws from the same pool as your Level 3 teleports, not a separate free resource
+- **Effect:** Immediately teleport up to 60 feet to an unoccupied space you can see, and gain the Invisible condition for 2 turns
 
-> *Misty Escape turns incoming damage into a repositioning opportunity. The moment you're hit, you can be somewhere else — before the rest of the attack sequence resolves. Combined with Disappearing Step's Invisibility, an Archfey Warlock who is threatened can teleport away and vanish in the same round.*
+> *Misty Escape turns incoming damage into a repositioning opportunity. The moment you're hit, you can be somewhere else — before the rest of the attack sequence resolves — and briefly invisible on top of that. Since it spends a Steps of the Fey charge, using it aggressively competes with your Bonus Action teleports for the same limited pool.*
 
 ## Level 10 Features
 
@@ -114,7 +114,7 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 `Archfey_10_BeguilingDefenses` with hidden resource `BeguilingDefenses` (MaxValue: 1, Rest replenishment).
 
 - **Passive:** You are **immune to the Charmed condition**
-- **Active (Once per Rest):** When a creature attempts to charm you and fails, you can use your reaction to turn the charm back — the creature is now Charmed by you instead
+- **Active:** Unlike tabletop 5e (which lets you charm back a creature whose charm attempt on you fails), this mod implements the active half of Beguiling Defenses as a **Protection-style damage-reduction Reaction** when you're hit by an attack — the same interrupt (`Interrupt_BeguilingDefenses`) that applies `BEGUILING_DEFENSES_REDUCE_DAMAGE` and `INTERRUPT_FIGHTINGSTYLE_PROTECTION`. You can trigger it by spending a spell slot, or once per rest for free using the `BeguilingDefenses` charge (`Interrupt_BeguilingDefenses_Free`).
 
 ```
 ActionResource: BeguilingDefenses
@@ -123,7 +123,7 @@ ReplenishType: Rest
 IsHidden: True
 ```
 
-> *Beguiling Defenses gives you complete immunity to the condition your patron is most associated with — and once per rest, turns a failed charm attempt into a weapon. An enemy Enchantment Wizard who tries to charm you just accidentally gave you control of them for the rest of the encounter.*
+> *Beguiling Defenses gives you complete immunity to the condition your patron is most associated with. Its active component, however, isn't a charm-reflection tool in this mod — it's a Protection Fighting Style-like reaction that softens an incoming hit, usable for free once per rest or repeatedly at the cost of a spell slot.*
 
 ## Playstyle Notes
 
@@ -135,5 +135,5 @@ The Archfey Patron is a **mobile controller** that fights through positioning, c
 3. **Refreshing Step** — when your party is clustered, teleport into them and buff everyone
 4. **Disappearing Step** — when you need to vanish, this is your instant exit
 5. **Misty Escape** — when you take a hit, teleport away before the next one
-6. **Beguiling Defenses** — immune to Charm; once per rest, reflect it back
+6. **Beguiling Defenses** — immune to Charm; once per rest free (or via spell slot), reduce incoming attack damage as a Reaction
 
