@@ -1,6 +1,6 @@
 ## What Is the Circle of the Stars?
 
-The Circle of the Stars is a **Druid subclass** built around **Starry Form** — a 10-minute transformation that channels the power of three constellations. Starry Form at Level 3 offers three distinct buff forms: Archer adds a free radiant cantrip shot each turn, Chalice heals nearby allies when you cast restoration spells, and Dragon grants Concentration advantage and bonus hit points. Cosmic Omen at Level 6 provides a d6 modifier to rolls each Short Rest. Twinkling Constellations at Level 10 upgrades all three Starry Forms simultaneously.
+The Circle of the Stars is a **Druid subclass** built around **Starry Form** — a 10-minute transformation that channels the power of three constellations. Unlike every other Druid Circle, the underlying Starry Form ability is granted at **Level 2**, one level before the Star Map spells and resource arrive at Level 3. Starry Form offers three distinct buff forms: Archer adds a free radiant cantrip shot each turn, Chalice heals nearby allies when you cast restoration spells, and Dragon grants Concentration advantage and bonus hit points. Cosmic Omen at Level 6 provides a d6 modifier to rolls. Twinkling Constellations at Level 10 upgrades all three Starry Forms simultaneously.
 
 ## Class Features
 
@@ -8,19 +8,22 @@ The Circle of the Stars is a **Druid subclass** built around **Starry Form** —
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Star Map, Starry Form |
+| 2 | Starry Form |
+| 3 | Star Map (spells, StarMapPoint resource) |
 | 6 | Cosmic Omen |
 | 10 | Twinkling Constellations |
+
+### Level 2
+
+**Starry Form**
+As a Bonus Action, you can expend a use of your Wild Shape to take on a starry form for 10 minutes. When you activate this form, choose its appearance from the Starry Forms table. This ability itself is granted at Level 2 — one level earlier than every other Druid Circle's opening feature.
 
 ### Level 3
 
 **Star Map**
-You have a Star Map — a Tiny object you can use as a Spellcasting Focus for your Druid spells. While holding this map, you have the *Guidance* cantrip if you don't already know it, and you always have *Guiding Bolt* prepared.
+You have a Star Map — a Tiny object you can use as a Spellcasting Focus for your Druid spells. While holding this map, you have the *Guidance* cantrip if you don't already know it, and you always have *Guiding Bolt* prepared. This also grants a `StarMapPoint` resource (2 points, +1 more at Level 5 and Level 9).
 
 You can create a new Star Map whenever you finish a Long Rest.
-
-**Starry Form**
-As a Bonus Action, you can expend a use of your Wild Shape to take on a starry form for 10 minutes. When you activate this form, choose its appearance from the Starry Forms table.
 
 | FORM | BENEFIT |
 |---|---|
@@ -36,7 +39,7 @@ Whenever you finish a Long Rest, you can consult your Star Map for omens. When y
 - **Weal (even roll):** When a creature you can see within 30 feet of you makes an attack roll, an ability check, or a saving throw, you can take a Reaction to roll a d6 and add it to the result.
 - **Woe (odd roll):** When a creature you can see within 30 feet of you makes an attack roll, an ability check, or a saving throw, you can take a Reaction to roll a d6 and subtract it from the result.
 
-You can use this Reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a Long Rest.
+You have a fixed pool of **4 total uses** of this Reaction (3 granted at Level 6, +1 more at Level 9) — it is not tied to your Proficiency Bonus and doesn't grow further beyond Level 9. You regain all expended uses when you finish a Long Rest.
 
 ### Level 10
 
@@ -52,6 +55,6 @@ The three forms serve three different party roles in the same day:
 - **Chalice form** turns every healing spell into two heals — the spell's target and a free 1d8+Wis on a second creature within 30 feet. Pair with *Cure Wounds* or *Healing Word* for efficient party healing.
 - **Archer form** adds a free Radiant attack every turn as a Bonus Action — no spell slot required, scales with Wisdom modifier. Useful when concentration is held by a control spell and you'd otherwise have no damage output.
 
-Cosmic Omen at Level 6 converts each Short Rest into a day's supply of +/- d6 reaction modifiers. At high proficiency bonus (4+), this is 4 reactions per Long Rest — enough to swing several important rolls.
+Cosmic Omen gives you a fixed pool of 4 uses per Long Rest (once you've reached Level 9) of +/- d6 reaction modifiers — enough to swing several important rolls across a day, though unlike many other resources in this mod it doesn't keep scaling with Proficiency Bonus at higher levels.
 
 Twinkling Constellations at Level 10 upgrades Archer and Chalice from 1d8 to 2d8, and gives Dragon form flight. The flight is particularly notable — 20 feet hover while maintaining Resistance to all damage makes the Level 10 Dragon form a strong sustained defensive posture.
