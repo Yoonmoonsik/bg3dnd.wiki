@@ -28,7 +28,7 @@ Marked for Death supplies the Advantage, so against your marked target this bonu
 
 ### No Escape
 
-As a Bonus Action, you wrap a shadow rope around a creature's throat and begin **Garrotting** it.
+As a melee-range Bonus Action, you wrap a shadow rope around a creature's throat and begin **Garrotting** it. **This can only be used once per Short Rest.**
 
 ## Level 7 Features
 
@@ -42,7 +42,7 @@ Whenever you roll a **1 or 2** on a die to determine the damage of your **weapon
 
 You gain the following benefits:
 
-- **Darkvision** out to 60 feet (or +60 feet if you already have it)
+- **Darkvision** of at least 24 meters (~80 feet) — this sets a floor on your Darkvision range rather than adding to whatever you already have, so it only helps if your current Darkvision is shorter than that
 - You can **see normally in darkness**, both magical and nonmagical
 - Your **Speed increases by 10 feet**
 - **Advantage on Dexterity (Stealth) checks** made to hide
