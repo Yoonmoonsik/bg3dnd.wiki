@@ -44,13 +44,12 @@ Spellshot is a direct cantrip-for-attack substitution within the Extra Attack se
 
 ### Counter-Mage
 
-Your experience in combating spellcasters grants you the following benefits:
+Your experience in combating spellcasters grants you the following two benefits — there is no third "Antimagic Shot" effect tied to Gut Shot; that isn't implemented anywhere in the mod's data, despite sometimes being described that way.
 
-- **Concentration-Breaker.** Whenever you make a ranged attack roll, you disrupt protective magic affecting the target and **break its concentration**.
-- **Antimagic Shot.** When you score a **Critical Hit** against a target affected by your **Gut Shot** feature, the projectile also impedes spellcasting. While lodged, the target **can't cast spells or take the Magic action**.
+- **Concentration-Breaker.** Whenever you **deal damage** with a ranged attack to a target that is Concentrating, you automatically break its concentration. This requires an actual hit, not just an attack roll.
 - **Inured to Magic.** When you **fail** a saving throw against a spell or magical effect, you can take a **Reaction** to roll a **d6** and add it to the result, potentially turning the failure into a success.
 
-Counter-Mage provides automatic concentration-breaking on ranged attacks, silence-on-crit through Gut Shot, and a reactive save improvement. Against enemy casters, all three features apply simultaneously.
+Counter-Mage provides automatic concentration-breaking on ranged hits and a reactive save improvement. Against enemy casters, both features apply simultaneously. Gut Shot itself (from the base Gunslinger class) still only halves Speed and imposes Disadvantage on the target's attack rolls — it doesn't gain any spellcasting-suppression effect from this subclass.
 
 ## Playstyle Summary
 
@@ -60,5 +59,5 @@ The Spellslinger is a **hybrid caster-marksman** that uses Wizard cantrips as bo
 1. **Bang, You're Dead!** — spend Risk Dice on Finger Guns hits for bonus damage
 2. **Spellshot** (Level 6) — replace one attack per Attack action with a Wizard cantrip
 3. **Extra Attack** (base class, Level 5) — one shot, one cantrip per Attack action from Level 6
-4. **Counter-Mage** (Level 10) — every ranged attack breaks concentration; crits through Gut Shot silence the target
+4. **Counter-Mage** (Level 10) — every ranged hit against a Concentrating target breaks their concentration; failed saves against spells get a Reaction reroll chance
 
