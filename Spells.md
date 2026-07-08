@@ -121,6 +121,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Concentration; grants a Bonus Action each turn to cast Restore Vitality and heal yourself or nearby allies
 - **Bestow Curse** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Touch; choose: Disadvantage on checks/saves/attacks, deal bonus damage, or rob target of its actions
+- ![Cacophonic Shield](icons/action/4_Readme_48/Spell_CacophonicShield.png) **Cacophonic Shield** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+  - Concentration; 10-ft Emanation around you for the duration; enemies entering it or ending their turn there make a Constitution save or take 3d6 Thunder damage (half on success), once per creature per turn; you gain Resistance to Thunder damage and ranged attacks against you are made with Disadvantage
 - **Conjure Barrage** — [Ranger](Class-Ranger), [Hexblade](Subclass-Warlock-Hexblade-Patron), [Battle Smith](Subclass-Artificer-Battle-Smith)
   - Cone of weapon projectiles dealing force damage (5d8); Dexterity save
 - **Crusader's Mantle** — [Paladin](Class-Paladin), [War](Subclass-Cleric-War-Domain)
