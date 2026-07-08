@@ -14,7 +14,7 @@ Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity be
 |---|---|
 | **Primary Ability** | Dexterity or Wisdom |
 | **Hit Point Die** | ![D10](icons/action/4_Readme_48/HitPointDice10.png) D10 per Gunslinger level |
-| **Saving Throw Proficiencies** | Dexterity and Intelligence |
+| **Saving Throw Proficiencies** | Dexterity and Charisma |
 | **Skill Proficiencies** | *Choose 3:* Acrobatics, Athletics, Insight, Intimidation, Perception, Sleight of Hand, or Stealth |
 | **Weapon Proficiencies** | Simple and Martial weapons, and Firearms |
 | **Armor Training** | Light and Medium armor |
@@ -25,8 +25,8 @@ Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity be
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Firearm Expert, Quick Draw, Fighting Style, Weapon Mastery |
-| 2 | Critical Shot, Risk |
+| 1 | Firearm Expert, Quick Draw |
+| 2 | Fighting Style, Weapon Mastery, Critical Shot, Risk |
 | 3 | Gunslinger Subclass |
 | 4 | Ability Score Improvement |
 | 5 | Extra Attack, Gut Shot |
@@ -40,15 +40,15 @@ Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity be
 You can add your ability modifier to the damage rolls of weapon attacks made with firearms.
 
 **Quick Draw**
-You have Advantage on Initiative rolls.
+You gain a **flat +5 bonus to Initiative rolls** (not Advantage).
+
+### Level 2
 
 **Fighting Style**
 Choose one Fighting Style.
 
 **Weapon Mastery**
 Choose two firearms whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest.
-
-### Level 2
 
 **Critical Shot**
 Your attack rolls with Ranged weapons can score a Critical Hit on a roll of 19 or 20 on the d20.
@@ -70,11 +70,11 @@ Risk unlocks a set of maneuvers you can spend dice on:
 | **Bite the Bullet** | Expend one Risk Die to gain Temporary HP equal to the roll + your Gunslinger level. |
 | **Blindfire** | Expend one Risk Die to gain Blindsight (30 ft) until end of turn. |
 | **Dodge Roll** | Expend one Risk Die to reposition. |
-| **Grazing Shot** | Interrupt: expend a Risk Die on a hit. |
-| **Maverick Spirit** | Interrupt: expend a Risk Die for a reactive benefit. |
-| **Skin of Your Teeth** | Interrupt: expend a Risk Die to survive. |
+| **Grazing Shot** | Interrupt: on a missed ranged attack, expend one Risk Die **plus one separate Grazing Shot charge** to still deal damage equal to a Risk Die roll + your Dexterity modifier. |
+| **Maverick Spirit** | Interrupt: expend one Risk Die **plus one separate Maverick Spirit charge** for a reactive benefit. |
+| **Skin of Your Teeth** | Interrupt: expend one Risk Die **plus one separate Skin of Your Teeth charge** to survive. |
 
-Risk is the Gunslinger's primary resource — a dice pool that replenishes on Short Rest and fuels both offensive and defensive maneuvers.
+Risk is the Gunslinger's primary resource — a dice pool that replenishes on Short Rest and fuels both offensive and defensive maneuvers. **Grazing Shot, Maverick Spirit, and Skin of Your Teeth are gated by an additional, separate 1-charge resource each** — beyond spending a Risk Die, each of these three specific maneuvers is also capped independently, so you can't use any of them more than once between rests even with Risk Dice still in your pool.
 
 ### Level 3
 
@@ -105,7 +105,7 @@ When you deal damage with a Ranged weapon that doesn't add your ability modifier
 
 ## Playstyle Notes
 
-The Gunslinger's defining resource is **Risk** — a Short Rest dice pool that fuels maneuvers across multiple encounters per Long Rest cycle. Bite the Bullet (TempHP), Dodge Roll (repositioning), and Grazing Shot (interrupt on hit) distribute value across combats rather than concentrating it in a single high-impact turn.
+The Gunslinger's defining resource is **Risk** — a Short Rest dice pool that fuels maneuvers across multiple encounters per Long Rest cycle. Bite the Bullet (TempHP), Dodge Roll (repositioning), and Grazing Shot (interrupt that salvages a **missed** ranged attack into damage) distribute value across combats rather than concentrating it in a single high-impact turn. Grazing Shot, Maverick Spirit, and Skin of Your Teeth each have their own separate once-per-rest charge on top of the Risk Die cost, so don't count on chaining more than one use of each between rests.
 
 Critical Shot at Level 2 (19-20) into Gut Shot creates a compounding payoff: the critical hit lodges the bullet, imposing Disadvantage on the target's attacks for 3 turns — which increases the probability of subsequent crits on that same Disadvantaged target. At Level 9, Critical Shot expands to 18-20.
 
