@@ -1,6 +1,6 @@
 ## What Is the Hunter?
 
-The Hunter is the **baseline Ranger subclass** — no transformation, no summoned companions, no exotic magic. It offers a clean choice system at Levels 3, 7, and 11: pick one feature from a list each time, tailoring your combat approach to single targets, groups, or survival. Superior Hunter's Prey at Level 11 chains Hunter's Mark extra damage to a second nearby creature.
+The Hunter is the **baseline Ranger subclass** — no transformation, no summoned companions, no exotic magic. It offers a clean choice system at Levels 3, 7, and 11: pick one feature from a list each time, tailoring your combat approach to single targets, groups, or survival. Superior Hunter's Prey at Level 11 automatically fires an extra 1d6 Force projectile at a second nearby creature whenever you hit your Hunter's Mark target.
 
 ## Class Features
 
@@ -37,7 +37,7 @@ You gain one of the following features of your choice.
 ### Level 11
 
 **Superior Hunter's Prey**
-Once per turn when you deal damage to a creature marked by your Hunter's Mark, you can also deal that spell's extra damage to a different creature that you can see within 30 feet of the first creature.
+Whenever you hit and damage a creature marked by your Hunter's Mark with a weapon attack, you automatically fire an additional projectile dealing 1d6 Force damage at a different, unmarked creature within 30 feet — not the same weapon-type damage Hunter's Mark itself deals. This isn't capped to once per turn, so it can trigger again on a second hit from Extra Attack.
 
 ## Playstyle Notes
 
@@ -52,4 +52,4 @@ Defensive Tactics at Level 7 has three solid options:
 - **Multiattack Defense** — +4 AC against a single attacker for the rest of their turn; best against high-attack-count bosses
 - **Steel Will** — Advantage on Frightened saves is situational but reliable
 
-Superior Hunter's Prey at Level 11 turns Hunter's Mark into a chain: hit the marked target for Hunter's Mark extra damage, then deal that same dice to any other creature within 30 feet. This doubles the value of Hunter's Mark in any fight with at least two enemies.
+Superior Hunter's Prey at Level 11 turns Hunter's Mark into a chain: hit the marked target with a weapon attack, and an extra 1d6 Force projectile automatically fires at a second, unmarked creature within 30 feet. Since it isn't limited to once per turn, both attacks from Extra Attack can each trigger it if they land on the marked target.
