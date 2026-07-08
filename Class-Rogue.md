@@ -32,6 +32,7 @@ Your Subclass is chosen at **Level 3** and defines your specialty.
 | 2 | Cunning Action |
 | 3 | Steady Aim, Subclass |
 | 5 | Cunning Strike, Uncanny Dodge |
+| 6 | Expertise |
 | 7 | Evasion, Reliable Talent |
 | 11 | Improved Sneak Attack |
 
@@ -43,7 +44,7 @@ You gain Expertise in two of your skill proficiencies of your choice. Sleight of
 **Sneak Attack**
 Once per turn, you can deal extra damage to one creature you hit with an attack roll if you have Advantage on the roll and the attack uses a Finesse or Ranged weapon. The extra damage doesn't require Advantage if another enemy of the target is within 5 feet of it and you don't have Disadvantage on the roll.
 
-*Sneak Attack damage scales with Rogue level: 1d6 at Lv1 → 3d6 at Lv5 → 6d6 at Lv11 (increased by Improved Sneak Attack).*
+*Sneak Attack damage scales with Rogue level: 1d6 at Lv1 → 2d6 at Lv3 → 3d6 at Lv5 → 4d6 at Lv7 → 5d6 at Lv9 → 8d6 at Lv11 (the jump from 6d6 to 8d6 includes Improved Sneak Attack's +2d6).*
 
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices when you finish a Long Rest.
@@ -61,7 +62,7 @@ As a Bonus Action, you give yourself Advantage on your next attack roll on the c
 ### Level 5
 
 **Cunning Strike**
-When you deal Sneak Attack damage, you can add one of the following Cunning Strike effects. Each effect costs 1d6 of Sneak Attack damage (minimum 1d6 Sneak Attack damage must remain).
+When you deal Sneak Attack damage, you can toggle on one of the following Cunning Strike effects to apply alongside it. Unlike tabletop 5e, applying a Cunning Strike effect doesn't cost any Sneak Attack damage dice in this mod — you deal full Sneak Attack damage and the rider effect together.
 
 **Cunning Strike: Poison** — You add a toxin to your strike, forcing the target to make a Constitution saving throw. On a failed save, the target has the Poisoned condition for 1 minute. At the end of each of its turns, the Poisoned target repeats the save, ending the effect on itself on a success.
 
@@ -71,6 +72,11 @@ When you deal Sneak Attack damage, you can add one of the following Cunning Stri
 
 **Uncanny Dodge**
 When an attacker that you can see hits you with an attack roll, you can use your Reaction to halve the attack's damage against you (round down).
+
+### Level 6
+
+**Expertise**
+You gain Expertise in two more of your skill proficiencies of your choice.
 
 ### Level 7
 
@@ -83,11 +89,11 @@ Whenever you make an ability check that uses a skill or tool proficiency, treat 
 ### Level 11
 
 **Improved Sneak Attack**
-Your Sneak Attack's damage dice increase by an additional 2d6. You can also apply two Cunning Strike effects on the same attack.
+Your Sneak Attack's damage dice increase by an additional 2d6, for a total of 8d6 at Level 11.
 
 ## Playstyle Notes
 
-The Rogue's damage concentrates into a single hit per turn — Sneak Attack — making every positioning and action economy decision serve that one roll. Cunning Strike at Level 5 adds a second variable: spend 1d6 on a control effect (Trip for next-turn melee Advantage, Poison for sustained debuff, Withdraw for repositioning) or keep the full dice for burst damage. That trade-off applies every turn.
+The Rogue's damage concentrates into a single hit per turn — Sneak Attack — making every positioning and action economy decision serve that one roll. Cunning Strike at Level 5 is a toggle, not a per-attack sacrifice: pick one rider effect (Trip for next-turn melee Advantage, Poison for sustained debuff, Withdraw for repositioning) to stay active, and it applies for free alongside full Sneak Attack damage whenever you land the hit — switch the toggle when your tactical needs change.
 
 Evasion at Level 7 provides extreme AOE damage reduction: full immunity to area damage on a successful Dexterity save, half on failure. Combined with high Dexterity, most area spells deal zero damage to the Rogue.
 
