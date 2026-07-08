@@ -30,6 +30,8 @@ Once on your turn, you can place a magical seal on a creature within 30 feet of 
 
 You can place only a limited number of seals before resting, and you regain all expended seals when you finish a short or long rest. You can have a maximum of three seals at 1st level, four seals at 3rd level, and five seals at 7th level.
 
+**"Burning" a seal** means casting the `BurningSeals` spell (Fire or Necrotic damage, your choice) against an interdicted target within 9 meters — this deals damage and is the actual payoff for having placed a seal.
+
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest.
 
@@ -49,6 +51,17 @@ Choose one of the following:
 **Lissome** — When you hit a creature with a melee weapon attack, you can move without provoking opportunity attacks.
 
 **Unfettered** — When you use your Baleful Interdict to place or burn a seal, its range is 60 feet instead of 30 feet. When you gain the Infernal Conduit feature at 6th level, its range is 30 feet instead of touch.
+
+**Interdiction Boon (a second, separate choice made at the same level)**
+
+At Level 2 you *also* pick one **Interdiction Boon** — a completely separate selector from Infernal Discipline above, choosing what additionally happens when you burn a seal. This choice isn't documented anywhere else on this wiki page. The Level 2 options are:
+
+- **Abating Seal** — Reaction: spend a Seal to reduce an incoming attack roll against you by 1d10 + your Illrigger level.
+- **Bedevil** — When you burn a seal, the target also has a penalty equal to your Proficiency Bonus to saving throws for 2 turns.
+- **Soul Eater** — When you burn a seal, you gain Temporary HP equal to your Illrigger level.
+- **Styx's Apathy** — When you burn a seal, the target suffers an additional debuff (exact effect not yet fully verified against in-game tooltips).
+
+At **Level 7**, you gain access to five more advanced Interdiction Boons tied to burning a seal — Acheron's Chain, Conflagrant Channel, Shadow Shroud, Unleash Hell, and Vengeful Shot — none of which are documented on this page yet.
 
 ### Level 5
 
@@ -78,7 +91,7 @@ The Illrigger is a **seal-engine melee class** that rewards aggressive positioni
 
 **Baleful Interdict** is the engine — seals accumulate and burn. Choose your Covenant based on how you want to burn them: Hellspeaker for control and charm, Painkiller for precision damage, Sanguine Knight for self-sustain through sacrifice, Shadowmaster for stealth and assassination.
 
-**Infernal Discipline** at Level 2 is a build-defining choice:
+**Infernal Discipline** at Level 2 is actually two separate choices made at the same level: your Discipline (the combat-style options below) and your Interdiction Boon (what happens when you burn a seal — see the Level 2 section above). Discipline options:
 - **Lies** — turns the Illrigger into a Charisma-to-attack melee character; pair with Bravado for full Charisma-AC-attack-damage scaling
 - **Inexorable** — a tank option; stay in the thick of multiple enemies to stack up to +5 on every saving throw
 - **Brutal** — two-hander specialist; every hit is a potential 10-foot push
