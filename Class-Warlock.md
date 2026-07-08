@@ -38,7 +38,8 @@ The Warlock's spellcasting works differently from every other caster. You have *
 | WARLOCK LEVEL | SPELL SLOTS | SLOT LEVEL |
 |---|---|---|
 | 1 | 1 | 1st |
-| 2–4 | 2 | 1st |
+| 2 | 2 | 1st |
+| 3–4 | 2 | 2nd |
 | 5–6 | 2 | 3rd |
 | 7–8 | 2 | 4th |
 | 9–10 | 2 | 5th |
@@ -127,7 +128,7 @@ Permanent magical abilities gained starting at **Level 1** — not spells, no sp
 
 #### Level 9 Invocations
 
-**Lifedrinker** — Deal additional Necrotic damage equal to your Charisma modifier on every Pact weapon hit. Passive, no resource cost.
+**Lifedrinker** — Unlike tabletop 5e (Charisma-modifier Necrotic damage), this mod's version deals a flat 1d6 Necrotic damage and heals you 1d6 + Constitution modifier HP, once per turn, on a Pact of the Blade melee weapon hit.
 
 **Gift of the Protectors** — When an ally drops to 0 HP, they drop to 1 HP instead — once per rest.
 
@@ -135,19 +136,19 @@ Permanent magical abilities gained starting at **Level 1** — not spells, no sp
 
 #### Level 12 Invocations
 
-**Devouring Blade** — Enhances Pact weapon attacks with additional damage and debilitating conditions.
+**Devouring Blade** — Requires Pact of the Blade and Thirsting Blade already active. Grants a third weapon attack with your Pact weapon when you take the Attack action — effectively "Thirsting Blade II," not a damage/condition enhancer.
 
 #### Build Recommendations
 
 **Eldritch Blast builds:** Agonizing Blast + Repelling Blast is the core combination. Add Devil's Sight and cast Darkness on yourself for positional dominance. Add Eldritch Spear for 300-foot range.
 
-**Blade Pact builds:** Pact of the Blade + Thirsting Blade (Level 5) + Lifedrinker (Level 9) is the complete martial Warlock kit. Add Eldritch Smite for burst damage. Devouring Blade at Level 12 is the payoff.
+**Blade Pact builds:** Pact of the Blade + Thirsting Blade (Level 5) + Lifedrinker (Level 9) is the complete martial Warlock kit — Lifedrinker adds sustain (1d6 Necrotic + a 1d6+Con HP heal, once per turn) rather than raw damage scaling. Add Eldritch Smite for burst damage. Devouring Blade at Level 12 is the payoff: a third weapon attack per Attack action on top of Thirsting Blade's second.
 
 **Utility builds:** Pact of the Tome + Book of Ancient Secrets for ritual casting from any class list. Armor of Shadows + One with Shadows for free AC and invisibility. Beguiling Influence + Mask of Many Faces for social infiltration.
 
 ### Magical Cunning
 
-Gained at Level 2. Once per Long Rest, as an Action, you can recover **half your expended Pact Magic slots** (rounded up).
+Gained at Level 2. Once per Long Rest, as an Action, you can recover **1 expended Pact Magic slot** — not "half your expended slots rounded up" as in tabletop 5e. The mod's MagicalCunning spell fires a RestoreResource call at every Pact Magic slot tier (levels 1-5) simultaneously, but since your slots only ever exist at your one current highest tier (older tiers are overridden to 0 capacity as you level), only that one call actually restores anything, and it restores exactly 1 slot.
 
 > *Magical Cunning is a middle-ground recovery tool — not as fast as Short Rest recovery, but available when a Short Rest isn't. In a long dungeon push without rest opportunities, Magical Cunning keeps you relevant.*
 
