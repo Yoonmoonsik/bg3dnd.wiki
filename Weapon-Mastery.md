@@ -9,11 +9,11 @@ Eight martial classes gain Weapon Mastery at **Level 1**: Barbarian, Fighter, Pa
 | **Cleave** | Greataxe, Halberd | On a hit, make an additional attack against a second creature adjacent to the first. |
 | **Graze** | Greatsword, Glaive | Even on a miss, deal damage equal to your Strength or Dexterity modifier. |
 | **Nick** | Dagger, Scimitar, Sickle, Light Hammer | On a hit with a Light weapon, make one extra attack without consuming your Bonus Action. |
-| **Vex** | Handaxe, Rapier, Shortsword, Hand Crossbow, Shortbow | On a hit, gain Advantage on your next attack against the same target. |
-| **Slow** | Club, Javelin, Longbow, Light Crossbow, Whip | On a hit, reduce the target's Speed by 10 feet until the start of your next turn. |
-| **Topple** | Battleaxe, Quarterstaff, Maul | On a hit, force a Constitution save or knock the target Prone. |
+| **Vex** | Handaxe, Rapier, Shortsword, Hand Crossbow, Shortbow, Pistol | On a hit, gain Advantage on your next attack against the same target. |
+| **Slow** | Club, Javelin, Longbow, Light Crossbow, Musket, Whip | On a hit, reduce the target's Speed by 10 feet until the start of your next turn. |
+| **Topple** | Battleaxe, Quarterstaff, Maul, Trident | On a hit, force a Constitution save or knock the target Prone. |
 | **Push** | Greatclub, Warhammer, Pike, Heavy Crossbow | On a hit, push the target 10 feet away from you. |
-| **Sap** | Flail, Longsword, Mace, Morningstar, Spear | On a hit, the target has Disadvantage on its next attack roll. |
+| **Sap** | Flail, Longsword, Mace, Morningstar, Spear, War Pick | On a hit, the target has Disadvantage on its next attack roll. |
 
 ## How It Works
 
