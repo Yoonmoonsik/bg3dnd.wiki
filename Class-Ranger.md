@@ -28,7 +28,7 @@ Your Subclass is chosen at **Level 3** and defines your hunting specialization.
 | LEVEL | FEATURE |
 |---|---|
 | 1 | Favored Enemy, Weapon Mastery |
-| 2 | Deft Explorer, Spellcasting |
+| 2 | Deft Explorer, Fighting Style, Spellcasting |
 | 5 | Extra Attack |
 | 6 | Roving |
 | 9 | Expertise |
@@ -49,6 +49,9 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 **Deft Explorer**
 You gain Expertise in one of your skill proficiencies, and you learn two languages of your choice.
 
+**Fighting Style**
+Choose a Fighting Style from the Fighter list (Archery, Defense, Dueling, Great Weapon Fighting, Protection, Two-Weapon Fighting, Blind Fighting, Unarmed Fighting, Interception, or Thrown Weapon Fighting).
+
 **Spellcasting**
 You have learned to cast spells using Wisdom as your spellcasting ability. You prepare a number of Ranger spells equal to half your Ranger level (rounded down) + your Wisdom modifier.
 
@@ -60,7 +63,7 @@ You can attack twice, instead of once, whenever you take the Attack action on yo
 ### Level 6
 
 **Roving**
-Your Speed increases by 15 feet while you aren't wearing Heavy Armor.
+Your Speed increases by 10 feet while you aren't wearing Heavy Armor.
 
 ### Level 9
 
@@ -76,7 +79,7 @@ As a Magic action, you can give yourself a number of Temporary Hit Points equal 
 
 The Ranger's defining loop is **Hunter's Mark into Extra Attack**. Hunter's Mark adds 1d6 Slashing/Piercing to each hit against the marked target, which stacks multiplicatively with Extra Attack at Level 5. With two weapon attacks per turn and Hunter's Mark, the Ranger deals consistent single-target damage without burning spell slots — Favored Enemy's free casts sustain this indefinitely.
 
-Roving at Level 6 adds 15 feet to Speed without armor restriction — Rangers in Medium Armor (as recommended) get 45 ft Speed, enabling ranged kiting or melee repositioning without a dash. Combined with the half-caster spell list's access to spells like Pass Without Trace and Conjure Barrage, the Ranger has tactical options that pure martials lack.
+Roving at Level 6 adds 10 feet to Speed as long as you aren't wearing Heavy Armor — Rangers in Medium Armor (as recommended) get 40 ft Speed, enabling ranged kiting or melee repositioning without a dash. Combined with the half-caster spell list's access to spells like Pass Without Trace and Conjure Barrage, the Ranger has tactical options that pure martials lack.
 
 Subclass defines the secondary identity:
 - **Gloom Stalker** — Initiative spike + obscured invisibility + Wisdom-scaled damage bonuses; excellent ambush opening
