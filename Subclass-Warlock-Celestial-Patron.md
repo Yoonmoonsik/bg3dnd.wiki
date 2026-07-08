@@ -4,7 +4,7 @@
 
 The Celestial Patron is a **Warlock subclass** built around **healing and Radiant damage**.
 
-This is the only Warlock subclass in the mod with a dedicated healing resource: **Healing Light** — a pool of charges that scales with your Warlock level and lets you heal allies or yourself as a Bonus Action. At Level 6, **Radiant Soul** adds your Charisma modifier to radiant damage. At Level 10, **Celestial Resilience** applies a protective status to allies around you once per Short Rest.
+This is the only Warlock subclass in the mod with a dedicated healing resource: **Healing Light** — a pool of charges that scales with your Warlock level and lets you heal allies or yourself as a Bonus Action. At Level 6, **Radiant Soul** adds your Charisma modifier to Radiant and Fire spell damage and grants Radiant Resistance (not a bonus to healing spells). At Level 10, **Celestial Resilience** applies a protective status to allies around you once per Short Rest.
 
 The Celestial Patron allows a Warlock to support a party through Healing Light and Celestial Resilience without sacrificing damage output.
 
@@ -42,11 +42,11 @@ Your Patron grants an expanding spell list that is **always prepared** and doesn
 
 ### Healing Light
 
-A new action resource — `HealingLight` — that starts at **4 charges** at Level 3 and gains **1 additional charge per Warlock level** thereafter, reaching a maximum of **12 charges** at Level 12.
+A new action resource — `HealingLight` — that starts at **4 charges** at Level 3 and gains **1 additional charge per Warlock level** thereafter (confirmed via Progressions.lsx: a +1 ActionResource(HealingLight,1,0) boost at every level from 4 through 12), reaching a maximum of **13 charges** at Level 12 — not 12, which undercounts the table's own +1-per-level entries by one.
 
-As a **Bonus Action**, spend **1+ Healing Light charges** to restore HP to a creature you can see within 60 feet:
-- Each charge restores **1d6 HP**
-- You can spend multiple charges in one use for more healing
+As a **Bonus Action**, spend **1-6 Healing Light charges** to restore HP to a creature you can see within 60 feet:
+- The heal is **Nd6 + your Charisma modifier**, where N is the number of charges spent (1d6+Cha for 1 charge, up to 6d6+Cha for 6 charges) — the Charisma modifier is added once per cast, not once per charge
+- You can spend multiple charges in one use for more healing, up to 6 per cast
 - You can use it on yourself
 
 ```
@@ -55,18 +55,15 @@ ReplenishType: Rest
 Starting charges: 4 (Level 3) +1 per level from Level 4
 ```
 
-Healing Light costs a Bonus Action rather than an Action and scales continuously with level. At Level 12, you have 12d6 of healing available per rest, distributed as needed. The resource panel shows current charges.
+Healing Light costs a Bonus Action rather than an Action and scales continuously with level. At Level 12, you have 13d6 of healing available per rest, distributed as needed. The resource panel shows current charges.
 
 ## Level 6 Features
 
 ### Radiant Soul
 
-`Celestial_6_RadiantSoul` — a passive that adds your **Charisma modifier** to the damage of:
-- Radiant spells
-- Fire spells
-- Healing spells that restore HP
+`Celestial_6_RadiantSoul` — a passive that adds your **Charisma modifier** to the damage of Radiant and Fire spells, and grants you **Resistance to Radiant damage**. Healing spells are not boosted by this passive — only Radiant/Fire damage-dealing spells and your own Radiant resistance.
 
-Radiant Soul adds Charisma modifier to damage for all radiant, fire, and healing spells. Sacred Flame, Guiding Bolt, and Wall of Fire all benefit — no additional stat investment required since Charisma is already the primary stat.
+Sacred Flame, Guiding Bolt, and Wall of Fire all benefit from the damage bonus — no additional stat investment required since Charisma is already the primary stat.
 
 ## Level 10 Features
 
