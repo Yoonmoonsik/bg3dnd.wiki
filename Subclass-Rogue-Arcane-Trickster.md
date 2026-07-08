@@ -1,6 +1,6 @@
 ## What Is the Arcane Trickster?
 
-The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spellcasting onto the Rogue's core. Mage Hand Legerdemain at Level 3 upgrades Mage Hand with invisible action options — picking locks, disarming traps, and sleight of hand checks from a distance. Spellcasting gives access to the Wizard spell list. Magical Ambush at Level 9 applies Disadvantage on saving throws against your spells when you're hidden or Invisible.
+The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spellcasting onto the Rogue's core. Mage Hand Legerdemain at Level 3 upgrades Mage Hand with invisible action options — picking locks, disarming traps, and sleight of hand checks from a distance. Spellcasting gives access to the Wizard spell list, mostly restricted to Illusion and Enchantment spells. Magical Ambush at Level 9 applies Disadvantage on saving throws against your spells when you're hidden or Invisible.
 
 ## Class Features
 
@@ -22,12 +22,12 @@ When you cast Mage Hand, you can make the spectral hand invisible. You can use t
 You can perform one of these tasks without being noticed by a creature if you succeed on a Dexterity (Sleight of Hand) check contested by the creature's Wisdom (Perception) check.
 
 **Spellcasting**
-You augment your Rogue skills with the ability to cast spells using Intelligence as your spellcasting ability. You can prepare spells from the Wizard spell list. You're treated as having Wizard spellcasting ability for this purpose.
+You augment your Rogue skills with the ability to cast spells using Intelligence as your spellcasting ability. You're treated as having Wizard spellcasting ability for this purpose. Most of your spell choices from Level 3 onward are restricted to the Illusion and Enchantment schools of the Wizard spell list.
 
 ### Level 9
 
 **Magical Ambush**
-If you are Invisible when you cast a spell on a creature, it has Disadvantage on any saving throw it makes against the spell on the same turn.
+If you are Sneaking or Invisible when you cast a spell on a creature, it has Disadvantage on any saving throw it makes against the spell on the same turn.
 
 *Triggers from: Sneaking (clear, lightly obscured, or heavily obscured) or Invisible status.*
 
