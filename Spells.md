@@ -115,6 +115,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
 
 ## Level 3
 
+- ![Ashardalon's Stride](icons/action/4_Readme_48/Spell_AshardalonsStride.png) **Ashardalon's Stride** *(Transmutation)* — [Artificer](Class-Artificer), [Ranger](Class-Ranger), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+  - Concentration; your Speed increases by 20 ft and you don't provoke Opportunity Attacks from moving; enemies you move within 5 ft of take 1d6 Fire damage, once per creature per turn
 - ![Astral Flood](icons/action/4_Readme_48/Spell_Evocation_AstralFlood.png) **Astral Flood** *(Evocation)* — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - 30-ft Cone of Radiant energy; Dexterity save; failed save also limits vision to 15 ft (Blinded beyond that) until end of your next turn
 - **Aura of Vitality** *(Abjuration)* — [Paladin](Class-Paladin), [Cleric](Class-Cleric), [Druid](Class-Druid)
