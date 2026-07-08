@@ -2,7 +2,7 @@
 
 ## What Is the Spellfire Sorcery?
 
-The Spellfire Sorcery is a **Sorcerer subclass** built around Metamagic synergy and spell absorption. Spellfire Burst at Level 3 triggers a bonus magical effect whenever you spend Sorcery Points during a spell or as a Bonus Action — once per turn. Spellfire Spells provides an always-prepared list of healing and fire-themed spells. Absorb Spells at Level 6 lets you regain 1d4 Sorcery Points whenever a creature fails its saving throw against your Counterspell.
+The Spellfire Sorcery is a **Sorcerer subclass** built around Metamagic synergy and spell absorption. Spellfire Burst at Level 3 triggers a bonus magical effect (a small Fire/Radiant damage bolt or an ally buff) once per turn whenever you cast a spell using Metamagic — spending Sorcery Points without Metamagic doesn't trigger it. Spellfire Spells provides an always-prepared list of healing and fire-themed spells. Absorb Spells at Level 6 lets you regain 1d4 Sorcery Points whenever your Counterspell successfully counters a spell.
 
 ## Class Features
 
@@ -16,9 +16,12 @@ The Spellfire Sorcery is a **Sorcerer subclass** built around Metamagic synergy 
 ### Level 3
 
 **Spellfire Burst**
-When you spend at least 1 Sorcery Point as part of a Magic action or a Bonus Action on your turn, you can unleash one of the following magical effects of your choice. You can do so only once per turn.
+Whenever you cast a spell or cantrip using a Metamagic option, you can unleash one of the following magical effects of your choice, once per turn:
+- Apply Bolstering Flames to an ally, buffing them.
+- Deal 1d4 Fire damage to an enemy.
+- Deal 1d4 Radiant damage to an enemy.
 
-*Triggered by: activating any Metamagic option, using Font of Magic, or using any Sorcery Point-costing ability.*
+*Triggered specifically by using Metamagic on a spell or cantrip — not by spending Sorcery Points in general (e.g. converting a spell slot via Font of Magic doesn't trigger it).*
 
 **Spellfire Spells**
 When you reach certain Sorcerer levels, you always have the listed spells prepared.
@@ -31,13 +34,13 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 ### Level 6
 
 **Absorb Spells**
-Whenever a target fails the saving throw against a Counterspell you cast, you regain 1d4 Sorcery Points.
+Whenever your Counterspell successfully counters a spell, you regain 1d4 Sorcery Points. (Counterspell doesn't involve a saving throw — it's either automatic against lower-level spells or a won spellcasting ability check against higher-level ones — so this triggers on a successful counter, not a "failed save.")
 
 ## Playstyle Notes
 
-The Spellfire Sorcery is the **Metamagic amplifier + Counterspell economy** Sorcerer subclass. Spellfire Burst fires every time you spend Sorcery Points, which a Metamagic-heavy Sorcerer does constantly. Because you spend Sorcery Points for Quicken, Empower, Heighten, or Twin on nearly every spell, Spellfire Burst activates almost every turn at no additional cost.
+The Spellfire Sorcery is the **Metamagic amplifier + Counterspell economy** Sorcerer subclass. Spellfire Burst fires specifically off Metamagic use, not off Sorcery Point spending in general — Font of Magic slot conversion doesn't trigger it. A Metamagic-heavy Sorcerer using Quicken, Empower, Heighten, or Twin on nearly every spell still activates Spellfire Burst almost every turn at no additional cost, since the trigger is the Metamagic tag itself.
 
-Absorb Spells at Level 6 creates a Counterspell economy loop: when you Counterspell a spell and the enemy fails the save (relatively common against lower-level spells), you recover 1d4 Sorcery Points. Against enemies who cast multiple spells per long rest, this sustains your Sorcery Point pool.
+Absorb Spells at Level 6 creates a Counterspell economy loop: any spell you successfully counter (automatic against lower-level spells, a won ability check against equal-or-higher-level ones) refunds 1d4 Sorcery Points. Against enemies who cast multiple spells per encounter, this sustains your Sorcery Point pool.
 
 Counterspell is on the Spellfire Spells list (always prepared at Level 5), ensuring you always have it ready without sacrificing a known spell slot.
 
