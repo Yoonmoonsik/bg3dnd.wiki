@@ -16,12 +16,12 @@ The Oath of the Noble Genies is a **Paladin subclass** built around genie magic 
 ### Level 3
 
 **Elemental Smite**
-Immediately after you cast a Smite Spell, you can expend one use of your Channel Oath and invoke one of the following genie effects:
+Immediately after you hit with a melee Smite Spell, you can expend one use of your Channel Oath and invoke one of the following genie effects. None of these deal elemental damage matching their genie's theme except Efreeti's Fury — the others are control or defensive effects:
 
-- **Dao's Crush** *(Earth)* — Bludgeoning-based elemental effect
-- **Djinni's Escape** *(Air)* — Lightning-based elemental effect with movement
-- **Efreeti's Fury** *(Fire)* — Fire-based elemental effect
-- **Marid's Surge** *(Water)* — Cold/water-based elemental effect
+- **Dao's Crush** *(Earth)* — The target must succeed on a Strength saving throw or become Restrained. No damage.
+- **Djinni's Escape** *(Air)* — A self-buff, not an attack on the target: for 2 turns you gain Resistance to Bludgeoning, Piercing, and Slashing damage, immunity to Prone and Restrained, and unlock a teleport (movement) spell.
+- **Efreeti's Fury** *(Fire)* — Deals 2d4 Fire damage in an explosion centered on the target.
+- **Marid's Surge** *(Water)* — The target must succeed on a Strength saving throw or be forced back 5 meters and knocked Prone. No damage.
 
 **Genie Spells**
 The following spells are always prepared and don't count against your prepared spell limit:
@@ -40,7 +40,7 @@ You and your allies have Resistance to Acid, Cold, Fire, Lightning, and Thunder 
 
 ## Playstyle Notes
 
-The Oath of the Noble Genies is the **elemental versatility** Paladin. The four-genie Elemental Smite system provides situational flexibility — choose the genie effect based on the enemy's vulnerabilities or your positioning needs each encounter.
+The Oath of the Noble Genies is the **elemental versatility** Paladin. The four-genie Elemental Smite system provides situational flexibility, but only Efreeti's Fury actually deals damage — Dao's Crush and Marid's Surge are control effects (Restrain, knockback+Prone), and Djinni's Escape is a self-buff for escaping a bad position. Choose based on whether you need damage, crowd control, or your own survivability each encounter.
 
 Genie's Splendor is a strong Level 3 feature: Charisma-to-AC when unarmored means a Paladin with 20 Charisma has a base AC of 15 before adding a shield. Combined with a +2 shield, that's AC 17 without any armor investment. However, Paladins normally wear Heavy Armor — the real value of Genie's Splendor is as a backup AC system for when you're caught without armor, or as a build option for Dex+Cha builds.
 
