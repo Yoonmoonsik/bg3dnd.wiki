@@ -1,6 +1,6 @@
 ## What Is the Beast Master?
 
-The Beast Master is a **Ranger subclass** built around an animal companion. Primal Companion at Level 3 lets you conjure a Beast of the Land, Sea, or Sky that fights alongside you. The Beast acts on your turn using a Bonus Action command, freeing your action for attacks. Exceptional Training at Level 7 removes the need to command the Beast for non-attack actions and makes its attacks magical. Bestial Fury at Level 11 allows the Beast to attack twice.
+The Beast Master is a **Ranger subclass** built around an animal companion. Primal Companion at Level 3 lets you conjure a Beast of the Land, Sea, or Sky that fights alongside you. The Beast acts on your turn when you command it — no action required from you — freeing your action for attacks. Companion's Bond at Level 5 boosts the Beast's survivability. Exceptional Training at Level 7 removes the need to command the Beast for non-attack actions and makes its attacks magical. Bestial Fury at Level 11 allows the Beast to attack twice.
 
 ## Class Features
 
@@ -9,6 +9,7 @@ The Beast Master is a **Ranger subclass** built around an animal companion. Prim
 | LEVEL | FEATURE |
 |---|---|
 | 3 | Primal Companion |
+| 5 | Companion's Bond |
 | 7 | Exceptional Training |
 | 11 | Bestial Fury |
 
@@ -20,6 +21,11 @@ You magically summon a primal beast. The beast is friendly to you and your compa
 The beast acts on your turn. On your turn, you can command the beast to take an action (no action required by you). If you don't issue a command, the beast takes the Dodge action. Once you have the Extra Attack feature, you can make one weapon attack yourself when you command the beast to take the Attack action.
 
 You can summon the beast once per Long Rest without expending a spell slot, or by expending a spell slot of Level 1 or higher.
+
+### Level 5
+
+**Companion's Bond**
+Your beast's Hit Point maximum increases by an amount equal to your Ranger level, and it has Advantage on Death Saving Throws.
 
 ### Level 7
 
