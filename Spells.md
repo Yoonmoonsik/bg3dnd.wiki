@@ -6,122 +6,122 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
 
 - **Blade Ward** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
   - Now Concentration; forces attackers to subtract 1d4 from attack rolls against you for up to 10 turns
-- **Booming Blade** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
+- **Booming Blade** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
   - Melee attack; afflicts your foe with resonance that deals bonus Thunder damage when they move
 - **Bursting Sinew** — [Cleric](Class-Cleric), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Explode a nearby corpse, impaling creatures around it; Dexterity save; Piercing damage (scales with level)
-- ![Finger Guns](icons/action/4_Readme_48/Spell_Evocation_FingerGuns.png) **Finger Guns** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Spellslinger](Subclass-Gunslinger-Spellslinger)
+- ![Finger Guns](icons/action/4_Readme_48/Spell_Evocation_FingerGuns.png) **Finger Guns** *(Evocation)* — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Spellslinger](Subclass-Gunslinger-Spellslinger)
   - Ranged spell attack; Force damage; applies Weapon Mastery Slow on hit
-- ![Frightful Start](icons/action/4_Readme_48/Spell_FrightfulStart.png) **Frightful Start** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Frightful Start](icons/action/4_Readme_48/Spell_FrightfulStart.png) **Frightful Start** *(Illusion)* — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Wisdom save; target must succeed or have the Frightened condition until the start of your next turn
-- ![Green-Flame Blade](icons/action/4_Readme_48/Spell_Evocation_GreenFlameBlade.png) **Green-Flame Blade** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
+- ![Green-Flame Blade](icons/action/4_Readme_48/Spell_Evocation_GreenFlameBlade.png) **Green-Flame Blade** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
   - Melee attack; on a hit, green fire leaps from the target to a creature within 5 ft
-- ![Hellfire](icons/action/4_Readme_48/Spell_Evocation_Hellfire.png) **Hellfire** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Hellfire](icons/action/4_Readme_48/Spell_Evocation_Hellfire.png) **Hellfire** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Charisma save; deals Fire and Necrotic damage (each scaling with level) to a creature within range
-- ![Holy Word](icons/action/4_Readme_48/Spell_HolyWord.png) **Holy Word** — [Cleric](Class-Cleric)
+- ![Holy Word](icons/action/4_Readme_48/Spell_HolyWord.png) **Holy Word** *(Evocation)* — [Cleric](Class-Cleric)
   - Ranged spell attack; Radiant damage; Fey, Fiend, or Undead also lose 10 ft Speed and can't take Reactions until end of next turn
-- ![Mind Sliver](icons/action/4_Readme_48/Spell_Enchantment_MindSliver.png) **Mind Sliver** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Mind Sliver](icons/action/4_Readme_48/Spell_Enchantment_MindSliver.png) **Mind Sliver** *(Enchantment)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Intelligence save; Psychic damage; target subtracts 1d4 from its next saving throw on a failed save
-- ![Sorcerous Burst](icons/action/4_Readme_48/Spell_Evocation_SorcerousBurst.png) **Sorcerous Burst** — [Sorcerer](Class-Sorcerer)
+- ![Sorcerous Burst](icons/action/4_Readme_48/Spell_Evocation_SorcerousBurst.png) **Sorcerous Burst** *(Evocation)* — [Sorcerer](Class-Sorcerer)
   - Ranged spell attack; choose from 7 damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder
-- ![Starry Wisp](icons/action/4_Readme_48/Spell_Evocation_StarryWisp.png) **Starry Wisp** — [Druid](Class-Druid), [Bard](Class-Bard)
+- ![Starry Wisp](icons/action/4_Readme_48/Spell_Evocation_StarryWisp.png) **Starry Wisp** *(Evocation)* — [Druid](Class-Druid), [Bard](Class-Bard)
   - Ranged spell attack; Radiant damage; target emits Dim Light and loses Invisible benefits until end of your next turn
-- ![Sword Burst](icons/action/4_Readme_48/Spell_Conjuration_SwordBurst.png) **Sword Burst** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
+- ![Sword Burst](icons/action/4_Readme_48/Spell_Conjuration_SwordBurst.png) **Sword Burst** *(Conjuration)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
   - Dexterity save; spectral blades deal Force damage to all creatures within 5 ft
-- ![Thunderclap](icons/action/4_Readme_48/Spell_Evocation_Thunderclap.png) **Thunderclap** — [Bard](Class-Bard), [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
+- ![Thunderclap](icons/action/4_Readme_48/Spell_Evocation_Thunderclap.png) **Thunderclap** *(Evocation)* — [Bard](Class-Bard), [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
   - Constitution save; Thunder damage to all creatures in a 5-ft Emanation
 - **Toll the Dead** — [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Necrotic damage; deals more to injured targets
 - **True Strike** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
   - Melee or ranged weapon attack using your spellcasting ability for the attack and damage rolls instead of Strength/Dexterity; deals your weapon's damage plus bonus Radiant damage (scales with level)
-- ![Vengeful Blade](icons/action/4_Readme_48/Spell_Evocation_VengefulBlade.png) **Vengeful Blade** — [Illrigger](Class-Illrigger), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Vengeful Blade](icons/action/4_Readme_48/Spell_Evocation_VengefulBlade.png) **Vengeful Blade** *(Evocation)* — [Illrigger](Class-Illrigger), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Melee attack; on a hit, target radiates a dark aura — if it attacks or casts a spell before your next turn, it takes Necrotic damage
-- ![Word of Radiance](icons/action/4_Readme_48/Spell_Evocation_WordOfRadiance.png) **Word of Radiance** — [Cleric](Class-Cleric)
+- ![Word of Radiance](icons/action/4_Readme_48/Spell_Evocation_WordOfRadiance.png) **Word of Radiance** *(Evocation)* — [Cleric](Class-Cleric)
   - Constitution save; Radiant damage to chosen creatures in a 5-ft Emanation
 
 ## Level 1
 
-- **Absorb Elements** — [Druid](Class-Druid), [Ranger](Class-Ranger), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
+- **Absorb Elements** *(Abjuration)* — [Druid](Class-Druid), [Ranger](Class-Ranger), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
   - Reaction to taking Acid, Cold, Fire, Lightning, or Thunder damage; gain resistance to that damage type until the start of your next turn; the first melee hit you land before then deals an extra 1d6 damage of that type (upcast: +1d6 per slot level above 1st)
 - **Armor of Agathys** — [Warlock](Class-Warlock)
   - Now cast as a Bonus Action; surrounds with icy armor granting temporary HP and dealing Cold damage to attackers
-- ![Ballistic Smite](icons/action/4_Readme_48/Spell_BallisticSmite.png) **Ballistic Smite** — [Paladin](Class-Paladin), [Artificer](Class-Artificer), [Spellslinger](Subclass-Gunslinger-Spellslinger)
+- ![Ballistic Smite](icons/action/4_Readme_48/Spell_BallisticSmite.png) **Ballistic Smite** *(Evocation)* — [Paladin](Class-Paladin), [Artificer](Class-Artificer), [Spellslinger](Subclass-Gunslinger-Spellslinger)
   - Ranged weapon attack; choose Acid, Cold, Fire, Lightning, Poison, or Thunder; on a hit, deals an extra 2d6 damage of the chosen type (upcast: +1d6 per slot level above 1st)
-- **Chromatic Orb** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies)
+- **Chromatic Orb** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies)
   - Ranged spell attack; choose from Acid, Cold, Fire, Lightning, Poison, or Thunder; on hit, rolls d20 to chain to a nearby enemy (Lv1: 3d8/35%, Lv2: 4d8/60%, Lv3: 5d8/80%, Lv4: 6d8/90%)
-- ![Cloak of Shadow](icons/action/4_Readme_48/Spell_CloakOfShadow.png) **Cloak of Shadow** — [Wizard](Class-Wizard)
+- ![Cloak of Shadow](icons/action/4_Readme_48/Spell_CloakOfShadow.png) **Cloak of Shadow** *(Illusion)* — [Wizard](Class-Wizard)
   - Bonus Action; Concentration; become Invisible and gain Advantage on Stealth checks for up to 10 turns
-- **Color Spray** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- **Color Spray** *(Illusion)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Constitution save in a 15 ft cone; Blinded until end of next turn on a failed save
-- **Cure Wounds** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Artificer](Class-Artificer)
+- **Cure Wounds** *(Abjuration)* — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Artificer](Class-Artificer)
   - Now restores 2d8 + spellcasting modifier HP (up from 1d8)
 - **Divine Smite** — [Paladin](Class-Paladin)
   - Redesigned as a prepared spell
-- **False Life** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock) (Fiendish Vigor), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
+- **False Life** *(Necromancy)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock) (Fiendish Vigor), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
   - Now grants 2d4 + 4 temporary hit points (up from 1d4 + 4), plus 5 additional temporary HP per spell slot level above 1st
-- **Healing Word** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid)
+- **Healing Word** *(Abjuration)* — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid)
   - Now restores 2d4 + spellcasting modifier HP (up from 1d4)
-- ![Hell's Lash](icons/action/4_Readme_48/Spell_Evocation_HellsLash.png) **Hell's Lash** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Hell's Lash](icons/action/4_Readme_48/Spell_Evocation_HellsLash.png) **Hell's Lash** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Constitution save; 4d4 fire damage and tethers target; tethered creature takes 2d4 fire damage each turn until it saves
-- ![Spellfire Flare](icons/action/4_Readme_48/Spell_Evocation_SpellfireFlare.png) **Spellfire Flare** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- ![Spellfire Flare](icons/action/4_Readme_48/Spell_Evocation_SpellfireFlare.png) **Spellfire Flare** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Ranged spell attack; 2d10 Radiant damage
-- ![Tide of Darkness](icons/action/4_Readme_48/Spell_TideOfDarkness.png) **Tide of Darkness** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Tide of Darkness](icons/action/4_Readme_48/Spell_TideOfDarkness.png) **Tide of Darkness** *(Conjuration)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Wisdom save; each creature in a 10-ft Cube of Darkness originating from you takes 2d8 Psychic damage and is Blinded until the start of your next turn on a failed save, half damage and no Blind on success; upcast: cube grows 5 ft per slot level above 1st
-- ![Umbral Tendril](icons/action/4_Readme_48/Spell_UmbralTendril.png) **Umbral Tendril** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Umbral Tendril](icons/action/4_Readme_48/Spell_UmbralTendril.png) **Umbral Tendril** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Ranged spell attack; 2d8 Necrotic damage on a hit, then roll the damage dice again and gain that much Temporary HP; upcast: +1d8 per slot level above 1st (applies to both the damage and the Temporary HP roll)
-- ![Wardaway](icons/action/4_Readme_48/Spell_Wardaway.png) **Wardaway** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Paladin](Class-Paladin), [Wizard](Class-Wizard)
+- ![Wardaway](icons/action/4_Readme_48/Spell_Wardaway.png) **Wardaway** *(Abjuration)* — [Bard](Class-Bard), [Cleric](Class-Cleric), [Paladin](Class-Paladin), [Wizard](Class-Wizard)
   - Constitution save; 2d4 Force damage (scales +2d4 per slot level above 1st); on a failed save, target's Speed is halved and it can take only an Action or Bonus Action (not both) until the start of your next turn
 - **Witch Bolt** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Initial hit now deals 2d12 Lightning damage; linked lightning deals bonus damage each subsequent turn
 
 ## Level 2
 
-- ![Aganazzar's Scorcher](icons/action/4_Readme_48/Spell_AganazzarsScorcher.png) **Aganazzar's Scorcher** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- ![Aganazzar's Scorcher](icons/action/4_Readme_48/Spell_AganazzarsScorcher.png) **Aganazzar's Scorcher** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - 30-ft line; Dexterity save; 3d8 Fire damage on a failed save, half on success; ignites surfaces; upcast: +1d8 Fire per slot level above 2nd
-- ![Arcane Vigor](icons/action/4_Readme_48/Spell_Abjuration_ArcaneVigor.png) **Arcane Vigor** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [Artificer](Class-Artificer)
+- ![Arcane Vigor](icons/action/4_Readme_48/Spell_Abjuration_ArcaneVigor.png) **Arcane Vigor** *(Abjuration)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [Artificer](Class-Artificer)
   - Expend a spell slot to tap into your life force and regain hit points
-- ![Darkbolt](icons/action/4_Readme_48/Spell_Darkbolt.png) **Darkbolt** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Darkbolt](icons/action/4_Readme_48/Spell_Darkbolt.png) **Darkbolt** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Hurl three rays of dark energy (divided among targets as you choose); make a ranged spell attack per target; each ray deals 1d10 Cold damage on a hit; a target hit by one or more rays must succeed on a Constitution save or lose its reaction until the start of your next turn
-- ![Dazing Blast](icons/action/4_Readme_48/Spell_DazingBlast.png) **Dazing Blast** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Dazing Blast](icons/action/4_Readme_48/Spell_DazingBlast.png) **Dazing Blast** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Constitution save; 2d6 Force damage regardless of the save result; on a failed save, the target is Stunned until the start of your next turn
-- ![Death Armor](icons/action/4_Readme_48/Spell_DeathArmor.png) **Death Armor** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- ![Death Armor](icons/action/4_Readme_48/Spell_DeathArmor.png) **Death Armor** *(Necromancy)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Surround one creature with an inky aura: the target has Advantage on Death Saving Throws; once per turn, a creature within 5 ft that hits the target with a melee attack takes 2d4 Necrotic damage
-- ![Elminster's Elusion](icons/action/4_Readme_48/ElminstersElusion.png) **Elminster's Elusion** — [Wizard](Class-Wizard)
+- ![Elminster's Elusion](icons/action/4_Readme_48/ElminstersElusion.png) **Elminster's Elusion** *(Abjuration)* — [Wizard](Class-Wizard)
   - Concentration; Advantage on saves vs spells and magical effects; Resistance to spell damage
-- ![Find Steed](icons/action/4_Readme_48/Spell_Conjuration_FindSteed.png) **Find Steed** — [Paladin](Class-Paladin)
+- ![Find Steed](icons/action/4_Readme_48/Spell_Conjuration_FindSteed.png) **Find Steed** *(Conjuration)* — [Paladin](Class-Paladin)
   - Summon an otherworldly steed and immediately mount it; steed can Dash, Disengage, Dodge, or Attack each turn
-- ![Fire Rune](icons/action/4_Readme_48/Spell_FireRune.png) **Fire Rune** — [Wizard](Class-Wizard)
+- ![Fire Rune](icons/action/4_Readme_48/Spell_FireRune.png) **Fire Rune** *(Evocation)* — [Wizard](Class-Wizard)
   - Bonus Action; inscribe a fire rune on a weapon; the weapon deals +1d8 Fire damage; expend the rune when you hit with the weapon to deal an additional 2d6 Fire damage
 - **Gust of Wind** — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Push direction reworked; can now be recast as a Bonus Action each turn for up to 10 turns
 - **Lesser Restoration** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Artificer](Class-Artificer)
   - Now costs a Bonus Action instead of an Action
-- ![Mind Spike](icons/action/4_Readme_48/Spell_Divination_MindSpike.png) **Mind Spike** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Mind Spike](icons/action/4_Readme_48/Spell_Divination_MindSpike.png) **Mind Spike** *(Divination)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Wisdom save; Psychic damage; on a failed save, you always know the target's location until the spell ends
-- **Prayer of Healing** — [Cleric](Class-Cleric)
+- **Prayer of Healing** *(Abjuration)* — [Cleric](Class-Cleric)
   - Now also triggers a Short Rest effect (once per rest) when used out of combat
-- ![Searing Orb](icons/action/4_Readme_48/Spell_SearingOrb.png) **Searing Orb** — [Cleric](Class-Cleric), [Paladin](Class-Paladin)
+- ![Searing Orb](icons/action/4_Readme_48/Spell_SearingOrb.png) **Searing Orb** *(Evocation)* — [Cleric](Class-Cleric), [Paladin](Class-Paladin)
   - Ranged spell attack; 3d4 Radiant damage; the target and creatures within 10 ft of it that fail a Constitution save are Blinded until the end of their next turn
 - **Shadow Blade** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Create a psychic weapon from shadow
-- ![Snilloc's Snowball Swarm](icons/action/4_Readme_48/Spell_Evocation_SnowballSwarm.png) **Snilloc's Snowball Swarm** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- ![Snilloc's Snowball Swarm](icons/action/4_Readme_48/Spell_Evocation_SnowballSwarm.png) **Snilloc's Snowball Swarm** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Hurl multiple snowballs; Dexterity save in a 5-ft sphere per snowball; Cold damage per snowball on a failed save
-- ![Summon Beast](icons/action/4_Readme_48/Spell_Conjuration_SummonBeast.png) **Summon Beast** — [Druid](Class-Druid), [Ranger](Class-Ranger)
+- ![Summon Beast](icons/action/4_Readme_48/Spell_Conjuration_SummonBeast.png) **Summon Beast** *(Conjuration)* — [Druid](Class-Druid), [Ranger](Class-Ranger)
   - Conjure a spirit beast ally
-- ![Tasha's Mind Whip](icons/action/4_Readme_48/Spell_Enchantment_MindWhip.png) **Tasha's Mind Whip** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- ![Tasha's Mind Whip](icons/action/4_Readme_48/Spell_Enchantment_MindWhip.png) **Tasha's Mind Whip** *(Enchantment)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Intelligence save; Psychic damage; failed save: target loses its reaction and must choose Action or Bonus Action (not both) on its next turn
 - **Warding Bond** — [Cleric](Class-Cleric), [Paladin](Class-Paladin)
   - Link to an ally to share damage and grant resistances
 
 ## Level 3
 
-- ![Astral Flood](icons/action/4_Readme_48/Spell_Evocation_AstralFlood.png) **Astral Flood** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- ![Astral Flood](icons/action/4_Readme_48/Spell_Evocation_AstralFlood.png) **Astral Flood** *(Evocation)* — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - 30-ft Cone of Radiant energy; Dexterity save; failed save also limits vision to 15 ft (Blinded beyond that) until end of your next turn
-- **Aura of Vitality** — [Paladin](Class-Paladin), [Cleric](Class-Cleric), [Druid](Class-Druid)
+- **Aura of Vitality** *(Abjuration)* — [Paladin](Class-Paladin), [Cleric](Class-Cleric), [Druid](Class-Druid)
   - Concentration; grants a Bonus Action each turn to cast Restore Vitality and heal yourself or nearby allies
-- **Bestow Curse** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- **Bestow Curse** *(Necromancy)* — [Bard](Class-Bard), [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Touch; choose: Disadvantage on checks/saves/attacks, deal bonus damage, or rob target of its actions
-- ![Cacophonic Shield](icons/action/4_Readme_48/Spell_CacophonicShield.png) **Cacophonic Shield** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- ![Cacophonic Shield](icons/action/4_Readme_48/Spell_CacophonicShield.png) **Cacophonic Shield** *(Evocation)* — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Concentration; 10-ft Emanation around you for the duration; enemies entering it or ending their turn there make a Constitution save or take 3d6 Thunder damage (half on success), once per creature per turn; you gain Resistance to Thunder damage and ranged attacks against you are made with Disadvantage
 - **Conjure Barrage** — [Ranger](Class-Ranger), [Hexblade](Subclass-Warlock-Hexblade-Patron), [Battle Smith](Subclass-Artificer-Battle-Smith)
   - Cone of weapon projectiles dealing force damage (5d8); Dexterity save
@@ -129,35 +129,35 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Aura that adds radiant damage to allies' attacks
 - **Lightning Arrow** — [Ranger](Class-Ranger), [Artillerist](Subclass-Artificer-Artillerist)
   - Transform a weapon attack: 4d8 Lightning on a hit (half on a miss); creatures within 10 ft of target take 2d8 Lightning
-- ![Murmurs of Doom](icons/action/4_Readme_48/Spell_MurmursOfDoom.png) **Murmurs of Doom** — [Bard](Class-Bard), [Warlock](Class-Warlock)
+- ![Murmurs of Doom](icons/action/4_Readme_48/Spell_MurmursOfDoom.png) **Murmurs of Doom** *(Necromancy)* — [Bard](Class-Bard), [Warlock](Class-Warlock)
   - Concentration; creates a 30-ft aura; on cast and at the start of each of your turns, choose a creature in the aura to make a Constitution save or take 3d8 Necrotic damage
-- ![Summon Fey](icons/action/4_Readme_48/Spell_Conjuration_SummonFey.png) **Summon Fey** — [Druid](Class-Druid), [Ranger](Class-Ranger), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Summon Fey](icons/action/4_Readme_48/Spell_Conjuration_SummonFey.png) **Summon Fey** *(Conjuration)* — [Druid](Class-Druid), [Ranger](Class-Ranger), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Conjure a fey spirit with multiple mood options
-- ![Tidal Wave](icons/action/4_Readme_48/Spell_TidalWave.png) **Tidal Wave** — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- ![Tidal Wave](icons/action/4_Readme_48/Spell_TidalWave.png) **Tidal Wave** *(Conjuration)* — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Conjure a wave of water crashing down on a 30x10x10 ft area; Dexterity save; 4d8 Bludgeoning damage and Prone on a failed save, half damage on success; douses fire and removes Burning
-- ![Trollblood Infusion](icons/action/4_Readme_48/Spell_TrollbloodInfusion.png) **Trollblood Infusion** — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Warlock](Class-Warlock)
+- ![Trollblood Infusion](icons/action/4_Readme_48/Spell_TrollbloodInfusion.png) **Trollblood Infusion** *(Transmutation)* — [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Warlock](Class-Warlock)
   - Touch a creature to infuse it with regenerative troll blood; it regains 5 HP at the start of each of its turns and has Advantage on Death Saving Throws
-- ![Void Strike](icons/action/4_Readme_48/Spell_VoidStrike.png) **Void Strike** — [Wizard](Class-Wizard)
+- ![Void Strike](icons/action/4_Readme_48/Spell_VoidStrike.png) **Void Strike** *(Evocation)* — [Wizard](Class-Wizard)
   - Ranged spell attack with Advantage; 5d8 Necrotic damage and the target is Frightened of you until the start of your next turn
 
 ## Level 4
 
-- ![Fount of Moonlight](icons/action/4_Readme_48/Spell_Evocation_FountOfMoonlight.png) **Fount of Moonlight** — [Druid](Class-Druid), [Bard](Class-Bard)
+- ![Fount of Moonlight](icons/action/4_Readme_48/Spell_Evocation_FountOfMoonlight.png) **Fount of Moonlight** *(Evocation)* — [Druid](Class-Druid), [Bard](Class-Bard)
   - Concentration; Resistance to Radiant damage; melee attacks deal bonus Radiant damage on a hit
-- ![Murder of Crows](icons/action/4_Readme_48/Spell_MurderOfCrows.png) **Murder of Crows** — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Murder of Crows](icons/action/4_Readme_48/Spell_MurderOfCrows.png) **Murder of Crows** *(Conjuration)* — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Summon a 30-ft Cone of crows; Dexterity save; 5d6 Force damage and Blinded on a failed save (half damage on success), Blinded creature repeats the save each turn
-- ![Spellfire Storm](icons/action/4_Readme_48/Spell_Evocation_SpellfireStorm.png) **Spellfire Storm** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- ![Spellfire Storm](icons/action/4_Readme_48/Spell_Evocation_SpellfireStorm.png) **Spellfire Storm** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - 6m-radius area; Constitution save; 4d10 Radiant on a failed save (half on success); spellcasting inside requires a Constitution save or the spell is wasted
-- ![Vitriolic Sphere](icons/action/4_Readme_48/Spell_Evocation_VitriolicSphere.png) **Vitriolic Sphere** — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- ![Vitriolic Sphere](icons/action/4_Readme_48/Spell_Evocation_VitriolicSphere.png) **Vitriolic Sphere** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Dexterity save; 10d4 Acid in a 20-ft Sphere; damage on a failed save and again at end of next turn; half damage on success
 
 ## Level 5
 
-- **Cone of Cold** — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- **Cone of Cold** *(Evocation)* — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Revised to 8d8 Cold damage in an 18m cone; Constitution save, half damage on success
-- ![Steel Wind Strike](icons/action/4_Readme_48/Spell_Conjuration_SteelWindStrike.png) **Steel Wind Strike** — [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [War](Subclass-Cleric-War-Domain)
+- ![Steel Wind Strike](icons/action/4_Readme_48/Spell_Conjuration_SteelWindStrike.png) **Steel Wind Strike** *(Conjuration)* — [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [War](Subclass-Cleric-War-Domain)
   - Vanish and make melee spell attacks (6d10 Force each) against up to 5 creatures; teleport to one of the targets
-- ![Synaptic Static](icons/action/4_Readme_48/Spell_Enchantment_SynapticStatic.png) **Synaptic Static** — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+- ![Synaptic Static](icons/action/4_Readme_48/Spell_Enchantment_SynapticStatic.png) **Synaptic Static** *(Enchantment)* — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Intelligence save; 8d6 Psychic damage in a 6m sphere; applies Synaptic Static on a failed save
 
 ## Level 6
