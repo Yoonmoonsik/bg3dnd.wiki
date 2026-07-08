@@ -71,6 +71,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Bonus Action; imbue your weapon or Unarmed Strikes with negative energy for 10 turns; the first hit each turn deals extra Necrotic damage equal to your spellcasting ability modifier and grants that much Temporary HP
 - ![Spellfire Flare](icons/action/4_Readme_48/Spell_Evocation_SpellfireFlare.png) **Spellfire Flare** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Ranged spell attack; 2d10 Radiant damage
+- ![Thorn Armor](icons/action/4_Readme_48/Spell_ThornArmor.png) **Thorn Armor** *(Abjuration)* — [Druid](Class-Druid), [Ranger](Class-Ranger)
+  - A willing target gains 3d6 Temporary HP; while those Temporary HP last, any creature that hits the target with a melee attack takes Piercing damage equal to the Temporary HP lost from that hit (upcast: +2d6 Temporary HP per slot level above 1st)
 - ![Tide of Darkness](icons/action/4_Readme_48/Spell_TideOfDarkness.png) **Tide of Darkness** *(Conjuration)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Wisdom save; each creature in a 10-ft Cube of Darkness originating from you takes 2d8 Psychic damage and is Blinded until the start of your next turn on a failed save, half damage and no Blind on success; upcast: cube grows 5 ft per slot level above 1st
 - ![Umbral Tendril](icons/action/4_Readme_48/Spell_UmbralTendril.png) **Umbral Tendril** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
