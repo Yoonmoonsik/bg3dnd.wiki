@@ -44,7 +44,7 @@ Choose a Fighting Style at Level 1. Options include Archery, Defense, Dueling, G
 **Second Wind**
 As a Bonus Action, you can use it to regain Hit Points equal to 1d10 plus your Fighter level.
 
-You can use Second Wind once, regaining the use when you finish a Short or Long Rest.
+You start with **2 charges** of Second Wind at Level 1, gaining a 3rd at Level 4 and a 4th at Level 10. Finishing a Short Rest restores only **1** expended charge (not the full pool); finishing a Long Rest restores all of them.
 
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices when you finish a Long Rest.
@@ -85,7 +85,7 @@ You can attack three times, instead of once, whenever you take the Attack action
 
 ## Playstyle Notes
 
-The Fighter's defining resource is **Second Wind** — which, unlike most class features, recovers on Short Rest. Tactical Mind adds +1d10 to ability checks for the same cost, and Tactical Shift provides free movement when it's used in combat. These layered uses of a single resource make Second Wind much more than just a heal.
+The Fighter's defining resource is **Second Wind** — a pool of 2 charges at Level 1 (growing to 3 at Level 4 and 4 at Level 10), which partially recovers on Short Rest (1 charge) and fully recovers on Long Rest. Tactical Mind adds +1d10 to ability checks for the same cost, and Tactical Shift provides free movement when it's used in combat. These layered uses of the same resource pool make Second Wind much more than just a heal.
 
 Action Surge at Level 2 is the Fighter's high-impact turn. Used with Extra Attack at Level 5, it produces four attack rolls in a single turn — the highest single-turn attack count available at that level. At Level 11 with Two Extra Attacks, Action Surge produces six attack rolls.
 
