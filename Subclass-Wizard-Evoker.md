@@ -31,7 +31,7 @@ Whenever you cast an Evocation spell, you can add your Intelligence modifier to 
 
 The Evoker is the **friendly fire elimination + damage maximization** Wizard subclass. Sculpt Spells at Level 6 is the subclass's signature: your Fireball no longer requires perfect positioning. Choose up to (1 + spell level) creatures — those creatures take no damage even on failed saves, with automatic success. At Level 9 casting a Level 5 Fireball, you can protect 6 creatures from the AOE.
 
-This transforms AOE Evocation into a targeted-damage tool: you hit every enemy in a 20-foot radius while every ally in that radius takes nothing. Hypnotic Pattern, Cloudkill, and Fireball become deployable at point-blank range.
+This transforms AOE Evocation into a targeted-damage tool: you hit every enemy in a 20-foot radius while every ally in that radius takes nothing. Fireball, Lightning Bolt, and Ice Storm — all Evocation spells — become deployable at point-blank range. Note that Sculpt Spells only applies to the Evocation school specifically; Illusion spells like Hypnotic Pattern and Conjuration spells like Cloudkill don't qualify.
 
 Potent Cantrip at Level 3 eliminates the "wasted action" problem: Fire Bolt misses don't result in zero damage. Half cantrip damage on a miss is a meaningful consolation — Fire Bolt (2d10 at Level 9) dealing 5-10 on a miss rather than zero.
 
