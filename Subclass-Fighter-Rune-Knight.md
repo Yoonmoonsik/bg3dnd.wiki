@@ -27,7 +27,7 @@ You can use magic runes to enhance your gear. At Level 3, you learn the Cloud, F
 - **Storm Rune** *(Level 7)* — Passive: Advantage on Arcana checks; can't be Surprised. Active: Bonus Action to enter a stormsight state and use a Reaction to reroll any attack/ability/save.
 
 **Giant's Might**
-As a Bonus Action, you gain giant-like power for 1 minute. You become Large, have Advantage on Strength checks and Strength saving throws, and your weapon or unarmed attacks deal an extra 1d6 damage on a hit.
+As a Bonus Action, you gain giant-like power for 1 minute. You become Large, have Advantage on Strength checks and Strength saving throws, and your weapon or unarmed attacks deal an extra 1d6 damage on a hit. **This can only be used once per Short Rest.**
 
 ### Level 7
 
@@ -41,7 +41,7 @@ The extra damage you deal with your Giant's Might feature increases to 1d8.
 
 ## Playstyle Notes
 
-The Rune Knight is the **rune magic + size manipulation** Fighter. Giant's Might at Level 3 is a direct Bonus Action buff: Large size (reach for many weapons extends), Strength Advantage, and +1d6 damage on every hit for 1 minute. At Level 5 with Extra Attack, that's +2d6 per turn, and with Action Surge +4d6 in one Surge turn.
+The Rune Knight is the **rune magic + size manipulation** Fighter. Giant's Might at Level 3 is a direct Bonus Action buff: Large size (reach for many weapons extends), Strength Advantage, and +1d6 damage on every hit for 1 minute — but it's limited to once per Short Rest, so plan which fight to spend it on rather than treating it as an every-turn resource. At Level 5 with Extra Attack, that's +2d6 per turn, and with Action Surge +4d6 in one Surge turn, for as long as the 1-minute window lasts.
 
 Rune Carver provides both passive and active bonuses — the passives are permanent as long as you have the rune (Fire Rune's tool expertise, Stone Rune's Darkvision and Insight Advantage, etc.) and the actives are once-per-Short-Rest effects with significant tactical utility. Fire Rune's shackle is particularly strong: Restrained enemies grant Advantage to all melee attacks against them.
 
