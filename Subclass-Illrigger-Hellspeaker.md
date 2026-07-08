@@ -2,7 +2,7 @@
 
 ## What Is the Hellspeaker?
 
-The Hellspeaker is an **Illrigger subclass** built around the Charmed condition. Its seals charm the creatures they mark, its attacks against Charmed creatures gain Advantage and upgrade to Critical Hits, and its Level 11 feature weakens Interdicted creatures' mental saving throws.
+The Hellspeaker is an **Illrigger subclass** built around the Charmed condition. Its seals charm the creatures they mark, its attacks against Charmed creatures gain automatic Advantage, a limited once-per-Short-Rest Reaction can force a guaranteed critical hit, and its Level 11 feature briefly weakens a freshly-sealed creature's mental saving throws.
 
 ## Class Features
 
@@ -30,33 +30,35 @@ Charm Enemy converts Baleful Interdict into a Charm setup: the seal you were pla
 
 ### Honey-Sweet Blades
 
-When you make a weapon attack against a **Charmed** creature, you can gain **Advantage** on the attack roll (no action required). If the attack hits, it becomes a **Critical Hit**.
+Weapon attacks against a **Charmed** creature automatically gain **Advantage** on the attack roll — this part is passive and always on.
 
-The full loop: place a seal (Bonus Action) → the target is Charmed → attack it with Advantage → any hit is a guaranteed Critical. This pairs directly with burning seals for damage, since Critical Hits double the seal damage dice as well.
+Turning a hit into a **Critical Hit** is a separate, limited Reaction, not an automatic upgrade: after your roll against a Charmed target, you can spend a Reaction plus your one **Honey-Sweet Blades charge** to set that roll to a natural 20. This charge is capped at **once per Short Rest** — you can't do this on every hit, only once between rests.
+
+The loop: place a seal (Bonus Action) → the target is Charmed → attack it with automatic Advantage → once per Short Rest, spend the Reaction to force a natural-20 result on one of those hits. Save the guaranteed crit for the swing that matters most, since you only get it once per Short Rest.
 
 ## Level 7 Features
 
 ### Intransigent
 
-You are **immune to the Charmed condition**. When you make a Charisma check, you can expend a seal to treat a d20 roll of 9 or lower as a 10. The same floor applies to your Charisma saving throws.
+You are **immune to the Charmed condition**. You also have a passive minimum-roll floor of 10 on qualifying ability checks and skill checks, and on any saving throw that uses Charisma — **this is always on and does not cost a seal or any other resource**, unlike what a "expend a seal" framing might suggest.
 
-Intransigent makes the Hellspeaker immune to the condition it inflicts, and puts a reliability floor under its Charisma-based checks and saves.
+Intransigent makes the Hellspeaker immune to the condition it inflicts, and puts a reliability floor under its checks and Charisma saves, for free.
 
 ## Level 11 Features
 
 ### Incontrovertible
 
-**Interdicted creatures have Disadvantage on Wisdom and Charisma saving throws for 2 turns.**
+**The moment you place a new seal on a creature, it also gains Disadvantage on Wisdom and Charisma saving throws for 2 turns.** This is a one-time burst triggered by the act of sealing, not a continuous effect that lasts for as long as the seal itself persists — placing a fresh seal is what re-triggers the 2-turn window.
 
-Incontrovertible makes your seals a debuff platform for the whole party: any spellcaster targeting Wisdom or Charisma saves (Hold Person, Fear, Command, Banishment) gets Disadvantage on the marked target for free.
+Incontrovertible makes each fresh seal placement a debuff platform for the whole party: any spellcaster targeting Wisdom or Charisma saves (Hold Person, Fear, Command, Banishment) gets Disadvantage on the marked target for those 2 turns, so time your party's saves-based spells to follow right after you place a seal.
 
 ## Playstyle Summary
 
-The Hellspeaker is a **Charm-loop striker** that neutralizes a priority target and then executes it with guaranteed Critical Hits.
+The Hellspeaker is a **Charm-loop striker** that neutralizes a priority target and then leans on Advantage, with one guaranteed critical available per Short Rest.
 
 **Your combat identity:**
 1. **Baleful Interdict + Charm Enemy** — place a seal as a Bonus Action; the target is Charmed for 10 turns
-2. **Honey-Sweet Blades** — attack the Charmed target with Advantage; hits become Critical Hits
-3. **Burn seals on the Critical** — seal damage dice benefit from the Critical Hit as well
-4. **Intransigent** at Level 7 — you cannot be Charmed back, and your Charisma checks and saves have a floor of 10
-5. **Incontrovertible** at Level 11 — Interdicted creatures take Disadvantage on Wisdom and Charisma saves; coordinate with party casters
+2. **Honey-Sweet Blades** — attack the Charmed target with automatic Advantage; once per Short Rest, spend the Reaction to force a natural-20 hit
+3. **Burn seals on the forced crit** — seal damage dice benefit from the Critical Hit as well, so line it up with your one guaranteed critical
+4. **Intransigent** at Level 7 — you cannot be Charmed back, and your checks/Charisma saves have a free floor of 10
+5. **Incontrovertible** at Level 11 — placing a fresh seal gives that target Disadvantage on Wisdom and Charisma saves for 2 turns; coordinate with party casters to land their save-based spells in that window
