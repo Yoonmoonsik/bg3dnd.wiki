@@ -2,7 +2,7 @@
 
 ## What Is the Aberrant Sorcery?
 
-The Aberrant Sorcery is a **psionic Sorcerer subclass**. Psionic Spells at Level 3 provides an always-prepared list of mind-affecting spells. Psionic Sorcery at Level 6 allows you to cast Psionic Spells by spending Sorcery Points instead of spell slots — and those casts have no Verbal or Somatic components, making them invisible to observers. Psychic Defenses grants Resistance to Psychic damage and immunity to Charmed and Frightened conditions.
+The Aberrant Sorcery is a **psionic Sorcerer subclass**. Psionic Spells at Level 3 provides an always-prepared list of mind-affecting spells. Psionic Sorcery at Level 6 allows you to cast Psionic Spells by spending Sorcery Points instead of spell slots — those casts drop the Verbal component and are flagged as a Stealth cast, making them undetectable to observers. Psychic Defenses grants Resistance to Psychic damage and immunity to Charmed and Frightened conditions.
 
 ## Class Features
 
@@ -28,14 +28,14 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 ### Level 6
 
 **Psionic Sorcery**
-When you cast any level 1+ spell from your Psionic Spells feature, you can cast it by expending a spell slot as normal or by spending a number of Sorcery Points equal to the spell's level. If you cast the spell using Sorcery Points, it requires no Verbal or Somatic components, and it requires no Material components unless they are consumed by the spell or have a cost specified in it.
+When you cast any level 1+ spell from your Psionic Spells feature, you can cast it by expending a spell slot as normal or by spending a number of Sorcery Points equal to the spell's level. If you cast the spell using Sorcery Points, it drops its Verbal component and is flagged as a Stealth cast (undetectable to observers) — the mod's data doesn't show an explicit Somatic component removal, only Verbal plus the Stealth flag.
 
 **Psychic Defenses**
 You have Resistance to Psychic damage. Moreover, you are immune to the Charmed and Frightened conditions.
 
 ## Playstyle Notes
 
-The Aberrant Sorcery is the **silent caster** Sorcerer subclass. Psionic Sorcery at Level 6 converts the Psionic Spells list into a no-component casting system — no Verbal, no Somatic. Combined with Subtle Metamagic, any of these spells becomes completely impossible to detect or counter with Counterspell (which requires the caster to perceive the spell being cast).
+The Aberrant Sorcery is the **silent caster** Sorcerer subclass. Psionic Sorcery at Level 6 converts the Psionic Spells list into a Stealth-cast, Verbal-free casting system. Combined with Subtle Metamagic (which strips the remaining Somatic component), any of these spells becomes completely impossible to detect or counter with Counterspell (which requires the caster to perceive the spell being cast).
 
 The Sorcery Point casting cost equals spell level: a Level 3 spell costs 3 Sorcery Points. This is a premium over normal slot conversion, but the component-free property and access to powerful mind-affecting spells (Dissonant Whispers, Hunger of Hadar, Detect Thoughts) makes it worth the cost for stealth casting scenarios.
 
