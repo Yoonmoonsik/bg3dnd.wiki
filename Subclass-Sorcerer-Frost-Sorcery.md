@@ -2,7 +2,7 @@
 
 ## What Is the Frost Sorcery?
 
-The Frost Sorcery is a **Sorcerer subclass** with Cold as its elemental identity. Create Ice at Level 3 lets you generate icy difficult terrain as a Bonus Action, optionally spending Sorcery Points to expand the coverage. Frost Spells provides an always-prepared list of Cold and control spells. Frozen Body increases your Hit Points by Sorcerer level and reduces movement cost on ice. Cold-Hearted at Level 6 adds Charisma modifier to Cold spell damage, reduces Large or smaller creatures' Speed on hits, and grants Cold Resistance.
+The Frost Sorcery is a **Sorcerer subclass** with Cold as its elemental identity. Create Ice at Level 3 lets you generate icy difficult terrain as a Bonus Action, optionally spending Sorcery Points to expand the coverage. Frost Spells provides an always-prepared list of Cold and control spells. Frozen Body increases your Hit Points by an amount equal to your Sorcerer level, grants immunity to ice-induced Prone, and cuts movement cost on frozen water to a quarter. Cold-Hearted at Level 6 adds Charisma modifier to Cold spell damage, automatically reduces any Cold-damaged creature's Speed (no size limit or save), and grants Cold Resistance.
 
 ## Class Features
 
@@ -27,18 +27,18 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 *Level 9:* Cone of Cold, Conjure Elemental
 
 **Frozen Body**
-Your Hit Point maximum increases by 3, and it increases by 1 whenever you gain another Sorcerer level. In addition, Difficult Terrain composed of ice or snow doesn't cost you extra movement, and when you walk on ice, you only spend 1 foot of movement for every 2 feet you move.
+Your Hit Point maximum increases by an amount equal to your current Sorcerer level (not a flat "+3, then +1 per level" as in tabletop 5e — it's a single value that scales directly with level). You're also immune to being knocked Prone by ice. In addition, when you walk on a frozen water surface, you spend only 1 foot of movement for every 4 feet you move (a 75% reduction, not 50%).
 
 ### Level 6
 
 **Cold-Hearted**
-When you deal Cold damage to a Large or smaller creature with a spell, you can attempt to freeze it in place — that creature's Speed is reduced by 15 feet. When you deal Cold damage with a spell, you add your Charisma modifier to the damage. You have Resistance to Cold damage.
+Whenever you deal Cold damage to a creature with a spell, that creature's Speed is automatically reduced by 15 feet for 2 turns — there's no size restriction and no saving throw involved in this mod, unlike tabletop 5e's Large-or-smaller/attempt framing. You also add your Charisma modifier to Cold spell damage, and you have Resistance to Cold damage.
 
 ## Playstyle Notes
 
 The Frost Sorcery is the **Cold damage identity + battlefield control** Sorcerer subclass. Create Ice + Cold-Hearted creates a terrain-control loop: use Create Ice to generate Difficult Terrain in a 5-space area (Bonus Action), then cast Cold spells into that area to slow enemies further. A creature moving through ice Difficult Terrain already moves at half speed; if also slowed by Cold-Hearted (−15 ft Speed), most melee enemies become unable to close distance in a single turn.
 
-Frozen Body's HP increase (3 + 1 per Sorcerer level = 11 bonus HP at Level 9) gives the Frost Sorcerer the highest HP of any Sorcerer subclass — meaningful for a d6 hit die class.
+Frozen Body's HP increase equals your Sorcerer level directly (9 bonus HP at Level 9) — simpler than tabletop 5e's "+3 then +1/level" formula, but gives the Frost Sorcerer meaningfully more HP than a plain d6 hit die class would otherwise have.
 
 Cold-Hearted's Charisma modifier addition to Cold damage applies to all Cold spells: Cone of Cold (8d8 base), Ice Storm, Ray of Frost. At 20 Charisma (+5), every Cold spell gets +5 damage per instance.
 
