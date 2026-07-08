@@ -2,7 +2,7 @@
 
 ## What Is the Cavalier?
 
-The Cavalier is a **Fighter subclass** built around mounted combat and martial marking. Born to the Saddle at Level 3 provides a permanent Find Steed (Intelligence-based) and Hunter's Mark prepared. Unwavering Mark lets you cast Hunter's Mark a Strength-modifier number of times per Long Rest without a spell slot. Warding Maneuver at Level 7 uses a Reaction to add 1d8 to a nearby creature's AC against an attack. Hold the Line at Level 10 extends your Opportunity Attack trigger to any 5-foot movement within reach, and reduces speed to 0 on a hit.
+The Cavalier is a **Fighter subclass** built around mounted combat and martial marking. Born to the Saddle at Level 3 provides a permanent Find Steed (Intelligence-based) and Hunter's Mark prepared. Unwavering Mark lets you cast Hunter's Mark a Strength-modifier number of times per Short Rest without a spell slot. Warding Maneuver at Level 7 uses a Reaction to add 1d8 to a nearby creature's AC against an attack. Hold the Line at Level 10 extends your Opportunity Attack trigger to any 5-foot movement within reach, and reduces speed to 0 on a hit.
 
 ## Class Features
 
@@ -23,7 +23,7 @@ You gain proficiency in one of the following skills of your choice: Animal Handl
 You always have the Find Steed spell prepared. With this feature, you can cast it without a spell slot or components, and your spellcasting ability for it is Intelligence. You can do so once per Short or Long Rest.
 
 **Unwavering Mark**
-You always have the Hunter's Mark spell prepared. You can cast it a number of times equal to your Strength modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
+You always have the Hunter's Mark spell prepared. You can cast it a number of times equal to your Strength modifier (minimum of once), and you regain all expended uses when you finish a **Short Rest** (not Long Rest).
 
 ### Level 7
 
@@ -37,7 +37,7 @@ Creatures provoke an Opportunity Attack from you when they move 5 feet or more w
 
 ## Playstyle Notes
 
-The Cavalier is the **zone control** Fighter. Unwavering Mark at Level 3 provides a Strength-modifier pool of free Hunter's Mark casts — with 20 Strength (+5), you get 5 free Hunter's Marks per Long Rest, each adding 1d6 damage per hit on the marked target. Hunter's Mark also keeps the marked target highlighted, enabling tactical information about your priority target.
+The Cavalier is the **zone control** Fighter. Unwavering Mark at Level 3 provides a Strength-modifier pool of free Hunter's Mark casts that refreshes every Short Rest — with 20 Strength (+5), you get 5 free Hunter's Marks per Short Rest, each adding 1d6 damage per hit on the marked target. Hunter's Mark also keeps the marked target highlighted, enabling tactical information about your priority target.
 
 Born to the Saddle gives permanent mount access (via Find Steed) — in outdoor or large-room environments, mounted Cavaliers gain the mount's movement speed and can use the mount for trampling maneuvers.
 
