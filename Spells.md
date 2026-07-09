@@ -94,6 +94,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Constitution save; 2d6 Force damage regardless of the save result; on a failed save, the target is Stunned until the start of your next turn
 - ![Death Armor](icons/action/4_Readme_48/Spell_DeathArmor.png) **Death Armor** *(Necromancy)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Surround one creature with an inky aura: the target has Advantage on Death Saving Throws; once per turn, a creature within 5 ft that hits the target with a melee attack takes 2d4 Necrotic damage
+- **Dragon's Breath** *(Transmutation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery)
+  - Concentration; touch a willing creature and choose Acid, Cold, Fire, Lightning, or Poison; until the spell ends, the target can take a Magic Action to exhale a 15-ft Cone dealing 3d6 damage of the chosen type on a failed Dexterity save, half on success (upcast: +1d6 per slot level above 2nd)
 - ![Elminster's Elusion](icons/action/4_Readme_48/ElminstersElusion.png) **Elminster's Elusion** *(Abjuration)* — [Wizard](Class-Wizard)
   - Concentration; Advantage on saves vs spells and magical effects; Resistance to spell damage
 - ![Find Steed](icons/action/4_Readme_48/Spell_Conjuration_FindSteed.png) **Find Steed** *(Conjuration)* — [Paladin](Class-Paladin)
@@ -137,6 +139,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Cone of weapon projectiles dealing force damage (5d8); Dexterity save
 - **Crusader's Mantle** — [Paladin](Class-Paladin), [War](Subclass-Cleric-War-Domain)
   - Aura that adds radiant damage to allies' attacks
+- **Laeral's Silver Lance** *(Evocation)* — [Cleric](Class-Cleric), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+  - Strength save; each creature you choose in a 120-ft-long, 5-ft-wide Line takes 3d10 Force damage and falls Prone on a failed save, half damage and no Prone on success (upcast: +1d10 per slot level above 3rd)
 - **Lightning Arrow** — [Ranger](Class-Ranger), [Artillerist](Subclass-Artificer-Artillerist)
   - Transform a weapon attack: 4d8 Lightning on a hit (half on a miss); creatures within 10 ft of target take 2d8 Lightning
 - ![Murmurs of Doom](icons/action/4_Readme_48/Spell_MurmursOfDoom.png) **Murmurs of Doom** *(Necromancy)* — [Bard](Class-Bard), [Warlock](Class-Warlock)
