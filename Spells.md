@@ -51,7 +51,7 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Concentration; choose a Humanoid of your size that you can see; physically transform into an exact duplicate of that creature for the duration, defeating physical examination
 - ![Catapult](icons/action/4_Readme_48/Spell_Catapult.png) **Catapult** *(Transmutation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer)
   - Hurl a nearby unattended 1-5 lb object up to 60 ft at a target; Dexterity save; 3d8 Bludgeoning damage to both the target and the object on a failed save (upcast: +1d8 per slot level above 1st)
-- **Chromatic Orb** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies)
+- **Chromatic Orb** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery)
   - Ranged spell attack; choose from Acid, Cold, Fire, Lightning, Poison, or Thunder; on hit, rolls d20 to chain to a nearby enemy (Lv1: 3d8/35%, Lv2: 4d8/60%, Lv3: 5d8/80%, Lv4: 6d8/90%)
 - ![Cloak of Shadow](icons/action/4_Readme_48/Spell_CloakOfShadow.png) **Cloak of Shadow** *(Illusion)* — [Wizard](Class-Wizard)
   - Bonus Action; Concentration; become Invisible and gain Advantage on Stealth checks for up to 10 turns
@@ -73,6 +73,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Ranged spell attack; 2d10 Radiant damage
 - ![Thorn Armor](icons/action/4_Readme_48/Spell_ThornArmor.png) **Thorn Armor** *(Abjuration)* — [Druid](Class-Druid), [Ranger](Class-Ranger)
   - A willing target gains 3d6 Temporary HP; while those Temporary HP last, any creature that hits the target with a melee attack takes Piercing damage equal to the Temporary HP lost from that hit (upcast: +2d6 Temporary HP per slot level above 1st)
+- **Thunderous Smite** — [Paladin](Class-Paladin), [Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies)
+  - Bonus Action; imbue your next melee weapon attack with 2d6 Thunder damage; target must succeed on a Strength save or be knocked Prone (upcast: +1d6 Thunder per slot level above 1st)
 - ![Tide of Darkness](icons/action/4_Readme_48/Spell_TideOfDarkness.png) **Tide of Darkness** *(Conjuration)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Wisdom save; each creature in a 10-ft Cube of Darkness originating from you takes 2d8 Psychic damage and is Blinded until the start of your next turn on a failed save, half damage and no Blind on success; upcast: cube grows 5 ft per slot level above 1st
 - ![Umbral Tendril](icons/action/4_Readme_48/Spell_UmbralTendril.png) **Umbral Tendril** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
@@ -81,6 +83,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Constitution save; 2d4 Force damage (scales +2d4 per slot level above 1st); on a failed save, target's Speed is halved and it can take only an Action or Bonus Action (not both) until the start of your next turn
 - **Witch Bolt** — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Initial hit now deals 2d12 Lightning damage; linked lightning deals bonus damage each subsequent turn
+- ![Wrathful Smite](icons/action/4_Readme_48/Spell_Evocation_WrathfulSmite_Custom.png) **Wrathful Smite** *(Necromancy)* — [Paladin](Class-Paladin), [Hexblade](Subclass-Warlock-Hexblade-Patron)
+  - Bonus Action; imbue your next melee weapon attack with 1d6 Necrotic damage; target must succeed on a Wisdom save or be Frightened until the end of your next turn (upcast: +1d6 Necrotic per slot level above 1st)
 
 ## Level 2
 
@@ -120,7 +124,7 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Conjure a spirit beast ally
 - ![Tasha's Mind Whip](icons/action/4_Readme_48/Spell_Enchantment_MindWhip.png) **Tasha's Mind Whip** *(Enchantment)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Intelligence save; Psychic damage; failed save: target loses its reaction and must choose Action or Bonus Action (not both) on its next turn
-- **Warding Bond** — [Cleric](Class-Cleric), [Paladin](Class-Paladin)
+- **Warding Bond** — [Cleric](Class-Cleric), [Paladin](Class-Paladin), [Battle Smith](Subclass-Artificer-Battle-Smith)
   - Link to an ally to share damage and grant resistances
 
 ## Level 3
@@ -129,7 +133,7 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Concentration; your Speed increases by 20 ft and you don't provoke Opportunity Attacks from moving; enemies you move within 5 ft of take 1d6 Fire damage, once per creature per turn
 - ![Astral Flood](icons/action/4_Readme_48/Spell_Evocation_AstralFlood.png) **Astral Flood** *(Evocation)* — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - 30-ft Cone of Radiant energy; Dexterity save; failed save also limits vision to 15 ft (Blinded beyond that) until end of your next turn
-- **Aura of Vitality** *(Abjuration)* — [Paladin](Class-Paladin), [Cleric](Class-Cleric), [Druid](Class-Druid)
+- **Aura of Vitality** *(Abjuration)* — [Paladin](Class-Paladin), [Cleric](Class-Cleric), [Druid](Class-Druid), [Battle Smith](Subclass-Artificer-Battle-Smith)
   - Concentration; grants a Bonus Action each turn to cast Restore Vitality and heal yourself or nearby allies
 - **Bestow Curse** *(Necromancy)* — [Bard](Class-Bard), [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
   - Touch; choose: Disadvantage on checks/saves/attacks, deal bonus damage, or rob target of its actions
