@@ -21,6 +21,9 @@ Additionally, your Hit Point maximum increases by your Sorcerer level.
 
 *Example: at 20 Dex (+5) and 20 Cha (+5), your unarmored AC is 20 — matching full plate with no armor or Dexterity check required.*
 
+**Bonus Spells**
+At Sorcerer level 3, you always have [Chromatic Orb](Spells), Command, and [Dragon's Breath](Spells) prepared, and they don't count against your number of prepared spells. At level 5, [Fear](Spells) and [Fly](Spells) are added the same way.
+
 ### Level 6
 
 **Elemental Affinity (Damage)**
