@@ -171,6 +171,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
 
 - **Cone of Cold** *(Evocation)* — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Revised to 8d8 Cold damage in an 18m cone; Constitution save, half damage on success
+- ![Dream](icons/action/4_Readme_48/Spell_Dream.png) **Dream** *(Illusion)* — [Bard](Class-Bard), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+  - Wisdom save; on a failed save, the target gains no benefit from its rest and takes 3d6 Psychic damage when it wakes up
 - ![Steel Wind Strike](icons/action/4_Readme_48/Spell_Conjuration_SteelWindStrike.png) **Steel Wind Strike** *(Conjuration)* — [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [War](Subclass-Cleric-War-Domain)
   - Vanish and make melee spell attacks (6d10 Force each) against up to 5 creatures; teleport to one of the targets
 - ![Synaptic Static](icons/action/4_Readme_48/Spell_Enchantment_SynapticStatic.png) **Synaptic Static** *(Enchantment)* — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
