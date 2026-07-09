@@ -141,7 +141,7 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Aura that adds radiant damage to allies' attacks
 - ![Elemental Exhalation](icons/action/4_Readme_48/Spell_ElementalExhalation.png) **Elemental Exhalation** *(Evocation)* — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer)
   - 30-ft Cone; choose the damage type: Air (Thunder, pushes creatures 10 ft away on a failed save), Coldfire (Cold, Frightened until the start of your next turn), Earth (Bludgeoning, Speed reduced to 0 until the end of its next turn), Fire (Fire, burns for extra damage at the end of its next turn), or Water (Acid, Prone); Dexterity save, 5d6 damage on a failed save (half on success, no secondary effect); upcast: +1d6 per slot level above 3rd
-- **Laeral's Silver Lance** *(Evocation)* — [Cleric](Class-Cleric), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
+- ![Laeral's Silver Lance](icons/action/4_Readme_48/Spell_LaeralsSilverLance.png) **Laeral's Silver Lance** *(Evocation)* — [Cleric](Class-Cleric), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Strength save; each creature you choose in a 120-ft-long, 5-ft-wide Line takes 3d10 Force damage and falls Prone on a failed save, half damage and no Prone on success (upcast: +1d10 per slot level above 3rd)
 - **Lightning Arrow** — [Ranger](Class-Ranger), [Artillerist](Subclass-Artificer-Artillerist)
   - Transform a weapon attack: 4d8 Lightning on a hit (half on a miss); creatures within 10 ft of target take 2d8 Lightning
