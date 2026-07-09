@@ -177,6 +177,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
 
 ## Level 5
 
+- ![Awaken](icons/action/4_Readme_48/Spell_Awaken.png) **Awaken** *(Transmutation)* — [Bard](Class-Bard), [Druid](Class-Druid)
+  - Intelligence save; on a failed save, a creature with Intelligence 3 or lower becomes Dominated by you until you finish a Long Rest
 - **Cone of Cold** *(Evocation)* — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Cleric](Class-Cleric), [Shadow Domain](Subclass-Cleric-Shadow-Domain)
   - Revised to 8d8 Cold damage in an 18m cone; Constitution save, half damage on success
 - ![Dream](icons/action/4_Readme_48/Spell_Dream.png) **Dream** *(Illusion)* — [Bard](Class-Bard), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Cleric](Class-Cleric), [Shadow Domain](Subclass-Cleric-Shadow-Domain)
