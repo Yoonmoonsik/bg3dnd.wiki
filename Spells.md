@@ -162,6 +162,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
 
 ## Level 4
 
+- **Conjure Woodland Beings** *(Conjuration)* — [Druid](Class-Druid), [Bard](Class-Bard)
+  - Conjure nature spirits in a 10-ft Emanation for the duration; Wisdom save or Force damage (half on success) whenever a creature enters the Emanation, or ends its turn there (once per turn); can Disengage as a Bonus Action
 - ![Fount of Moonlight](icons/action/4_Readme_48/Spell_Evocation_FountOfMoonlight.png) **Fount of Moonlight** *(Evocation)* — [Druid](Class-Druid), [Bard](Class-Bard)
   - Concentration; Resistance to Radiant damage; melee attacks deal bonus Radiant damage on a hit
 - ![Murder of Crows](icons/action/4_Readme_48/Spell_MurderOfCrows.png) **Murder of Crows** *(Conjuration)* — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
