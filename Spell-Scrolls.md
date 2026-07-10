@@ -22,7 +22,10 @@ For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-l
 | Spell | Allowed Classes |
 |---|---|
 | Animal Friendship | [Bard](Class-Bard), [Druid](Class-Druid), [Ranger](Class-Ranger) |
+| Ballistic Smite | [Artificer](Class-Artificer), [Paladin](Class-Paladin) |
+| Body Warping of Gorgoroth | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 | Burning Hands | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Catapult | [Artificer](Class-Artificer), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Charm Person | [Bard](Class-Bard), [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 | Chromatic Orb | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Cloak of Shadow | [Wizard](Class-Wizard) |
@@ -37,6 +40,7 @@ For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-l
 | Grease | [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
 | Hell's Lash | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 | Hideous Laughter | [Bard](Class-Bard), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Hungering Blade | [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Warlock](Class-Warlock) |
 | Ice Knife | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Jump | [Druid](Class-Druid), [Ranger](Class-Ranger), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
 | Longstrider | [Bard](Class-Bard), [Druid](Class-Druid), [Ranger](Class-Ranger), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
@@ -45,10 +49,15 @@ For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-l
 | Protection from Evil and Good | [Cleric](Class-Cleric), [Druid](Class-Druid), [Paladin](Class-Paladin), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 | Ray of Sickness | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Sleep | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Spectral Slash | [Paladin](Class-Paladin), [Ranger](Class-Ranger) |
 | Spellfire Flare | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Thorn Armor | [Druid](Class-Druid), [Ranger](Class-Ranger) |
 | Thunderwave | [Bard](Class-Bard), [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Tide of Darkness | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Umbral Tendril | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 | Wardaway | [Bard](Class-Bard), [Cleric](Class-Cleric), [Paladin](Class-Paladin), [Wizard](Class-Wizard) |
 | Witch Bolt | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Wrathful Smite | [Paladin](Class-Paladin) |
 
 ## Level 2 Scrolls
 
@@ -69,6 +78,7 @@ For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-l
 | Dazing Blast | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 | Death Armor | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Detect Thoughts | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Dragon's Breath | [Artificer](Class-Artificer), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Elminster's Elusion | [Wizard](Class-Wizard) |
 | Enlarge/Reduce | [Bard](Class-Bard), [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
 | Find Steed | [Paladin](Class-Paladin) |
@@ -99,10 +109,13 @@ For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-l
 | Spell | Allowed Classes |
 |---|---|
 | Animate Dead | [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Ashardalon's Stride | [Artificer](Class-Artificer), [Ranger](Class-Ranger), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Astral Flood | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Bestow Curse | [Bard](Class-Bard), [Cleric](Class-Cleric), [Wizard](Class-Wizard) |
 | Blink | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
+| Cacophonic Shield | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Confusion | [Bard](Class-Bard), [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Elemental Exhalation | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer) |
 | Fear | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 | Feign Death | [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Wizard](Class-Wizard) |
 | Fireball | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
@@ -111,6 +124,7 @@ For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-l
 | Glyph of Warding | [Bard](Class-Bard), [Cleric](Class-Cleric), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
 | Haste | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
 | Hypnotic Pattern | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Laeral's Silver Lance | [Cleric](Class-Cleric), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Lightning Bolt | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Murmurs of Doom | [Bard](Class-Bard), [Warlock](Class-Warlock) |
 | Protection from Energy | [Cleric](Class-Cleric), [Druid](Class-Druid), [Ranger](Class-Ranger), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
@@ -134,6 +148,7 @@ For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-l
 | Blight | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 | Conjure Minor Elementals | [Druid](Class-Druid), [Wizard](Class-Wizard) |
 | Dimension Door | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Fire Dance | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 | Fire Shield | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Fire Shield (Chill) | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Fire Shield (Warm) | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
@@ -153,10 +168,14 @@ For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-l
 
 | Spell | Allowed Classes |
 |---|---|
+| Awaken | [Bard](Class-Bard), [Druid](Class-Druid) |
+| Circle of Power | [Cleric](Class-Cleric), [Wizard](Class-Wizard) |
 | Cloudkill | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Cone of Cold | [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Conjure Elemental | [Druid](Class-Druid), [Wizard](Class-Wizard) |
 | Dominate Person | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
+| Dream | [Bard](Class-Bard), [Cleric](Class-Cleric), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
+| Enervation | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 | Frenzy (Hold Monster) | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 | Planar Binding | [Bard](Class-Bard), [Cleric](Class-Cleric), [Druid](Class-Druid), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
 | Seeming | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
