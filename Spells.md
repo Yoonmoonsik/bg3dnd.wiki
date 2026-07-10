@@ -189,6 +189,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Revised to 8d8 Cold damage in an 18m cone; Constitution save, half damage on success
 - ![Dream](icons/action/4_Readme_48/Spell_Dream.png) **Dream** *(Illusion)* — [Bard](Class-Bard), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Cleric](Class-Cleric), [Shadow Domain](Subclass-Cleric-Shadow-Domain)
   - Wisdom save; on a failed save, the target gains no benefit from its rest and takes 3d6 Psychic damage when it wakes up
+- ![Enervation](icons/action/4_Readme_48/Spell_Enervation.png) **Enervation** *(Necromancy)* — [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard)
+  - Dexterity save; 4d8 Necrotic on a failed save (2d8 and the spell ends on success); on a failed save you can spend your action each turn to repeat the 4d8 hit while concentrating; you regain HP equal to half the Necrotic damage dealt each time
 - ![Steel Wind Strike](icons/action/4_Readme_48/Spell_Conjuration_SteelWindStrike.png) **Steel Wind Strike** *(Conjuration)* — [Wizard](Class-Wizard), [Hexblade](Subclass-Warlock-Hexblade-Patron), [War](Subclass-Cleric-War-Domain)
   - Vanish and make melee spell attacks (6d10 Force each) against up to 5 creatures; teleport to one of the targets
 - ![Synaptic Static](icons/action/4_Readme_48/Spell_Enchantment_SynapticStatic.png) **Synaptic Static** *(Enchantment)* — [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Cleric](Class-Cleric), [Mind Domain](Subclass-Cleric-Mind-Domain), [Knowledge Domain](Subclass-Cleric-Knowledge-Domain)
