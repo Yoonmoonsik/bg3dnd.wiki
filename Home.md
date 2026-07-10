@@ -9,7 +9,7 @@
 | [Feats](Feats) | 80+ feats spanning every playstyle |
 | [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 4 new races |
 | [Rules](Rules) | 8 rule changes affecting every character |
-| [Spells](Spells) | 60+ new and revised spells across all levels |
+| [Spells](Spells) | 58 new spells and 32 revised spells across all levels |
 | [Weapon Mastery](Weapon-Mastery) | 8 combat properties tied to weapon types |
 
 ## Classes
