@@ -69,6 +69,8 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Constitution save; 4d4 fire damage and tethers target; tethered creature takes 2d4 fire damage each turn until it saves
 - ![Hungering Blade](icons/action/4_Readme_48/Spell_HungeringBlade.png) **Hungering Blade** *(Necromancy)* — [Paladin](Class-Paladin), [Ranger](Class-Ranger), [Warlock](Class-Warlock)
   - Bonus Action; imbue your weapon or Unarmed Strikes with negative energy for 10 turns; the first hit each turn deals extra Necrotic damage equal to your spellcasting ability modifier and grants that much Temporary HP
+- ![Spectral Slash](icons/action/4_Readme_48/Spell_SpectralSlash.png) **Spectral Slash** *(Conjuration)* — [Paladin](Class-Paladin), [Ranger](Class-Ranger)
+  - Bonus Action; melee spell attack against a creature within 20 ft (range increases with slot level); on a hit, deals 1d8 damage of your weapon's damage type, then you teleport next to the target and automatically make a free melee weapon attack against it (upcast: +1d8 damage and +10 ft range per slot level above 1st)
 - ![Spellfire Flare](icons/action/4_Readme_48/Spell_Evocation_SpellfireFlare.png) **Spellfire Flare** *(Evocation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Ranged spell attack; 2d10 Radiant damage
 - ![Thorn Armor](icons/action/4_Readme_48/Spell_ThornArmor.png) **Thorn Armor** *(Abjuration)* — [Druid](Class-Druid), [Ranger](Class-Ranger)
