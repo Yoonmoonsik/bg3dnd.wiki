@@ -4,7 +4,7 @@
 
 | FEATURE | DESCRIPTION |
 | :--- | :--- |
-| [Backgrounds](Backgrounds) | 37 backgrounds, each granting a unique Origin Feat |
+| [Backgrounds](Backgrounds) | 40 backgrounds, each granting a unique Origin Feat |
 | Classes | 16 overhauled and expanded classes, 106 subclasses |
 | [Feats](Feats) | 80+ feats spanning every playstyle |
 | [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 5 new races |
