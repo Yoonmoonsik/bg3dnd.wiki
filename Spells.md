@@ -100,7 +100,7 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
   - Constitution save; 2d6 Force damage regardless of the save result; on a failed save, the target is Stunned until the start of your next turn
 - ![Death Armor](icons/action/4_Readme_48/Spell_DeathArmor.png) **Death Armor** *(Necromancy)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard)
   - Surround one creature with an inky aura: the target has Advantage on Death Saving Throws; once per turn, a creature within 5 ft that hits the target with a melee attack takes 2d4 Necrotic damage
-- **Dragon's Breath** *(Transmutation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery)
+- ![Dragon's Breath](icons/action/4_Readme_48/Spell_DragonsBreath.png) **Dragon's Breath** *(Transmutation)* — [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery)
   - Concentration; touch a willing creature and choose Acid, Cold, Fire, Lightning, or Poison; until the spell ends, the target can take a Magic Action to exhale a 15-ft Cone dealing 3d6 damage of the chosen type on a failed Dexterity save, half on success (upcast: +1d6 per slot level above 2nd)
 - ![Elminster's Elusion](icons/action/4_Readme_48/ElminstersElusion.png) **Elminster's Elusion** *(Abjuration)* — [Wizard](Class-Wizard)
   - Concentration; Advantage on saves vs spells and magical effects; Resistance to spell damage
@@ -183,7 +183,7 @@ For which classes can use a given spell's scroll, see [Spell Scrolls](Spell-Scro
 
 - ![Awaken](icons/action/4_Readme_48/Spell_Awaken.png) **Awaken** *(Transmutation)* — [Bard](Class-Bard), [Druid](Class-Druid)
   - Intelligence save; on a failed save, a creature with Intelligence 3 or lower becomes Dominated by you until you finish a Long Rest
-- **Circle of Power** *(Abjuration)* — [Cleric](Class-Cleric), [Wizard](Class-Wizard)
+- ![Circle of Power](icons/action/4_Readme_48/Spell_CircleOfPower.png) **Circle of Power** *(Abjuration)* — [Cleric](Class-Cleric), [Wizard](Class-Wizard)
   - Self 9m-radius aura, Concentration; you and allies inside gain Advantage on saving throws against spells and take half damage from them
 - **Cone of Cold** *(Evocation)* — [Druid](Class-Druid), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Cleric](Class-Cleric), [Shadow Domain](Subclass-Cleric-Shadow-Domain)
   - Revised to 8d8 Cold damage in an 18m cone; Constitution save, half damage on success
