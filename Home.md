@@ -8,7 +8,7 @@
 | Classes | 16 overhauled and expanded classes, 106 subclasses |
 | [Feats](Feats) | 80+ feats spanning every playstyle |
 | [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 5 new races |
-| [Rules](Rules) | 8 rule changes affecting every character |
+| [Rules](Rules) | 10 rule changes affecting every character |
 | [Spells](Spells) | 58 new spells and 32 revised spells, full spell lists by level, and scroll rules |
 | [Weapon Mastery](Weapon-Mastery) | 8 combat properties tied to weapon types |
 
