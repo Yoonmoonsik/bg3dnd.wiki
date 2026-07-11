@@ -67,7 +67,6 @@ For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-l
 | Aganazzar's Scorcher | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Aid | [Cleric](Class-Cleric), [Paladin](Class-Paladin) |
 | Arcane Lock | [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
-| Arcane Vigor | [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
 | Blindness/Deafness | [Bard](Class-Bard), [Cleric](Class-Cleric), [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard) |
 | Blur | [Sorcerer](Class-Sorcerer), [Wizard](Class-Wizard), [Artificer](Class-Artificer) |
 | Cloud of Daggers | [Bard](Class-Bard), [Sorcerer](Class-Sorcerer), [Warlock](Class-Warlock), [Wizard](Class-Wizard) |
