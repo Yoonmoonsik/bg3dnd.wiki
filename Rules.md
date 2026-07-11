@@ -46,4 +46,4 @@ Shoving to knock a creature Prone (Topple) is resolved as a saving throw instead
 
 ## Spell Scrolls
 
-See [Spell Scrolls](Spell-Scrolls) for the full restriction rules and list of restricted spells.
+See [Spell Scroll Restrictions](Spells#spell-scroll-restrictions) for the full restriction rules and list of restricted spells.
