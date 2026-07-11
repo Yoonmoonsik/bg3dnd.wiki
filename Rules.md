@@ -6,7 +6,7 @@ Distract is a new common action added by this mod. It costs a full Action and ap
 
 ### Dodge
 
-Dodge is a new common action added by this mod. It costs a full Action and grants the **Dodge** condition until the start of your next turn: attack rolls against you have Disadvantage, and you have Advantage on Dexterity saving throws. With the Dwarven Fortitude feat, Dodging also lets you spend a Hit Point Die to regain Hit Points. The Monk's Patient Defense feature lets you apply Dodge (together with Disengage) as a Bonus Action instead, at the cost of a Focus Point.
+Dodge is a new common action added by this mod. It costs a full Action and grants the **Dodge** condition until the start of your next turn: attack rolls against you have Disadvantage, and you have Advantage on Dexterity saving throws. With the [Dwarven Fortitude](Feats#dwarven-fortitude) feat, Dodging also lets you spend a Hit Point Die to regain Hit Points. The Monk's Patient Defense feature lets you apply Dodge (together with Disengage) as a Bonus Action instead, at the cost of a Focus Point.
 
 ### Equipping Weapons
 
@@ -22,7 +22,7 @@ Hiding while not in clear light grants the **Invisible** condition (for 1 turn).
 
 Make a Stealth check against DC 20; on success, you gain **Invisible** for 1 turn. You can only attempt this once per turn, and in clear/bright light, hiding does not grant Invisible regardless of your Stealth roll.
 
-With the Skulker feat, the DC is reduced to 15.
+With the [Skulker](Feats#skulker) feat, the DC is reduced to 15.
 
 ### Jump
 
@@ -66,7 +66,7 @@ After each Long Rest, you have a 50% chance to gain 1 Inspiration Point from you
 
 ### One Spell with a Spell Slot per Turn
 
-You can only expend one spell slot per turn — for example, you can't cast a spell with a spell slot using the Magic action and another with a spell slot using a Bonus Action on the same turn. With the Swift Witchcraft feat, you are not subject to this restriction.
+You can only expend one spell slot per turn — for example, you can't cast a spell with a spell slot using the Magic action and another with a spell slot using a Bonus Action on the same turn. With the [Swift Witchcraft](Feats#swift-witchcraft) feat, you are not subject to this restriction.
 
 ### Spell Scrolls
 
