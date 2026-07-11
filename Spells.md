@@ -185,7 +185,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 3
 
-*45 spells total, 43 with a scroll*
+*45 spells total, 44 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -223,7 +223,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_PlantGrowth.png) | Plant Growth |  | Bard, Druid, Ranger |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_PlantGrowth.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_ProtectionFromEnergy.png) | Protection from Energy |  | Cleric, Druid, Sorcerer, Wizard, Ranger, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ProtectionFromEnergy.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_RemoveCurse.png) | Remove Curse |  | Cleric, Warlock, Wizard, Paladin |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_RemoveCurse.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Necromancy_Revivify.png) | Revivify |  | Cleric, Druid, Paladin, Ranger, Artificer |  | ❌ |
+| ![icon](icons/action/4_Readme_48/Spell_Necromancy_Revivify.png) | Revivify |  | Cleric, Druid, Paladin, Ranger, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Revivify.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_SleetStorm.png) | Sleet Storm |  | Druid, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SleetStorm.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_Slow.png) | Slow |  | Bard, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Slow.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_SpeakWithDead.png) | Speak With Dead |  | Bard, Cleric, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SpeakWithDead.png) |
