@@ -123,13 +123,13 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 2
 
-*55 spells total, 37 with a scroll*
+*55 spells total, 38 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_MelfsAcidArrow.png) | Acid Arrow |  | Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_AcidArrow.png) |
 | ![icon](icons/action/4_Readme_48/Spell_AganazzarsScorcher.png) | Aganazzar's Scorcher | Evocation | Sorcerer, Wizard | 30-ft line; Dexterity save; 3d8 Fire damage on a failed save, half on success; ignites surfaces; upcast: +1d8 Fire per slot level above 2nd | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_AganazzarsScorcher.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Abjuration_Aid.png) | Aid | Abjuration | Bard, Cleric, Druid, Paladin, Ranger, Artificer |  | ❌ |
+| ![icon](icons/action/4_Readme_48/Spell_Abjuration_Aid.png) | Aid | Abjuration | Bard, Cleric, Druid, Paladin, Ranger, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Aid.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_ArcaneLock.png) | Arcane Lock |  | Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ArcaneLock.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_ArcaneVigor.png) | Arcane Vigor | Abjuration | Sorcerer, Wizard, Artificer | Bonus Action; expend a spell slot and roll 2 of your unexpended Hit Point Dice (choose die size: d6/d8/d10/d12), regaining HP equal to the roll plus your spellcasting ability modifier; those Hit Dice are expended; upcast: roll 1 additional Hit Die per spell slot level above 2nd | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_Barkskin.png) | Barkskin |  | Druid, Ranger |  | ❌ |
