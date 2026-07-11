@@ -3,6 +3,7 @@
 ## Reference
 - [Backgrounds](Backgrounds)
 - [Feats](Feats)
+- [Fighting Styles](Fighting-Styles)
 - [Races](Races)
 - [Rules](Rules)
 - [Spells](Spells)
