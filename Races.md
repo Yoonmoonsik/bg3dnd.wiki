@@ -9,6 +9,12 @@ All races have been reworked with updated traits and spell progression by level.
 - **Light Bearer** — Know the Light cantrip
 - **Celestial Revelation** *(Level 3)* — Transform as a Bonus Action (choose Necrotic Shroud, Heavenly Wings, or Inner Radiance). Lasts 1 minute, once per Long Rest. Each option deals extra damage equal to your Proficiency Bonus on attacks/spells.
 
+## Changeling
+*Selectable as a Human subrace*
+
+- **Changeling Instincts** — Proficiency in two skills of your choice from Deception, Insight, Intimidation, Performance, or Persuasion
+- **Shape-Shifter** — As an action, shape-shift to change your appearance; gain Advantage on Charisma checks while shape-shifted. Use an action again to revert to your true form.
+
 ## Dhampir
 *Selectable as a Human subrace*
 
