@@ -1,6 +1,6 @@
 ## What Is the Arcane Trickster?
 
-The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spellcasting onto the Rogue's core. Mage Hand Legerdemain at Level 3 upgrades Mage Hand with invisible action options — picking locks, disarming traps, and sleight of hand checks from a distance. Spellcasting gives access to the Wizard spell list, mostly restricted to Illusion and Enchantment spells. Magical Ambush at Level 9 applies Disadvantage on saving throws against your spells when you're hidden or Invisible.
+The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spellcasting onto the Rogue's core. Mage Hand Legerdemain at Level 3 lets you cast Mage Hand as a Bonus Action, turn the spectral hand invisible, and use it to pick a creature's pocket at range. Spellcasting gives access to the Wizard spell list, mostly restricted to Illusion and Enchantment spells. Magical Ambush at Level 9 applies Disadvantage on saving throws against your spells when you're hidden or Invisible.
 
 ## Class Features
 
@@ -14,12 +14,10 @@ The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spel
 ### Level 3
 
 **Mage Hand Legerdemain**
-When you cast Mage Hand, you can make the spectral hand invisible. You can use the hand to perform the following tasks:
-- Stow one object the hand is holding in a container worn or carried by another creature
-- Retrieve an object in a container worn or carried by another creature
-- Use thieves' tools to pick locks and disarm traps at range
+When you cast Mage Hand, you can cast it as a Bonus Action and make the spectral hand invisible. You can use the hand to perform the following tasks:
+- Attempt to pick a creature's pocket at range, stealing an item
 
-You can perform one of these tasks without being noticed by a creature if you succeed on a Dexterity (Sleight of Hand) check contested by the creature's Wisdom (Perception) check.
+The hand's pickpocketing check uses your own Dexterity (Sleight of Hand) modifier as the Arcane Trickster, since the spectral hand has no ability scores of its own. Targeting a creature with the hand opens the pickpocket interface as normal.
 
 **Spellcasting**
 You augment your Rogue skills with the ability to cast spells using Intelligence as your spellcasting ability. You're treated as having Wizard spellcasting ability for this purpose. Most of your spell choices from Level 3 onward are restricted to the Illusion and Enchantment schools of the Wizard spell list.
@@ -33,7 +31,7 @@ If you are Sneaking or Invisible when you cast a spell on a creature, it has Dis
 
 ## Playstyle Notes
 
-The Arcane Trickster is the **stealth spellcaster** Rogue subclass. Mage Hand Legerdemain handles utility tasks at range without needing the Rogue to be physically present — pick locks, steal items, and disarm traps while remaining hidden. This is particularly strong in BG3 where proximity detection and line-of-sight are strictly enforced.
+The Arcane Trickster is the **stealth spellcaster** Rogue subclass. Mage Hand Legerdemain lets you pickpocket at range without needing the Rogue to be physically present — the hand does the reaching while you stay hidden. This is particularly strong in BG3 where proximity detection and line-of-sight are strictly enforced.
 
 Magical Ambush at Level 9 creates a powerful loop: Hide (Cunning Action Bonus Action), then cast a save-or-suck spell — the target saves with Disadvantage. Spells like Hold Person, Hypnotic Pattern, or Blindness/Deafness become significantly more reliable when the target rolls twice and takes the lower.
 
