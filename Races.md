@@ -1,6 +1,6 @@
 All races have been reworked with updated traits and spell progression by level.
 
-## Aasimar
+## <img src="icons/race/HumanAasimar.png" width="32" valign="middle"> Aasimar
 *Selectable as a Human subrace*
 
 - **Celestial Resistance** — Resistance to Necrotic damage and Radiant damage
@@ -9,13 +9,13 @@ All races have been reworked with updated traits and spell progression by level.
 - **Light Bearer** — Know the Light cantrip
 - **Celestial Revelation** *(Level 3)* — Transform as a Bonus Action (choose Necrotic Shroud, Heavenly Wings, or Inner Radiance). Lasts 1 minute, once per Long Rest. Each option deals extra damage equal to your Proficiency Bonus on attacks/spells.
 
-## Changeling
+## <img src="icons/race/Changeling.png" width="32" valign="middle"> Changeling
 *Selectable as a Human subrace*
 
 - **Changeling Instincts** — Proficiency in two skills of your choice from Deception, Insight, Intimidation, Performance, or Persuasion
 - **Shape-Shifter** — As an action, shape-shift to change your appearance; gain Advantage on Charisma checks while shape-shifted. Use an action again to revert to your true form.
 
-## Dhampir
+## <img src="icons/race/Dhampir.png" width="32" valign="middle"> Dhampir
 *Selectable as a Human subrace*
 
 - **Darkvision** — See in darkness up to 60 ft
@@ -91,7 +91,7 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Darkvision** — See in darkness up to 60 ft
 - Prestidigitation (cantrip, always prepared)
 
-## Goliath
+## <img src="icons/race/Goliath.png" width="32" valign="middle"> Goliath
 *Selectable as a Human subrace*
 
 - **Speed** — 35 ft base movement
@@ -132,7 +132,7 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Skillful** — Proficiency in one additional skill of your choice
 - **Versatile** — One free Origin Feat at Level 1 (Alert, Healer, Lucky, Magic Initiate, Musician, Savage Attacker, Skilled, Tavern Brawler, or Tough)
 
-## Kalashtar
+## <img src="icons/race/Kalashtar.png" width="32" valign="middle"> Kalashtar
 *Selectable as a Human subrace*
 
 - **Dual Mind** — Advantage on Wisdom and Charisma saving throws
