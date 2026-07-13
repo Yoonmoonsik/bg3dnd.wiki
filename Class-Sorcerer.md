@@ -60,8 +60,9 @@ You gain two Metamagic options. You gain additional options as you level.
 | **Distant** | 1 SP | Double a spell's range |
 | **Empowered** | 1 SP | Reroll damage dice up to Cha mod times |
 | **Extended** | 1 SP | Double the duration of a concentration spell |
-| **Heightened** | 2 SP | Target has Disadvantage on first save against the spell |
+| **Heightened** | 2 SP | Target has Disadvantage on saves against the spell (initial save and, for a set of covered spells, repeat saves to escape the effect) |
 | **Quickened** | 2 SP | Cast a spell that normally uses an Action with a Bonus Action |
+| **Seeking** | 1 SP | Reroll a missed spell attack roll |
 | **Subtle** | 1 SP | Cast without Verbal or Somatic components |
 | **Twinned** | 1 SP | Target a second creature with a single-target spell |
 
@@ -82,7 +83,7 @@ If you have no uses of Innate Sorcery left, you can use it if you spend 2 Sorcer
 
 ## Playstyle Notes
 
-The Sorcerer's defining advantage is **Metamagic** — Quickened (Bonus Action cast), Twinned (second target), Heightened (Disadvantage on saves), Empowered (reroll damage dice) — each reshaping a spell's output at Sorcery Point cost. Innate Sorcery's +1 DC and attack Advantage run for a full minute per activation; the key window is Heightened save-or-suck spells like Hold Person or Banishment, where DC+1 plus Disadvantage compounds into near-guaranteed control.
+The Sorcerer's defining advantage is **Metamagic** — Quickened (Bonus Action cast), Twinned (second target), Heightened (Disadvantage on saves), Empowered (reroll damage dice) — each reshaping a spell's output at Sorcery Point cost. Innate Sorcery's +1 DC and attack Advantage run for a full minute per activation; the key window is Heightened save-or-suck spells like Hold Person, where DC+1 plus Disadvantage compounds into near-guaranteed control. For a set of covered save-or-suck spells (Hold Person, Hold Monster, Sleep, Slow, Dominate Person/Beast, Confusion, Phantasmal Force, and others), the Disadvantage also carries over to the target's repeat saves to escape the effect on later turns, not just the initial save.
 
 Sorcery Points only recover on a Long Rest in this mod — Sorcerous Restoration's Short Rest partial recovery from tabletop 5e isn't implemented, so plan Metamagic and slot conversion spending around a single daily pool rather than expecting a mid-day top-up.
 
