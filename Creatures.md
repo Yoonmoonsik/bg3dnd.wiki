@@ -38,6 +38,18 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 - **AC** 12 → 16, **HP** 136 → 190
 - **Eye rays**: 2 → 3 bonus eye stalk actions per turn
 
+## Spider
+
+- **Spider_Tiny** (base for `Familiar_Spider`): STR 6 → 2, DEX 8 → 14, CON 6 → 8, INT 8 → 1, WIS 4 → 10, CHA 4 → 2
+- **Spider_Tiny_Underdark**: STR 8 → 2
+- **Spider_Giant_Ranged**: STR 12 → 14, DEX 18 → 16, CON 11 → 12
+- **Spider_GiantWolf** (base for the `Companion_GiantSpider` line): STR 12 → 14, CON 13 → 12, INT 3 → 2, WIS 12 → 11
+- **Companion_GiantSpider_5**: DEX 18 → 16
+- **Companion_GiantSpider_11**: WIS 15 → 11
+- **Spider_Sword**: DEX 18 → 16, CON 13 → 12, INT 6 → 2, WIS 9 → 11, AC 13 → 11
+- **Spider_Phase**: DEX 15 → 16, HP 24 → 45
+- Removed **Poison Resistance** from `Spider_Phase` and **Poison Immunity** from `Spider_Phase_Queen` — the 2024 Monster Manual's phase spider no longer has it.
+
 ## Wolf
 
 Applies to `Wolf`, `Wolf_Dire`, `Wolf_Wildshape`, `Wolf_Dire_Wildshape` (and its `_4`/`_6`/`_8`/`_10`/`_12` tiers), `Companion_Wolf` (base/`_5`/`_7`/`_8`/`_11`), `CRE_Githyanki_Captain_Wolf`, `LOW_BasiliskGate_Companion_Wolf_11`, `LOW_CazadorPalace_Ritual_Werewolf`, `LOW_CazadorPalace_Ritual_Wolf_Dire`.
