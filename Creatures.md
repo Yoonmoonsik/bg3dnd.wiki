@@ -16,6 +16,11 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 
 - Added **Necrotic Resistance** and **Radiant Resistance**
 
+## Hyena
+
+- Added **Darkvision**.
+- `PLA_DyingHyena_Healthy`: removed **Alert** and its own WIS override, now inheriting the base's WIS 12.
+
 ## Spectator
 
 - **Speed** 12m → **9m** (40 ft → 30 ft).
