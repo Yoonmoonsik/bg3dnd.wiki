@@ -21,9 +21,16 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 - Removed **Brute** (bonus 1d8 melee damage) and **Darkvision**; added **Multiattack** (extra attack) — reflects the 2024 Monster Manual's revised Bugbear, which traded Brute/Darkvision for Multiattack.
 - Elite variant HP increased: `DEN_BugbearNinja`/`DEN_BugbearRaider`/`FOR_Bugbear_Demo` 27 → 33, `MOO_BugbearMerchant` 46 → 65.
 
-## Aberration
+## Spectator
 
-Entirely new creatures, not present in vanilla BG3.
+- **Speed** 12m → **9m** (40 ft → 30 ft; matches the Spectator's actual RAW hover speed).
+- **Unarmed/ranged attack ability** Strength → **Dexterity**.
+- Added explicit **Spellcasting Ability: Dexterity** (previously unset).
 
-- **Spectator** — a lesser beholder-kin guardian; floats, immune to Prone, 2 bonus eye-ray actions per turn.
-- **Spectator (Beholder)** — a stronger variant of the Spectator built to reflect the true Beholder's ability scores and HP; 3 bonus eye-ray actions per turn.
+## Spectator (Beholder)
+
+`Spectator_Strong` reworked to reflect the true Beholder's stat block, instead of just a bigger Spectator.
+
+- **STR** 14 → 16, **CON** 14 → 18, **INT** 13 → 17, **WIS** 14 → 15, **CHA** 11 → 17
+- **AC** 12 → 16, **HP** 136 → 190
+- **Eye rays**: 2 → 3 bonus eye stalk actions per turn
