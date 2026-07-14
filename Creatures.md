@@ -19,6 +19,13 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 
 - Added **Darkvision**.
 
+## Raven
+
+- **Raven** (base): CON 8 → 10, INT 2 → 5, WIS 12 → 13
+- **Raven_ShadowCursed**: DEX 10 → 14
+- **Raven_Dire**: INT 3 → 5
+- **Companion_Raven_7** / **Companion_Raven_11**: WIS 14 → 13
+
 ## Spectator
 
 - **Speed** 12m → **9m** (40 ft → 30 ft).
