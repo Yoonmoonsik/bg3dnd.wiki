@@ -25,29 +25,3 @@ A stronger variant using the Spectator's base, built to reflect the true Beholde
 | 16 (+3) | 14 (+2) | 18 (+4) | 17 (+3) | 15 (+2) | 17 (+3) | 16 | 190 | 12m |
 
 - Same traits as the Spectator, but with 3 bonus eye stalk actions per turn (`EyeStalkActionPoint:3`).
-
-## Cloaker
-
-### Cloaker
-
-A ray-like aberration that ambushes from the shadows.
-
-| STR | DEX | CON | INT | WIS | CHA | AC | HP | Speed |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 18 (+4) | 16 (+3) | 15 (+2) | 12 (+1) | 13 (+1) | 14 (+2) | 11 | 105 | 16m |
-
-- Large size, floats even while moving.
-- **Multiattack**, **Light Sensitivity**, **Darkvision** 18m.
-- **Skills**: Stealth +5.
-- Difficulty scaling: reduced HP on Easy, increased HP and a hardcore buff on Hard.
-
-### Cloaker Phantasm
-
-An illusory duplicate the Cloaker conjures to confuse attackers.
-
-| HP | Weight |
-| :--- | :--- |
-| 56 | 1 |
-
-- **Ethereal** and **Incorporeal Movement**: resistant to Bludgeoning, Slashing, and Piercing from nonmagical attacks; immune to Necrotic, Poison, and Psychic damage.
-- Immune to most debilitating conditions (Exhaustion, Paralyzed, Petrified, Prone, Restrained, Poisoned, Frightened, Net, etc.), reflecting its illusory nature.
