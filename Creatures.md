@@ -1,4 +1,4 @@
-Changes to monster stat blocks made by this mod, listed against vanilla BG3. Values not mentioned are unchanged from vanilla. This page tracks the ongoing RAW pass discussed in [Discussion #297](https://github.com/Yoonmoonsik/dnd55e/discussions/297).
+Changes to monster stat blocks made by this mod, listed against vanilla BG3. Values not mentioned are unchanged from vanilla.
 
 ## Bugbear
 
@@ -9,10 +9,7 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 
 ## Displacer Beast
 
-Restored from BG3's unused dev data (`SharedDev`), not present in the shipped vanilla game, replacing the Cloaker.
-
-- Added explicit **Spellcasting Ability: Strength** on both `DisplacerBeast` and `DisplacerBeast_Illusion` (not set in the cut source data).
-- `DisplacerBeast_Illusion` also gets **AC 13** (unset in the cut source data).
+New creature, not present in vanilla BG3, replacing the Cloaker.
 
 ## Spectator
 
