@@ -1,27 +1,29 @@
-New monster stat blocks added by this mod. These are a work in progress and values may change in future updates.
+Changes to monster stat blocks made by this mod, listed against vanilla BG3. Values not mentioned are unchanged from vanilla. This page tracks the ongoing RAW pass discussed in [Discussion #297](https://github.com/Yoonmoonsik/dnd55e/discussions/297).
+
+## Worg
+
+Applies to `Worg`, `Worg_Cruel`, `Worg_Lesser`, `Companion_Worg`, `DEN_Worg`.
+
+- **Speed** 12m → **15m** (40 ft → 50 ft, matching RAW).
+- Added **Worg Bite**: on a bite hit, the target's next attack roll against it gains Advantage until the start of the worg's next turn (RAW Worg trait, previously missing).
+
+## Wolf
+
+Applies to `Wolf`, `Wolf_Dire`, `Wolf_Wildshape`, `Wolf_Dire_Wildshape` (and its `_4`/`_6`/`_8`/`_10`/`_12` tiers), `Companion_Wolf` (base/`_5`/`_7`/`_8`/`_11`), `CRE_Githyanki_Captain_Wolf`, `LOW_BasiliskGate_Companion_Wolf_11`, `LOW_CazadorPalace_Ritual_Werewolf`, `LOW_CazadorPalace_Ritual_Wolf_Dire`.
+
+- Added **Wolf Bite**: on a bite hit, a Medium or smaller target is knocked Prone (RAW Wolf trait, previously missing — vanilla bite only dealt damage).
+- **Speed** explicitly set to 12m (40 ft, RAW) on most variants that previously had no override.
+
+## Bugbear
+
+Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo`.
+
+- Removed **Brute** (bonus 1d8 melee damage) and **Darkvision**; added **Multiattack** (extra attack) — reflects the 2024 Monster Manual's revised Bugbear, which traded Brute/Darkvision for Multiattack.
+- Elite variant HP increased: `DEN_BugbearNinja`/`DEN_BugbearRaider`/`FOR_Bugbear_Demo` 27 → 33, `MOO_BugbearMerchant` 46 → 65.
 
 ## Aberration
 
-### Spectator
+Entirely new creatures, not present in vanilla BG3.
 
-A lesser cousin of the beholder, bound to guard a single location.
-
-| STR | DEX | CON | INT | WIS | CHA | AC | HP | Speed |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 8 (-1) | 14 (+2) | 14 (+2) | 13 (+1) | 14 (+2) | 11 (+0) | 12 | 118 | 9m |
-
-- **Floating**: hovers rather than walks; immune to Prone and Crippled.
-- **Darkvision** 18m.
-- **Skills**: Perception +6, proficient in Athletics.
-- **Eye rays**: 2 bonus eye stalk actions per turn (`EyeStalkActionPoint:2`).
-- Damaging clouds (Poison, Cloudkill, Malice, Darkness, Fog, Stinking Cloud, etc.) influence its pathing.
-
-### Spectator (Beholder)
-
-A stronger variant using the Spectator's base, built to reflect the true Beholder's stat block.
-
-| STR | DEX | CON | INT | WIS | CHA | AC | HP | Speed |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 16 (+3) | 14 (+2) | 18 (+4) | 17 (+3) | 15 (+2) | 17 (+3) | 16 | 190 | 12m |
-
-- Same traits as the Spectator, but with 3 bonus eye stalk actions per turn (`EyeStalkActionPoint:3`).
+- **Spectator** — a lesser beholder-kin guardian; floats, immune to Prone, 2 bonus eye-ray actions per turn.
+- **Spectator (Beholder)** — a stronger variant of the Spectator built to reflect the true Beholder's ability scores and HP; 3 bonus eye-ray actions per turn.
