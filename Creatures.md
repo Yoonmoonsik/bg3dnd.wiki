@@ -4,7 +4,7 @@ Changes to monster stat blocks made by this mod, listed against vanilla BG3. Val
 
 Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo`.
 
-- Removed **Brute** and **Darkvision**; added **Multiattack** (extra attack) — reflects the 2024 Monster Manual's revised Bugbear, which traded Brute/Darkvision for Multiattack.
+- Removed **Brute** and **Darkvision**; added **Multiattack** (extra attack).
 - Elite variant HP increased: `DEN_BugbearNinja`/`DEN_BugbearRaider`/`FOR_Bugbear_Demo` 27 → 33, `MOO_BugbearMerchant` 46 → 65.
 
 ## Displacer Beast
@@ -48,7 +48,7 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 - **Companion_GiantSpider_11**: WIS 15 → 11
 - **Spider_Sword**: DEX 18 → 16, CON 13 → 12, INT 6 → 2, WIS 9 → 11, AC 13 → 11
 - **Spider_Phase**: DEX 15 → 16, HP 24 → 45
-- Removed **Poison Resistance** from `Spider_Phase` and **Poison Immunity** from `Spider_Phase_Queen` — the 2024 Monster Manual's phase spider no longer has it.
+- Removed **Poison Resistance** from `Spider_Phase` and **Poison Immunity** from `Spider_Phase_Queen`.
 
 ## Wolf
 
