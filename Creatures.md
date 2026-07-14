@@ -9,7 +9,6 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 
 ## Displacer Beast
 
-- **Spellcasting Ability** on both `DisplacerBeast` and `DisplacerBeast_Illusion` explicitly set to **Strength**.
 - `DisplacerBeast_Illusion`: **AC** 18 → **13**.
 
 ## Giant Eagle
@@ -19,13 +18,10 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 ## Hyena
 
 - Added **Darkvision**.
-- `PLA_DyingHyena_Healthy`: removed **Alert** and its own WIS override, now inheriting the base's WIS 12.
 
 ## Spectator
 
 - **Speed** 12m → **9m** (40 ft → 30 ft).
-- **Unarmed/ranged attack ability** Strength → **Dexterity**.
-- **Spellcasting Ability** set to **Dexterity**.
 
 ## Spectator (Beholder)
 
