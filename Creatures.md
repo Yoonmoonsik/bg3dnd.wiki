@@ -14,8 +14,7 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 
 ## Giant Eagle
 
-- Added **Necrotic Resistance** and **Radiant Resistance** (Resistant).
-- `GiantEagle_2` (summon-only tier): removed its own Speed override, now inheriting the base's 12m instead of 9m.
+- Added **Necrotic Resistance** and **Radiant Resistance**
 
 ## Spectator
 
