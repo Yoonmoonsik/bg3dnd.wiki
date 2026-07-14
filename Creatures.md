@@ -7,6 +7,13 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 - Removed **Brute** (bonus 1d8 melee damage) and **Darkvision**; added **Multiattack** (extra attack) — reflects the 2024 Monster Manual's revised Bugbear, which traded Brute/Darkvision for Multiattack.
 - Elite variant HP increased: `DEN_BugbearNinja`/`DEN_BugbearRaider`/`FOR_Bugbear_Demo` 27 → 33, `MOO_BugbearMerchant` 46 → 65.
 
+## Displacer Beast
+
+Restored from BG3's unused dev data (`SharedDev`), not present in the shipped vanilla game, replacing the Cloaker.
+
+- Added explicit **Spellcasting Ability: Strength** on both `DisplacerBeast` and `DisplacerBeast_Illusion` (not set in the cut source data).
+- `DisplacerBeast_Illusion` also gets **AC 13** (unset in the cut source data).
+
 ## Spectator
 
 - **Speed** 12m → **9m** (40 ft → 30 ft; matches the Spectator's actual RAW hover speed).
