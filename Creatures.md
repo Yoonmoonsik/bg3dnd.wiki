@@ -12,6 +12,11 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 - **Spellcasting Ability** on both `DisplacerBeast` and `DisplacerBeast_Illusion` explicitly set to **Strength**.
 - `DisplacerBeast_Illusion`: **AC** 18 → **13**.
 
+## Giant Eagle
+
+- Added **Necrotic Resistance** and **Radiant Resistance** (Resistant).
+- `GiantEagle_2` (summon-only tier): removed its own Speed override, now inheriting the base's 12m instead of 9m.
+
 ## Spectator
 
 - **Speed** 12m → **9m** (40 ft → 30 ft).
