@@ -4,19 +4,19 @@ Changes to monster stat blocks made by this mod, listed against vanilla BG3. Val
 
 Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo`.
 
-- Removed **Brute** (bonus 1d8 melee damage) and **Darkvision**; added **Multiattack** (extra attack) — reflects the 2024 Monster Manual's revised Bugbear, which traded Brute/Darkvision for Multiattack.
+- Removed **Brute** and **Darkvision**; added **Multiattack** (extra attack) — reflects the 2024 Monster Manual's revised Bugbear, which traded Brute/Darkvision for Multiattack.
 - Elite variant HP increased: `DEN_BugbearNinja`/`DEN_BugbearRaider`/`FOR_Bugbear_Demo` 27 → 33, `MOO_BugbearMerchant` 46 → 65.
 
 ## Displacer Beast
 
-- **Spellcasting Ability** on both `DisplacerBeast` and `DisplacerBeast_Illusion` explicitly set to **Strength** (overriding the inherited value).
-- `DisplacerBeast_Illusion`: **AC** 18 → **13** (inherited from `GuardianOfFaith`).
+- **Spellcasting Ability** on both `DisplacerBeast` and `DisplacerBeast_Illusion` explicitly set to **Strength**.
+- `DisplacerBeast_Illusion`: **AC** 18 → **13**.
 
 ## Spectator
 
-- **Speed** 12m → **9m** (40 ft → 30 ft; matches the Spectator's actual RAW hover speed).
+- **Speed** 12m → **9m** (40 ft → 30 ft).
 - **Unarmed/ranged attack ability** Strength → **Dexterity**.
-- Added explicit **Spellcasting Ability: Dexterity** (previously unset).
+- **Spellcasting Ability** set to **Dexterity**.
 
 ## Spectator (Beholder)
 
@@ -30,12 +30,12 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 
 Applies to `Wolf`, `Wolf_Dire`, `Wolf_Wildshape`, `Wolf_Dire_Wildshape` (and its `_4`/`_6`/`_8`/`_10`/`_12` tiers), `Companion_Wolf` (base/`_5`/`_7`/`_8`/`_11`), `CRE_Githyanki_Captain_Wolf`, `LOW_BasiliskGate_Companion_Wolf_11`, `LOW_CazadorPalace_Ritual_Werewolf`, `LOW_CazadorPalace_Ritual_Wolf_Dire`.
 
-- Added **Wolf Bite**: on a bite hit, a Medium or smaller target is knocked Prone (RAW Wolf trait, previously missing — vanilla bite only dealt damage).
-- **Speed** explicitly set to 12m (40 ft, RAW) on most variants that previously had no override.
+- Added **Wolf Bite**: on a bite hit, a Medium or smaller target is knocked Prone.
+- **Speed** explicitly set to 12m (40 ft) on most variants.
 
 ## Worg
 
 Applies to `Worg`, `Worg_Cruel`, `Worg_Lesser`, `Companion_Worg`, `DEN_Worg`.
 
-- **Speed** 12m → **15m** (40 ft → 50 ft, matching RAW).
-- Added **Worg Bite**: on a bite hit, the target's next attack roll against it gains Advantage until the start of the worg's next turn (RAW Worg trait, previously missing).
+- **Speed** 12m → **15m** (40 ft → 50 ft).
+- Added **Worg Bite**: on a bite hit, the target's next attack roll against it gains Advantage until the start of the worg's next turn.
