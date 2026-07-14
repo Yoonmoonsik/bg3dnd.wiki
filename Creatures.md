@@ -9,7 +9,8 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 
 ## Displacer Beast
 
-New creature, not present in vanilla BG3, replacing the Cloaker.
+- Added explicit **Spellcasting Ability: Strength** on both `DisplacerBeast` and `DisplacerBeast_Illusion` (previously unset).
+- `DisplacerBeast_Illusion`: **AC** unset → **13**.
 
 ## Spectator
 
