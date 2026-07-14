@@ -2,7 +2,7 @@
 
 The Fiend Patron is a **Warlock subclass** built around fire spells and survivability — it converts nearby kills into Temporary HP.
 
-This subclass centers on **Dark One's Blessing** — a passive that grants Temporary HP whenever an enemy dies near you — alongside **Dark One's Own Luck** (a guaranteed bonus added to a critical roll once per rest) and **Fiendish Resilience** (adaptive damage resistance). These features make the Fiend Patron well-suited for sustained combat in melee range.
+This subclass centers on **Dark One's Blessing** — a passive that grants Temporary HP whenever an enemy dies near you — alongside **Dark One's Own Luck** (a guaranteed bonus added to an ability check or saving throw, usable a number of times equal to your Charisma modifier) and **Fiendish Resilience** (adaptive damage resistance). These features make the Fiend Patron well-suited for sustained combat in melee range.
 
 ## Class Features
 
@@ -46,9 +46,9 @@ Temporary HP: Charisma modifier + Warlock level
 
 ### Dark One's Own Luck
 
-Once per rest, when you make an ability check or saving throw, you can add **1d10** to the roll **after seeing the initial result**.
+When you make an ability check or a saving throw, you can add **1d10** to the roll **after seeing the initial result but before its effects occur**. You can use this feature a number of times equal to your **Charisma modifier** (minimum of once), but no more than once per roll. You regain all expended uses when you finish a **Long Rest**.
 
-> *Dark One's Own Luck is a guaranteed safety net — declared after the dice lands, so you only use it when you know it's needed. A failed Concentration save becomes a success. A narrow miss on a Death saving throw becomes a stabilization. One use per rest means it has to count.*
+> *Dark One's Own Luck is a guaranteed safety net — declared after the dice lands, so you only use it when you know it's needed. A failed Concentration save becomes a success. A narrow miss on a Death saving throw becomes a stabilization. With uses scaling off Charisma, a high-Charisma Fiend Patron can lean on it multiple times per Long Rest instead of hoarding a single use.*
 
 ## Level 10 Features
 
@@ -66,6 +66,6 @@ The Fiend Patron is a **sustain-through-combat Warlock** that grows tankier the 
 1. **Position aggressively** — Dark One's Blessing only triggers within 10 feet of enemy deaths; staying at range means missing the buff
 2. **Eldritch Blast + Agonizing Blast/Repelling Blast** — your primary damage tool, same as any Warlock
 3. **Dark One's Blessing** — passive Temporary HP accumulation as enemies fall around you
-4. **Dark One's Own Luck** at Level 6 — save it for the roll that actually matters
+4. **Dark One's Own Luck** at Level 6 — spend your Charisma-modifier's worth of uses on the rolls that actually matter each Long Rest
 5. **Fiendish Resilience** at Level 10 — predict the encounter's primary damage type and resist it for the whole rest period
 
