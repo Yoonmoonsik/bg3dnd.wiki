@@ -9,8 +9,8 @@ Applies to `Bugbear`, `DEN_BugbearNinja`, `DEN_BugbearRaider`, `FOR_Bugbear_Demo
 
 ## Displacer Beast
 
-- Added explicit **Spellcasting Ability: Strength** on both `DisplacerBeast` and `DisplacerBeast_Illusion` (previously unset).
-- `DisplacerBeast_Illusion`: **AC** unset → **13**.
+- **Spellcasting Ability** on both `DisplacerBeast` and `DisplacerBeast_Illusion` explicitly set to **Strength** (overriding the inherited value).
+- `DisplacerBeast_Illusion`: **AC** 18 → **13** (inherited from `GuardianOfFaith`).
 
 ## Spectator
 
