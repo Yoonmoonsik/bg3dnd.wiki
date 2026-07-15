@@ -30,9 +30,7 @@ Monster stat block changes made by this mod, listed against vanilla BG3. Ability
 
 ## Spectator
 
-## Spectator (Beholder)
-
-Reworked to reflect the true Beholder's stat block, instead of just a bigger Spectator.
+Includes a notably stronger variant, reworked to reflect the true Beholder's stat block.
 
 - **Eye rays**: 2 → 3 bonus eye stalk actions per turn
 
