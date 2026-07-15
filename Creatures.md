@@ -6,6 +6,14 @@ Monster stat block changes made by this mod, listed against vanilla BG3. Ability
 - Common Bugbears: removed **Brute**; added **Multiattack** (extra attack).
 - Elite Bugbears (named variants like the merchant, the cultist, and the butcher): added **Multiattack**.
 
+## Displacer Beast
+
+- AC adjusted.
+
+## Drider
+
+- Ability scores and AC adjusted.
+
 ## Giant Eagle
 
 - Added **Necrotic Resistance** and **Radiant Resistance**
@@ -17,6 +25,14 @@ Monster stat block changes made by this mod, listed against vanilla BG3. Ability
 ## Hyena
 
 - Added **Darkvision**.
+
+## Raven
+
+- Ability scores adjusted.
+
+## Spectator
+
+- Speed adjusted.
 
 ## Spectator (Beholder)
 
