@@ -14,6 +14,10 @@ Monster stat block changes made by this mod, listed against vanilla BG3. Ability
 
 - Ability scores and AC adjusted.
 
+## Ettercap
+
+- Added **Multiattack**.
+
 ## Giant Eagle
 
 - Added **Necrotic Resistance** and **Radiant Resistance**
