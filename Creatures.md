@@ -26,6 +26,12 @@ Monster stat block changes made by this mod, listed against vanilla BG3. Ability
 
 - Creature type changed from **Humanoid** to **Fey**.
 
+## Harpy
+
+## Hobgoblin
+
+- Creature type changed from **Humanoid** to **Fey**.
+
 ## Hyena
 
 - Added **Darkvision**.
