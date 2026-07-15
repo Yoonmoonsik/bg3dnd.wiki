@@ -32,6 +32,10 @@ Monster stat block changes made by this mod, listed against vanilla BG3. Ability
 
 - Creature type changed from **Humanoid** to **Fey**.
 
+## Hook Horror
+
+- Added **Multiattack**.
+
 ## Hyena
 
 - Added **Darkvision**.
