@@ -8,6 +8,10 @@ Changes to monster stat blocks made by this mod, listed against vanilla BG3. Val
 
 - Added **Necrotic Resistance** and **Radiant Resistance**
 
+## Gnoll
+
+- Creature type changed from **Humanoid** to **Fiend**.
+
 ## Hyena
 
 - Added **Darkvision**.
