@@ -44,6 +44,10 @@ Monster stat block changes made by this mod, listed against vanilla BG3. Ability
 
 - Creature type changed from **Humanoid** to **Dragon**.
 
+## Kuo-Toa
+
+- Creature type changed from **Humanoid** to **Aberration**.
+
 ## Raven
 
 ## Spectator
