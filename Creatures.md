@@ -2,7 +2,9 @@ Monster stat block changes made by this mod, listed against vanilla BG3. Ability
 
 ## Bugbear
 
-- Removed **Brute** and **Darkvision**; added **Multiattack** (extra attack).
+- Creature type changed from **Humanoid** to **Fey**.
+- Common Bugbears: removed **Brute**; added **Multiattack** (extra attack). Darkvision is unchanged.
+- Elite Bugbears (named variants like the merchant, the cultist, and the butcher): keep **Brute** and gain **Multiattack** on top of it.
 
 ## Giant Eagle
 
