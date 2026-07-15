@@ -1,5 +1,7 @@
 Monster stat block changes made by this mod, listed against vanilla BG3. Ability scores, Speed, HP, and AC are adjusted to match the Monster Manual and aren't listed individually here — only other mechanical changes (passives, resistances, creature type, etc.) are noted below.
 
+Creatures whose only change is a Monster Manual stat adjustment (no other changes): Displacer Beast, Drider, Raven, Spectator.
+
 ## Bugbear
 
 - Creature type changed from **Humanoid** to **Fey**.
