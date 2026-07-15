@@ -1,4 +1,4 @@
-Changes to monster stat blocks made by this mod, listed against vanilla BG3. Values not mentioned are unchanged from vanilla. Ability scores, Speed, HP, and AC are adjusted to match the values specified in the Monster Manual; only other changes are listed below.
+Monster stat block changes made by this mod, listed against vanilla BG3. Ability scores, Speed, HP, and AC are adjusted to match the Monster Manual and aren't listed individually here — only other mechanical changes (passives, resistances, creature type, etc.) are noted below.
 
 ## Bugbear
 
