@@ -40,6 +40,10 @@ Monster stat block changes made by this mod, listed against vanilla BG3. Ability
 
 - Added **Darkvision**.
 
+## Kobold
+
+- Creature type changed from **Humanoid** to **Dragon**.
+
 ## Raven
 
 ## Spectator
