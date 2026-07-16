@@ -41,7 +41,7 @@
 | :--- | :--- |
 | **Translation** | |
 | [incolhermex-droid](https://github.com/incolhermex-droid) | Spanish / Latin Spanish |
-| [Eolaloe](https://www.nexusmods.com/profile/Eolaloe) | Korean / Japanese |
+| [Eolaloe](https://www.nexusmods.com/profile/Eolaloe) | Japanese |
 | CyberBoloss | French |
 | [ShadowAhJin](https://mod.io/u/shadowahjin) | Brazilian Portuguese |
 | Alessandro | Italian |
