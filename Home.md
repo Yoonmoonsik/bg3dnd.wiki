@@ -42,8 +42,9 @@
 | **Translation** | |
 | [incolhermex-droid](https://github.com/incolhermex-droid) | Spanish / Latin Spanish |
 | [Eolaloe](https://www.nexusmods.com/profile/Eolaloe) | Japanese |
-| CyberBoloss | French |
-| [ShadowAhJin](https://mod.io/u/shadowahjin) | Brazilian Portuguese |
+| [CyberBoloss](https://github.com/mcz-xiocku) | French |
+| [ShadowAhJin](https://mod.io/u/shadowahjin) ([CaioShin93](https://github.com/CaioShin93)) | Brazilian Portuguese |
 | Alessandro | Italian |
+| [ANizamutdinov](https://github.com/ANizamutdinov) | Russian |
 | **Assets** | |
 | [skirbie](https://mod.io/g/baldursgate3/u/skirbie) | [Viper Carbine Steampunk Rifle Gun](https://mod.io/g/baldursgate3/m/viper-carbine-steampunk-rifle-gun), [Hand Cannon Gunslinger Weapon](https://mod.io/g/baldursgate3/m/hand-cannon-gunslinger-weapon) |
