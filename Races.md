@@ -148,19 +148,19 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Darkvision** — See in darkness up to 60 ft
 - **Thaumaturgy** — Minor magical effects cantrip
 
-### Asmodeus
+### Abyssal (Formerly Asmodeus)
 - **Poison Resistance**
 - Level 1: Poison Spray
 - Level 3: Ray of Sickness
 - Level 5: Hold Person
 
-### Mephistopheles
+### Chthonic (Formerly Mephistopheles)
 - **Necrotic Resistance**
 - Level 1: Chill Touch
 - Level 3: False Life
 - Level 5: Ray of Enfeeblement
 
-### Zariel
+### Infernal (Formerly Zariel)
 - **Fire Resistance**
 - Level 1: Fire Bolt
 - Level 3: Hellish Rebuke
