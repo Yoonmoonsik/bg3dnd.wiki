@@ -96,7 +96,7 @@ Your speed increases progressively as you level:
 
 ### Ki-Empowered Strikes
 
-Gained at Level 6. Your unarmed strikes count as magical for the purpose of overcoming resistance. Specifically: your barehanded, unarmored strikes **ignore Bludgeoning resistance**. Like other Monk unarmored features, this requires not wearing armor or a shield.
+Gained at Level 6. A toggled passive, on by default and added to your hotbar. While active, your unarmed strikes deal **Force damage** instead of their normal damage type, letting them bypass resistance and immunity to nonmagical damage. Toggle it off if you'd rather keep dealing your Martial Arts die's normal (Bludgeoning) damage type.
 
 ## Playstyle Notes
 

@@ -14,7 +14,7 @@ At Level 3, you gain Elemental Attunement, which grants several hotbar toggles a
 
 > *Nothing is locked in — swap elements mid-fight to answer whatever resistance the enemy in front of you happens to have.*
 
-This synergizes with Ki-Empowered Strikes (which ignores Bludgeoning resistance) — between the two, your unarmed strikes can bypass multiple resistance categories depending on which element you have active.
+Ki-Empowered Strikes (gained at Level 6) shares a toggle group with these element toggles: it's on by default, converting your unarmed strikes to Force damage, but switching on an element toggle automatically switches it off (and vice versa), so only one damage-type override is ever active at once.
 
 ## Level 6: Elemental Burst
 

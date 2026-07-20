@@ -18,7 +18,7 @@ As a Bonus Action while a Longbow or Shortbow is equipped in your ranged slot, y
 
 ## Level 6: Magic Kensei Weapons
 
-Your Slashing and Piercing attacks ignore resistance to those damage types. This applies to any attack, not just a specific weapon — it's the Kensei's counterpart to Ki-Empowered Strikes (which does the same for unarmed Bludgeoning).
+Your Slashing and Piercing attacks ignore resistance to those damage types. This applies to any attack, not just a specific weapon — it's the Kensei's counterpart to Ki-Empowered Strikes (which lets unarmed strikes deal Force damage instead of Bludgeoning to bypass resistance).
 
 ## Level 6: Deft Strike
 
