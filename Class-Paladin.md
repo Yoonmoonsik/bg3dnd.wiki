@@ -3,6 +3,7 @@
 Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 
 - [Oath of the Ancients](Subclass-Paladin-Oath-of-the-Ancients) — Nature's Wrath, Aura of Warding
+- [Oath of Conquest](Subclass-Paladin-Oath-of-Conquest) — Conquering Presence, Guided Strike, Aura of Conquest
 - [Oath of the Crown](Subclass-Paladin-Oath-of-the-Crown) — Champion Challenge, Turn the Tide
 - [Oath of Devotion](Subclass-Paladin-Oath-of-Devotion) — Sacred Weapon, Aura of Devotion
 - [Oath of Glory](Subclass-Paladin-Oath-of-Glory) — Inspiring Glory, Peerless Athlete, Aura of Alacrity
@@ -102,6 +103,7 @@ Paladin's Smite removes the old nova-burst incentive. You have Divine Smite alwa
 Channel Oath at Level 3 (Short Rest recovery) and the subclass oath features define the Paladin's tactical identity:
 - **Devotion** — Sacred Weapon consecrates your hits with radiant damage and Charisma-to-attacks
 - **Ancients** — Nature's Wrath ensnares enemies; Aura of Warding provides spell damage resistance to the party
+- **Conquest** — Conquering Presence frightens a crowd; Aura of Conquest stacks Disadvantage and psychic damage on frightened enemies who linger nearby
 - **Vengeance** — Vow of Enmity grants Advantage against a single target; Relentless Avenger punishes Opportunity Attack hits with speed-zeroing and increased movement
 - **Glory** — Peerless Athlete + Aura of Alacrity; the fastest, most mobile Paladin
 - **Noble Genies** — four elemental smite options tied to genie types; Cha-based AC and all-element resistance aura
