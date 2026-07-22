@@ -2,6 +2,7 @@
 
 Your Subclass is chosen at **Level 3** and defines how your Bardic Inspiration works and what secondary role you fill.
 
+- [College of Choreography](Subclass-Bard-College-of-Choreography) — Fast Movement, Inspirational Dance, Entrancing Movement
 - [College of Dance](Subclass-Bard-College-of-Dance) — Dazzling Footwork, Extra Attack, Inspiring Movement, Tandem Footwork
 - [College of Glamour](Subclass-Bard-College-of-Glamour) — Beguiling Magic, Mantle of Inspiration, Mantle of Majesty
 - [College of Lore](Subclass-Bard-College-of-Lore) — Cutting Words, Bonus Proficiencies, Magical Discoveries
@@ -94,6 +95,7 @@ The Bard's core resource is Bardic Inspiration — a die that compounds in value
 Magical Secrets at Level 10 is the Bard's strongest long-term tool. By opening the prepared spell list to Cleric, Druid, and Wizard spells, you can fill any gap in your build — healing, utility, damage types, or concentration tools — without multiclassing.
 
 College selection defines the secondary identity:
+- **Choreography** — support Bard who turns Bardic Inspiration into Temp HP and free Reactions, then punishes attackers who hit you on a Dodge or Opportunity Attack
 - **Dance** — unarmored caster who hits with Bardic die rolls and moves allies for free
 - **Glamour** — enchantment and illusion specialist with a Temp HP distribution engine
 - **Lore** — the knowledge Bard; Cutting Words as Reaction debuff, Magical Discoveries brings Secrets early
