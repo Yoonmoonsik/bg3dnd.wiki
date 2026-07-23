@@ -16,7 +16,7 @@ All races have been reworked with updated traits and spell progression by level.
 - **Shape-Shifter** — As an action, shape-shift to change your appearance; gain Advantage on Charisma checks while shape-shifted. Use an action again to revert to your true form.
 
 ## <img src="icons/race/Dhampir.png" width="32" valign="middle"> Dhampir
-*Selectable as a Human subrace*
+*Selectable as a Human, Elf, Tiefling, Dwarf, Halfling, or Gnome subrace*
 
 - **Darkvision** — See in darkness up to 60 ft
 - **Speed** — 35 ft base movement
