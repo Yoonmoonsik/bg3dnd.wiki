@@ -36,7 +36,7 @@ If you make an attack roll with your Psychic Blade and miss the target, you can 
 **Psychic Blades**
 Unlike tabletop 5e's independently-manifested spectral blade, this mod implements Psychic Blades by enchanting a Dagger, Shortsword, or Scimitar you already have equipped: the weapon becomes un-disarmable, gains the Thrown property (so you can throw it at range), returns to your hand after being thrown, and its damage type is overridden to Psychic. Damage is your equipped weapon's own damage die (e.g. a Dagger's 1d4), not a fixed 1d6 — you need an eligible weapon equipped for this feature to do anything.
 
-If your off-hand weapon is also a Dagger, Shortsword, or Scimitar, it receives the same treatment, letting you make a second thrown Psychic attack as a Bonus Action via dual-wielding.
+If your off-hand weapon is also a Dagger, Shortsword, or Scimitar, it receives the same treatment.
 
 ### Level 9
 
