@@ -2,7 +2,7 @@
 
 ## What Is the Soulknife?
 
-The Soulknife is a **Rogue subclass** built around Psionic Energy Dice — a resource that fuels skill checks, attack rerolls, and Psychic Blade attacks. Psionic Power at Level 3 establishes the Psionic Energy Die pool (four d6, scaling to eight d10 at Level 11) and restores one die per Short Rest. Psi-Bolstered Knack is a toggle that automatically spends a die to add to every ability/skill check while active, regardless of whether the check would have succeeded anyway. Homing Strikes lets you spend a die on a missed Psychic Blade attack to add that roll to the attack. Psychic Blades enchants an equipped Dagger, Shortsword, or Scimitar into a returning, un-disarmable, Psychic-damage thrown weapon rather than summoning an independent spectral blade. Soul Blades at Level 9 adds Psychic Teleportation (teleport via thrown blade) and Psychic Veil (1-hour Invisibility).
+The Soulknife is a **Rogue subclass** built around Psionic Energy Dice — a resource that fuels skill checks, attack rerolls, and Psychic Blade attacks. Psionic Power at Level 3 establishes the Psionic Energy Die pool (four d6, scaling to eight d10 at Level 11) and restores one die per Short Rest. Psi-Bolstered Knack is a toggle that automatically spends a die to add to every ability/skill check while active, regardless of whether the check would have succeeded anyway. Homing Strikes lets you spend a die on a missed Psychic Blade attack to add that roll to the attack. Psychic Blades enchants an equipped Dagger, Shortsword, or Scimitar into a returning, un-disarmable, Psychic-damage thrown weapon rather than summoning an independent spectral blade, and also grants a separate Bonus Action thrown-blade attack (1d4 + Dexterity modifier Psychic, applies Vex) that needs no weapon equipped at all. Soul Blades at Level 9 adds Psychic Teleportation (teleport via thrown blade) and Psychic Veil (1-hour Invisibility).
 
 ## Class Features
 
@@ -38,6 +38,8 @@ Unlike tabletop 5e's independently-manifested spectral blade, this mod implement
 
 If your off-hand weapon is also a Dagger, Shortsword, or Scimitar, it receives the same treatment.
 
+As a Bonus Action, you can also throw a manifested Psychic Blade directly at a creature within about 60 feet, dealing a fixed 1d4 + Dexterity modifier Psychic damage and applying the Vex weapon mastery property on a hit (Advantage on your next attack roll against that target before the end of your next turn). Unlike the weapon-enchant version above, this attack doesn't require a Dagger, Shortsword, or Scimitar to be equipped, and it isn't gated behind having already attacked with a Psychic Blade this turn — it's simply available whenever you have a Bonus Action to spend.
+
 ### Level 9
 
 **Soul Blades: Psychic Teleportation**
@@ -48,7 +50,7 @@ As a Magic action, you gain the Invisible condition for 1 hour. This invisibilit
 
 ## Playstyle Notes
 
-The Soulknife is the **psionic Rogue** subclass, but in this mod it isn't weapon-independent: Psychic Blades needs a Dagger, Shortsword, or Scimitar equipped to enchant, unlike tabletop 5e where the blades are conjured from nothing. Once enchanted, the weapon can't be disarmed and returns after being thrown, so a Soulknife who starts a fight properly equipped is hard to strip of their damage — but a Soulknife with no eligible weapon at all has nothing to enchant.
+The Soulknife is the **psionic Rogue** subclass, but in this mod it isn't fully weapon-independent: the main Psychic Blades effect needs a Dagger, Shortsword, or Scimitar equipped to enchant, unlike tabletop 5e where the blades are conjured from nothing. Once enchanted, the weapon can't be disarmed and returns after being thrown, so a Soulknife who starts a fight properly equipped is hard to strip of their damage. The separate Bonus Action thrown-blade attack covers the gap for a Soulknife caught with no eligible weapon — it's weaker (fixed 1d4 instead of a possibly-larger weapon die) but always available.
 
 Psionic Energy Dice are a flexible resource, but Psi-Bolstered Knack spends them less efficiently than tabletop's version: since it's a toggle that taxes every check while active (not a reactive "only when it saves you" ability), it's best switched on only before a specific high-stakes check rather than left running. Homing Strikes prevents wasted turns: miss a Psychic Blade → spend a die → potentially convert the miss to a hit with Sneak Attack.
 
