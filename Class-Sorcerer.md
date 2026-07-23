@@ -6,6 +6,7 @@ Your Subclass is chosen at **Level 3** and defines the magical heritage that sha
 - [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery) — Clockwork Spells, Restore Balance, Bastion of Law
 - [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery) — Draconic Resilience, Elemental Affinity, Dragon Wings
 - [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery) — Create Ice, Frozen Body, Cold-Hearted
+- [Heroic Sorcery](Subclass-Sorcerer-Heroic-Sorcery) — Heroic Spells, Martial Sorcery, War Magic
 - [Shadow Magic](Subclass-Sorcerer-Shadow-Magic) — Shadow Spells, Power of Shadow, Beasts of Ill Omen
 - [Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery) — Spellfire Burst, Spellfire Spells, Absorb Spells
 - [Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery) — Tempestuous Magic, Heart of the Storm, Storm's Fury
@@ -96,3 +97,4 @@ Subclass defines the secondary identity:
 - **Spellfire** — Metamagic-triggered damage bonus; regain Sorcery Points from Counterspell
 - **Frost** — Cold-identity subclass; Cold damage bonus + Resistance + icy terrain control
 - **Storm** — Lightning/Thunder identity with mobility and reactive damage
+- **Heroic** — Martial-caster; Martial weapon/Medium Armor training, Charisma-based weapon attacks, War Magic cantrip-plus-attack combo
