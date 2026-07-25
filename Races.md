@@ -42,8 +42,10 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - Level 5: Invisibility (self only, once per Long Rest)
 
 ### Gold Dwarf
+- **Dwarven Toughness** — Max HP increases by 1, plus 1 more each time you level up
 
 ### Silver Dwarf
+- **Dwarven Armour Training** — Armour Proficiency with Light and Medium Armour
 
 ## Elf
 - **Darkvision** — See in darkness up to 60 ft
