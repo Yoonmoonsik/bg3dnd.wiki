@@ -17,9 +17,8 @@ The Oath of the Crown is a **defensive Paladin subclass**. Champion Challenge at
 The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Command, Compelled Duel  
-*Level 5:* Warding Bond, Zone of Truth  
-*Level 7:* Aura of Life, Control Water  
-*Level 9:* Banishment, Geas
+*Level 5:* Warding Bond, Spiritual Weapon  
+*Level 7:* Spirit Guardians, Crusader's Mantle  
 
 **Champion Challenge**
 As a Bonus Action, you can expend one use of your Channel Oath to force creatures to contend with you. Each creature of your choice that you can see within 30 feet of you must make a Wisdom saving throw. On a failed save, a creature can't willingly move to a space that is more than 30 feet away from you. This effect ends on the creature if you are incapacitated or die, or if the creature is more than 30 feet away from you.
