@@ -269,7 +269,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 5
 
-*22 spells total, 22 with a scroll*
+*23 spells total, 23 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -292,6 +292,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_PlanarBinding.png) | Planar Binding | Abjuration | Bard, Cleric, Druid, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_PlanarBinding.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_Seeming.png) | Seeming | Illusion | Bard, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Seeming.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_SteelWindStrike.png) | Steel Wind Strike | Conjuration | Wizard | Vanish and make melee spell attacks (6d10 Force each) against up to 5 creatures; teleport to one of the targets | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SteelWindStrike.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Conjuration_PlanarAlly.png) | Summon Celestial | Conjuration | Cleric | Conjure a Celestial Spirit ally that can bolster allies with Temporary HP or heal them | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SummonCelestial.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_SynapticStatic.png) | Synaptic Static | Enchantment | Bard, Sorcerer, Warlock, Wizard | Intelligence save; 8d6 Psychic damage in a 6m sphere; applies Synaptic Static on a failed save | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SynapticStatic.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_Telekinesis.png) | Telekinesis | Transmutation | Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Telekinesis.png) |
 | ![icon](icons/action/4_Readme_48/Spell_WallOfStone.png) | Wall of Stone | Evocation | Druid, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_WallOfStone.png) |

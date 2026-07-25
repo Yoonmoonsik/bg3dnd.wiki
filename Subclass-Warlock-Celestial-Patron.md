@@ -36,9 +36,9 @@ Your Patron grants an expanding spell list that is **always prepared** and doesn
 | 3 | Light, Sacred Flame, Cure Wounds, Guiding Bolt, Aid, Lesser Restoration |
 | 5 | Daylight, Revivify |
 | 7 | Guardian of Faith, Wall of Fire |
-| 9 | Greater Restoration |
+| 9 | Greater Restoration, Summon Celestial |
 
-> **7 spells total** — a healing and radiant toolkit that no other Warlock Patron provides. **Revivify** at Level 5 is always prepared. **Greater Restoration** at Level 9 clears the most severe conditions in the game.
+> **8 spells total** — a healing and radiant toolkit that no other Warlock Patron provides. **Revivify** at Level 5 is always prepared. **Greater Restoration** and **Summon Celestial** at Level 9 add a condition-cleanse and a Celestial Spirit ally to the toolkit.
 
 ### Healing Light
 
