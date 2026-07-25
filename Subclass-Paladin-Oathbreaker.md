@@ -18,8 +18,7 @@ The following spells are always prepared and don't count against your prepared s
 
 *Level 3:* Hellish Rebuke, Inflict Wounds  
 *Level 5:* Crown of Madness, Darkness  
-*Level 7:* Animate Dead, Bestow Curse  
-*Level 9:* Blight, Confusion
+*Level 9:* Animate Dead, Bestow Curse  
 
 **Control Undead**
 As an Action, you can expend one use of your Channel Oath to target one undead creature you can see within 30 feet of you. The target must make a Wisdom saving throw. On a failed save, the target must obey your commands for the next 24 hours, or until you use this Channel Oath again. An undead whose challenge rating is equal to or greater than your Paladin level is immune to this effect.
