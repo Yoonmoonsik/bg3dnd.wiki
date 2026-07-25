@@ -1,4 +1,4 @@
-**65 new spells and 29 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**64 new spells and 29 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -36,7 +36,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_Transmutation_Shillelagh.png) | Shillelagh | Transmutation | Druid |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Shillelagh.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_ShockingGrasp.png) | Shocking Grasp | Evocation | Sorcerer, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ShockingGrasp.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_SorcerousBurst.png) | Sorcerous Burst | Evocation | Sorcerer | Ranged spell attack; choose from 7 damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SorcerousBurst.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Necromancy_SpareTheDying.png) | Spare the Dying | Necromancy | Cleric, Druid, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SpareTheDying.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Necromancy_SpareTheDying.png) | Spare the Dying | Necromancy | Cleric, Druid, Artificer | Heals a creature at 0 Hit Points for an amount that scales with level, instead of just stabilizing it | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SpareTheDying.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_StarryWisp.png) | Starry Wisp | Evocation | Bard, Druid | Ranged spell attack; Radiant damage; target emits Dim Light and loses Invisible benefits until end of your next turn | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_StarryWisp.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_SwordBurst.png) | Sword Burst | Conjuration | Sorcerer, Warlock, Wizard, Artificer | Dexterity save; spectral blades deal Force damage to all creatures within 5 ft | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SwordBurst.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_Thaumaturgy.png) | Thaumaturgy | Transmutation | Cleric |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Thaumaturgy.png) |
@@ -219,7 +219,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_LightningBolt.png) | Lightning Bolt | Evocation | Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_LightningBolt.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_MassHealingWord.png) | Mass Healing Word | Abjuration | Bard, Cleric |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_MassHealingWord.png) |
 | ![icon](icons/action/4_Readme_48/Spell_MurmursOfDoom.png) | Murmurs of Doom | Necromancy | Bard, Warlock | Concentration; creates a 30-ft aura; on cast and at the start of each of your turns, choose a creature in the aura to make a Constitution save or take 3d8 Necrotic damage | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_MurmursOfDoom.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Illusion_PhantomSteed.png) | Phantom Steed | Illusion | Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_PhantomSteed.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Illusion_PhantomSteed.png) | Phantom Steed | Illusion | Wizard | Summons a mount that can Dash, Disengage, or Dodge each turn; rider falls Prone for 1 turn on a failed DC 8 Dexterity save when taking 4+ damage while mounted; only you can see it | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_PhantomSteed.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_PlantGrowth.png) | Plant Growth | Transmutation | Bard, Druid, Ranger |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_PlantGrowth.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_ProtectionFromEnergy.png) | Protection from Energy | Abjuration | Cleric, Druid, Sorcerer, Wizard, Ranger, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ProtectionFromEnergy.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_RemoveCurse.png) | Remove Curse | Abjuration | Cleric, Warlock, Wizard, Paladin |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_RemoveCurse.png) |
