@@ -36,15 +36,18 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Dwarven Resilience** — Advantage on saving throws against Poison; Resistance to Poison damage
 
 ### Duergar
+- **Dwarven Resilience** — Advantage on saving throws against Poison; Resistance to Poison damage
 - **Superior Darkvision** — See in darkness up to 120 ft
 - **Duergar Resilience** — Advantage on saving throws against illusions and against being Charmed or Paralyzed
 - Level 3: Enlarge/Reduce (self only)
 - Level 5: Invisibility (self only, once per Long Rest)
 
 ### Gold Dwarf
+- **Dwarven Resilience** — Advantage on saving throws against Poison; Resistance to Poison damage
 - **Dwarven Toughness** — Max HP increases by 1, plus 1 more each time you level up
 
 ### Silver Dwarf
+- **Dwarven Resilience** — Advantage on saving throws against Poison; Resistance to Poison damage
 - **Dwarven Armour Training** — Armour Proficiency with Light and Medium Armour
 
 ## Elf
