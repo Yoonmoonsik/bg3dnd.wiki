@@ -17,8 +17,8 @@ The Oath of Devotion is the **archetypal Paladin subclass** — the lawful good 
 The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Protection from Evil and Good, Shield of Faith  
-*Level 5:* Aid, Lesser Restoration
-*Level 9:* Beacon of Hope, Remove Curse
+*Level 5:* Aid, Lesser Restoration  
+*Level 9:* Beacon of Hope, Remove Curse  
 
 **Sacred Weapon**
 As a Bonus Action, you can expend one use of your Channel Oath to imbue one Simple or Martial weapon that you are holding with positive energy. For 1 minute, you add your Charisma modifier to attack rolls you make with that weapon (with a minimum bonus of +1). The weapon also emits Bright Light in a 20-foot radius and Dim Light 20 feet beyond that. If the weapon is not already magical, it becomes magical for the duration.
