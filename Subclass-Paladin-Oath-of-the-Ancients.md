@@ -18,8 +18,7 @@ The following spells are always prepared and don't count against your prepared s
 
 *Level 3:* Ensnaring Strike, Speak with Animals  
 *Level 5:* Moonbeam, Misty Step  
-*Level 7:* Plant Growth, Protection from Energy  
-*Level 9:* Ice Storm, Stoneskin
+*Level 9:* Plant Growth, Protection from Energy  
 
 **Nature's Wrath**
 As an Action, you can expend one use of your Channel Oath to cause spectral vines to spring up and reach for a creature within 10 feet of you that you can see. The creature must succeed on a Strength or Dexterity saving throw (its choice) or have the Restrained condition for 1 minute. While Restrained by the vines, the creature repeats the saving throw at the end of each of its turns, ending the condition on itself on a success.
