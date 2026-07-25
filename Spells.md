@@ -269,7 +269,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 5
 
-*23 spells total, 23 with a scroll*
+*24 spells total, 24 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -286,6 +286,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Enervation.png) | Enervation | Necromancy | Sorcerer, Warlock, Wizard | Dexterity save; 4d8 Necrotic on a failed save (2d8 and the spell ends on success); on a failed save you can spend your action each turn to repeat the 4d8 hit while concentrating; you regain HP equal to half the Necrotic damage dealt each time | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Enervation.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_FlameStrike.png) | Flame Strike | Evocation | Cleric |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FlameStrike.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_GreaterRestoration.png) | Greater Restoration | Abjuration | Bard, Cleric, Druid |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_GreaterRestoration.png) |
+| ![icon](icons/action/4_Readme_48/Spell_HolyWeapon.png) | Holy Weapon | Evocation | Cleric | Concentration; imbued weapon deals +2d8 Radiant on hit and becomes magical; Bonus Action to dismiss and unleash a 9m burst — Constitution save or take 4d8 Radiant and be Blinded for 1 minute (save each turn ends it) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_HolyWeapon.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_HoldMonster.png) | Hold Monster | Enchantment | Bard, Sorcerer, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_HoldMonster.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_InsectPlague.png) | Insect Plague | Conjuration | Cleric, Druid, Sorcerer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_InsectPlague.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_MassCureWounds.png) | Mass Cure Wounds | Abjuration | Bard, Cleric, Druid |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_MassCureWounds.png) |
