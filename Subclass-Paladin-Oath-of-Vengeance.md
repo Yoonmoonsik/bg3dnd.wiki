@@ -18,8 +18,7 @@ The following spells are always prepared and don't count against your prepared s
 
 *Level 3:* Bane, Hunter's Mark  
 *Level 5:* Hold Person, Misty Step  
-*Level 7:* Haste, Protection from Poison  
-*Level 9:* Banishment, Dimension Door
+*Level 9:* Haste, Protection from Energy  
 
 **Vow of Enmity**
 As a Bonus Action, you can expend one use of your Channel Oath to make a vow of enmity against a creature you can see within 30 feet of you. You gain Advantage on attack rolls against the creature for 1 minute or until it drops to 0 Hit Points or falls Unconscious.
