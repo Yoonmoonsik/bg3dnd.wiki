@@ -1,6 +1,6 @@
 ## What Is the Great Old One Patron?
 
-The Great Old One Patron is a debuff-focused Warlock subclass built around psychic damage and debilitation. Psychic Spells at Level 3 lets you convert your damage spells to Psychic and cast Enchantment and Illusion spells without speaking. Entropic Ward at Level 6 spends a Pact slot to impose Disadvantage on an incoming attack. Thought Shield at Level 10 gives Psychic resistance and reflects a point of it back, and Eldritch Hex lets you pick which ability score Hex cripples.
+The Great Old One Patron is a debuff-focused Warlock subclass built around psychic damage and debilitation. Psychic Spells at Level 3 lets you convert your damage spells to Psychic. Entropic Ward at Level 6 spends a Pact slot to impose Disadvantage on an incoming attack. Thought Shield at Level 10 gives Psychic resistance and reflects a point of it back, and Eldritch Hex lets you pick which ability score Hex cripples.
 
 ## Class Features
 
@@ -27,9 +27,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 ### Psychic Spells
 
-`GreatOldOne_3_PsychicSpells` — a toggle, on by default and placed on your hotbar. It does two things.
-
-**Psychic damage conversion.** While the toggle is on, Warlock spells that deal damage deal Psychic damage instead of their usual type. This applies to the spell's own damage, including damage that arrives later — ongoing ticks, zone damage from summoned effects, retaliation, and rider damage all convert alongside the initial hit.
+`GreatOldOne_3_PsychicSpells` — a toggle, on by default and placed on your hotbar. While it is on, Warlock spells that deal damage deal Psychic damage instead of their usual type. This applies to the spell's own damage, including damage that arrives later — ongoing ticks, zone damage from summoned effects, retaliation, and rider damage all convert alongside the initial hit.
 
 | CONVERTS | EXAMPLES |
 |---|---|
@@ -45,10 +43,6 @@ Some damage is deliberately left alone:
 - **Spells that already deal Psychic damage** are unaffected, since there is nothing to convert: Mind Sliver, Dissonant Whispers, Tide of Darkness, Mind Spike, Phantasmal Force, Shadow Blade, Dream, Synaptic Static.
 - **Summoning spells** keep their damage. Animate Dead, Summon Fey and Danse Macabre deal damage through the creature they summon, not through the spell.
 - **Telekinesis** keeps its Bludgeoning damage, which comes from the thrown object's weight rather than from the spell.
-
-**Subtle casting.** `GreatOldOne_3_PsychicSpells_Subtle` — a hidden passive that removes the Verbal component from your Enchantment and Illusion spells and lets you cast them without breaking Stealth.
-
-> The in-game description says these spells need no Verbal *or Somatic* components. Only the Verbal component is actually removed.
 
 Psychic resistance is common on the higher-level enemies you meet, so the conversion is not a free upgrade — it is a lever. Turn it on to line up with gear that keys off Psychic damage or Mental conditions, and turn it off against anything that shrugs Psychic off. Because it is a toggle rather than a per-cast choice, switching costs you nothing but a click.
 
@@ -120,4 +114,3 @@ The Great Old One Patron wins by making enemies less capable rather than by out-
 2. **Hex + Eldritch Hex** — always prepared from Level 10; pick the ability that matters against this enemy
 3. **Entropic Ward** — expensive, so save it for an attack that would genuinely hurt
 4. **Thought Shield** — halves incoming Psychic damage and reflects a point back, which makes mind flayer encounters considerably easier
-5. **Subtle casting** — Enchantment and Illusion spells need no Verbal component and do not break Stealth, which opens up opening a fight from concealment
