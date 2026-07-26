@@ -1,4 +1,4 @@
-**64 new spells and 29 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**65 new spells and 29 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -269,7 +269,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 5
 
-*24 spells total, 24 with a scroll*
+*25 spells total, 25 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -280,6 +280,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_ConjureElemental.png) | Conjure Elemental | Conjuration | Druid, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ConjureElemental.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_Contagion_FilthFever.png) | Contagion | Necromancy | Cleric, Druid |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Contagion.png) |
 | ![icon](icons/action/4_Readme_48/Spell_WakeTheDead.png) | Danse Macabre | Necromancy | Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DanseMacabre.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Dawn.png) | Dawn | Evocation | Cleric, Wizard | Concentration; conjures a 9m-radius cylinder of sunlight — Constitution save or take 4d10 Radiant (half on success) when it appears and whenever a creature ends its turn inside it; Bonus Action to move it up to 18m | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Dawn.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_DispelEvilAndGood.png) | Dispel Evil and Good | Abjuration | Cleric |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DispelEvilAndGood.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_DominatePerson.png) | Dominate Person | Enchantment | Bard, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DominatePerson.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Dream.png) | Dream | Illusion | Bard, Warlock, Wizard | Wisdom save; on a failed save, the target gains no benefit from its rest and takes 3d6 Psychic damage when it wakes up | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Dream.png) |
