@@ -15,6 +15,7 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 - [Shadow Domain](Subclass-Cleric-Shadow-Domain) — Darkness, Stealth, Shadow Control
 - [Tempest Domain](Subclass-Cleric-Tempest-Domain) — Storm, Thunder, Lightning
 - [Trickery Domain](Subclass-Cleric-Trickery-Domain) — Deception, Stealth, Illusion
+- [Twilight Domain](Subclass-Cleric-Twilight-Domain) — Darkvision, Sanctuary, Sustain
 - [War Domain](Subclass-Cleric-War-Domain) — Combat, Strength, Victory
 
 ## Core Cleric Traits
