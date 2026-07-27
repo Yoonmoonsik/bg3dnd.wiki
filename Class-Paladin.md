@@ -9,6 +9,7 @@ Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 - [Oath of Glory](Subclass-Paladin-Oath-of-Glory) — Inspiring Glory, Peerless Athlete, Aura of Alacrity
 - [Oath of the Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies) — Elemental Smite, Genie Spells, Aura of Elemental Shielding
 - [Oath of Vengeance](Subclass-Paladin-Oath-of-Vengeance) — Vow of Enmity, Relentless Avenger
+- [Oath of the Watchers](Subclass-Paladin-Oath-of-the-Watchers) — Watcher's Will, Abjure the Extraplanar, Aura of the Sentinel
 - [Oathbreaker](Subclass-Paladin-Oathbreaker) — Control Undead, Dreadful Aspect, Aura of Hate
 
 ## Core Paladin Traits
@@ -108,4 +109,5 @@ Channel Oath at Level 3 (Short Rest recovery) and the subclass oath features def
 - **Glory** — Peerless Athlete + Aura of Alacrity; the fastest, most mobile Paladin
 - **Noble Genies** — four elemental smite options tied to genie types; Cha-based AC and all-element resistance aura
 - **Crown** — loyalty and defense-focused, Turn the Tide heals
+- **Watchers** — anti-caster and anti-summon; Watcher's Will grants party-wide Advantage on mental saves, Abjure the Extraplanar Turns Aberrations, Celestials, Elementals, Fey, and Fiends
 - **Oathbreaker** — necromantic inversion; Aura of Hate adds Charisma to undead and fiend damage
