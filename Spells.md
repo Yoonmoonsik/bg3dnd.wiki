@@ -1,4 +1,4 @@
-**66 new spells and 29 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**66 new spells and 30 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -68,7 +68,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_ChromaticOrb.png) | Chromatic Orb | Evocation | Sorcerer, Wizard | Ranged spell attack; choose from Acid, Cold, Fire, Lightning, Poison, or Thunder; on hit, rolls d20 to chain to a nearby enemy (Lv1: 3d8/35%, Lv2: 4d8/60%, Lv3: 5d8/80%, Lv4: 6d8/90%) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ChromaticOrb.png) |
 | ![icon](icons/action/4_Readme_48/Spell_CloakOfShadow.png) | Cloak of Shadow | Illusion | Wizard | Bonus Action; Concentration; become Invisible and gain Advantage on Stealth checks for up to 10 turns | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CloakOfShadow.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_ColorSpray.png) | Color Spray | Illusion | Bard, Sorcerer, Wizard | Constitution save in a 15 ft cone; Blinded until end of next turn on a failed save | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ColorSpray.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Enchantment_CommandHalt.png) | Command | Enchantment | Bard, Cleric, Paladin |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Command.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Enchantment_CommandHalt.png) | Command | Enchantment | Bard, Cleric, Paladin | Can now target Undead, per the 5.5e rules; the ally restriction is also lifted | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Command.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_CompelledDuel.png) | Compelled Duel | Enchantment | Paladin |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CompelledDuel.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_CreateWater.png) | Create Destroy Water | Transmutation | Cleric, Druid |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CreateDestroyWater.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_CureWounds.png) | Cure Wounds | Abjuration | Bard, Cleric, Druid, Paladin, Ranger, Artificer | Now restores 2d8 + spellcasting modifier HP (up from 1d8) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CureWounds.png) |
