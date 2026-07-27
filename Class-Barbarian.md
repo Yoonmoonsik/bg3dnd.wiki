@@ -4,7 +4,10 @@ Your Subclass is chosen at **Level 3** and defines what your Rage draws from.
 
 - [Berserker](Subclass-Barbarian-Berserker) — Frenzy, Mindless Rage, Retaliation
 - [Fractured](Subclass-Barbarian-Fractured) — Face of Rage, Mask of Civility, Brains and Brawn, Cunning and Brutal
+- [Path of the Giant](Subclass-Barbarian-Giant) — Giant's Rage, Elemental Cleaver, Mighty Impel
 - [Shadow Gnawer](Subclass-Barbarian-Shadow-Gnawer) — Shadow Smoke, Creeping Fog, Consume Darkness
+- [Path of Wild Magic](Subclass-Barbarian-Wild-Magic) — Wild Magic Surge, Bolstering Magic, Unstable Backlash
+- [Path of the Wild Heart](Subclass-Barbarian-Wildheart) — Bestial Hearts, Aspect of the Beast, Land's Stride
 - [World Tree](Subclass-Barbarian-World-Tree) — Vitality of the Tree, Branches of the Tree, Battering Roots
 - [Zealot](Subclass-Barbarian-Zealot) — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
 
