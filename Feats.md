@@ -313,7 +313,6 @@
 
 ### Musician
 
-- +1 to any ability score of your choice.
 - Instrument Training: proficiency with 3 Musical Instruments.
 - Encouraging Song: as you finish a Short or Long Rest, play an instrument you're proficient with to grant Bardic Inspiration to allies who hear it (up to a number equal to your Proficiency Bonus).
 
