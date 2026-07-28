@@ -68,7 +68,7 @@ Permanent magical abilities gained starting at **Level 1** — not spells, no sp
 
 **Pact of the Chain** — Gain a powerful familiar that can Attack on your command using your spell attack modifier.
 
-**Pact of the Tome** — Gain a Book of Shadows granting three additional cantrips from any class list.
+**Pact of the Tome** — Gain a Book of Shadows. Choose three cantrips from the combined Bard, Cleric, Druid, Sorcerer, Warlock, Wizard, and Artificer lists. Cantrips already learned through a Magic Initiate feat cannot be chosen again.
 
 #### Level 1 Invocations
 
