@@ -4,6 +4,7 @@ Your Subclass is chosen at **Level 3** and defines the magical heritage that sha
 
 - [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery) — Psionic Spells, Psionic Sorcery, Psychic Defenses
 - [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery) — Clockwork Spells, Restore Balance, Bastion of Law
+- [Divine Soul](Subclass-Sorcerer-Divine-Soul) — Divine Magic, Favored by the Gods, Empowered Healing
 - [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery) — Draconic Resilience, Elemental Affinity, Dragon Wings
 - [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery) — Create Ice, Frozen Body, Cold-Hearted
 - [Heroic Sorcery](Subclass-Sorcerer-Heroic-Sorcery) — Heroic Spells, Martial Sorcery, War Magic
@@ -98,3 +99,4 @@ Subclass defines the secondary identity:
 - **Frost** — Cold-identity subclass; Cold damage bonus + Resistance + icy terrain control
 - **Storm** — Lightning/Thunder identity with mobility and reactive damage
 - **Heroic** — Martial-caster; Martial weapon/Medium Armor training, Charisma-based weapon attacks, War Magic cantrip-plus-attack combo
+- **Divine Soul** — Support-caster; Cleric spell picks at Levels 3/5/7/9, bonus healing, a 2d4 reroll safety net on a Short Rest
