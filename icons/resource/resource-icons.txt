@@ -1,11 +1,30 @@
-# 자원
-- 80x80
-ActionResources_c/Icons
-- 48x48
-Shared/Resources
-- 48x48
-Shared/Resources/Highlight
-- 48x48
-Shared/Resources/Missing
-- 48x48
-Shared/Resources/Used
+# 자원 아이콘 배포 위치
+# build_resource_icons.bat 가 아래를 전부 자동으로 처리한다. 이 파일은 참고용.
+
+## 위키 산출물 (icons/resource/)
+0_Controller_80    80x80   원본 리사이즈
+1_Normal_48        48x48   원본 리사이즈
+2_Highlight_48     48x48   밝기 125% + 블러 스크린 합성
+3_Missing_48       48x48   흑백 + 빨강 50% 착색
+4_Used_48          48x48   흑백
+
+## 모드 배포 (Mods/DnD2024_.../GUI/)
+                                        Assets    AssetsLowRes
+ActionResources_c/Icons                 80x80     40x40
+Shared/Resources                        48x48     24x24
+Shared/Resources/Highlight              48x48     24x24
+Shared/Resources/Missing                48x48     24x24
+Shared/Resources/Used                   48x48     24x24
+
+## metadata.lsf 등록 (아이콘 1개당 5개 항목, AssetsLowRes용 항목은 없음)
+# 배포 확장자가 .DDS여도 MapKey는 .png 로 적는다.
+Assets/ActionResources_c/Icons/<Name>.png       w=h=80
+Assets/Shared/Resources/<Name>.png              w=h=48
+Assets/Shared/Resources/Highlight/<Name>.png    w=h=48
+Assets/Shared/Resources/Missing/<Name>.png      w=h=48
+Assets/Shared/Resources/Used/<Name>.png         w=h=48
+
+## 참고
+- 아이콘 이름 = ActionResourceDefinitions.lsx 의 Name 값. 별도 Icon 필드는 없다.
+- 리소스 아이콘은 경로 직접 참조라 newAtlas 등록이 필요 없다.
+- 정합성 점검: build_resource_icons.bat /audit
