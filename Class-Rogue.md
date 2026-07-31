@@ -2,6 +2,7 @@
 
 Your Subclass is chosen at **Level 3** and defines your specialty.
 
+- [Arachnoid Stalker](Subclass-Rogue-Arachnoid-Stalker) — Webbing, Venomous Strike, Paralytic Venom
 - [Arcane Trickster](Subclass-Rogue-Arcane-Trickster) — Mage Hand Legerdemain, Magical Ambush
 - [Assassin](Subclass-Rogue-Assassin) — Assassinate, Assassin's Tools, Roving Aim
 - [Blade of Radiance](Subclass-Rogue-Blade-of-Radiance) — Sanctified Champion, Divine Blessings, Chains of Judgement
@@ -98,6 +99,7 @@ The Rogue's damage concentrates into a single hit per turn — Sneak Attack — 
 Evasion at Level 7 provides extreme AOE damage reduction: full immunity to area damage on a successful Dexterity save, half on failure. Combined with high Dexterity, most area spells deal zero damage to the Rogue.
 
 Subclass defines the secondary identity:
+- **Arachnoid Stalker** — Bonus Action web options for pulling, swinging, and slot-free *Web*; Poison-typed Sneak Attack dice and a Paralysis rider
 - **Arcane Trickster** — Intelligence spellcasting layered on top of Rogue core, with enhanced Mage Hand
 - **Assassin** — Initiative burst and massive first-round bonus damage
 - **Blade of Radiance** — Wisdom-based holy warrior; sanctifies a weapon for Radiant damage and Finesse, and spends Divine Points on defensive and offensive reactions
