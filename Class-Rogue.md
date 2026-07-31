@@ -45,7 +45,7 @@ You gain Expertise in two of your skill proficiencies of your choice. Sleight of
 **Sneak Attack**
 Once per turn, you can deal extra damage to one creature you hit with an attack roll if you have Advantage on the roll and the attack uses a Finesse or Ranged weapon. The extra damage doesn't require Advantage if another enemy of the target is within 5 feet of it and you don't have Disadvantage on the roll.
 
-*Sneak Attack damage scales with Rogue level: 1d6 at Lv1 → 2d6 at Lv3 → 3d6 at Lv5 → 4d6 at Lv7 → 5d6 at Lv9 → 8d6 at Lv11 (the jump from 6d6 to 8d6 includes Improved Sneak Attack's +2d6).*
+*Sneak Attack damage scales with Rogue level: 1d6 at Lv1 → 2d6 at Lv3 → 3d6 at Lv5 → 4d6 at Lv7 → 5d6 at Lv9 → 7d6 at Lv11 (the jump from 5d6 to 7d6 includes Improved Sneak Attack's +1d6).*
 
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices when you finish a Long Rest.
@@ -90,7 +90,7 @@ Whenever you make an ability check that uses a skill or tool proficiency, treat 
 ### Level 11
 
 **Improved Sneak Attack**
-Your Sneak Attack's damage dice increase by an additional 2d6, for a total of 8d6 at Level 11.
+Your Sneak Attack's damage dice increase by an additional 1d6, for a total of 7d6 at Level 11.
 
 ## Playstyle Notes
 
