@@ -1,4 +1,4 @@
-**66 new spells and 30 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**67 new spells and 30 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -123,7 +123,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 2
 
-*56 spells total, 55 with a scroll*
+*57 spells total, 56 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -150,6 +150,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_EnhanceAbility.png) | Enhance Ability | Transmutation | Bard, Cleric, Druid, Sorcerer, Wizard, Ranger, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_EnhanceAbility.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_EnlargeReduce.png) | Enlarge Reduce | Transmutation | Bard, Druid, Sorcerer, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Enlarge.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_Enthrall.png) | Enthrall | Enchantment | Bard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Enthrall.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Conjuration_FindSteed.png) | Find Steed | Conjuration | Paladin | Summons a mount that can Dash, Disengage, Dodge, or Attack each turn; rider falls Prone for 1 turn on a failed DC 8 Dexterity save when taking 4+ damage while mounted; only you can see it | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FindSteed.png) |
 | ![icon](icons/action/4_Readme_48/Spell_FireRune.png) | Fire Rune | Evocation | Wizard | Bonus Action; inscribe a fire rune on a weapon; the weapon deals +1d8 Fire damage; expend the rune when you hit with the weapon to deal an additional 2d6 Fire damage | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FireRune.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_FlameBlade.png) | Flame Blade | Evocation | Druid, Sorcerer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FlameBlade.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_FlamingSphere.png) | Flaming Sphere | Conjuration | Druid, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FlamingSphere.png) |
