@@ -1,8 +1,8 @@
 ![ZealotPath](icons/class/300/done/ZealotPath.png)
 
-## What Is the Zealot?
+## What Is the Path of the Zealot?
 
-The Zealot is a **Barbarian subclass** that channels divine energy through Rage. Divine Fury deals bonus Radiant or Necrotic damage on the first hit of every Rage turn. Warrior of the Gods provides a pool of d12s to spend as healing, ensuring the Zealot keeps fighting through wounds that would kill others. Fanatical Focus at Level 6 adds a bonus to saving throws while Raging. Zealous Presence at Level 10 grants the whole party Advantage on attacks and saves for a round.
+The Path of the Zealot is a **Barbarian subclass** that channels divine energy through Rage. Divine Fury deals bonus Radiant or Necrotic damage on the first hit of every Rage turn. Warrior of the Gods provides a pool of d12s to spend as healing, ensuring the Zealot keeps fighting through wounds that would kill others. Fanatical Focus at Level 6 adds a bonus to saving throws while Raging. Zealous Presence at Level 10 grants the whole party Advantage on attacks and saves for a round.
 
 ## Class Features
 
@@ -36,6 +36,6 @@ Once per Short Rest, as a Bonus Action, you unleash a battle cry infused with di
 
 ## Playstyle Notes
 
-The Zealot is a **high-durability** Subclass. Warrior of the Gods at Level 3 gives you a renewable healing pool (4d12 → 5d12 → 6d12 as you level) that acts as a separate resource from potions and spell healing. Since it's a Bonus Action, you can use it during Rage on any turn you don't need a Bonus Action for something else. Combined with the Barbarian's Rage damage resistance, this makes the Zealot exceptionally hard to kill.
+The Path of the Zealot is a **high-durability** Subclass. Warrior of the Gods at Level 3 gives you a renewable healing pool (4d12 → 5d12 → 6d12 as you level) that acts as a separate resource from potions and spell healing. Since it's a Bonus Action, you can use it during Rage on any turn you don't need a Bonus Action for something else. Combined with the Barbarian's Rage damage resistance, this makes the Zealot exceptionally hard to kill.
 
 Divine Fury's damage scales with Barbarian level — half your level as a flat bonus on top of 1d6, so at Level 11 that's 1d6+5 Radiant or Necrotic on every Rage turn's first hit. Fanatical Focus at Level 6 adds Rage Damage bonus to all saves while Raging, covering the Barbarian's traditionally weak save profile. Zealous Presence at Level 10 is a powerful party-wide buff that lets the Zealot function as both tank and force multiplier for a round.

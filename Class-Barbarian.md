@@ -2,14 +2,14 @@
 
 Your Subclass is chosen at **Level 3** and defines what your Rage draws from.
 
-- [Berserker](Subclass-Barbarian-Berserker) — Frenzy, Mindless Rage, Retaliation
-- [Fractured](Subclass-Barbarian-Fractured) — Face of Rage, Mask of Civility, Brains and Brawn, Cunning and Brutal
-- [Path of the Giant](Subclass-Barbarian-Giant) — Giant's Rage, Elemental Cleaver, Mighty Impel
+- [Path of the Berserker](Subclass-Barbarian-Path-of-the-Berserker) — Frenzy, Mindless Rage, Retaliation
+- [Path of the Fractured](Subclass-Barbarian-Path-of-the-Fractured) — Face of Rage, Mask of Civility, Brains and Brawn, Cunning and Brutal
+- [Path of the Giant](Subclass-Barbarian-Path-of-the-Giant) — Giant's Rage, Elemental Cleaver, Mighty Impel
+- [Path of the Wild Heart](Subclass-Barbarian-Path-of-the-Wild-Heart) — Bestial Hearts, Aspect of the Beast, Land's Stride
+- [Path of the World Tree](Subclass-Barbarian-Path-of-the-World-Tree) — Vitality of the Tree, Branches of the Tree, Battering Roots
+- [Path of the Zealot](Subclass-Barbarian-Path-of-the-Zealot) — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
+- [Path of Wild Magic](Subclass-Barbarian-Path-of-Wild-Magic) — Wild Magic Surge, Bolstering Magic, Unstable Backlash
 - [Shadow Gnawer](Subclass-Barbarian-Shadow-Gnawer) — Shadow Smoke, Creeping Fog, Consume Darkness
-- [Path of Wild Magic](Subclass-Barbarian-Wild-Magic) — Wild Magic Surge, Bolstering Magic, Unstable Backlash
-- [Path of the Wild Heart](Subclass-Barbarian-Wildheart) — Bestial Hearts, Aspect of the Beast, Land's Stride
-- [World Tree](Subclass-Barbarian-World-Tree) — Vitality of the Tree, Branches of the Tree, Battering Roots
-- [Zealot](Subclass-Barbarian-Zealot) — Divine Fury, Warrior of the Gods, Fanatical Focus, Zealous Presence
 
 ## Core Barbarian Traits
 
@@ -108,8 +108,8 @@ Once per Short Rest, when you would drop to 0 hit points while Enraged, you inst
 Feral Instinct (Initiative Advantage) into Reckless Attack into Brutal Strike is the Barbarian's core damage sequence — acting first sets up Reckless Advantage, which Brutal Strike converts into bonus damage plus forced movement or speed reduction on the same hit.
 
 Subclass choice defines the secondary identity:
-- **Berserker** — damage amplification; Retaliation turns incoming hits into free Reaction attacks, rewarding a tank positioning
-- **Fractured** — dual-state Unarmed Strike specialist; strong Unarmed Strike damage, reach, and crit range while Raging, skill and Bonus Action utility while not
-- **World Tree** — party sustain engine; Vitality of the Tree distributes Temp HP to allies each turn while Raging
-- **Zealot** — divine energy on every Rage hit; Warrior of the Gods provides a healing pool that makes death nearly impossible while Enraged
+- **Path of the Berserker** — damage amplification; Retaliation turns incoming hits into free Reaction attacks, rewarding a tank positioning
+- **Path of the Fractured** — dual-state Unarmed Strike specialist; strong Unarmed Strike damage, reach, and crit range while Raging, skill and Bonus Action utility while not
+- **Path of the World Tree** — party sustain engine; Vitality of the Tree distributes Temp HP to allies each turn while Raging
+- **Path of the Zealot** — divine energy on every Rage hit; Warrior of the Gods provides a healing pool that makes death nearly impossible while Enraged
 - **Shadow Gnawer** — mobility and darkness control; Creeping Fog teleports 30 ft as an action, Consume Darkness heals in dim light or darkness

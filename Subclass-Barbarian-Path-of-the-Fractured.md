@@ -1,8 +1,8 @@
 ![Fractured](icons/class/300/done/Fractured.png)
 
-## What Is the Fractured?
+## What Is the Path of the Fractured?
 
-The Fractured is a **Barbarian subclass** that splits its kit between two states. Outside Rage, Mask of Civility and Cunning and Brutal's Bonus Action Disengage/Help give it skill and mobility utility other Barbarians lack. Inside Rage, Face of Rage turns Unarmed Strikes into a real damage and control option, Brains and Brawn adds near-universal damage resistance, and Cunning and Brutal lowers the Unarmed Strike crit range to 19-20.
+The Path of the Fractured is a **Barbarian subclass** that splits its kit between two states. Outside Rage, Mask of Civility and Cunning and Brutal's Bonus Action Disengage/Help give it skill and mobility utility other Barbarians lack. Inside Rage, Face of Rage turns Unarmed Strikes into a real damage and control option, Brains and Brawn adds near-universal damage resistance, and Cunning and Brutal lowers the Unarmed Strike crit range to 19-20.
 
 ## Class Features
 
