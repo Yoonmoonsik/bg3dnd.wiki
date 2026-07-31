@@ -1,4 +1,4 @@
-**67 new spells and 30 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**67 new spells and 31 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -183,7 +183,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_SpiritualWeapon.png) | Spiritual Weapon | Evocation | Cleric |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SpiritualWeapon.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_SummonBeast.png) | Summon Beast | Conjuration | Druid, Ranger | Conjure a spirit beast ally | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SummonBeast.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_WardingBond.png) | Warding Bond | Abjuration | Cleric, Paladin | Link to an ally to share damage and grant resistances | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_WardingBond.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Conjuration_Web.png) | Web | Conjuration | Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Web.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Conjuration_Web.png) | Web | Conjuration | Sorcerer, Wizard | Now forces a Dexterity saving throw when cast; a creature that fails is immediately Enwebbed instead of only when it enters the webs | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Web.png) |
 
 ## Level 3
 
