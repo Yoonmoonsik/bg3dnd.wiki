@@ -26,6 +26,9 @@ You can magically produce sticky, silken spider webs from your hands. As a Bonus
 
 Pulling Web and Web Swing cost only the Bonus Action. Casting *Web* also spends one of 2 web charges; you regain one expended charge when you finish a Short Rest and all of them on a Long Rest.
 
+https://github.com/user-attachments/assets/9ee7e04c-0b2a-4986-9337-64f803158372
+
+
 **Venomous Strike**
 When you deal Sneak Attack damage to a creature, you can choose for the Sneak Attack to deal d8s of Poison damage instead of d6s of the same type dealt by the weapon. The die count matches your normal Sneak Attack progression (2d8 at Level 3, 3d8 at Level 5, 4d8 at Level 7, 5d8 at Level 9, 7d8 at Level 11), so the feature is a straight upgrade in die size at the cost of locking the damage to Poison.
 
