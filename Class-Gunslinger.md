@@ -12,12 +12,12 @@ Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity be
 
 | TRAIT | DETAIL |
 |---|---|
-| **Primary Ability** | Dexterity or Wisdom |
-| **Hit Point Die** | ![D10](icons/action/4_Readme_48/HitPointDice10.png) D10 per Gunslinger level |
+| **Primary Ability** | Dexterity |
+| **Hit Point Die** | ![D8](icons/action/4_Readme_48/HitPointDice08.png) D8 per Gunslinger level |
 | **Saving Throw Proficiencies** | Dexterity and Charisma |
-| **Skill Proficiencies** | *Choose 3:* Acrobatics, Athletics, Insight, Intimidation, Perception, Sleight of Hand, or Stealth |
-| **Weapon Proficiencies** | Simple and Martial weapons, and Firearms |
-| **Armor Training** | Light and Medium armor |
+| **Skill Proficiencies** | *Choose 2:* Acrobatics, Animal Handling, Athletics, Deception, Insight, Intimidation, Perception, Persuasion, Sleight of Hand, or Stealth |
+| **Weapon Proficiencies** | Simple weapons, Longbows, Hand Crossbows, and Heavy Crossbows (Pistols and Muskets use the Hand Crossbow and Heavy Crossbow proficiencies) |
+| **Armor Training** | Light armor |
 
 ## Class Features
 
