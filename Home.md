@@ -40,12 +40,12 @@
 | CONTRIBUTOR | CONTRIBUTION |
 | :--- | :--- |
 | **Translation** | |
-| [incolhermex-droid](https://github.com/incolhermex-droid) | Spanish / Latin Spanish |
-| [Eolaloe](https://www.nexusmods.com/profile/Eolaloe) | Japanese |
-| [CyberBoloss](https://github.com/mcz-xiocku) | French |
 | [ShadowAhJin](https://mod.io/u/shadowahjin) ([CaioShin93](https://github.com/CaioShin93)) | Brazilian Portuguese |
+| [CyberBoloss](https://github.com/mcz-xiocku) | French |
 | Alessandro | Italian |
+| [Eolaloe](https://www.nexusmods.com/profile/Eolaloe) | Japanese |
 | [ANizamutdinov](https://github.com/ANizamutdinov) | Russian |
+| [incolhermex-droid](https://github.com/incolhermex-droid) | Spanish / Latin Spanish |
 | [batuhansekban](https://github.com/batuhansekban) | Turkish |
 | **Assets** | |
 | [skirbie](https://mod.io/g/baldursgate3/u/skirbie) | [Viper Carbine Steampunk Rifle Gun](https://mod.io/g/baldursgate3/m/viper-carbine-steampunk-rifle-gun), [Hand Cannon Gunslinger Weapon](https://mod.io/g/baldursgate3/m/hand-cannon-gunslinger-weapon) |
