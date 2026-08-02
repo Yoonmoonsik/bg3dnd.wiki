@@ -52,7 +52,7 @@ At Level 2, you gain **Ki Points** equal to your Monk level. Ki powers your core
 
 **Ki-powered actions:**
 
-**Flurry of Blows** — Spend 1 Ki after the Attack action: make 2 unarmed strikes as a Bonus Action. At Level 10+, this becomes **3 strikes**.
+**Flurry of Blows** — Spend 1 Ki: make 2 unarmed strikes as a Bonus Action. At Level 10+, this becomes **3 strikes**.
 
 **Patient Defense** — Spend 1 Ki: take the Dodge action as a Bonus Action. At Level 10 (Heightened Focus): also gain **temporary HP** equal to your Martial Arts die.
 
