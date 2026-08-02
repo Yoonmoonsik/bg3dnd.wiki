@@ -1,4 +1,4 @@
-**67 new spells and 31 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**67 new spells and 32 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -92,7 +92,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_HellishRebuke.png) | Hellish Rebuke | Evocation | Warlock |  | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_Heroism.png) | Heroism | Enchantment | Bard, Paladin |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Heroism.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_Hex.png) | Hex | Enchantment | Warlock |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Hex.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Enchantment_TashasHideousLaughter.png) | Hideous Laughter | Enchantment | Bard, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_TashasHideousLaughter.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Enchantment_TashasHideousLaughter.png) | Hideous Laughter | Enchantment | Bard, Warlock, Wizard | No longer requires the target to have an Intelligence score above 4 | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_TashasHideousLaughter.png) |
 | ![icon](icons/action/4_Readme_48/Spell_HungeringBlade.png) | Hungering Blade | Necromancy | Warlock, Paladin, Ranger | Bonus Action; imbue your weapon or Unarmed Strikes with negative energy for 10 turns; the first hit each turn deals extra Necrotic damage equal to your spellcasting ability modifier and grants that much Temporary HP | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_HungeringBlade.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Divination_HuntersMark.png) | Hunter's Mark | Divination | Ranger |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_HuntersMark.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_IceKnife.png) | Ice Knife | Conjuration | Druid, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_IceKnife.png) |
