@@ -1,15 +1,16 @@
-**67 new spells and 32 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**68 new spells and 32 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
 ## Cantrips
 
-*39 spells total, 38 with a scroll*
+*40 spells total, 39 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_AcidSplash.png) | Acid Splash | Evocation | Sorcerer, Wizard, Artificer | School changed from Conjuration to Evocation | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_AcidSplash.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_BladeWard.png) | Blade Ward | Abjuration | Bard, Sorcerer, Warlock, Wizard | Now Concentration; forces attackers to subtract 1d4 from attack rolls against you for up to 10 turns | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_BladeWard.png) |
+| ![icon](icons/action/4_Readme_48/Spell_BloodBolt.png) | Blood Bolt | Necromancy | Sorcerer, Warlock, Wizard | Ranged spell attack; Necrotic damage; grants you Temporary Hit Points equal to your Proficiency Bonus | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_BloodBolt.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_BoomingBlade.png) | Booming Blade | Evocation | Sorcerer, Warlock, Wizard, Artificer | Melee attack; afflicts your foe with resonance that deals bonus Thunder damage when they move | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_BoomingBlade.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_BurstingSinew.png) | Bursting Sinew | Necromancy | Cleric, Sorcerer, Wizard | Explode a nearby corpse, impaling creatures around it; Dexterity save; Piercing damage (scales with level) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_BurstingSinew.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_ChillTouch.png) | Chill Touch | Necromancy | Sorcerer, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ChillTouch.png) |
