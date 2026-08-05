@@ -82,7 +82,7 @@ Permanent magical abilities gained starting at **Level 1** — not spells, no sp
 
 #### Level 2 Invocations
 
-**Agonizing Blast** — Add your Charisma modifier to every Eldritch Blast beam's damage.
+**Agonizing Blast** — Add your Charisma modifier to the damage of any damaging Warlock cantrip, not just Eldritch Blast. Every Eldritch Blast beam benefits individually. Celestial Warlocks also get it on Sacred Flame, and Pact of the Tome adds it to Thorn Whip.
 
 **Devil's Sight** — See normally in magical and non-magical darkness up to 120 feet. Pairs with Darkness — you fight normally, enemies are blind.
 
