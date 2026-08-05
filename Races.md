@@ -60,6 +60,10 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - Level 3: Faerie Fire
 - Level 5: Darkness
 
+### Eladrin
+- **Fey Step** *(Level 1)* — As a Bonus Action, teleport up to 30 ft to an unoccupied space you can see. Uses equal to your Proficiency Bonus (2 at Level 1, 3 at Level 5, 4 at Level 9); recharge on Long Rest.
+- **Seasonal Fey Step** *(Level 3)* — Fey Step gains four seasonal versions you choose between each time you use it: Autumn (up to two creatures within 10 ft must succeed on a Wisdom saving throw or be Charmed for 1 minute), Spring (a willing creature within 5 ft teleports instead of you), Summer (each creature of your choice within 5 ft takes Fire damage equal to your Proficiency Bonus), Winter (one creature within 5 ft must succeed on a Wisdom saving throw or be Frightened until the end of your next turn)
+
 ### High Elf
 - Level 1: Wizard Cantrip (choose one)
 - Level 3: Faerie Fire
