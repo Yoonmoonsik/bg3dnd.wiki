@@ -46,6 +46,9 @@ The double looks identical to you and persists until destroyed or dismissed. It 
 
 ### Duplicitous Casting
 
+https://github.com/user-attachments/assets/d1a85346-ead0-41ba-ac8d-842d5773194a
+
+
 While a double is in play, two new options appear on your bar. Both let the double cast in your place on its own turn — the closest this gets to *"you can cast spells as though you were in the illusion's space."*
 
 | OPTION | COST | WHAT THE DOUBLE CAN CAST |
