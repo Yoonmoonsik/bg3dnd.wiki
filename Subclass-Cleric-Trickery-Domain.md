@@ -1,28 +1,24 @@
 ## What Is the Trickery Domain?
 
-The Trickery Domain is a **Cleric subclass** built around deception, illusion, and positional control. It creates illusions that enemies can't ignore, buffs allies into stealth, and at Level 6 teleports between itself and its duplicate in a single Bonus Action.
+The Trickery Domain is a Cleric subclass built around deception, illusion, and positional control. Where most Clerics plant themselves and hold ground, this one puts a second body on the field and works through it.
 
-This rework gives the Trickery Domain a fully implemented **Invoke Duplicity** Channel Divinity, a stealth buff in **Blessing of the Trickster**, and a Level 6 feature — **Trickster's Transposition** — that allows instant positional swaps with the duplicate once per turn. The spell list covers invisibility, fear, charm, confusion, and at Level 9, Dominate Person and Seeming.
+Its centrepiece is Invoke Duplicity, an illusory double that draws attention, carries your spells, and — from Level 6 — lets you trade places with it at will. The spell list backs this up with invisibility, charm, fear, and confusion, ending at Level 9 with Dominate Person and Seeming.
 
-The Trickery Domain is the only Cleric subclass oriented around repositioning rather than holding a position.
-
-## Class Features
-
-### Progression Overview
+## Progression
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Trickery Domain Spells, Blessing of the Trickster, Invoke Duplicity |
-| 5 | Trickery Domain Spells (expanded) |
+| 3 | Trickery Domain Spells, Blessing of the Trickster, Invoke Duplicity, Duplicitous Casting |
+| 5 | Domain Spells expand |
 | 6 | Trickster's Transposition |
-| 7 | Trickery Domain Spells (expanded) |
-| 9 | Trickery Domain Spells (expanded) |
+| 7 | Domain Spells expand |
+| 9 | Domain Spells expand |
 
-## Level 3 Features
+## Level 3
 
 ### Trickery Domain Spells
 
-Your Domain grants an expanding spell list that is **always prepared** and doesn't count against your limit:
+These are always prepared and don't count against your prepared spell limit.
 
 | CLERIC LEVEL | SPELLS ADDED |
 |---|---|
@@ -31,68 +27,58 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 | 7 | Confusion, Dimension Door |
 | 9 | Dominate Person, Seeming |
 
-> **12 spells total** — a toolkit built entirely around deception and control. Blessing of the Trickster and Invoke Duplicity are both part of this Level 3 list (see below for details on each). **Pass Without Trace** at Level 3 gives your whole party +10 to Stealth checks. **Hypnotic Pattern** at Level 5 is one of the strongest crowd control spells in the game. At Level 9, **Seeming** lets your entire party change appearance, and **Dominate Person** turns any humanoid into a temporary asset.
+Twelve spells, all pointed at deception and control rather than damage. Pass Without Trace covers the whole party for stealth approaches, Hypnotic Pattern gives you a reliable answer to a crowded room, and Dominate Person at Level 9 turns a dangerous humanoid into a temporary ally.
 
 ### Blessing of the Trickster
 
-A buff spell that grants one willing ally **Advantage on Dexterity (Stealth) checks** for 1 hour.
+Touch a willing ally to give them Advantage on Dexterity (Stealth) checks.
 
-- Range: 9 meters
-- Duration: 1 hour (concentration)
-- Flagged as `Invisible` — the casting is subtle and doesn't reveal your position
+- Range: 9 metres
+- Cast without revealing your position
 
-Combined with Pass Without Trace on the whole party, a scout with Blessing of the Trickster has strong Stealth coverage for reconnaissance or bypassing encounters entirely.
+Paired with Pass Without Trace, a scout under this buff can clear most stealth checks outright — enough to scout ahead or skip an encounter entirely.
 
 ### Invoke Duplicity — Channel Divinity
 
-Your Channel Divinity option at Level 3. As a Bonus Action, you create a perfect illusory duplicate of yourself at a point you can see within range.
+As a Bonus Action, place an illusory double of yourself at a spot you can see. It costs one Channel Divinity charge.
 
-```
-UseCosts: BonusActionPoint:1;ChannelDivinity:1
-SpellFlags: CannotTargetItems;CannotTargetCharacter
-```
+The double looks identical to you and persists until destroyed or dismissed. It inherits none of your damage resistances, so it dies easily — but that isn't what it's for. Every attack aimed at the double is an attack that didn't land on you or your party, and from Level 6 it doubles as an escape route.
 
-The duplicate:
-- Appears at a location you choose within 9 meters
-- Is **flagged as an illusion** — enemies may attempt to identify it, but it looks identical to you
-- Persists until you dismiss it, move too far, or it is destroyed
-- Enables **Trickster's Transposition** at Level 6
+### Duplicitous Casting
 
-> *Invoke Duplicity costs your Bonus Action and one Channel Divinity charge — a meaningful investment. What you get in return is a second presence on the battlefield that enemies must account for. Every attack directed at the duplicate is an attack not directed at you or your allies.*
+While a double is in play, two new options appear on your bar. Both let the double cast in your place on its own turn — the closest this gets to *"you can cast spells as though you were in the illusion's space."*
 
-The `MinorIllusion` character definition removes all damage resistances from the duplicate — it has **no resistances inherited from you**. A creature that destroys the duplicate does so cleanly, without benefiting from your defensive traits.
+| OPTION | COST | WHAT THE DOUBLE CAN CAST |
+|---|---|---|
+| Duplicitous Casting | Action + spell slot | Anything you have prepared, plus your Domain spells, at the level of the slot you spent |
+| Duplicitous Cantrip | Action | Your cantrips |
 
-## Level 6 Features
+The double casts with your spell save DC and spell attack bonus, so nothing is lost in the handoff. Its options come from what you actually have prepared at that moment — change your preparations and its choices change too.
+
+The effect lasts until the end of the double's next turn. It gets exactly one casting whether its initiative falls before or after yours, so the slot is never wasted.
+
+The cost matches casting the spell yourself: one action, one slot. What you're buying is the origin point. Spirit Guardians centred on the double, or Guiding Bolt from an angle you couldn't reach, is worth more than the same spell cast from where you're standing.
+
+The cantrip version exists so you aren't spending a slot to deliver Sacred Flame. It doesn't grant Domain spells, since all of those need a slot anyway.
+
+## Level 6
 
 ### Trickster's Transposition
 
-Once per turn, you can **swap positions** with your Invoke Duplicity duplicate as a Bonus Action.
+Once per turn, swap places with your double as a Bonus Action. You appear where it stood, it appears where you stood, and it stays in play.
 
-```
-Cooldown: OncePerTurn
-SpellProperties: TARGET:SwapPlaces();
-TargetConditions: Tagged('ACT1_HAG_ILLUSION')
-SpellFlags: Invisible;Temporary
-```
+- Range: 9 metres
+- Once per turn, Bonus Action
 
-> *Data note: in the current mod files, this SpellProperties entry is misspelled as `TAREGT:SwapPlaces()` (should be `TARGET:SwapPlaces()`). If the parser doesn't tolerate the typo, the swap itself may silently fail in-game even though the spell is castable — worth a developer check.*
+This is what makes the double an active tool rather than a decoy. Put it in melee, take your turn from safety, then swap in to flank — or swap out when something large turns toward you. Combined with Duplicitous Casting, a single round can place a spell at the double's position and then put you there too.
 
-- **Cost:** Bonus Action
-- **Effect:** Instantly teleport to the duplicate's position; the duplicate moves to where you were
-- **Cooldown:** Once per turn
-- **Sound:** Uses Shadow Step monk animations — the swap is visually and audibly subtle
+## Playstyle
 
-Trickster's Transposition swaps your position with the duplicate's — the duplicate stays in play and you move to its location. Used correctly, you can place the duplicate in melee with an enemy, take your turn at range, then swap to the duplicate's position to flank, all in the same round.
+You are a mobile illusionist. The double is your main resource, and almost every decision runs through where it is standing.
 
-> *Note: an unused "Cloak of Shadows" spell list exists in the mod's data (a free once-per-rest self-Invisibility), but it is not wired into any Level 6 selector, so it is currently dead content that doesn't grant anything in-game. Trickster's Transposition is the only Level 6 feature that actually fires.*
-
-## Playstyle Summary
-
-The Trickery Domain is a **mobile illusionist** built around the duplicate and repositioning.
-
-**Your combat identity:**
-1. **Pre-combat** — Blessing of the Trickster on your scout + Pass Without Trace on the party; approach the encounter without being detected
-2. **Opening** — Invoke Duplicity as your Bonus Action to place a duplicate in a dangerous position while you stay safe
-3. **Turn sequence** — cast control spells (Charm Person, Hypnotic Pattern, Confusion) from a protected position while enemies engage your duplicate
-4. **Trickster's Transposition** — once per turn, swap with the duplicate to reposition; escape danger, reach a new angle, or simply confuse the enemy's targeting
-5. **Dominate Person** at Level 9 — always prepared; turn the most dangerous humanoid in the room into a temporary ally
+1. **Before the fight** — Blessing of the Trickster on your scout, Pass Without Trace on the party, and approach unseen
+2. **Opening** — Invoke Duplicity to place the double somewhere dangerous while you stay back
+3. **Control** — Charm Person, Hypnotic Pattern, or Confusion from safety while enemies commit to the double
+4. **Duplicitous Casting** — when the angle matters more than who casts it, spend your action and slot through the double instead
+5. **Trickster's Transposition** — swap to reposition, escape, or flank
+6. **Level 9** — Dominate Person is always prepared; take the most dangerous humanoid in the room off the board
