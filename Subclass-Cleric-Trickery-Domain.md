@@ -53,7 +53,9 @@ While a double is in play, two new options appear on your bar. Both let the doub
 | Duplicitous Casting | Action + spell slot | Anything you have prepared, plus your Domain spells, at the level of the slot you spent |
 | Duplicitous Cantrip | Action | Your cantrips |
 
-The double casts with your spell save DC and spell attack bonus, so nothing is lost in the handoff. Its options come from what you actually have prepared at that moment — change your preparations and its choices change too.
+The double inherits your proficiency bonus and your Wisdom, so its spell save DC and spell attack bonus are built from the same base numbers as yours. Note that this is Wisdom alone — items and passives that raise your spell save DC do not carry over to the double.
+
+Its options come from what you actually have prepared at that moment, so changing your preparations changes what it can do.
 
 The effect lasts until the end of the double's next turn. It gets exactly one casting whether its initiative falls before or after yours, so the slot is never wasted.
 
