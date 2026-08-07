@@ -2,7 +2,7 @@
 
 Your Tradition is chosen at **Level 3** and defines your school of magical specialization.
 
-- [Abjurer](Subclass-Wizard-Abjurer) — Arcane Ward, Projected Ward, Improved Abjuration
+- [Abjurer](Subclass-Wizard-Abjurer) — Arcane Ward, Projected Ward, Spell Resistance
 - [Bladesinger](Subclass-Wizard-Bladesinger) — Bladesong, Training in War and Song, Extra Attack, Song of Defense
 - [Conjurer](Subclass-Wizard-Conjurer) — Minor Conjuration, Benign Transposition, Focused Conjuration
 - [Diviner](Subclass-Wizard-Diviner) — Portent, Expert Divination, The Third Eye
