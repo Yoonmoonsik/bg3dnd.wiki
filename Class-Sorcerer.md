@@ -58,15 +58,31 @@ You gain two Metamagic options. You gain additional options as you level.
 
 | METAMAGIC | COST | EFFECT |
 |---|---|---|
-| **Careful** | 1 SP | Chosen creatures automatically succeed on spell saves |
-| **Distant** | 1 SP | Double a spell's range |
-| **Empowered** | 1 SP | Reroll damage dice up to Cha mod times |
-| **Extended** | 1 SP | Double the duration of a concentration spell |
+| **Careful** | 1 SP | Allies automatically succeed on Saving Throws against your spells |
+| **Distant** | 1 SP | Double a spell's range. Touch spells get a range of 9m instead |
+| **Empowered** | 1 SP | Roll a damaging spell's damage with Advantage. Combines with another Metamagic option on the same cast |
+| **Extended** | 1 SP | Double the duration of conditions, summons, and surfaces caused by spells |
 | **Heightened** | 2 SP | Target has Disadvantage on saves against the spell (initial save and, for a set of covered spells, repeat saves to escape the effect) |
 | **Quickened** | 2 SP | Cast a spell that normally uses an Action with a Bonus Action |
 | **Seeking** | 1 SP | Reroll a missed spell attack roll |
 | **Subtle** | 1 SP | Cast without Verbal or Somatic components |
-| **Twinned** | 1 SP | Target a second creature with a single-target spell |
+| **Twinned** | 1 SP | Add one target to a spell that would gain a target from a higher-level spell slot |
+
+Careful, Empowered, and Extended keep the base game's versions rather than the 5.5 rules text. The 5.5 wording for those three — a cap of Charisma modifier creatures on Careful, rerolling up to Charisma modifier damage dice on Empowered, a 24-hour limit and Advantage on Concentration saves on Extended — cannot be expressed in the engine, so the mod leaves them at their vanilla behaviour instead of promising something the passive never delivers.
+
+**Twinned Spell targets**
+
+Twinned follows the 5.5 rule: it applies to spells that gain a target when cast with a higher-level slot, and it adds one target for a flat 1 Sorcery Point regardless of the spell's level. The spells it covers:
+
+| LEVEL | SPELLS |
+|---|---|
+| 1 | Animal Friendship, Bane, Bless, Charm Person, Command (all five commands), Heroism, Hideous Laughter, Jump, Longstrider, Magic Missile, Spellfire Flare |
+| 2 | Blindness, Darkbolt, Dazing Blast, Enhance Ability (all six), Hold Person, Invisibility, Mind Whip, Scorching Ray, Snowball Swarm |
+| 3 | Fly |
+| 4 | Banishment |
+| 5 | Hold Monster |
+
+On Magic Missile, Scorching Ray, Snowball Swarm, and Darkbolt this adds a dart, ray, or bolt rather than a second creature, since that is how those spells scale with slot level. Summoning spells are excluded — Danse Macabre and Animate Dead gain creatures on upcast but are not valid Twinned targets.
 
 ### Level 3
 
@@ -85,7 +101,7 @@ If you have no uses of Innate Sorcery left, you can use it if you spend 2 Sorcer
 
 ## Playstyle Notes
 
-The Sorcerer's defining advantage is **Metamagic** — Quickened (Bonus Action cast), Twinned (second target), Heightened (Disadvantage on saves), Empowered (reroll damage dice) — each reshaping a spell's output at Sorcery Point cost. Innate Sorcery's +1 DC and attack Advantage run for a full minute per activation; the key window is Heightened save-or-suck spells like Hold Person, where DC+1 plus Disadvantage compounds into near-guaranteed control. For a set of covered save-or-suck spells (Hold Person, Hold Monster, Sleep, Slow, Dominate Person/Beast, Confusion, Phantasmal Force, and others), the Disadvantage also carries over to the target's repeat saves to escape the effect on later turns, not just the initial save.
+The Sorcerer's defining advantage is **Metamagic** — Quickened (Bonus Action cast), Twinned (an extra target), Heightened (Disadvantage on saves), Empowered (damage rolled with Advantage) — each reshaping a spell's output at Sorcery Point cost. Innate Sorcery's +1 DC and attack Advantage run for a full minute per activation; the key window is Heightened save-or-suck spells like Hold Person, where DC+1 plus Disadvantage compounds into near-guaranteed control. For a set of covered save-or-suck spells (Hold Person, Hold Monster, Sleep, Slow, Dominate Person/Beast, Confusion, Phantasmal Force, and others), the Disadvantage also carries over to the target's repeat saves to escape the effect on later turns, not just the initial save.
 
 Sorcery Points only recover on a Long Rest in this mod — Sorcerous Restoration's Short Rest partial recovery from tabletop 5e isn't implemented, so plan Metamagic and slot conversion spending around a single daily pool rather than expecting a mid-day top-up.
 
