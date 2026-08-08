@@ -1,6 +1,6 @@
 ## What Is the Hunter?
 
-The Hunter is the **baseline Ranger subclass** — no transformation, no summoned companions, no exotic magic. It offers a clean choice system at Levels 3, 7, and 11: pick one feature from a list each time, tailoring your combat approach to single targets, groups, or survival. Superior Hunter's Prey at Level 11 automatically fires an extra 1d6 Force projectile at a second nearby creature whenever you hit your Hunter's Mark target.
+The Hunter is the **baseline Ranger subclass** — no transformation, no summoned companions, no exotic magic. It offers a clean choice system at Levels 3, 7, and 11: pick one feature from a list each time, tailoring your combat approach to single targets, groups, or survival. Hunter's Lore at Level 3 lets your weapon attacks cut through the physical Resistances of whatever your Hunter's Mark is on. Superior Hunter's Prey at Level 11 automatically fires an extra 1d6 Force projectile at a second nearby creature whenever you hit your Hunter's Mark target.
 
 ## Class Features
 
@@ -8,11 +8,16 @@ The Hunter is the **baseline Ranger subclass** — no transformation, no summone
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Hunter's Prey |
+| 3 | Hunter's Lore, Hunter's Prey |
 | 7 | Defensive Tactics |
 | 11 | Superior Hunter's Prey |
 
 ### Level 3
+
+**Hunter's Lore**
+While a creature is marked by your Hunter's Mark, your weapon attacks ignore that creature's Resistance to Bludgeoning, Piercing, and Slashing damage.
+
+*This differs from the rulebook.* By the rules, Hunter's Lore tells you whether a marked creature has any Immunities, Resistances, or Vulnerabilities, and what they are. BG3 hands that information out for free — Examine shows any creature's full resistance table to anyone, at any time, without marking anything — so a literal port would be a passive that prints text and does nothing, leaving the Hunter with Hunter's Prey alone at Level 3. The feature therefore spends the knowledge instead of displaying it: a hunter who has studied its prey knows where to put the arrow. It covers weapon attacks only, since the Ranger has nothing built around unarmed fighting, and physical damage only, so elemental damage carried by the weapon still meets the target's Resistances. Immunities are never bypassed — this cuts through partial protection, not absolute protection.
 
 **Hunter's Prey**
 You gain one of the following features of your choice.
@@ -42,6 +47,8 @@ Whenever you hit and damage a creature marked by your Hunter's Mark with a weapo
 ## Playstyle Notes
 
 The Hunter is a **reliable direct damage** Ranger subclass in single-target encounters. Colossus Slayer adds 1d8 damage every turn once the target has taken any damage — with Extra Attack at Level 5, you're adding 1d8 to one attack per turn essentially every turn. Combined with Hunter's Mark, the damage bonus is 1d6 + 1d8 per turn from passives alone.
+
+Hunter's Lore costs nothing to use and asks only that Hunter's Mark is already where you want it — which it is, on almost every Ranger turn. Against a target that halves Bludgeoning, Piercing, or Slashing damage it brings your weapon damage back to full. Against a target with no physical Resistance it does nothing at all, so its value swings entirely on what you're fighting.
 
 Horde Breaker is better in multi-enemy fights: hit two different targets with the same weapon, no additional action cost. Against groups it outperforms Colossus Slayer; against single targets they are comparable.
 
