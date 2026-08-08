@@ -26,7 +26,9 @@ You gain one of the following features of your choice.
 
 **Giant Killer** — When a Large or larger creature within 5 feet of you misses you with an attack, you can take a Reaction to attack that creature.
 
-**Horde Breaker** — Once on each of your turns when you make a weapon attack, you can make another attack with the same weapon against a different creature that is within 5 feet of the original target and within range of your weapon.
+**Horde Breaker** — Once on each of your turns when you make a weapon attack, you can make another attack with the same weapon against a different creature that is within 10 feet of the original target and within range of your weapon.
+
+*The radius is wider than the rulebook's 5 feet.* On a tabletop grid, "within 5 feet" means the next square over, and a pack of enemies fills adjacent squares as a matter of course. BG3 has no grid and its creature models are small, so enemies rarely stand that tightly packed — at the literal distance the follow-up attack would find no legal target in most fights. The wider radius keeps the feature firing as often as the rule assumes it will. The in-game tooltip still quotes the rulebook's 5 feet.
 
 ### Level 7
 
@@ -50,7 +52,7 @@ The Hunter is a **reliable direct damage** Ranger subclass in single-target enco
 
 Hunter's Lore costs nothing to use and asks only that Hunter's Mark is already where you want it — which it is, on almost every Ranger turn. Against a target that halves Bludgeoning, Piercing, or Slashing damage it brings your weapon damage back to full. Against a target with no physical Resistance it does nothing at all, so its value swings entirely on what you're fighting.
 
-Horde Breaker is better in multi-enemy fights: hit two different targets with the same weapon, no additional action cost. Against groups it outperforms Colossus Slayer; against single targets they are comparable.
+Horde Breaker is better in multi-enemy fights: hit two different targets with the same weapon, no additional action cost. Against groups it outperforms Colossus Slayer; against single targets they are comparable. The widened radius matters here — at the rules-literal 5 feet the second target would rarely be close enough to qualify in BG3's gridless positioning.
 
 Giant Killer is niche: it fires only on a Reaction, only when a Large+ enemy misses you, and only while within 5 feet. It's a free attack in the right matchup but can go unused entirely.
 
