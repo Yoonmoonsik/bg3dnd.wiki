@@ -170,7 +170,8 @@
 ### Fierce Shot
 
 - +1 to Strength or Dexterity.
-- Use Strength (instead of Dexterity) for both attack and damage rolls with ranged weapons.
+- Use Strength (instead of Dexterity) for both attack and damage rolls with ranged weapons. This only applies while your Strength modifier is at least as high as your Dexterity modifier, so it never makes your attacks worse.
+- When you hit a creature with a ranged weapon and have moved no more than half your speed this turn, you can spend a Bonus Action to deal an extra 1d4 damage of the weapon's type. Taking it also costs 5m of movement.
 
 ### Fighting Initiate
 
