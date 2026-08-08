@@ -22,11 +22,11 @@ While a creature is marked by your Hunter's Mark, your weapon attacks ignore tha
 **Hunter's Prey**
 You gain one of the following options of your choice. Whenever you finish a Short or Long Rest, you can swap the chosen option for the other one — the choice lives on a spell you cast on yourself out of combat, not on a locked-in level-up pick. Giant Killer was dropped in the 5.5 rules and is not offered.
 
-**Colossus Slayer** — Once per turn, you deal an extra 1d8 damage to a creature you hit with an attack if the creature is below its Hit Point Maximum.
+**Colossus Slayer** — Once per turn, you deal an extra 1d8 damage to a creature you hit with a weapon if the creature is below its Hit Point Maximum.
 
 **Horde Breaker** — Once on each of your turns when you make a weapon attack, you can make another attack with the same weapon against a different creature that is within 10 feet of the original target and within range of your weapon.
 
-*The radius is wider than the rulebook's 5 feet.* On a tabletop grid, "within 5 feet" means the next square over, and a pack of enemies fills adjacent squares as a matter of course. BG3 has no grid and its creature models are small, so enemies rarely stand that tightly packed — at the literal distance the follow-up attack would find no legal target in most fights. The wider radius keeps the feature firing as often as the rule assumes it will. The in-game tooltip still quotes the rulebook's 5 feet.
+*The radius is wider than the rulebook's 5 feet.* On a tabletop grid, "within 5 feet" means the next square over, and a pack of enemies fills adjacent squares as a matter of course. BG3 has no grid and its creature models are small, so enemies rarely stand that tightly packed — at the literal distance the follow-up attack would find no legal target in most fights. The wider radius keeps the feature firing as often as the rule assumes it will.
 
 ### Level 7
 
@@ -40,7 +40,7 @@ You gain one of the following options of your choice, swappable on a Short or Lo
 ### Level 11
 
 **Superior Hunter's Prey**
-Whenever you hit and damage a creature marked by your Hunter's Mark with a weapon attack, you automatically fire an additional projectile dealing 1d6 Force damage at a different, unmarked creature within 30 feet — not the same weapon-type damage Hunter's Mark itself deals. This isn't capped to once per turn, so it can trigger again on a second hit from Extra Attack.
+Whenever you hit and damage a creature marked by your Hunter's Mark with a weapon attack, you automatically fire an additional projectile at a different enemy within 30 feet that isn't marked, dealing 1d6 Force — the same extra damage Hunter's Mark itself adds.
 
 ## Playstyle Notes
 
@@ -56,4 +56,4 @@ Defensive Tactics at Level 7 is a straight two-way pick:
 - **Escape the Horde** — Disadvantage on OAs is universally valuable; lets you reposition freely
 - **Multiattack Defense** — once an attacker lands a hit, its remaining attacks on you that turn have Disadvantage; best against high-attack-count bosses
 
-Superior Hunter's Prey at Level 11 turns Hunter's Mark into a chain: hit the marked target with a weapon attack, and an extra 1d6 Force projectile automatically fires at a second, unmarked creature within 30 feet. Since it isn't limited to once per turn, both attacks from Extra Attack can each trigger it if they land on the marked target.
+Superior Hunter's Prey at Level 11 turns Hunter's Mark into a chain: hit the marked target with a weapon attack, and an extra 1d6 Force projectile automatically fires at a second, unmarked enemy within 30 feet. It costs nothing and needs no setup beyond keeping the mark where you want it, so on a Ranger who is already attacking twice a turn it adds up over a fight.
