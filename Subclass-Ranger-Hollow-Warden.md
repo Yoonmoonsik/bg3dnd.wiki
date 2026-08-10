@@ -20,8 +20,8 @@ The Hollow Warden is a **transformation Ranger subclass**. Wrath of the Wild at 
 The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Wrathful Smite  
-*Level 5:* Find Steed  
-*Level 9:* Spirit Guardians
+*Level 5:* Death Armor  
+*Level 9:* Phantom Steed
 
 **Wrath of the Wild**
 As a Bonus Action, you can expend a use of Favored Enemy to transform into a ghastly form for 1 minute or until you have the Incapacitated condition, die, or end the transformation (no action required). While transformed, you gain:
@@ -45,8 +45,8 @@ When transformed using Wrath of the Wild, you gain the following additional bene
 
 The Hollow Warden is the **eldritch transformation** Ranger subclass. Wrath of the Wild converts a Favored Enemy use into a transformation that lasts for a full minute of combat — trading one Hunter's Mark cast for a sustained combat buff form. The transformation itself is a package deal: a small AC bump, a passive Frightened-on-save-fail aura that punishes enemies for standing near you, and a free Reaction attack against anyone who lands a melee hit nearby, making the Hollow Warden a viable frontline brawler rather than just a Ranged Ranger with a fear gimmick.
 
-The Hollow Warden spell list leans into smite and summon territory: Wrathful Smite (Bonus Action smite that applies Frightened on a failed Wisdom save), Find Steed (mounted combat), and Spirit Guardians (a Cleric staple that creates a 15-foot radiant/necrotic damage zone). This creates an unusual Ranger that can function as a mounted frontliner.
+The Hollow Warden spell list reinforces the melee-brawler role: Wrathful Smite (Bonus Action smite that applies Frightened on a failed Wisdom save), Death Armor (Advantage on Death Saving Throws, plus 2d4 Necrotic damage once per turn to any creature that hits the target with a melee attack from within 5 feet), and Phantom Steed (a summoned mount). Death Armor rewards standing in melee, which is exactly where Wrath of the Wild wants you.
 
-Hungering Might at Level 7 adds Wisdom modifier to Constitution saves — one of the most important save types for maintaining Concentration spells (like Spirit Guardians). With high Wisdom, the Hollow Warden becomes extremely reliable at holding Concentration under damage. The self-heal (1d10 + Wisdom modifier, once per turn while Blooded and transformed) also gives the Hollow Warden sustain for staying in the Unnerving Aura's melee range instead of kiting.
+Hungering Might at Level 7 adds Wisdom modifier to Constitution saves — one of the most important save types for maintaining Concentration spells (like Hunter's Mark). With high Wisdom, the Hollow Warden becomes extremely reliable at holding Concentration under damage. The self-heal (1d10 + Wisdom modifier, once per turn while Blooded and transformed) also gives the Hollow Warden sustain for staying in the Unnerving Aura's melee range instead of kiting.
 
-Rot and Violence at Level 11 creates a Frightened damage synergy: apply Frightened (via Wrathful Smite or Spirit Guardians), then deal Wisdom modifier bonus damage to all Frightened targets. Combined with Menacing Aura spreading Frightened to nearby creatures, this creates an aura loop in dense combat.
+Rot and Violence at Level 11 creates a Frightened damage synergy: apply Frightened (via Wrathful Smite or the Unnerving Aura), then deal Wisdom modifier bonus damage to all Frightened targets. Combined with Menacing Aura spreading Frightened to nearby creatures, this creates an aura loop in dense combat.
