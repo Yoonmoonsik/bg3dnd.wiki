@@ -74,7 +74,7 @@ A passive granted to all Druids at Level 3 that adds half your Proficiency Bonus
 You can restore one use of Wild Shape by expending a spell slot (no action required).
 
 **Wild Strike**
-An automatic passive granted at Level 5 (upgraded at Level 10 to `WildStrike_2`) — unlike Elemental Fury, this is not a choice. It is unmodified base-game content; exact effect not yet verified against in-game tooltips.
+An automatic passive granted at Level 5 and upgraded at Level 10 — unlike Elemental Fury, this is not a choice. It is unmodified base-game content.
 
 ### Level 7
 
