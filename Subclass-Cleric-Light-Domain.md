@@ -49,8 +49,6 @@ A **reaction interrupt** that fires when a creature you can see within 30 feet a
 
 The higher your Wisdom, the more attacks you can negate per rest. At 20 Wisdom, you have 5 Warding Flare charges — 5 attacks per rest that automatically have Disadvantage imposed on the roll.
 
-**Bug fix note:** Prior to patch `5d588ca`, Warding Flare charges were not being correctly generated from the passive — the interrupt unlocked but the `ActionResource(WardingFlare)` entries were missing. This has been corrected and Wisdom scaling now works as intended.
-
 ### Radiance of the Dawn — Channel Divinity
 
 Your Channel Divinity option at Level 3. As a Magic action, you emit a flash of light in a 30-foot Emanation:
