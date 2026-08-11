@@ -54,14 +54,14 @@ Choose one of the following:
 
 **Interdiction Boon (a second, separate choice made at the same level)**
 
-At Level 2 you *also* pick one **Interdiction Boon** — a completely separate selector from Infernal Discipline above, choosing what additionally happens when you burn a seal. This choice isn't documented anywhere else on this wiki page. The Level 2 options are:
+At Level 2 you also pick one **Interdiction Boon**, a separate choice from Infernal Discipline that determines what additionally happens when you burn a seal. The Level 2 options are:
 
 - **Abating Seal** — Reaction: spend a Seal to reduce an incoming attack roll against you by 1d10 + your Illrigger level.
 - **Bedevil** — When you burn a seal, the target also has a penalty equal to your Proficiency Bonus to saving throws for 2 turns.
 - **Soul Eater** — When you burn a seal, you gain Temporary HP equal to your Illrigger level.
 - **Styx's Apathy** — When you burn a seal, the target suffers an additional debuff (exact effect not yet fully verified against in-game tooltips).
 
-At **Level 7**, you gain access to five more advanced Interdiction Boons tied to burning a seal — Acheron's Chain, Conflagrant Channel, Shadow Shroud, Unleash Hell, and Vengeful Shot — none of which are documented on this page yet.
+At **Level 7** you gain access to five more Interdiction Boons: Acheron's Chain, Conflagrant Channel, Shadow Shroud, Unleash Hell, and Vengeful Shot.
 
 ### Level 5
 
@@ -87,14 +87,16 @@ Choose one damage type: Cold, Fire, Necrotic, or Poison.
 
 ## Playstyle Notes
 
-The Illrigger is a **seal-engine melee class** that rewards aggressive positioning and Covenant synergy.
+The Illrigger is a martial class built around placing and burning seals. Seals can be placed with any weapon attack, so a Dexterity-based ranged build works as well as a melee one — though several Infernal Disciplines only apply to melee weapons.
 
-**Baleful Interdict** is the engine — seals accumulate and burn. Choose your Covenant based on how you want to burn them: Hellspeaker for control and charm, Painkiller for precision damage, Sanguine Knight for self-sustain through sacrifice, Shadowmaster for stealth and assassination.
+**Baleful Interdict** is the core loop: place a seal with a weapon attack or a bonus action, then burn it for damage. Your Subclass determines what else happens when a seal is burned — Hellspeaker adds charm and control, Painkiller adds damage, Sanguine Knight adds self-healing, Shadowmaster adds stealth-based effects.
 
-**Infernal Discipline** at Level 2 is actually two separate choices made at the same level: your Discipline (the combat-style options below) and your Interdiction Boon (what happens when you burn a seal — see the Level 2 section above). Discipline options:
-- **Lies** — turns the Illrigger into a Charisma-to-attack melee character; pair with Bravado for full Charisma-AC-attack-damage scaling
-- **Inexorable** — a tank option; stay in the thick of multiple enemies to stack up to +5 on every saving throw
-- **Brutal** — two-hander specialist; every hit is a potential 10-foot push
-- **Lissome** — skirmisher; hit and reposition freely without provoking opportunity attacks
+Level 2 gives two separate choices: one **Infernal Discipline** and one **Interdiction Boon**. Only one Discipline can be taken, and the options are mutually exclusive:
+- **Lies** — Charisma replaces Strength or Dexterity for melee attack and damage rolls.
+- **Bravado** — unarmoured Armour Class of 10 + Dexterity modifier + Charisma modifier, shield allowed.
+- **Inexorable** — up to +5 to saving throws while surrounded by hostile creatures.
+- **Brutal** — pushes Large or smaller targets 10 feet on a two-handed melee hit.
+- **Lissome** — move without provoking opportunity attacks after a melee hit.
+- **Unfettered** — doubles the range at which seals can be placed and burned.
 
-Blood Price at Level 10 is most powerful on Inexorable builds already stacking +5 saves from melee range — spending a Hit Die on a failed roll converts a potential Concentration break or death save failure into a likely success.
+**Blood Price** at Level 10 adds a Hit Die roll to a failed saving throw, which stacks with the saving throw bonus from Inexorable.
