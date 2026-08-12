@@ -1,56 +1,93 @@
 ## What Is the Circle of the Land?
 
-The Circle of the Land is a **Druid subclass** built around an expanded, terrain-specific spell list that changes every Long Rest. At Level 3, you choose Arid, Polar, Temperate, or Tropical — each granting access to a distinct set of spells that would not normally be available to a Druid. Natural Recovery restores spell slots on Short Rest. Land's Stride at Level 6 grants extra movement through difficult terrain. Nature's Ward at Level 10 grants poison, disease, and Elemental/Fey Charm and Fright immunity, plus elemental resistance tied to your current land type.
+The Circle of the Land is a Druid subclass built around a terrain choice you make once per Long Rest. Picking Arid, Polar, Temperate, or Tropical gives you a cantrip and a set of always-prepared spells that a Druid would not otherwise get, and that set grows as your Druid level rises.
 
-## Class Features
+Alongside the terrain spells you get Land's Aid, a Wild Shape-fuelled burst that damages enemies and heals everyone else in the same area. Natural Recovery at Level 6 buys back spent spell slots, and Nature's Ward at Level 10 layers condition immunities on top of a damage resistance tied to your current land.
 
-### Progression Overview
+## Progression
 
-| LEVEL | FEATURE |
+| Level | Feature |
 |---|---|
-| 3 | Circle of the Land Spells, Natural Recovery |
-| 6 | Land's Stride |
+| 3 | Circle of the Land Spells, Land's Aid |
+| 6 | Natural Recovery |
 | 10 | Nature's Ward |
 
-### Level 3
+## Level 3: Circle of the Land Spells
 
-**Circle of the Land Spells**
-Whenever you finish a Long Rest, you choose one type of land: arid, polar, temperate, or tropical. Based on your choice, you have all listed spells for your Druid level and lower prepared.
+Circle of the Land Spells is an Action you can use once per Long Rest. It opens a menu of the four lands, and the one you pick stays active until you use the ability again.
 
-| LAND | LEVEL 3 | LEVEL 5 | LEVEL 7 | LEVEL 9 |
-|---|---|---|---|---|
-| **Arid** | Burning Hands, Blur | Fireball | Blight | Wall of Stone |
-| **Polar** | Fog Cloud, Hold Person | Sleet Storm | Ice Storm | Cone of Cold |
-| **Temperate** | Sleep, Misty Step | Lightning Bolt | Freedom of Movement | Greater Restoration |
-| **Tropical** | Ray of Sickness, Web | Stinking Cloud | Polymorph | Insect Plague |
+Your active land determines which spells you have prepared. Higher-level entries unlock as your Druid level reaches 5, 7, and 9 — swapping lands at Level 9 immediately gives you the full set for the new land, not a fresh start.
 
-Each land type also grants a bonus cantrip:
-- **Arid** — Fire Bolt
-- **Polar** — Ray of Frost
-- **Temperate** — Shocking Grasp
-- **Tropical** — Acid Splash
+| Land | Cantrip | Level 3 | Level 5 | Level 7 | Level 9 |
+|---|---|---|---|---|---|
+| Arid | Fire Bolt | Burning Hands, Blur | Fireball | Blight | Wall of Stone |
+| Polar | Ray of Frost | Fog Cloud, Hold Person | Sleet Storm | Ice Storm | Cone of Cold |
+| Temperate | Shocking Grasp | Sleep, Misty Step | Lightning Bolt | Freedom of Movement | Greater Restoration |
+| Tropical | Acid Splash | Ray of Sickness, Web | Stinking Cloud | Polymorph | Insect Plague |
 
-**Natural Recovery**
-You can recover a portion of expended spell slots when you finish a Short Rest. The recovered slots can be of 1st or 2nd level, and their combined level cannot exceed half your Druid level (rounded up).
+These spells are always prepared and do not count against your prepared spell limit. The cantrip comes and goes with the land, so switching from Arid to Polar trades Fire Bolt for Ray of Frost.
 
-### Level 6
+At Level 3 you also choose one extra Druid cantrip, which is always prepared and stays with you regardless of which land is active.
 
-**Land's Stride**
-Moving through nonmagical difficult terrain costs you no extra movement, you have Resistance-like ease moving through magically created difficult terrain, and you have Advantage on saving throws against magical effects from plants.
+> *The land choice is a Long Rest decision, not a per-fight one — pick it against the day ahead rather than the fight in front of you.*
 
-### Level 10
+## Level 3: Land's Aid
 
-**Nature's Ward**
-You are immune to the Poisoned condition, immune to disease, and immune to being Charmed or Frightened by Elementals and Fey specifically. You also have Resistance to a damage type associated with your current land choice in the Circle Spells feature: Fire (Arid), Cold (Polar), Lightning (Temperate), or Poison (Tropical).
+Land's Aid costs an Action and one Wild Shape charge.
 
-## Playstyle Notes
+- **Range:** 18m
+- **Area:** 3m radius around the target point
+- **Enemies:** take Necrotic damage
+- **Everyone else:** regains the same amount as Hit Points
+- **No attack roll and no saving throw** — the damage and the healing both simply land
+- Also removes Burning from creatures in the area and leaves an Overgrowth surface behind
 
-The Circle of the Land is the **flexible full spellcaster** Druid. The core identity is the daily terrain choice — each Long Rest you pick a land and access a completely different set of prepared spells, letting you tailor your preparation to the expected encounters for the day. Arid gives fire offense and battlefield fog; Polar adds crowd control and cold blasting; Temperate blends mobility and utility; Tropical focuses on poison and transformation.
+Damage and healing scale with your Druid level:
 
-Natural Recovery at Level 3 gives a partial spell slot refund on Short Rest — a significant advantage for a full spellcaster. A typical adventure day with two Short Rests means several recovered spell slots that other Druid subclasses don't get.
+| Druid Level | Amount |
+|---|---|
+| 3–4 | 2d6 |
+| 5–9 | 3d6 |
+| 10+ | 4d6 |
 
-The cantrip from each land type effectively gives the Circle of the Land a bonus elemental cantrip that fits the terrain. Combined with Elemental Fury at Level 7 (Potent Spellcasting adds Wisdom to cantrip damage), this cantrip becomes a notable damage source.
+Because the same roll damages enemies and heals allies, Land's Aid is at its best in a scrum where both are standing inside one 3m circle.
 
-Land's Stride at Level 6 is a mobility feature more than a combat one — no extra movement cost from natural difficult terrain, easier passage through magically created terrain, and Advantage on saves against plant-based magic.
+## Level 6: Natural Recovery
 
-Nature's Ward at Level 10 provides broad defensive immunity (Poison, disease, Elemental/Fey Charm and Fright) plus a resistance that matches the offensive damage type you're focused on — a Land Druid hitting with Fire Bolt (Arid) also gets Fire Resistance, adding survivability in the same niche they're attacking.
+Natural Recovery converts a pool of points into spell slots. You gain 3 points at Level 6 and one more at Levels 7, 9, and 11, for a total of 6.
+
+Spending them is an Action, and the cost matches the slot you want back:
+
+| Option | Cost | Restores |
+|---|---|---|
+| Natural Recovery: Level 1 | 1 point | One Level 1 spell slot |
+| Natural Recovery: Level 2 | 2 points | One Level 2 spell slot |
+| Natural Recovery: Level 3 | 3 points | One Level 3 spell slot |
+
+Since the points are spent rather than used once, a Level 11 Land Druid can turn the full pool into two Level 3 slots, or spread it across smaller ones.
+
+## Level 10: Nature's Ward
+
+Nature's Ward is always on and gives you:
+
+- Immunity to the Poisoned condition
+- Immunity to disease
+- Immunity to Charmed and Frightened, but only from Elementals and Fey
+- Resistance to one damage type, matching your active land: Fire (Arid), Cold (Polar), Lightning (Temperate), or Poison (Tropical)
+
+The resistance follows your land choice, so it changes whenever you switch.
+
+## Playstyle Summary
+
+The Circle of the Land is the Druid that plays as a full caster first. Wild Shape is still available, but the subclass spends its resources on spells and on Land's Aid rather than on staying in animal form.
+
+Your loop:
+
+1. **Pick a land after every Long Rest** — Arid for fire damage and Wall of Stone, Polar for control and cold, Temperate for mobility and utility, Tropical for poison and Polymorph
+2. **Open with the land's signature spell** — Fireball, Sleet Storm, Lightning Bolt, or Stinking Cloud, depending on where you set your terrain
+3. **Land's Aid when the lines are mixed** — one Action and one Wild Shape charge damages the enemies and heals your party in the same 3m circle
+4. **Natural Recovery when you run dry** — an Action mid-fight, or between fights, to buy back the slot you most want
+
+The land cantrip is worth counting as part of your damage. Each land hands you an elemental cantrip that fits it, and if you take Potent Spellcasting from the Elemental Fury choice at Druid Level 7, that cantrip gains your Wisdom modifier on damage.
+
+Nature's Ward at Level 10 lines up with whatever land you favour: an Arid Druid throwing Fire Bolt and Fireball also gets Fire Resistance, so the terrain you attack from is the terrain you shrug off.

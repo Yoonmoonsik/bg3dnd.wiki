@@ -4,7 +4,7 @@ Your Subclass is chosen at **Level 3** and defines what natural force you draw p
 
 - [Circle of Dragons](Subclass-Druid-Circle-of-Dragons) — Draconic Lore, Dragon Shape, Improved Dragon Shape, Draconic Magic
 - [Circle of Dreams](Subclass-Druid-Circle-of-Dreams) — Balm of the Summer Court, Hearth of Moonlight and Shadow, Hidden Paths
-- [Circle of the Land](Subclass-Druid-Circle-of-the-Land) — Circle of the Land Spells, Natural Recovery, Nature's Ward
+- [Circle of the Land](Subclass-Druid-Circle-of-the-Land) — Circle of the Land Spells, Land's Aid, Natural Recovery, Nature's Ward
 - [Circle of the Moon](Subclass-Druid-Circle-of-the-Moon) — Circle Forms, Improved Circle Forms, Moonlight Step
 - [Circle of the Sea](Subclass-Druid-Circle-of-the-Sea) — Circle of the Sea Spells, Wrath of the Sea, Aquatic Affinity, Stormborn
 - [Circle of the Spores](Subclass-Druid-Circle-of-the-Spores) — Symbiotic Entity, Fungal Infestation, Spreading Spores
@@ -96,7 +96,7 @@ Elemental Fury at Level 7 follows the same split: Potent Spellcasting for caster
 Subclass defines the secondary role:
 - **Circle of Dragons** — Wild Shape becomes a dragon form; scale AC and eventually cast while transformed
 - **Circle of Dreams** — fey healing and teleportation support; Balm of the Summer Court is a scalable healing pool
-- **Circle of the Land** — expanded spell list based on terrain choice; land-attuned damage and Natural Recovery restores spell slots on Short Rest
+- **Circle of the Land** — expanded spell list based on terrain choice; Land's Aid damages enemies and heals everyone else in the same area, and Natural Recovery buys spell slots back
 - **Circle of the Moon** — maximum Wild Shape survivability; triple Temp HP from Circle Forms, Moonlight Step for tactical repositioning
 - **Circle of the Sea** — ocean-spray combat aura with Cold and Lightning themed control spells
 - **Circle of the Spores** — necromantic flavor; Fungal Infestation animates corpses as fungal zombies
