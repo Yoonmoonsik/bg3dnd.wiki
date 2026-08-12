@@ -21,9 +21,9 @@ The following spells are always prepared and don't count against your prepared s
 *Level 9:* Beacon of Hope, Remove Curse  
 
 **Sacred Weapon**
-As a Bonus Action, you can expend one use of your Channel Oath to imbue one Simple or Martial weapon that you are holding with positive energy. For 1 minute, you add your Charisma modifier to attack rolls you make with that weapon (with a minimum bonus of +1). The weapon also emits Bright Light in a 20-foot radius and Dim Light 20 feet beyond that. If the weapon is not already magical, it becomes magical for the duration.
+As a Free Action, you can expend one use of your Channel Oath to imbue one Simple or Martial weapon that you are holding with positive energy. For 1 minute, you add your Charisma modifier to attack rolls you make with that weapon (with a minimum bonus of +1). The weapon also emits Bright Light in a 20-foot radius and Dim Light 20 feet beyond that. If the weapon is not already magical, it becomes magical for the duration.
 
-You can end this effect early as a Bonus Action. The effect ends if you sheathe the weapon.
+You can end this effect early as a Free Action. The effect ends if you sheathe the weapon.
 
 ### Level 7
 
