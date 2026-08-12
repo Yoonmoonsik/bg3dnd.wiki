@@ -37,7 +37,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 A separate Bonus Action spell with its own resource pool — it does **not** cost Channel Divinity.
 
-- **Resource:** You have 1 Visions of Annihilation charge, plus 1 additional charge for each Wisdom breakpoint you cross (14, 16, 18, 20, 22, 24), for up to 7 total at 24 Wisdom. Charges refresh on a Short Rest.
+- **Resource:** You have 1 Visions of Annihilation charge, plus 1 additional charge for each Wisdom breakpoint you cross (14, 16, 18, 20, 22, 24), for up to 7 total at 24 Wisdom. Charges refresh on a Long Rest.
 - **Trigger:** As a Bonus Action, spend one charge to target an enemy you can see. No saving throw.
 - **Effect:** All attack rolls against the marked target have Advantage, ticking at the start of each of your turns for as long as the mark lasts.
 
@@ -66,7 +66,7 @@ This stacks with your save-or-suffer Domain spells (Hunger of Hadar, Fear, Cloud
 The Apocalypse Domain is an **offense-oriented Cleric** built around three independent marking tools that set up its attacks and damage spells.
 
 **Your combat identity:**
-1. Open with **Visions of Annihilation** (free of Channel Divinity, several charges per Short Rest) — mark a target so every attack against it, from you or your party, rolls with Advantage
+1. Open with **Visions of Annihilation** (free of Channel Divinity, several charges per Long Rest) — mark a target so every attack against it, from you or your party, rolls with Advantage
 2. Or open with **Doom Song** (Channel Divinity) — mark a target in the enemy cluster so everyone near it becomes easier to crit
 3. Or open with **All Will Be Dust** (Channel Divinity, Level 6+) — mark a target so it has Disadvantage on saves against your spells
 4. Blast with Domain spells — Hunger of Hadar at Level 5 creates a blinding damage zone, Fear at the same level scatters enemies
