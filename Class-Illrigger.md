@@ -26,11 +26,13 @@ Your Subclass is chosen at **Level 3** and defines your Illrigger's approach to 
 ### Level 1
 
 **Baleful Interdict**
-Once on your turn, you can place a magical seal on a creature within 30 feet of you. You can either place this seal when you hit that target with a weapon attack (no action required), or you can use a bonus action to place this seal on a target you can see within range. This seal lasts until burned. A creature with one or more of your seals is referred to as an interdicted creature.
+You can place a magical seal on a creature within 9 meters. The seal goes on automatically when you hit a target with a weapon attack while the feature is toggled on (no action required), or you can use a Bonus Action to place one on a target you can see within range. Each seal spends one Seal charge, and the same creature can carry several of your seals at once. A creature with one or more of your seals is an interdicted creature, and the seals last until burned.
 
-You can place only a limited number of seals before resting, and you regain all expended seals when you finish a short or long rest. You can have a maximum of three seals at 1st level, four seals at 3rd level, and five seals at 7th level.
+You have three seals at Level 1, four at Level 3, and five at Level 7. You regain all expended seals on a Short or Long Rest.
 
-**"Burning" a seal** means casting the `BurningSeals` spell (Fire or Necrotic damage, your choice) against an interdicted target within 9 meters — this deals damage and is the actual payoff for having placed a seal.
+**"Burning" a seal** means casting the `BurningSeals` spell (Fire or Necrotic damage, your choice) against an interdicted target within 9 meters — this is the actual payoff for having placed a seal. It burns every seal on that target at once, dealing 1d6 per seal, rising to 2d6 per seal at Illrigger Level 5 and 3d6 per seal at Level 10.
+
+**If an interdicted creature dies**, every seal on it returns to your pool, so a kill never wastes the seals you invested in the target. Those seals go back out one at a time in the usual way — there is no separate action that moves them all onto a new creature at once.
 
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest.
@@ -56,7 +58,7 @@ Choose one of the following:
 
 At Level 2 you also pick one **Interdiction Boon**, a separate choice from Infernal Discipline that determines what additionally happens when you burn a seal. The Level 2 options are:
 
-- **Abating Seal** — Reaction: spend a Seal to reduce an incoming attack roll against you by 1d10 + your Illrigger level.
+- **Abating Seal** — Reaction: when you or a nearby ally takes damage, spend a Seal to reduce that damage by 1d10 + half your Illrigger level (rounded down).
 - **Bedevil** — When you burn a seal, the target also has a penalty equal to your Proficiency Bonus to saving throws for 2 turns.
 - **Soul Eater** — When you burn a seal, you gain Temporary HP equal to your Illrigger level.
 - **Styx's Apathy** — When you burn a seal, the target can't take bonus actions or reactions until the end of its next turn.
@@ -89,7 +91,7 @@ Choose one damage type: Cold, Fire, Necrotic, or Poison.
 
 The Illrigger is a martial class built around placing and burning seals. Seals can be placed with any weapon attack, so a Dexterity-based ranged build works as well as a melee one — though several Infernal Disciplines only apply to melee weapons.
 
-**Baleful Interdict** is the core loop: place a seal with a weapon attack or a bonus action, then burn it for damage. Your Subclass determines what else happens when a seal is burned — Hellspeaker adds charm and control, Painkiller adds damage, Sanguine Knight adds self-healing, Shadowmaster adds stealth-based effects.
+**Baleful Interdict** is the core loop: place a seal with a weapon attack or a bonus action, then burn it for damage. Because seals stack on a single target and burning consumes all of them at once, holding seals on one enemy for a round or two turns the burn into a much larger hit — and if that enemy dies before you burn them, the seals come straight back to you, so stacking them is rarely wasted. Your Subclass determines what else happens when a seal is burned — Hellspeaker adds charm and control, Painkiller adds damage, Sanguine Knight adds self-healing, Shadowmaster adds stealth-based effects.
 
 Level 2 gives two separate choices: one **Infernal Discipline** and one **Interdiction Boon**. Only one Discipline can be taken, and the options are mutually exclusive:
 - **Lies** — Charisma replaces Strength or Dexterity for melee attack and damage rolls.
