@@ -44,12 +44,14 @@ As a Bonus Action, place an illusory double of yourself at a spot you can see. I
 
 The double looks identical to you and persists until destroyed or dismissed. It inherits none of your damage resistances, so it dies easily — but that isn't what it's for. Every attack aimed at the double is an attack that didn't land on you or your party, and from Level 6 it doubles as an escape route.
 
+Commanding the double never needs line of sight. Its move order, its castings, and the Level 6 swap all reach it behind cover or around a corner, as long as it is within range.
+
 ### Duplicitous Casting
 
 https://github.com/user-attachments/assets/d1a85346-ead0-41ba-ac8d-842d5773194a
 
 
-While a double is in play, two new options appear on your bar. Both let the double cast in your place on its own turn — the closest this gets to *"you can cast spells as though you were in the illusion's space."*
+While a double is in play, a new entry appears on your bar holding two options. Both let the double cast in your place on its own turn — the closest this gets to *"you can cast spells as though you were in the illusion's space."*
 
 | OPTION | COST | WHAT THE DOUBLE CAN CAST |
 |---|---|---|
