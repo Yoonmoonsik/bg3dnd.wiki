@@ -462,7 +462,7 @@
 ### Swift Witchcraft
 
 - +1 to Intelligence, Wisdom, or Charisma.
-- You can cast more than one spell that uses a spell slot on your turn (removes the [One Spell with a Spell Slot per Turn](Rules#one-spell-with-a-spell-slot-per-turn) restriction).
+- You can cast more than one spell that uses a spell slot on your turn, lifting the [One Spell with a Spell Slot per Turn](Rules#one-spell-with-a-spell-slot-per-turn) restriction for the rest of the turn. Costs no action, and can be used even after you've already cast a spell with a spell slot this turn. Once per Long Rest.
 
 ### Tavern Brawler
 

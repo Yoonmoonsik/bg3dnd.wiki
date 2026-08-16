@@ -66,7 +66,7 @@ After each Long Rest, you have a 50% chance to gain 1 Inspiration Point from you
 
 ### One Spell with a Spell Slot per Turn
 
-You can only expend one spell slot per turn — for example, you can't cast a spell with a spell slot using the Magic action and another with a spell slot using a Bonus Action on the same turn. With the [Swift Witchcraft](Feats#swift-witchcraft) feat, you are not subject to this restriction.
+You can only expend one spell slot per turn — for example, you can't cast a spell with a spell slot using the Magic action and another with a spell slot using a Bonus Action on the same turn. The [Swift Witchcraft](Feats#swift-witchcraft) feat grants an ability that lifts this restriction for the rest of the turn, once per Long Rest.
 
 ### Spell Scrolls
 
