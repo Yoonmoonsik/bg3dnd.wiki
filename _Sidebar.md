@@ -2,7 +2,6 @@
 
 ## Reference
 - [Backgrounds](Backgrounds)
-- [Creatures](Creatures)
 - [Feats](Feats)
 - [Fighting Styles](Fighting-Styles)
 - [Races](Races)

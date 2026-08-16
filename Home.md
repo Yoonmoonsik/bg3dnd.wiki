@@ -6,7 +6,6 @@
 | :--- | :--- |
 | [Backgrounds](Backgrounds) | 40 backgrounds, each granting a unique Origin Feat |
 | Classes | 16 overhauled and expanded classes, 119 subclasses |
-| [Creatures](Creatures) | New monster stat blocks added by the mod |
 | [Feats](Feats) | 90+ feats spanning every playstyle |
 | [Fighting Styles](Fighting-Styles) | 10 combat styles selectable by Fighting Initiate or a class feature |
 | [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 7 new subraces |
