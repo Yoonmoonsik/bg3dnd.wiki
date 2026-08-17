@@ -1,6 +1,6 @@
 ## What Is the Champion?
 
-The Champion is a **Fighter subclass** built around critical hits and athletic excellence. Improved Critical at Level 3 expands the critical hit range from 20 to 19-20. Remarkable Athlete adds a flat +5 Initiative bonus and Advantage on Athletics checks, plus a jump-distance boost that triggers on critical hits. Additional Fighting Style at Level 7 grants a second Fighting Style from the Fighter list. **Level 10 grants nothing in this mod** — the Progressions data has no feature entry at Level 10 for this subclass at all, so a "Heroic Warrior" feature (as described in real 5e 2024 rules) does not currently exist here.
+The Champion is a **Fighter subclass** built around critical hits and raw athletic ability. It has no resource pool to manage and no per-encounter decisions to track — every feature is either always-on or triggers by itself. Improved Critical widens the critical range to 19-20 from Level 3 onward, Remarkable Athlete rewards each critical with free repositioning, a second Fighting Style arrives at Level 7, and Heroic Warrior at Level 10 hands you a reroll every single turn of combat.
 
 ## Class Features
 
@@ -10,7 +10,7 @@ The Champion is a **Fighter subclass** built around critical hits and athletic e
 |---|---|
 | 3 | Improved Critical, Remarkable Athlete |
 | 7 | Additional Fighting Style |
-| 10 | *(no feature currently implemented)* |
+| 10 | Heroic Warrior |
 
 ### Level 3
 
@@ -18,27 +18,44 @@ The Champion is a **Fighter subclass** built around critical hits and athletic e
 Your weapon attacks score a Critical Hit on a roll of 19 or 20 on the d20.
 
 **Remarkable Athlete**
-You gain a **flat +5 bonus to Initiative rolls** (not Advantage) and Advantage on Strength (Athletics) checks.
+You gain a **+5 bonus to Initiative rolls** and **Advantage on Strength (Athletics) checks**.
 
-In addition, whenever you score a Critical Hit, you gain a status that boosts your jump distance — the real-world 5e "long jump exceeds your Strength score" clause.
+In addition, immediately after you score a Critical Hit you gain the **Remarkable Athlete** status for 1 turn:
+
+- **+4.5m Movement Speed** — half a standard 9m Speed, added on top of whatever movement you have left.
+- **Disengage** — that movement does not provoke Opportunity Attacks.
+
+The trigger is on dealing critical damage rather than on a weapon attack specifically, so any Critical Hit you land will set it off.
+
+> BG3 has no Advantage mechanic for Initiative rolls, so the mod renders that clause of the feature as a fixed +5 bonus, the same way it handles every other Advantage-on-Initiative feature.
 
 ### Level 7
 
 **Additional Fighting Style**
-You gain another Fighting Style from the Fighter list. Choosing Interception allows you to reduce damage to nearby allies as a Reaction.
+You choose a second Fighting Style from the Fighter list, on top of the one you picked at Level 1.
 
 ### Level 10
 
-No passive, spell, or other feature is granted at Level 10 for the Champion in the current mod data — the Progressions.lsx node for Champion Level 10 has no `PassivesAdded` entry. If you're playing a Champion, don't expect a Level 10 feature to appear; this looks like unfinished/missing content rather than an intentional design choice, since every other Fighter subclass has a Level 10 capstone.
+**Heroic Warrior**
+The thrill of battle drives you toward victory. You gain **1 Heroic Warrior charge**, and the charge **refreshes at the start of every one of your turns** — it is not a rest resource, so you get one every round of every fight.
+
+Spend the charge on either of two interrupts, prompted automatically when the situation comes up:
+
+- **Heroic Warrior: Reroll with Advantage** — gain Advantage on your Attack Roll or Saving Throw.
+- **Heroic Warrior: Reroll Attacker's Die** — force a creature to reroll its Attack Roll against you.
+
+Because the charge does not carry over between turns, there is no reason to hold it back — an unspent charge is simply lost when your turn comes around again.
 
 ## Playstyle Notes
 
-The Champion is the **high-frequency critical hit** Fighter. Improved Critical at Level 3 doubles the chances of rolling a critical — triggering on 19 or 20, rather than just 20. With Extra Attack at Level 5 and Action Surge, each combat turn has four attack rolls, each with a 10% crit chance rather than 5%.
+The Champion is the **low-maintenance, high-consistency** Fighter. There is no dice pool to budget and no toggle to remember; the subclass just raises the floor on everything the base Fighter already does.
 
-The value of crits scales with damage dice. A Fighter using Great Weapon Fighting style with a greatsword (2d6) rolls 4d6 on a crit. Adding extra damage sources from Brutal Strike, Power Attack, or magical weapons amplifies the doubled dice significantly.
+Improved Critical doubles your critical rate, from 5% to 10% per attack roll. That matters most on turns with the most rolls — with Extra Attack and Action Surge, a Level 5 Champion throws four attacks in a turn and has roughly a 34% chance that at least one of them crits. It also scales with how much damage is packed into a single hit: a greatsword Champion doubles 2d6 into 4d6, and any bonus damage dice riding on the weapon are doubled alongside it. Flat modifiers such as your Strength bonus are not.
 
-Remarkable Athlete at Level 3 also adds a flat +5 to Initiative rolls — pairing with the fighter's already decent Initiative to ensure consistently going first. Going first with Action Surge available improves burst output significantly.
+The +5 Initiative from Remarkable Athlete is the least flashy but most reliable part of the kit. Acting first with Action Surge available means opening a fight with four attacks before the enemy has moved, which is often enough to remove a target outright.
 
-Additional Fighting Style at Level 7 doubles the passive bonuses from the Fighting Style system. Common picks: Defense (+1 AC while armored) or Protection (Reaction shield for nearby allies).
+The crit-triggered movement is easy to overlook. Free Disengage plus 4.5m means a Champion who crits mid-turn can break away from a melee cluster, walk to a backline caster, or step out of an AoE without spending anything else. With Extra Attack it is worth checking after each swing whether the status has come up before committing the rest of the turn.
 
-There is currently no Level 10 feature for this subclass in the mod's data, so the Champion tops out mechanically at Level 7 until that gap is filled.
+Heroic Warrior at Level 10 is the subclass's real payoff and effectively removes the worst-case roll from every round. Used offensively it converts a shaky attack into an Advantage roll — which also stacks with Improved Critical, since two dice at 19-20 means a ~19% crit chance on that attack. Used defensively it forces a rerolled attack against you, which is best saved for a big incoming hit that would otherwise land.
+
+Common Fighting Style pairings at Level 7: **Defense** (+1 AC while armoured) for durability, **Great Weapon Fighting** to reroll 1s and 2s on damage — which pays double on the crits this subclass is built around — or **Protection** to spend Reactions covering an ally.

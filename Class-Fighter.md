@@ -92,7 +92,7 @@ Action Surge at Level 2 is the Fighter's high-impact turn. Used with Extra Attac
 Tactical Master at Level 9 applies Push, Sap, or Slow to any weapon attack — not just attacks with mastery weapons. This means every attack in a multi-attack sequence can carry a secondary effect. Against a Sapped enemy (Disadvantage on saves against being Prone), Polearm Master trip becomes significantly more reliable.
 
 Subclass defines the secondary identity:
-- **Champion** — critical hit expansion and bonus Fighting Style; low complexity, high consistency
+- **Champion** — critical hit expansion, bonus Fighting Style, and a reroll every turn; low complexity, high consistency
 - **Battle Master** — maneuver dice system for diverse tactical options each turn
 - **Eldritch Knight** — Intelligence-based spellcasting layered on top of full martial attack progression
 - **Psi Warrior** — Intelligence-based psionic strikes and telekinesis
