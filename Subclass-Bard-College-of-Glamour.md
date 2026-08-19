@@ -26,7 +26,9 @@ Each of those creatures gains Temporary Hit Points equal to twice the number rol
 ### Level 6
 
 **Mantle of Majesty**
-You always have the *Command* spell prepared. As a Bonus Action, you cast *Command* without expending a spell slot, and you take on an unearthly appearance for 1 minute. For the duration, you can cast *Command* as a Bonus Action on each of your turns without expending a spell slot. Any creature Charmed by you automatically fails its saving throw against the *Command* you cast with this feature.
+You always have the *Command* spell prepared. As a Bonus Action, you cast *Command* without expending a spell slot, and you take on an unearthly appearance for 10 turns. For the duration, you can cast *Command* as a Bonus Action on each of your turns without expending a spell slot. Any creature Charmed by you automatically fails its saving throw against the *Command* you cast with this feature.
+
+The opening cast is limited to **once per Short Rest**, and it requires Concentration.
 
 ## Playstyle Notes
 
@@ -34,4 +36,4 @@ The College of Glamour is the **fey enchantment** Bard. Beguiling Magic at Level
 
 Mantle of Inspiration is a high-value Bardic Inspiration use: spending one die roll gives up to Charisma modifier allies both Temp HP (2× die roll each) and free movement. At Level 5 with Font of Inspiration recovering uses on Short Rest, this becomes a frequent combat opener.
 
-Mantle of Majesty at Level 6 converts *Command* into a sustained Bonus Action loop — one cast per turn for a minute, no spell slots required. Against Charmed creatures (which you can reliably create via Beguiling Magic), those *Command* saves auto-fail.
+Mantle of Majesty at Level 6 converts *Command* into a sustained Bonus Action loop — one cast per turn for 10 turns, no spell slots required, once per Short Rest. Against Charmed creatures (which you can reliably create via Beguiling Magic), those *Command* saves auto-fail.

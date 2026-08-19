@@ -34,15 +34,17 @@ Your Subclass is chosen at **Level 3** and defines how your Bardic Inspiration w
 | 4 | Ability Score Improvement |
 | 5 | Font of Inspiration, Bardic Inspiration (d8) |
 | 7 | Countercharm |
+| 8 | Ability Score Improvement |
 | 9 | Expertise (2 more) |
 | 10 | Magical Secrets, Bardic Inspiration (d10) |
+| 12 | Ability Score Improvement |
 
 ### Level 1
 
 **Bardic Inspiration**
 As a Bonus Action, you can inspire one creature within 60 feet of yourself (not yourself). That creature gains one Bardic Inspiration die, a d6.
 
-A creature can have only one Bardic Inspiration die at a time. Once within the next hour when the creature fails a D20 Test, it can roll the Bardic Inspiration die and add the number rolled to the d20, potentially turning the failure into a success. A Bardic Inspiration die is expended when it's rolled.
+A creature can have only one Bardic Inspiration die at a time, and the die stays until it is spent. When the holder makes an attack roll, ability check, or saving throw, they can add the die to that roll; it is expended when rolled.
 
 You can confer a Bardic Inspiration die a number of times equal to your Charisma modifier (minimum once), and you regain all expended uses when you finish a Long Rest.
 
@@ -70,7 +72,7 @@ At Level 3, you choose a Subclass, which defines your secondary identity and how
 ### Level 5
 
 **Font of Inspiration**
-You now regain all expended Bardic Inspiration uses when you finish a Short or Long Rest.
+You now regain all expended Bardic Inspiration uses when you finish a Short or Long Rest. You also gain the **Font of Inspiration** action, which expends a spell slot to regain one use of Bardic Inspiration.
 
 **Bardic Inspiration (d8)**
 Your Bardic Inspiration die increases to a d8.

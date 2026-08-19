@@ -17,14 +17,16 @@ The College of Swords is a **Bard subclass** that trades the usual Bard support 
 You gain proficiency with Medium Armor, Daggers, Sickles, Shortswords, Rapiers, Scimitars, and Longswords.
 
 **Fighting Style**
-Choose one Fighting Style.
+Choose **Dueling** or **Two-Weapon Fighting**.
 
 **Blade Flourish**
-When you take the Attack action on your turn, your walking speed increases by 10 feet until the end of the turn, and if a weapon attack that you make as part of this action hits a creature, you can use one of the following Blade Flourish options of your choice. You can use each Blade Flourish option only once per turn.
+Three weapon attacks that spend one Bardic Inspiration die. Each is its own attack action, and each comes in a melee and a ranged version, so they work with whatever weapon you are holding. The die is only spent if the attack hits, and it is added to the weapon's damage.
 
-- **Defensive Flourish.** You can expend one use of your Bardic Inspiration to cause the weapon to deal extra damage to the target you hit. The damage equals the number you roll on the Bardic Inspiration die. You also add the number rolled to your AC until the start of your next turn.
-- **Mobile Flourish.** You can expend one use of your Bardic Inspiration to cause the weapon to deal extra damage to the target you hit. The damage equals the number you roll on the Bardic Inspiration die. You can also push the target up to 5 feet plus a number of feet equal to the number you rolled. You can then move up to your walking speed toward the target without provoking Opportunity Attacks.
-- **Slashing Flourish.** You can expend one use of your Bardic Inspiration to cause the weapon to deal extra damage to the target you hit and to any other creature of your choice that you can see within 5 feet of you. The damage equals the number you roll on the Bardic Inspiration die.
+| FLOURISH | ON A HIT |
+|---|---|
+| **Defensive Flourish** | Weapon damage + your Bardic Inspiration die, and your Armour Class increases by 4 until the start of your next turn |
+| **Mobile Flourish** | Weapon damage + your Bardic Inspiration die, and the target is pushed 6 m. You can then teleport to the target as a follow-up |
+| **Slashing Flourish** | Weapon damage + your Bardic Inspiration die against up to two enemies at once |
 
 ### Level 6
 
@@ -33,6 +35,6 @@ You can attack twice, instead of once, whenever you take the Attack action on yo
 
 ## Playstyle Notes
 
-The College of Swords is the **melee martial** Bard. Blade Flourish at Level 3 is the defining mechanic — every hit can spend a Bardic Inspiration die for one of three effects. Defensive Flourish adds die roll to both damage and your AC until next turn, creating a self-buffing cycle. Mobile Flourish pushes enemies up to 5 + die roll feet and lets you follow without Opportunity Attacks. Slashing Flourish damages two targets for the cost of one Inspiration die.
+The College of Swords is the **melee martial** Bard. Blade Flourish at Level 3 is the defining mechanic — your attack becomes a Bardic Inspiration die spent for one of three effects. Defensive Flourish adds the die to damage and +4 AC, which is a large swing for a d8-hit-die class in melee. Mobile Flourish pushes the target 6 m and lets you teleport back onto it, which is as much a repositioning tool for yourself as a control effect. Slashing Flourish damages two targets for the cost of one Inspiration die.
 
 With Font of Inspiration at Level 5 recovering uses on Short Rest, Blade Flourish is available throughout a dungeon rather than rationed per Long Rest. The Swords Bard functions as a secondary melee combatant with the Bard spell list as backup — less spell power than Lore, more damage than Dance, more martial options than Glamour.

@@ -30,14 +30,12 @@ Additionally, choose one of the following skills: Animal Handling, Insight, Medi
 ### Level 6
 
 **Blessings of Moonlight**
-You always have the *Moonbeam* spell prepared.
+You always have the *Moonbeam* spell prepared, and you gain one extra Level 2 spell slot to cast it with.
 
-While you cast *Moonbeam*, a creature of your choice that you can see within 60 feet of yourself regains 2d4 Hit Points.
-
-Once you use this feature to modify a casting of *Moonbeam*, you can't use it again until you finish a Long Rest.
+While *Moonbeam* is up, a creature of your choice within 18 m regains 2d4 Hit Points. This is a separate action on your bar and can be used once per turn.
 
 ## Playstyle Notes
 
 The College of Moon is the **primal support** Bard. Moon's Inspiration creates a unique Bardic Inspiration pattern: every time you give an ally Inspiration, you also vanish and reposition up to 30 feet. This makes giving out Inspiration offensively safe — you hand the die and immediately become Invisible, ending your turn at a position of your choice. The Invisibility ends on your next action, but the repositioning value alone is significant.
 
-Lunar Vitality amplifies healing spells — spend a Bardic Inspiration die when casting any healing spell to add the die's result to HP restored plus give 10-foot speed. This isn't a replacement for dedicated healing; it's an amplifier that makes *Healing Word* or *Mass Cure Wounds* noticeably more effective on the turns you have Inspiration to spend. Blessings of Moonlight at Level 6 gives always-prepared *Moonbeam* with bonus healing on cast, completing the nature-healer identity.
+Lunar Vitality amplifies healing spells — spend a Bardic Inspiration die when casting any healing spell to add the die's result to HP restored plus give 10-foot speed. This isn't a replacement for dedicated healing; it's an amplifier that makes *Healing Word* or *Mass Cure Wounds* noticeably more effective on the turns you have Inspiration to spend. Blessings of Moonlight at Level 6 gives always-prepared *Moonbeam*, an extra Level 2 slot to pay for it, and a once-per-turn 2d4 heal at range, completing the nature-healer identity.

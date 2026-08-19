@@ -17,10 +17,10 @@ The College of Valor is a **Bard subclass** that turns the Bard into a martial s
 You gain proficiency with Medium Armor, Shields, and Martial Weapons.
 
 **Combat Inspiration**
-A creature that has a Bardic Inspiration die from you can use it in one of the following ways:
+Combat Inspiration replaces Bardic Inspiration on your action bar. The die you hand out can be spent in one of these ways:
 
-- **Defense.** Immediately after the creature is hit by an attack roll, the creature can expend the Bardic Inspiration die and add the number rolled to its AC against that attack, potentially causing it to miss.
-- **Offense.** Immediately before the creature makes an attack roll or a damage roll, the creature can expend the Bardic Inspiration die and add the number rolled to that roll.
+- **Defense.** Immediately after the creature is hit by an attack roll, it can expend the die to gain **+4 AC** against that attack, potentially causing it to miss.
+- **Offense.** The creature can expend the die and add the number rolled to an attack roll, a weapon damage roll, an ability check, or a saving throw.
 
 ### Level 6
 
@@ -32,6 +32,6 @@ When you take the Attack action, you can replace one of the attacks with a casti
 
 ## Playstyle Notes
 
-The College of Valor is the **martial generalist** Bard. Combat Inspiration changes the timing on Bardic Inspiration from "use now to add to a roll" to "hold and react" — allies can save the die for a defensive use (adding to AC after being hit) or an offensive use (adding to attack or damage). This makes Inspiration more efficient since it responds to the highest-impact moment.
+The College of Valor is the **martial generalist** Bard. Combat Inspiration keeps the reactive timing of Bardic Inspiration and adds a defensive option: the holder can turn a hit into a miss with +4 AC, or add the die to an attack roll, damage roll, ability check, or saving throw. The die responds to whichever moment turns out to matter.
 
 War Magic at Level 6 creates an attack-and-cantrip turn: when you take the Attack action and get two attacks, you can fire one attack and replace the other with a Bard cantrip. This means *Vicious Mockery* or *Thunderclap* can fire alongside a sword swing in the same action. The combination of full martial kit (Medium Armor + Shield + Martial Weapons), Combat Inspiration's flexible timing, and War Magic's action economy makes the Valor Bard the strongest melee-capable option among the Bard colleges.
