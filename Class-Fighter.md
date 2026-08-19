@@ -29,17 +29,19 @@ Your Subclass is chosen at **Level 3** and defines what approach to combat you'v
 
 | LEVEL | FEATURE |
 |---|---|
-| 1 | Fighting Style, Second Wind, Weapon Mastery |
+| 1 | Fighting Style, Second Wind, Weapon Mastery (3) |
 | 2 | Action Surge, Tactical Mind |
 | 3 | Subclass |
+| 4 | Weapon Mastery (+1) |
 | 5 | Extra Attack, Tactical Shift |
 | 9 | Indomitable, Tactical Master |
+| 10 | Weapon Mastery (+1) |
 | 11 | Two Extra Attacks |
 
 ### Level 1
 
 **Fighting Style**
-Choose a Fighting Style at Level 1. Options include Archery, Defense, Dueling, Great Weapon Fighting, Protection, Thrown Weapon, Two-Weapon Fighting, and Unarmed Fighting.
+Choose a Fighting Style at Level 1: Archery, Blind Fighting, Defense, Dueling, Great Weapon Fighting, Interception, Protection, Thrown Weapon Fighting, Two-Weapon Fighting, or Unarmed Fighting.
 
 **Second Wind**
 As a Bonus Action, you can use it to regain Hit Points equal to 1d10 plus your Fighter level.
@@ -47,7 +49,7 @@ As a Bonus Action, you can use it to regain Hit Points equal to 1d10 plus your F
 You start with **2 charges** of Second Wind at Level 1, gaining a 3rd at Level 4 and a 4th at Level 10. Finishing a Short Rest restores only **1** expended charge (not the full pool); finishing a Long Rest restores all of them.
 
 **Weapon Mastery**
-Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices when you finish a Long Rest.
+Choose **three** weapons whose Mastery properties you can apply when you attack with them, and one more at Levels 4 and 10 for five in total. You can change your Mastery choices when you finish a Long Rest.
 
 ### Level 2
 

@@ -1,6 +1,6 @@
 ## What Is the Eldritch Knight?
 
-The Eldritch Knight is a **Fighter subclass** that combines martial combat with Intelligence-based spellcasting. Spellcasting at Level 3 provides a limited but impactful spell list with a bonded weapon. War Bond lets you summon your bonded weapon to your hand as a Bonus Action — and in this mod, you can bond a second weapon, letting you carry and summon two different bonded weapons. War Magic at Level 7 allows you to cast a cantrip as a Bonus Action when you take the Attack action. Eldritch Strike at Level 10 causes your weapon hits to impose Disadvantage on the target's next saving throw against one of your spells.
+The Eldritch Knight is a **Fighter subclass** that combines martial combat with Intelligence-based spellcasting. Spellcasting at Level 3 provides a limited but impactful spell list with a bonded weapon. War Bond lets you summon your bonded weapon to your hand as a Bonus Action — and in this mod, you can bond a second weapon, letting you carry and summon two different bonded weapons. War Magic at Level 7 lets you replace one of your attacks with a cantrip. Eldritch Strike at Level 10 causes your weapon hits to impose Disadvantage on the target's next saving throw against one of your spells.
 
 ## Class Features
 
@@ -15,9 +15,9 @@ The Eldritch Knight is a **Fighter subclass** that combines martial combat with 
 ### Level 3
 
 **Spellcasting**
-You can cast spells. Your spellcasting ability is Intelligence.
+You can cast spells, using **Intelligence** as your spellcasting ability.
 
-You know cantrips and spells from the Wizard spell list. You're treated as having Wizard spellcasting ability for this purpose.
+At Level 3 you learn **two Wizard cantrips** and **three Level 1 spells** drawn from the Abjuration and Evocation schools of the Wizard list, and you start with two Level 1 spell slots. You gain another cantrip and access to Level 2 spells and slots as you level.
 
 **War Bond**
 You learn a ritual that creates a magical bond between yourself and a weapon. You perform the ritual over the course of 1 hour, which can be done during a Short Rest. The weapon must be within your reach throughout the ritual, at the conclusion of which you touch the weapon and forge the bond.
@@ -38,7 +38,7 @@ When you hit a creature with an attack using a weapon, that creature has Disadva
 
 ## Playstyle Notes
 
-The Eldritch Knight is the **spellcasting melee** Fighter. Its spell slots are limited — roughly equivalent to a third-level caster at Level 7 — but the spells that matter most are always prepared: *Shield* (Reaction +5 AC until next turn) and *Absorb Elements* (Reaction resistance to an elemental hit and bonus damage on next melee). Both of these use spell slots efficiently as Reactions without interrupting the attack sequence.
+The Eldritch Knight is the **spellcasting melee** Fighter. Its spell slots are limited, so the picks matter. *Shield* (Reaction, +5 AC until your next turn) and *Absorb Elements* (Reaction, resistance to an elemental hit plus bonus damage on your next melee attack) are both on the Abjuration list you choose from, and both spend a slot as a Reaction without costing you an attack.
 
 War Bond's teleporting weapon removes a common tactical liability. A disarmed Fighter is nearly helpless; War Bond ensures the weapon returns as a Bonus Action, and the disarm immunity means enemies that try it find it doesn't work. Since you can bond two weapons, you can also use this to switch loadouts mid-fight — bond a melee weapon and a ranged weapon, then summon whichever the situation calls for instead of manually swapping gear.
 

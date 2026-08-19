@@ -8,28 +8,26 @@ The Battle Master is a **Fighter subclass** built around a library of **Maneuver
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Combat Superiority, Student of War, Know Your Enemy |
-| 7 | Improved Combat Superiority (d8 → d8 with 5 dice) |
-| 10 | Improved Combat Superiority (d10) |
+| 3 | Combat Superiority (3 maneuvers, 4 dice), Student of War, Know Your Enemy |
+| 7 | +1 Superiority Die, +2 maneuvers |
+| 10 | Improved Combat Superiority (d10), +2 maneuvers |
 
 ### Level 3
 
 **Combat Superiority**
-You learn maneuvers that are fueled by special dice called Superiority Dice. At Level 3, you have four d8 Superiority Dice.
+You learn maneuvers that are fueled by special dice called Superiority Dice. At Level 3 you have **four d8 Superiority Dice** and you pick **three maneuvers**; you pick two more at Level 7 and two more at Level 10, and gain a fifth die at Level 7.
 
 You can use only one maneuver per attack. You regain your expended Superiority Dice when you finish a Short or Long Rest.
 
-**Available Maneuvers (sample):**
+**The maneuvers to choose from:**
 - **Commander's Strike** — Forgo one attack, direct an ally to use their Reaction to attack.
 - **Disarming Attack** — On hit, force a Strength save or drop a held object.
 - **Distracting Strike** — On hit, give the next attack roll against the target Advantage.
 - **Evasive Footwork** — Add Superiority Die to AC while you move.
 - **Feinting Attack** — Bonus Action to feint; Advantage on next attack, +die to damage.
 - **Goading Attack** — On hit, target must make Wisdom save or have Disadvantage on attacks against creatures other than you.
-- **Lunging Attack** — Extend reach by 5 feet, add Superiority Die to damage.
 - **Maneuvering Attack** — On hit, let an ally move half their speed without Opportunity Attacks.
 - **Menacing Attack** — On hit, force Wisdom save or impose Frightened.
-- **Parry** — Reaction to reduce incoming damage by Superiority Die + Dexterity modifier.
 - **Precision Attack** — Add Superiority Die to an attack roll.
 - **Pushing Attack** — On hit, force Strength save or push target 15 feet.
 - **Rally** — Use Bonus Action to give an ally Superiority Die + Charisma modifier Temp HP.
@@ -46,12 +44,12 @@ After spending at least 1 minute observing or interacting with a creature outsid
 ### Level 7
 
 **Improved Combat Superiority**
-Your Superiority Dice pool increases to 5 dice.
+Your Superiority Dice pool increases to 5 dice, and you learn two more maneuvers.
 
 ### Level 10
 
 **Improved Combat Superiority**
-Your Superiority Dice change from d8s to d10s.
+Your Superiority Dice change from d8s to d10s, and you learn two more maneuvers.
 
 ## Playstyle Notes
 
