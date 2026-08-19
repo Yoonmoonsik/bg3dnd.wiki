@@ -1,5 +1,7 @@
 ﻿Baldur's Gate 3 runs on the 2014 D&D 5e ruleset. This mod upgrades it to the **Player's Handbook (5.5e)** and goes further — drawing from Xanathar's Guide, Tasha's Cauldron, Forgotten Realms supplements, Lord of the Rings Roleplaying, and other published sources to overhaul classes, feats, spells, races, and rules.
 
+[한국어 위키](https://github.com/ShinYeoungHoon/bg3dnd-wiki-ko/wiki)
+
 ## Overview
 
 | FEATURE | DESCRIPTION |
