@@ -2,7 +2,7 @@
 
 The Circle of the Land is a Druid subclass built around a terrain choice you make once per Long Rest. Picking Arid, Polar, Temperate, or Tropical gives you a cantrip and a set of always-prepared spells that a Druid would not otherwise get, and that set grows as your Druid level rises.
 
-Alongside the terrain spells you get Land's Aid, a Wild Shape-fuelled burst that damages enemies and heals everyone else in the same area. Natural Recovery at Level 6 buys back spent spell slots, and Nature's Ward at Level 10 layers condition immunities on top of a damage resistance tied to your current land.
+Alongside the terrain spells you get Land's Aid, a Wild Shape-fuelled burst that damages enemies and heals everyone else in the same area. Natural Recovery at Level 6 buys back spent spell slots between fights, and Nature's Ward at Level 10 layers condition immunities on top of a damage resistance tied to your current land.
 
 ## Progression
 
@@ -56,13 +56,17 @@ Because the same roll damages enemies and heals allies, Land's Aid is at its bes
 
 Natural Recovery converts a pool of points into spell slots. You gain 3 points at Level 6 and one more at Levels 7, 9, and 11, for a total of 6.
 
-Spending them is an Action, and the cost matches the slot you want back:
+Spending them is an Action and it can only be done **out of combat**. The cost matches the slot you want back:
 
 | Option | Cost | Restores |
 |---|---|---|
 | Natural Recovery: Level 1 | 1 point | One Level 1 spell slot |
 | Natural Recovery: Level 2 | 2 points | One Level 2 spell slot |
 | Natural Recovery: Level 3 | 3 points | One Level 3 spell slot |
+| Natural Recovery: Level 4 | 4 points | One Level 4 spell slot |
+| Natural Recovery: Level 5 | 5 points | One Level 5 spell slot |
+
+The higher tiers are upcasts of the same action, so you pick the slot level when you use it.
 
 Since the points are spent rather than used once, a Level 11 Land Druid can turn the full pool into two Level 3 slots, or spread it across smaller ones.
 
@@ -86,7 +90,7 @@ Your loop:
 1. **Pick a land after every Long Rest** — Arid for fire damage and Wall of Stone, Polar for control and cold, Temperate for mobility and utility, Tropical for poison and Polymorph
 2. **Open with the land's signature spell** — Fireball, Sleet Storm, Lightning Bolt, or Stinking Cloud, depending on where you set your terrain
 3. **Land's Aid when the lines are mixed** — one Action and one Wild Shape charge damages the enemies and heals your party in the same 3m circle
-4. **Natural Recovery when you run dry** — an Action mid-fight, or between fights, to buy back the slot you most want
+4. **Natural Recovery when you run dry** — between fights only, an Action that buys back the slot you most want
 
 The land cantrip is worth counting as part of your damage. Each land hands you an elemental cantrip that fits it, and if you take Potent Spellcasting from the Elemental Fury choice at Druid Level 7, that cantrip gains your Wisdom modifier on damage.
 

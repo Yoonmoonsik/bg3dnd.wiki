@@ -21,7 +21,7 @@ As a Bonus Action, you can expend a use of your Wild Shape to take on a starry f
 ### Level 3
 
 **Star Map**
-You have a Star Map — a Tiny object you can use as a Spellcasting Focus for your Druid spells. While holding this map, you have the *Guidance* cantrip if you don't already know it, and you always have *Guiding Bolt* prepared. This also grants a `StarMapPoint` resource (2 points, +1 more at Level 5 and Level 9).
+You have a Star Map — a Tiny object you can use as a Spellcasting Focus for your Druid spells. While holding this map, you have the *Guidance* cantrip if you don't already know it, and you always have *Guiding Bolt* prepared. It also gives you Star Map charges: 2 at Level 3, and one more at each of Levels 5 and 9.
 
 You can create a new Star Map whenever you finish a Long Rest.
 
@@ -29,7 +29,7 @@ You can create a new Star Map whenever you finish a Long Rest.
 |---|---|
 | **Archer** | When you activate the form and as a Bonus Action on your subsequent turns, you can make a ranged spell attack, hurling a luminous arrow that deals 1d8 + Wisdom modifier Radiant damage on a hit. |
 | **Chalice** | Whenever you cast a spell using a spell slot that restores Hit Points to a creature, you or another creature within 30 feet of you can regain Hit Points equal to 1d8 + your Wisdom modifier. |
-| **Dragon** | You gain resistance to all damage types. When you make a Concentration check, you treat a roll of 9 or lower as a 10. |
+| **Dragon** | You treat a roll of 9 or lower as a 10 on Concentration saving throws, on Intelligence and Wisdom checks, and on Constitution saving throws. |
 
 ### Level 6
 
@@ -44,17 +44,17 @@ You have a fixed pool of **4 total uses** of this Reaction (3 granted at Level 6
 ### Level 10
 
 **Twinkling Constellations**
-The constellations of your Starry Form improve. The 1d8 of the Archer and Chalice forms each become 2d8, and while the Dragon form is active, you have a Fly Speed of 20 feet and can hover.
+The constellations of your Starry Form improve. The 1d8 of the Archer and Chalice forms each become 2d8, and while the Dragon form is active you have a Fly Speed of 6 m and can hover.
 
 ## Playstyle Notes
 
 The Circle of the Stars is the **versatile utility** Druid. Where other Druid subclasses spend Wild Shape charges to transform physically, the Stars Druid uses Wild Shape to enter a 10-minute Starry Form — a buff overlay rather than a body swap. You keep your hit points, your spells, and your actions; you just gain additional abilities.
 
 The three forms serve three different party roles in the same day:
-- **Dragon form** is for survival — Resistance to all damage types is a strong defensive ability, and the Concentration floor prevents spell disruption on poor rolls.
+- **Dragon form** is for holding a spell up — the minimum roll of 10 covers Concentration saves as well as Intelligence and Wisdom checks and Constitution saves, so a control spell stays on through the hits that would normally break it.
 - **Chalice form** turns every healing spell into two heals — the spell's target and a free 1d8+Wis on a second creature within 30 feet. Pair with *Cure Wounds* or *Healing Word* for efficient party healing.
 - **Archer form** adds a free Radiant attack every turn as a Bonus Action — no spell slot required, scales with Wisdom modifier. Useful when concentration is held by a control spell and you'd otherwise have no damage output.
 
 Cosmic Omen gives you a fixed pool of 4 uses per Long Rest (once you've reached Level 9) of +/- d6 reaction modifiers — enough to swing several important rolls across a day, though unlike many other resources in this mod it doesn't keep scaling with Proficiency Bonus at higher levels.
 
-Twinkling Constellations at Level 10 upgrades Archer and Chalice from 1d8 to 2d8, and gives Dragon form flight. The flight is particularly notable — 20 feet hover while maintaining Resistance to all damage makes the Level 10 Dragon form a strong sustained defensive posture.
+Twinkling Constellations at Level 10 upgrades Archer and Chalice from 1d8 to 2d8, and gives Dragon form a 6 m fly speed with hovering — enough to hold a control spell from somewhere nothing can reach you.

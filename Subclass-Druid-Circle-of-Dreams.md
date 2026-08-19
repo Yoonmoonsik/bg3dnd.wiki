@@ -21,12 +21,14 @@ You have a pool of fey energy represented by a number of d6s equal to your Druid
 
 As a Bonus Action, you can expend a number of those dice to restore Hit Points to one creature you can see within 18 meters (~60 feet) of yourself. The maximum number of dice you can expend at once equals your Wisdom modifier (minimum 1 die) — the mod also gates each higher-dice cast behind a Druid level requirement (2 dice at Level 4, 3 at Level 6, up through 6 dice at Level 12). Roll the expended dice and restore a number of Hit Points equal to the roll.
 
+The target also gains **Temporary Hit Points equal to the number of dice you spent**.
+
 You regain all expended dice when you finish a Long Rest.
 
 ### Level 6
 
 **Hearth of Moonlight and Shadow**
-As an Action, you conjure a protective refuge. Every ally within 18 meters (~60 ft) — not just you — immediately gains the benefits of a Short Rest, and each affected ally also gains +5 to Stealth and Perception checks for the duration of the refuge.
+As an Action, you conjure a protective refuge. Every ally within 18 meters (~60 ft) — not just you — immediately gains the benefits of a Short Rest, and each of them gains **+5 to Stealth and Perception checks** until they finish their next Short or Long Rest.
 
 ### Level 10
 
@@ -41,6 +43,6 @@ The Circle of Dreams is the **healing and mobility support** Druid. Balm of the 
 
 The pool of d6s scales automatically with Druid level, meaning this feature gets better every level without any investment. At the same time, Balm consumes uses — you only recover on Long Rest, so managing the pool across a day matters.
 
-Hearth of Moonlight and Shadow at Level 6 provides a free Short Rest for the whole party within 60 feet on demand, plus +5 Stealth and Perception while the refuge holds. Combined with Wild Shape (which also recovers on Short Rest), this means the whole party can recover Wild Shape uses, Short-Rest-based resources, and hit dice mid-encounter or between fights without finding an inn.
+Hearth of Moonlight and Shadow at Level 6 provides a free Short Rest for the whole party within 60 feet on demand, plus +5 Stealth and Perception that lasts until their next rest. Combined with Wild Shape (which also recovers on Short Rest), this means the whole party can recover Wild Shape uses, Short-Rest-based resources, and hit dice mid-encounter or between fights without finding an inn.
 
 Hidden Paths at Level 10 adds tactical teleportation. Both the self-teleport and the ally-teleport cost a Bonus Action — useful for repositioning yourself or a grappled/flanked party member without eating into your Action. With high Wisdom, you get multiple uses per Long Rest, making it a regular tool rather than a once-per-day emergency.
