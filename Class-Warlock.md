@@ -53,14 +53,16 @@ Permanent magical abilities gained starting at **Level 1** — not spells, no sp
 
 **Unlock schedule:**
 
-| WARLOCK LEVEL | INVOCATIONS UNLOCKED |
-| :--- | :--- |
-| **1** | Pact Boons + Level 1 pool |
-| **2** | Level 2 pool |
-| **5** | Level 5 pool |
-| **7** | Level 7 pool |
-| **9** | Level 9 pool |
-| **12** | Level 12 pool — final tier |
+| WARLOCK LEVEL | INVOCATIONS UNLOCKED | PICKS |
+| :--- | :--- | :--- |
+| **1** | Pact Boons + Level 1 pool | 1 |
+| **2** | Level 2 pool | 2 |
+| **5** | Level 5 pool | 2 |
+| **7** | Level 7 pool | 1 |
+| **9** | Level 9 pool | 1 |
+| **12** | Level 12 pool — final tier | 1 |
+
+That is **8 Invocations** by Level 12.
 
 #### Pact Boons (Level 1)
 

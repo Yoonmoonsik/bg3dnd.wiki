@@ -31,13 +31,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 Your signature Level 3 feature — a **reaction interrupt** that triggers automatically:
 
-```
-Interrupt_DarkOnesBlessings
-Trigger: OnDeath (Nearby scope, 3 meters / 10 ft)
-Condition: Dead character is an enemy AND within range of observer
-Effect: ApplyStatus(OBSERVER_OBSERVER, DARK_ONES_BLESSING, 100, -1)
-Temporary HP: Charisma modifier + Warlock level
-```
+Whenever an enemy dies within 3 m of you, you gain Temporary Hit Points equal to your **Charisma modifier + your Warlock level**. It costs nothing and fires by itself.
 
 
 > *Dark One's Blessing means every enemy that dies within 10 feet of you makes you tankier. In a fight against multiple weak enemies, this can stack significant Temporary HP before the encounter even reaches its midpoint. The closer you fight, the more you benefit — this is a Fiend Patron that wants to be near the action, not behind it.*

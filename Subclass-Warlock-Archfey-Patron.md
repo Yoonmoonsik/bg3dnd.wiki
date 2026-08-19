@@ -1,6 +1,6 @@
 ## What Is the Archfey Patron?
 
-The Archfey Patron is a **Warlock subclass** defined by mobility and repositioning. **Steps of the Fey** at Level 3 is a Misty Step-based system with four variants — teleport and taunt, teleport and terrify, teleport and refresh allies, or teleport and vanish. At Level 6, **Misty Escape** gives you a reaction teleport plus 2 turns of Invisibility when you take damage, spending a Steps of the Fey charge. At Level 10, **Beguiling Defenses** grants Charm immunity and a Protection-style damage-reduction Reaction (not a charm-reflection ability as in tabletop 5e).
+The Archfey Patron is a **Warlock subclass** defined by mobility and repositioning. **Steps of the Fey** at Level 3 is a Misty Step-based system with four variants — teleport and taunt, teleport and terrify, teleport and refresh allies, or teleport and vanish. At Level 6, **Misty Escape** gives you a reaction teleport plus 2 turns of Invisibility when you take damage, spending a Steps of the Fey charge. At Level 10, **Beguiling Defenses** grants Charm immunity and a Reaction that reduces the damage of a hit against you.
 
 ## Class Features
 
@@ -27,7 +27,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 ### Steps of the Fey
 
-Your defining Level 3 feature. You gain charges of the `MistyStep` action resource, powering a choice of four teleportation variants as a **Bonus Action**. Each variant teleports you to a target location and applies an additional effect.
+Your defining Level 3 feature. You gain Steps of the Fey charges, powering a choice of four teleportation variants as a **Bonus Action**. Each variant teleports you to a target location and applies an additional effect.
 
 **Steps of the Fey charges scale with Charisma:**
 
@@ -43,54 +43,31 @@ Your defining Level 3 feature. You gain charges of the `MistyStep` action resour
 
 #### Taunting Step
 
-```
-UseCosts: BonusActionPoint:1;MistyStep:1
-SpellProperties: GROUND:TeleportSource()
-OriginSpellProperties: GROUND:CreateExplosion(Projectile_TauntingStep)
-SpellFlags: HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold
-```
-
 - Teleport to target location
-- Launch `Projectile_TauntingStep` from origin point — enemies at the origin who fail a **Wisdom save** gain `GOADING_ATTACK` for 2 turns
+- Launch a taunting burst from origin point — enemies at the origin who fail a **Wisdom save** gain Goading Attack for 2 turns
 - Works across elevation differences
 
 > *Taunting Step is a hit-and-run control tool. Teleport away from a melee threat, apply Goading Attack from your origin point to lock them onto you, then deal with them on your terms.*
 
 #### Dreadful Step
 
-```
-Using: TauntingStep (base class)
-OriginSpellProperties: GROUND:CreateExplosion(Projectile_DreadfulStep)
-```
-
 - Teleport to target location
-- Launch `Projectile_DreadfulStep` from origin — enemies who fail the Wisdom save take **2d10 Psychic damage** in addition to `GOADING_ATTACK`
+- Launch a dreadful burst from origin — enemies who fail the Wisdom save take **2d10 Psychic damage** in addition to Goading Attack
 
 > *Dreadful Step is the damage variant of Taunting Step. Same teleport, same Wisdom save — but failure now costs 2d10 Psychic as well as the Goading condition. Use this when the taunt isn't enough by itself.*
 
 #### Refreshing Step
 
-```
-SpellProperties: GROUND:TeleportSource();ApplyStatus(REFRESHING_STEP,100,-1);ApplyStatus(SELF,REFRESHING_STEP,100,-1)
-AreaRadius: 3 (allies in 3m of destination)
-AoEConditions: Ally()
-```
-
 - Teleport to target location
-- Apply `REFRESHING_STEP` to yourself and all allies within **3 meters of your destination**
+- Apply Refreshing Step to yourself and all allies within **3 meters of your destination**
 - Duration: Indefinite (until removed)
 
-> *Refreshing Step is a support-oriented teleport. Position yourself near your party and apply a beneficial status to everyone in range as part of the movement. No action cost beyond the Bonus Action and one MistyStep charge.*
+> *Refreshing Step is a support-oriented teleport. Position yourself near your party and apply a beneficial status to everyone in range as part of the movement. No action cost beyond the Bonus Action and one Steps of the Fey charge.*
 
 #### Disappearing Step
 
-```
-Using: RefreshingStep (base class)
-SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
-```
-
 - Teleport to target location
-- Apply **INVISIBILITY** to yourself for **2 turns**
+- You become **Invisible** for 2 turns
 - No AoE effect — self only
 
 > *Disappearing Step is your escape hatch. Teleport to safety and vanish for 2 turns. Enemies lose track of you immediately. Use it when you need to reset a bad position or buy time for a critical spell.*
@@ -99,10 +76,10 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 
 ### Misty Escape
 
-`Archfey_6_MistyEscape` — a **reaction interrupt** that triggers when you take damage.
+A **Reaction** that triggers when you take damage.
 
 - **Trigger:** You take damage from any source
-- **Cost:** Reaction **and 1 Steps of the Fey (MistyStep) charge** — it draws from the same pool as your Level 3 teleports, not a separate free resource
+- **Cost:** your Reaction **and one Steps of the Fey charge** — the same pool as your Level 3 teleports
 - **Effect:** Immediately teleport up to 60 feet to an unoccupied space you can see, and gain the Invisible condition for 2 turns
 
 > *Misty Escape turns incoming damage into a repositioning opportunity. The moment you're hit, you can be somewhere else — before the rest of the attack sequence resolves — and briefly invisible on top of that. Since it spends a Steps of the Fey charge, using it aggressively competes with your Bonus Action teleports for the same limited pool.*
@@ -111,19 +88,10 @@ SpellProperties: GROUND:TeleportSource();ApplyStatus(SELF,INVISIBILITY,100,2)
 
 ### Beguiling Defenses
 
-`Archfey_10_BeguilingDefenses` with hidden resource `BeguilingDefenses` (MaxValue: 1, Rest replenishment).
-
 - **Passive:** You are **immune to the Charmed condition**
-- **Active:** Unlike tabletop 5e (which lets you charm back a creature whose charm attempt on you fails), this mod implements the active half of Beguiling Defenses as a **Protection-style damage-reduction Reaction** when you're hit by an attack — the same interrupt (`Interrupt_BeguilingDefenses`) that applies `BEGUILING_DEFENSES_REDUCE_DAMAGE` and `INTERRUPT_FIGHTINGSTYLE_PROTECTION`. You can trigger it by spending a spell slot, or once per rest for free using the `BeguilingDefenses` charge (`Interrupt_BeguilingDefenses_Free`).
+- **Active:** a **Reaction that reduces the damage** of an attack that hits you. It is free once per Long Rest, and after that costs a Pact Magic slot.
 
-```
-ActionResource: BeguilingDefenses
-MaxValue: 1
-ReplenishType: Rest
-IsHidden: True
-```
-
-> *Beguiling Defenses gives you complete immunity to the condition your patron is most associated with. Its active component, however, isn't a charm-reflection tool in this mod — it's a Protection Fighting Style-like reaction that softens an incoming hit, usable for free once per rest or repeatedly at the cost of a spell slot.*
+> *Beguiling Defenses gives you complete immunity to the condition your patron is most associated with, and its Reaction half softens one incoming hit — free once per rest, then at the price of a Pact Magic slot.*
 
 ## Playstyle Notes
 

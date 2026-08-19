@@ -54,14 +54,7 @@ Psychic resistance is common on the higher-level enemies you meet, so the conver
 
 ### Entropic Ward
 
-`EntropicWard` — a reaction interrupt with three slot-level variants:
-
-```
-Interrupt_EntropicWard   (base)
-Interrupt_EntropicWard_3 — Cost: ReactionActionPoint:1;WarlockSpellSlot:1:3
-Interrupt_EntropicWard_4 — Cost: ReactionActionPoint:1;WarlockSpellSlot:1:4
-Interrupt_EntropicWard_5 — Cost: ReactionActionPoint:1;WarlockSpellSlot:1:5
-```
+A Reaction, available in a free version on its own charge and in versions that spend a Pact Magic slot of Level 3, 4, or 5:
 
 - **Trigger:** A creature makes an attack roll against you
 - **Cost:** Your Reaction + one Warlock Pact Magic slot (Level 3, 4, or 5)
@@ -70,28 +63,11 @@ Interrupt_EntropicWard_5 — Cost: ReactionActionPoint:1;WarlockSpellSlot:1:5
 
 The effect is identical regardless of which slot level you spend, so use the lowest one available. Pact Magic slots are scarce, which makes this worth saving for attacks you genuinely cannot afford to take.
 
-The passive unlocks all four interrupts at once:
-
-```
-Boosts: UnlockInterrupt(Interrupt_EntropicWard);
-        UnlockInterrupt(Interrupt_EntropicWard_3);
-        UnlockInterrupt(Interrupt_EntropicWard_4);
-        UnlockInterrupt(Interrupt_EntropicWard_5);
-        ActionResource(Interrupt_EntropicWard_Charge,1,0)
-```
-
 ## Level 10 Features
 
 ### Thought Shield
 
-`Thought_Shield_Psychic_Resistance` — a permanent passive:
-
-```
-Boosts: Resistance(Psychic,Resistant);
-        RedirectDamage(1,,Psychic,true)
-```
-
-Psychic damage you take is halved, and 1 point of each instance is redirected back to the attacker. It pairs naturally with Psychic Spells: you are the one subclass that can flood a fight with Psychic damage without worrying much about it coming back.
+A permanent passive: Psychic damage you take is halved, and the creature that dealt it takes damage back. It pairs naturally with Psychic Spells: you are the one subclass that can flood a fight with Psychic damage without worrying much about it coming back.
 
 ### Eldritch Hex
 
