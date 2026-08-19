@@ -9,7 +9,7 @@ The Bladesinger is a **Wizard subclass** that combines elven melee martial arts 
 | LEVEL | FEATURE |
 |---|---|
 | 3 | Bladesong, Training in War and Song |
-| 6 | Extra Attack |
+| 6 | Extra Attack, War Magic |
 | 10 | Song of Defense |
 
 ### Level 3
@@ -33,6 +33,9 @@ The Bladesong ends early if you are Incapacitated or if you make an attack roll 
 
 **Extra Attack**
 You can attack twice, instead of once, whenever you take the Attack action on your turn.
+
+**War Magic**
+When you take the Attack action, you can replace one of the attacks with a Wizard cantrip that has a casting time of an action.
 
 ### Level 10
 

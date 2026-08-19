@@ -25,15 +25,11 @@ When you cast a Divination spell of Level 2 or higher using a spell slot, you re
 ### Level 10
 
 **The Third Eye**
-You gain one of the following benefits of your choice:
+You gain two Actions, each usable **once per Long Rest**:
 
-**Darkvision** — You gain Darkvision to a range of 60 feet.
+**Third Eye: Darkvision** — you can see in the dark out to 24 m.
 
-**Ethereal Sight** — You can see into the Ethereal Plane within 60 feet.
-
-**Greater Comprehension** — You can read any language.
-
-**See Invisibility** — You can see Invisible creatures and objects within 10 feet.
+**Third Eye: See Invisibility** — you can see Invisible creatures, and may reveal them to others.
 
 ## Playstyle Notes
 
@@ -43,4 +39,4 @@ The key is holding high-value Portent dice for the right moments. Rolling a 2 an
 
 Expert Divination at Level 6 creates a slot-recovery loop: casting Divination spells (Identify, Detect Magic, Divination, True Seeing) recovers a lower-level slot. At Level 9, casting a Level 5 Divination spell recovers a Level 4 slot. If you cast multiple Divination spells per day, this sustains your slot economy better than Arcane Recovery alone.
 
-The Third Eye at Level 10 is a permanent always-on benefit. See Invisibility is the most universally impactful: invisible creatures (including Rogue Invisible, Darkness zones, and stealth attackers) are visible to you automatically, without requiring action.
+The Third Eye at Level 10 gives you two once-a-day utility casts rather than a passive. See Invisibility is the one that decides fights: turn it on before walking into a room you expect ambushers in, and the invisible attackers lose their opening.
