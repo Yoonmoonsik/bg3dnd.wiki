@@ -2,7 +2,7 @@
 
 ## What Is the Fey Wanderer?
 
-The Fey Wanderer is a **Ranger subclass** that channels Feywild magic into weapon strikes and charm resistance. Dreadful Strikes at Level 3 adds bonus Psychic damage to every weapon hit — once per turn per target. Otherworldly Glamour adds your Wisdom modifier to all Charisma-based skill checks. Beguiling Twist at Level 7 grants immunity to both Charmed and Frightened conditions. Misty Wanderer at Level 11 provides free Misty Step casts equal to your Wisdom modifier per Short Rest.
+The Fey Wanderer is a **Ranger subclass** that channels Feywild magic into weapon strikes and charm resistance. Dreadful Strikes at Level 3 adds bonus Psychic damage to every weapon hit — once per turn per target. Otherworldly Glamour adds your Wisdom modifier to all Charisma-based skill checks. Beguiling Twist at Level 7 grants immunity to both Charmed and Frightened conditions. Misty Wanderer at Level 11 provides free Misty Step casts equal to your Wisdom modifier per Long Rest.
 
 ## Class Features
 
@@ -39,7 +39,7 @@ You are immune to the Charmed and Frightened conditions.
 ### Level 11
 
 **Misty Wanderer**
-You can cast Misty Step without expending a spell slot. You can do so a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Short Rest.
+You can cast Misty Step without expending a spell slot. You can do so a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
 
 ## Playstyle Notes
 
@@ -49,4 +49,4 @@ Otherworldly Glamour turns Wisdom into a double-duty stat: it's already your spe
 
 Beguiling Twist at Level 7 provides blanket Charmed and Frightened immunity — both conditions are debilitating in high-level encounters. This pairs well with running inside enemy melee range to maintain Hunter's Mark targets without being shut down by mind-affecting effects.
 
-Misty Wanderer at Level 11 gives free teleportation equal to Wisdom modifier, refreshing on a Short Rest — at 20 Wisdom, that's 5 free Misty Steps per Short Rest. Combined with Roving (+10 ft Speed) and the Ranger's medium-armor mobility, the Fey Wanderer has strong mobility at high levels.
+Misty Wanderer at Level 11 gives free teleportation equal to Wisdom modifier per Long Rest — at 20 Wisdom, five free Misty Steps a day. Combined with Roving (+10 ft Speed) and the Ranger's medium-armor mobility, the Fey Wanderer has strong mobility at high levels.

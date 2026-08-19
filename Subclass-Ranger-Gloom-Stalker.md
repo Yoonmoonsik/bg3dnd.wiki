@@ -21,9 +21,8 @@ You gain a bonus to your Initiative rolls equal to your Wisdom modifier (minimum
 The following spells are always prepared and don't count against your prepared spell limit.
 
 *Level 3:* Disguise Self  
-*Level 5:* Rope Trick  
-*Level 7:* Fear  
-*Level 9:* Greater Invisibility
+*Level 5:* Misty Step  
+*Level 9:* Fear
 
 **Superior Darkvision**
 Your Darkvision range is extended beyond the normal range.

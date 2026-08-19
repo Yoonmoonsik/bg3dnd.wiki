@@ -31,7 +31,7 @@ Your Subclass is chosen at **Level 3** and defines your hunting specialization.
 | 2 | Deft Explorer, Fighting Style, Spellcasting |
 | 5 | Extra Attack |
 | 6 | Roving |
-| 9 | Expertise |
+| 9 | Expertise (2 skills) |
 | 10 | Tireless |
 
 ### Level 1
@@ -68,7 +68,7 @@ Your Speed increases by 10 feet while you aren't wearing Heavy Armor.
 ### Level 9
 
 **Expertise**
-You gain Expertise in another one of your skill proficiencies.
+You gain Expertise in two more of your skill proficiencies.
 
 ### Level 10
 

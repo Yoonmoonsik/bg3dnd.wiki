@@ -1,6 +1,6 @@
 ## What Is the Beast Master?
 
-The Beast Master is a **Ranger subclass** built around an animal companion. Primal Companion at Level 3 lets you conjure a Beast of the Land, Sea, or Sky that fights alongside you. The Beast acts on your turn when you command it — no action required from you — freeing your action for attacks. Companion's Bond at Level 5 boosts the Beast's survivability. Exceptional Training at Level 7 removes the need to command the Beast for non-attack actions and makes its attacks magical. Bestial Fury at Level 11 allows the Beast to attack twice.
+The Beast Master is a **Ranger subclass** built around an animal companion. Ranger's Companion at Level 3 summons a beast that fights alongside you and takes its own turn in initiative. Companion's Bond at Level 5 adds your Proficiency Bonus to its Armour Class and damage, Exceptional Training at Level 7 frees its Bonus Action for Dash, Disengage, and Help, and Bestial Fury at Level 11 gives it Extra Attack.
 
 ## Class Features
 
@@ -8,39 +8,47 @@ The Beast Master is a **Ranger subclass** built around an animal companion. Prim
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Primal Companion |
+| 3 | Ranger's Companion |
 | 5 | Companion's Bond |
 | 7 | Exceptional Training |
 | 11 | Bestial Fury |
 
 ### Level 3
 
-**Primal Companion**
-You magically summon a primal beast. The beast is friendly to you and your companions and obeys your commands. Choose its stat block — Beast of the Land, Beast of the Sea, or Beast of the Sky. The beast vanishes if it drops to 0 Hit Points or when you die.
+**Ranger's Companion**
+An Action, usable **once per Short Rest**, that summons one beast companion of your choice:
 
-The beast acts on your turn. On your turn, you can command the beast to take an action (no action required by you). If you don't issue a command, the beast takes the Dodge action. Once you have the Extra Attack feature, you can make one weapon attack yourself when you command the beast to take the Attack action.
+| COMPANION | ROLE |
+|---|---|
+| **Bear** | The toughest option, and it can Goad enemies into attacking it |
+| **Boar** | Charges into a target and knocks it Prone |
+| **Wolf Spider** | Ranged Webs and a poisonous bite |
+| **Dire Raven** | Flies, and can Blind its target |
+| **Wolf** | A Lunging Bite that wounds and knocks down |
 
-You can summon the beast once per Long Rest without expending a spell slot, or by expending a spell slot of Level 1 or higher.
+The companion has its own place in the initiative order and acts on its own turn, so commanding it costs you nothing.
 
 ### Level 5
 
 **Companion's Bond**
-Your beast's Hit Point maximum increases by an amount equal to your Ranger level, and it has Advantage on Death Saving Throws.
+Your **Proficiency Bonus** is added to the companion's Armour Class and to its damage rolls.
 
 ### Level 7
 
 **Exceptional Training**
-Your beast companion can now take any action, not just Attack, without requiring a command from you on your turn. The beast's attacks now count as magical for the purpose of overcoming Resistance and Immunity to nonmagical attacks and damage.
+Your companion can Dash, Disengage, and Help as a **Bonus Action**, so it can move and still attack in the same turn.
 
 ### Level 11
 
 **Bestial Fury**
-Your beast companion can make two attacks when it takes the Attack action on its turn.
+Your companion gains **Extra Attack**, making two attacks when it takes the Attack action.
 
 ## Playstyle Notes
 
-The Beast Master's core advantage is **action economy**: your Beast acts without consuming your action. At Level 3, a Bonus Action command lets the Beast attack, while you take the full Attack action — effectively giving you three attack rolls per turn at Level 5 (two from Extra Attack + one Beast attack).
+The Beast Master's advantage is **action economy**: the companion has its own turn, so its attack costs you nothing. Two characters' worth of attacks come out of one party slot, and the companion also soaks attacks that would otherwise land on you.
 
-Exceptional Training at Level 7 removes the need to spend a Bonus Action commanding the Beast for non-damaging actions (Dodge, Help, Dash). This frees your Bonus Action for other uses while the Beast independently repositions or provides flanking support.
+The pick matters more than the numbers. The **Bear** is the durable one and can pull attacks onto itself with Goading Roar. The **Wolf Spider** brings ranged control through Webs, the **Dire Raven** flies and blinds, and the **Boar** and **Wolf** both knock targets down.
 
-**Beast of the Sky** is generally the strongest pick: it can reach flying enemies, attack from range, and reposition freely. **Beast of the Land** has the highest damage potential with two attacks at Level 11 via Bestial Fury.
+Companion's Bond at Level 5 is what keeps the companion relevant past the early game — Proficiency Bonus on both Armour Class and damage scales with you rather than with the beast's own stat block. Exceptional Training at Level 7 then removes the choice between moving and attacking, and Bestial Fury at Level 11 doubles its output.
+
+If the companion dies you can resummon it after a Short Rest, so it is a renewable resource rather than something to protect at all costs — but losing it mid-fight costs you the entire second turn it would have taken.

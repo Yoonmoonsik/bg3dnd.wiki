@@ -2,7 +2,7 @@
 
 ## What Is the Hollow Warden?
 
-The Hollow Warden is a **transformation Ranger subclass**. Wrath of the Wild at Level 3 allows you to expend a Favored Enemy use to transform into a ghastly form — sprouting unnatural growths like bloody antlers or putrid fangs — for 1 minute, gaining +1 AC (+2 at Level 11), a fear aura that Frightens nearby enemies who fail a Wisdom save, and a Reaction to strike back at any enemy who lands a melee hit near you. Hungering Might at Level 7 adds Wisdom modifier to Constitution saves and heals you when you take damage while Blooded in Wrath form. Rot and Violence at Level 11 adds Wisdom modifier damage to weapon attacks against Frightened targets and spreads a Menacing Aura on applying Frightened.
+The Hollow Warden is a **transformation Ranger subclass**. Wrath of the Wild at Level 3 allows you to expend a Favored Enemy use to transform into a ghastly form — sprouting unnatural growths like bloody antlers or putrid fangs — for 1 minute, gaining +1 AC (+2 at Level 11), a fear aura that Frightens nearby enemies who fail a Wisdom save, and a Reaction to strike back at any enemy who lands a melee hit near you. Hungering Might at Level 7 adds Wisdom modifier to Constitution saves and heals you when you land a hit while Bloodied in Wrath form. Rot and Violence at Level 11 adds Wisdom modifier damage to weapon attacks against Frightened targets and spreads a Menacing Aura on applying Frightened.
 
 ## Class Features
 
@@ -32,7 +32,7 @@ As a Bonus Action, you can expend a use of Favored Enemy to transform into a gha
 ### Level 7
 
 **Hungering Might**
-You gain a bonus to Constitution saving throws equal to your Wisdom modifier. Additionally, once per turn, when you take damage while Blooded and transformed with Wrath of the Wild, you regain 1d10 plus your Wisdom modifier Hit Points.
+You gain a bonus to Constitution saving throws equal to your Wisdom modifier (minimum +1). Additionally, once per turn when you **hit** a creature while Bloodied and transformed with Wrath of the Wild, you regain 1d10 plus your Wisdom modifier Hit Points.
 
 ### Level 11
 
@@ -47,6 +47,6 @@ The Hollow Warden is the **eldritch transformation** Ranger subclass. Wrath of t
 
 The Hollow Warden spell list reinforces the melee-brawler role: Wrathful Smite (Bonus Action smite that applies Frightened on a failed Wisdom save), Death Armor (Advantage on Death Saving Throws, plus 2d4 Necrotic damage once per turn to any creature that hits the target with a melee attack from within 5 feet), and Phantom Steed (a summoned mount). Death Armor rewards standing in melee, which is exactly where Wrath of the Wild wants you.
 
-Hungering Might at Level 7 adds Wisdom modifier to Constitution saves — one of the most important save types for maintaining Concentration spells (like Hunter's Mark). With high Wisdom, the Hollow Warden becomes extremely reliable at holding Concentration under damage. The self-heal (1d10 + Wisdom modifier, once per turn while Blooded and transformed) also gives the Hollow Warden sustain for staying in the Unnerving Aura's melee range instead of kiting.
+Hungering Might at Level 7 adds Wisdom modifier to Constitution saves — one of the most important save types for maintaining Concentration spells (like Hunter's Mark). With high Wisdom, the Hollow Warden becomes extremely reliable at holding Concentration under damage. The self-heal (1d10 + Wisdom modifier, once per turn on a hit while Bloodied and transformed) also gives the Hollow Warden sustain for staying in the Unnerving Aura's melee range instead of kiting — it rewards attacking through the damage rather than backing off.
 
 Rot and Violence at Level 11 creates a Frightened damage synergy: apply Frightened (via Wrathful Smite or the Unnerving Aura), then deal Wisdom modifier bonus damage to all Frightened targets. Combined with Menacing Aura spreading Frightened to nearby creatures, this creates an aura loop in dense combat.
