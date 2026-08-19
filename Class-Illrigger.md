@@ -30,7 +30,7 @@ You can place a magical seal on a creature within 9 meters. The seal goes on aut
 
 You have three seals at Level 1, four at Level 3, and five at Level 7. You regain all expended seals on a Short or Long Rest.
 
-**"Burning" a seal** means casting the `BurningSeals` spell (Fire or Necrotic damage, your choice) against an interdicted target within 9 meters — this is the actual payoff for having placed a seal. It burns every seal on that target at once, dealing 1d6 per seal, rising to 2d6 per seal at Illrigger Level 5 and 3d6 per seal at Level 10.
+**"Burning" a seal** means casting **Burning Seals** (Fire or Necrotic damage, your choice) against an interdicted target within 9 meters — this is the actual payoff for having placed a seal. It burns every seal on that target at once, dealing 1d6 per seal, rising to 2d6 per seal at Illrigger Level 5 and 3d6 per seal at Level 10.
 
 **If an interdicted creature dies**, every seal on it returns to your pool, so a kill never wastes the seals you invested in the target. Those seals go back out one at a time in the usual way — there is no separate action that moves them all onto a new creature at once.
 

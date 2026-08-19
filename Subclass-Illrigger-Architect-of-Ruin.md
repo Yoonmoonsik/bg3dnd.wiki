@@ -4,7 +4,7 @@
 
 The Architect of Ruin is an **Illrigger subclass** that combines seal mechanics with arcane spellcasting — layering Wizard spells on top of Baleful Interdict.
 
-At Level 3, **Spellblade** grants access to a limited arcane spell list and spell slots, functioning like an Illrigger variant of an Eldritch Knight. At Level 7, **Hellish Versatility** lets you cast a cantrip in place of an Extra Attack attack, and **Axiomatic Seals** adds your Charisma modifier to seal damage. At Level 11, **Submit** burns seals to impose Disadvantage on saves against your spells.
+At Level 3 it gains Wizard spellcasting and **Spellblade**, which turns one spell a Short Rest into a Bonus Action. At Level 7, **Hellish Versatility** lets you cast a cantrip in place of an Extra Attack attack, and **Axiomatic Seals** adds your Charisma modifier to seal damage. At Level 11, **Submit** burns seals to impose Disadvantage on saves against your spells.
 
 ## Class Features
 
@@ -12,32 +12,32 @@ At Level 3, **Spellblade** grants access to a limited arcane spell list and spel
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Spellblade, Spellcasting |
+| 3 | Asmodeus's Blessing, Spellcasting, Spellblade |
 | 7 | Hellish Versatility, Axiomatic Seals |
 | 11 | Submit |
 
 ## Level 3 Features
 
-### Spellblade
+### Asmodeus's Blessing
 
-You gain access to the Wizard spell list. You gain **2 first-level spell slots** and can learn spells from this list — expanding as you level.
-
-You're also treated as having Wizard spellcasting ability for certain spell interactions, and you select **2 spells** that are always prepared at no cost.
+You gain proficiency in one skill of your choice from **Arcana, History, Nature, and Religion**.
 
 ### Spellcasting
 
-As an Architect of Ruin, your Intelligence fuels your spellcasting. You prepare and cast spells from the Wizard list, giving you tools to shape the battlefield around your seals.
+Your **Intelligence** fuels your spellcasting, and you draw on the Wizard spell list.
 
-**Spell Slots by Level:**
+At Level 3 you learn **two Wizard cantrips** and **three Level 1 spells** from the Abjuration and Evocation schools, and you gain two Level 1 spell slots. You learn more spells at almost every level, reach Level 2 spells and slots at Illrigger 7, and gain a third cantrip at Level 10.
 
-| ILLRIGGER LEVEL | SLOTS (1st) | SLOTS (2nd) | SLOTS (3rd) |
-|---|---|---|---|
-| 3 | 2 | — | — |
-| 4–5 | 3 | — | — |
-| 6–7 | 3 | 2 | — |
-| 8–9 | 4 | 2 | — |
-| 10–11 | 4 | 3 | — |
-| 12 | 4 | 3 | — |
+| ILLRIGGER LEVEL | SLOTS (1st) | SLOTS (2nd) |
+|---|---|---|
+| 3 | 2 | — |
+| 4–6 | 3 | — |
+| 7–9 | 4 | 2 |
+| 10–12 | 4 | 3 |
+
+### Spellblade
+
+Once per Short Rest you can cast a spell as a **Bonus Action** instead of an Action.
 
 ## Level 7 Features
 
@@ -63,7 +63,7 @@ The Architect of Ruin is a **spell-and-seal hybrid**.
 
 **Your combat identity:**
 1. **Baleful Interdict** — mark targets; your spells and seals reinforce each other
-2. **Spellblade** at Level 3 — Wizard spellcasting; always-prepared spells provide reliable options
+2. **Spellblade** at Level 3 — once a Short Rest, cast a spell as a Bonus Action and still take your Attack action
 3. **Hellish Versatility** at Level 7 — one weapon attack plus one cantrip per Attack action
 4. **Axiomatic Seals** — burned seals each deal +Charisma modifier damage
 5. **Submit** at Level 11 — burn two seals to impose Disadvantage on a save against your spell; pair with your strongest save-or-suck cast

@@ -28,7 +28,7 @@ Devastator multiplies the party's action economy: one of your Actions can genera
 
 ### Grand Strategist
 
-You can order your allies to follow your formation (no action required). Targets within 60 feet gain the benefit of Dash and Disengage for the round, letting them move up to double Speed without provoking Opportunity Attacks. **This can only be used once per Short Rest** as well.
+You can order your allies to follow your formation (no action required). Targets within 18 m gain **Dash and Disengage** for one turn, letting them move up to double Speed without provoking Opportunity Attacks. **Once per Short Rest.**
 
 Grand Strategist is free repositioning for the party — escape a bad engagement, collapse onto a priority target, or spread out before an AoE — but like Devastator, it's a once-per-Short-Rest tool, not an always-available one.
 
@@ -42,9 +42,7 @@ Your attacks against **Interdicted creatures** score a **critical hit on a roll 
 
 ### You Die on My Command!
 
-When an ally within 30 feet of you drops to 0 Hit Points without being killed outright, you can use your **Reaction** to shout an order at them, causing them to **drop to 1 Hit Point instead**. Once you use this Reaction, you can't do so again until you finish a rest.
-
-> **Possible bug:** the passive that grants this feature creates a resource named `YouDieOnMyCommand`, but the Reaction itself (`Interrupt_YouDieOnMyCommand`) costs a resource named `YouDieOnMyCommandCharge` — a differently-named resource that isn't granted anywhere else in the mod's data. If the engine enforces this literally, the Reaction may never actually be available in-game. Worth a developer check.
+When an ally within 30 feet of you who can hear you drops to 0 Hit Points without being killed outright, you can use your **Reaction** to shout an order at them, causing them to **drop to 1 Hit Point instead**. It comes back on a Short Rest.
 
 ## Playstyle Summary
 
@@ -55,4 +53,4 @@ The Painkiller is a **battlefield commander** that spends its own actions to mul
 2. **Devastator** — once per Short Rest, your Action triggers up to Proficiency Bonus ally Reactions; save it for when allies have high-damage attacks ready
 3. **Grand Strategist** — once per Short Rest, free party-wide repositioning (Dash + Disengage) with no Opportunity Attacks
 4. **Dispater's Supremacy** at Level 7 — 19–20 crit range against the marked target
-5. **You Die on My Command!** at Level 11 — once per rest, an ally that would go down stays at 1 HP (though see the possible resource-naming bug noted above)
+5. **You Die on My Command!** at Level 11 — once per Short Rest, an ally that would go down stays at 1 HP
