@@ -39,7 +39,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ### Blessings of Knowledge
 
-Grants **Expertise in 2 skills of your choice** — there's no separate skill-proficiency step and no additional skills beyond these two.
+You gain proficiency and **Expertise** in two skills of your choice from **Arcana, History, Nature, and Religion**. There is no separate proficiency step and no skills beyond those two.
 
 ### Mind Magic
 
@@ -49,7 +49,7 @@ A toggleable ability gained at Level 3. While toggled on, you can expend one use
 
 ### Unfettered Mind
 
-`Knowledge_6_UnfetteredMind` — the defining Level 6 feature of the Domain.
+The defining Level 6 feature of the Domain.
 
 - You gain **proficiency in Intelligence saving throws**
 - When you make a skill check or a raw ability check using a skill or ability you are **not** proficient in, you add **half your Wisdom modifier** to the roll
@@ -61,7 +61,7 @@ Combined with Blessings of Knowledge, this closes the gap on every check: your t
 The Knowledge Domain is a **psychic controller and skill specialist**.
 
 **Your combat identity:**
-1. **Out-of-combat** — Expertise in your 2 chosen skills covers key information and dialogue checks, with Unfettered Mind's half-Wisdom bonus covering everything else from Level 6
+1. **Out-of-combat** — Expertise in your two chosen knowledge skills covers the information checks, with Unfettered Mind's half-Wisdom bonus covering everything else from Level 6
 2. **Opening turns** — Detect Thoughts or Command to disrupt enemy action economy; Sleep against low-HP clusters; Calm Emotions to neutralize casters
 3. **Mid-combat** — Mind Spike to track invisible or hiding targets; Synaptic Static at Level 9 to impair an entire cluster's concentration and checks
 4. **Mind Magic** — spend Channel Divinity instead of a spell slot on Domain/Divination spells, preserving slots for other casts

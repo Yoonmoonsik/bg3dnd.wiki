@@ -31,57 +31,32 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 | 7 | Banishment, Dimension Door |
 | 9 | Dispel Evil and Good, Wall of Stone |
 
-> **9 spells total** — a toolkit built around speed, evasion, and spatial control. **Blink** at Level 5 lets you phase in and out of the Ethereal Plane. **Slow** at the same level reduces up to six creatures' speed, AC, and actions. **Dimension Door** at Level 7 lets you teleport yourself and one ally up to 500 feet. **Wall of Stone** at Level 9 creates a permanent barrier that reshapes the physical environment.
+**11 spells total** — a toolkit built around speed, evasion, and spatial control. **Blink** at Level 5 phases you in and out of the Ethereal Plane. **Slow** at the same level cuts speed, AC, and actions across a group. **Dimension Door** at Level 7 teleports you and one ally across the battlefield. **Wall of Stone** at Level 9 reshapes the terrain outright.
 
 ### Create Void — Channel Divinity
 
-Your Channel Divinity option at Level 3. As a Bonus Action, you create a gravitational void at a target point within range.
+Your Channel Divinity option at Level 3. As a Bonus Action, you create a gravitational void at a point you choose, affecting everything in a 5 m radius. Each creature there makes a Dexterity saving throw against your spell save DC.
 
-```
-UseCosts: BonusActionPoint:1;ChannelDivinity:1
-AreaRadius: 5 meters
-SpellRoll: not SavingThrow(Ability.Dexterity, SourceSpellDC())
-DamageType: Force
-```
+- **Failed save:** 1d8 + your Cleric level Force damage, and the creature is dragged 4 m toward the centre of the void.
+- **Successful save:** half damage, and no movement.
 
-**On a failed Dexterity save:**
-- Deal `1d8 + Cleric Level` Force damage
-- Apply `Force(-4, TargetToEntity, Neutral)` — a directional push toward the void's center
-
-**On a successful save:**
-- Deal `(1d8 + Cleric Level) / 2` Force damage
-- No push effect
-
-Create Void scales with Cleric level — at Level 10, every failed save deals 1d8+10 Force damage plus the knockback effect. The push is most valuable in corridors or near ledges.
-
-The void uses `Spiritual Weapon` sound and animation assets — the effect is visually dramatic without requiring custom assets.
+The damage scales with Cleric level, so at Level 10 a failed save takes 1d8+10. The pull is worth the most in corridors or near ledges, and it packs enemies together for a follow-up area spell.
 
 ### Planar Reach
 
-A hotbar toggle, not a resource that fuels Create Void or Spatial Exchange (both of those cost Channel Divinity, not Planar Reach). While toggled on, any touch-range spell you know is cast as a 9-meter ranged spell instead, at the cost of one `PlanarReach` charge in addition to the spell's normal costs.
+A hotbar toggle. While it is on, your touch-range spells are cast at 9 m instead, and each such cast spends one Planar Reach charge on top of the spell's normal cost.
 
-Planar Reach lets you use touch spells from range instead of having to walk into melee to deliver them.
+You have one charge, plus another at each of Wisdom 14, 16, 18, 20, 22, and 24 — up to seven at Wisdom 24. Charges come back on a Long Rest. It is a separate pool from Channel Divinity, so using it never competes with Create Void or Spatial Exchange.
 
 ## Level 6 Features
 
 ### Spatial Exchange
 
-The defining Level 6 feature of the Astral Domain. As a Bonus Action, you swap positions with **any character** within range — ally or enemy.
+The defining Level 6 feature of the Astral Domain. As a Bonus Action, and for one Channel Divinity use, you swap positions with **any character** you can see — ally or enemy. The swap works across elevation differences.
 
-```
-Using: TrickstersTransposition (base class)
-TargetConditions: Character()
-UseCosts: BonusActionPoint:1;ChannelDivinity:1
-CastSound: Spell_Cast_Utility_MistyStep_L1to3
-SpellFlags: HasVerbalComponent;IsSpell;HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold
-```
+Level 6 also adds **Misty Step** to your spells.
 
-Key differences from `Trickster's Transposition` (the Trickery Domain's version):
-- **Target:** Any `Character()` — ally or enemy, not just your duplicate
-- **Range:** Extended with `RangeIgnoreVerticalThreshold` — works across elevation differences
-- **Flags:** Includes `HasVerbalComponent` and `IsSpell` — it is a real spell, not a passive ability
-
-Spatial Exchange can swap a downed ally out of danger, pull an enemy out of cover, or move an enemy caster into melee range of a martial ally.
+Spatial Exchange can pull a downed ally out of danger, drag an enemy out of cover, or drop an enemy caster next to your martials. It draws from the same Channel Divinity pool as Create Void, so each turn is a choice between the two.
 
 ## Playstyle Summary
 

@@ -35,18 +35,11 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ### War Priest
 
-A new **Bonus Action attack** powered by the `WarPriestActionPoint` resource — a dedicated action economy resource that replenishes on **Short Rest**.
+A **Bonus Action attack** powered by its own resource, War Priest Action Points, which replenish on a Short or Long Rest.
 
 - **Cost:** 1 War Priest Action Point + Bonus Action
-- **Effect:** Make one weapon attack as a Bonus Action
-- **Condition:** Only available if you do not already have Extra Attack active
-
-```
-RequirementConditions: not HasStatus('EXTRA_ATTACK_WARPRIEST')
-                        and not HasStatus('EXTRA_ATTACK')
-                        and not HasStatus('EXTRA_ATTACK_2')
-                        and not HasStatus('EXTRA_ATTACK_WARMAGIC')
-```
+- **Effect:** Make one weapon or Unarmed Strike attack
+- **Condition:** Not available while an Extra Attack is still pending on the same turn
 
 > *War Priest gives you a Bonus Action attack without requiring Extra Attack. If you gain Extra Attack from a multiclass, War Priest deactivates — the two don't stack.*
 
@@ -81,7 +74,8 @@ At Level 6, `War_6_WarGodsBlessing` unlocks Channel-Divinity-powered versions of
 
 - **Cost:** Bonus Action + 1 Channel Divinity charge (no spell slot)
 - **Shield of Faith:** Same AC buff as the normal spell
-- **Spiritual Weapon:** Summons the same weapon (3d8 + spellcasting modifier Force damage)
+- **Spiritual Weapon:** Summons the same weapon
+- Neither version requires **Concentration** — each lasts 10 turns, and casting the same spell again ends the earlier one
 
 This is unrelated to the Level 3 Guided Strike/War God's Blessing Reactions despite the shared name — it's a spell-slot-free casting option for two of your most-used buffs, freeing your prepared slots for other spells.
 

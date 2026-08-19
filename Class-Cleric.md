@@ -39,6 +39,7 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 | 2 | Channel Divinity |
 | 5 | Sear Undead |
 | 7 | Blessed Strikes |
+| 10 | Divine Intervention, extra cantrip |
 
 ### Level 1 — Spellcasting
 
@@ -52,13 +53,13 @@ Before you choose a Domain, you define what kind of Cleric you are. Choose one:
 
 **Protector** — You gain proficiency with **Martial weapons** and training in **Heavy Armor**.
 
-**Thaumaturge** — You learn the **Guidance** cantrip, and you add your Wisdom modifier to Arcana and Religion checks (on top of normal proficiency, not Expertise).
+**Thaumaturge** — You learn one extra Cleric cantrip of your choice (Guidance, Light, Bursting Sinew, Resistance, Sacred Flame, Spare the Dying, Thaumaturgy, Toll the Dead, or Word of Radiance), and you add your Wisdom modifier to Arcana and Religion checks (on top of normal proficiency, not Expertise).
 
 > *This choice is made at Level 1 and defines your combat identity before your Domain does. A Thaumaturge Life Cleric and a Protector Life Cleric are fundamentally different characters.*
 
 ### Level 2 — Channel Divinity
 
-Once per Short Rest (scaling with level), you channel raw divine energy to fuel powerful effects. Every Domain adds its own Channel Divinity option at Level 3, giving you unique actions that no other class has access to.
+You channel raw divine energy to fuel powerful effects. You start with **two** uses at Level 2 and gain a third at Level 6, regaining one use on a Short Rest and all of them on a Long Rest. Every Cleric can spend a use on **Divine Spark** or **Turn Undead**, and every Domain adds its own Channel Divinity option at Level 3.
 
 ### Level 5 — Sear Undead
 
@@ -70,11 +71,17 @@ Sear Undead converts the Channel Divinity use into both crowd control and damage
 
 Choose one option that enhances your attacks with divine power:
 
-**Divine Strike** — Once per turn, when you hit with a weapon attack, deal an extra **1d8 damage** of your Domain's type.
+**Divine Strike (Radiant)** — Once per turn, when you hit with a weapon attack, deal an extra **1d8 Radiant damage**.
+
+**Divine Strike (Necrotic)** — The same, dealing **1d8 Necrotic damage** instead.
 
 **Potent Spellcasting** — Add your **Wisdom modifier** to the damage of your Cleric cantrips.
 
-Blessed Strikes adds passive damage to either weapon attacks (Domain type) or cantrips (Wisdom modifier), depending on which combat role the Cleric is filling.
+Blessed Strikes adds passive damage to either weapon attacks (Radiant or Necrotic, your choice) or cantrips (Wisdom modifier), depending on which combat role the Cleric is filling.
+
+### Level 10 — Divine Intervention
+
+Your deity restores a portion of your divine power: you gain one extra **Level 5 spell slot**. You also learn one more Cleric cantrip, which is always prepared.
 
 ## Playstyle Notes
 

@@ -40,12 +40,6 @@ A passive that triggers immediately on taking this Domain:
 - **Superior Darkvision** — Your Darkvision extends to 24 meters, double the usual racial range.
 - **Shareable** — You unlock an Action that grants the same Darkvision to allies within 9 meters (30 feet).
 
-```
-UseCosts: ActionPoint:1
-AreaRadius: 9
-TargetConditions: Ally();
-```
-
 The shared Darkvision has no duration limit — it stays until removed. You only need to cast it once per ally, so in practice this is something you do out of combat before entering a dark area.
 
 > *24 meters is the longest Darkvision available to a player character. Handing it to a party with no Darkvision races is a genuine exploration upgrade, not just a combat one — it removes the need to carry light sources that give away your position.*
@@ -53,13 +47,6 @@ The shared Darkvision has no duration limit — it stays until removed. You only
 ### Vigilant Blessing
 
 As an Action, you touch one creature and prepare them to react first.
-
-```
-UseCosts: ActionPoint:1
-TargetRadius: 1.5
-TargetConditions: Ally();
-SpellProperties: ApplyStatus(VIGILANT_BLESSING,100,-1)
-```
 
 The target gains a **+5 bonus to their next Initiative roll**. The effect is unique — casting it on someone else moves the blessing, matching the rule that the benefit ends if you use the feature again. It clears when combat ends, so it applies to one fight at a time.
 
@@ -70,12 +57,6 @@ You can target yourself as well as an ally.
 ### Twilight Sanctuary — Channel Divinity
 
 Your Channel Divinity option at Level 3. As an Action, you present your holy symbol and a sphere of twilight spreads out from you.
-
-```
-UseCosts: ActionPoint:1;ChannelDivinity:1
-AreaRadius: 9
-SpellProperties: ApplyStatus(TWILIGHT_SANCTUARY_AURA,100,10)
-```
 
 The sphere has a **9 meter (30 foot) radius**, is centred on you, **moves with you**, and lasts **10 turns**. Whenever a creature ends its turn inside it, that creature:
 
@@ -93,12 +74,6 @@ Both the caster and every ally in range are covered. The temporary hit points re
 ### Steps of Night
 
 At Level 6, you can pull yourself into the air on a Bonus Action — but only from shadow.
-
-```
-UseCosts: BonusActionPoint:1;StepsOfNight:1
-RequirementConditions: not HasObscuredState(ObscuredState.Clear)
-SpellProperties: ApplyStatus(FLY,100,10)
-```
 
 You gain a **flying speed equal to your walking speed for 10 turns**. The action is only available while you are standing in **dim light or darkness** — in clear, well-lit terrain the button is disabled, and it re-enables the moment the light around you changes.
 

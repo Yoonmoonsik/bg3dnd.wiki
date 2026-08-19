@@ -42,7 +42,7 @@ When you heal a creature that is **Downed** (at 0 HP), it regains an extra **HP 
 
 Channel Divinity option. As a **Bonus Action**, you curse a creature you can see within 9 meters (~30 ft).
 
-- **Effect:** The cursed creature has **Disadvantage on all saving throws and all its own attack rolls** for as long as the curse lasts.
+- **Effect:** The cursed creature has **Disadvantage on all saving throws and all its own attack rolls** until the start of your next turn.
 - **Payoff:** The first time a nearby ally's attack hits the cursed creature, you get a Reaction prompt to detonate the curse for a burst of extra damage (your choice of **Radiant** or **Necrotic**, equal to your Cleric level) on that hit. This consumes the curse.
 
 Path to the Grave is a debuff-then-detonate tool, not a guaranteed-critical button — it weakens the target's defenses first, then lets you convert your allies' follow-up hit into bonus damage.
@@ -62,7 +62,7 @@ Because it triggers on any damage you deal (weapon or spell) against a bloodied 
 
 ### Sentinel at Death's Door
 
-A new **action resource**: `SentinelAtDeathsDoor`. You start with 1 charge, plus 1 more for each Wisdom score breakpoint you cross (14, 16, 18, 20, 22, 24), for up to 7 total at 24 Wisdom. Charges refresh on a Short Rest.
+A new action resource of its own. You start with 1 charge, plus 1 more for each Wisdom score breakpoint you cross (14, 16, 18, 20, 22, 24), for up to 7 total at 24 Wisdom. Charges refresh on a Long Rest.
 
 **Interrupt — Sentinel at Death's Door:**
 - **Trigger:** You or an ally within 18 meters (~60 ft), already at or below **50% HP**, is about to be hit by *any* attack — not specifically a critical hit

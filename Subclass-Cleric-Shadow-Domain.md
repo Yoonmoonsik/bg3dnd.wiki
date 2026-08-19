@@ -59,13 +59,7 @@ This applies to any touch spell in your Cleric spell list and your Domain spell 
 
 Your Channel Divinity option at Level 3. As an Action, you target one creature you can see within 9 meters (30 feet) and cause its shadow to seize it in place.
 
-```
-UseCosts: ActionPoint:1;ChannelDivinity:1
-TargetConditions: not Self() and not Dead()
-SpellProperties: ApplyStatus(SHADOW_GRASP,100,2)
-```
-
-**SHADOW_GRASP** applies the **Restrained** condition for 2 turns:
+It applies **Restrained** for 2 turns:
 - The target's Speed becomes 0
 - Attack rolls against the target have Advantage
 - The target's attack rolls have Disadvantage
@@ -81,11 +75,6 @@ The Restrained condition is one of the strongest control effects in the game —
 
 At Level 6, you learn to step fully into shadow as a Bonus Action. You can use your Bonus Action to turn **invisible for 10 turns** (1 minute of combat time).
 
-```
-UseCosts: BonusActionPoint:1;FadeToBlack:1
-SpellFlags: Stealth;Invisible
-TargetConditions: Self() and not HasStatus('FAERIE_FIRE')
-```
 
 The number of uses equals your **Wisdom modifier (minimum 1)**. This is tracked as a dedicated action resource — **Fade to Black** — that appears on the action resource panel and replenishes on Long Rest.
 

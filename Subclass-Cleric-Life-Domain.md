@@ -27,47 +27,36 @@ Like every other Domain, all of its Domain spells (including Bless and Cure Woun
 | 7 | Death Ward, Guardian of Faith |
 | 9 | Greater Restoration, Mass Cure Wounds |
 
-**9 spells total** — a healing-focused Domain spell list. At Level 9, **Greater Restoration** and **Mass Cure Wounds** are always prepared, meaning you can dedicate your prepared spell slots to damage and control without sacrificing party survivability.
+**11 spells total** — a healing-focused Domain spell list. At Level 9, **Greater Restoration** and **Mass Cure Wounds** are always prepared, meaning you can dedicate your prepared spell slots to damage and control without sacrificing party survivability.
 
 ### Disciple of Life
 
-A passive gained at Level 3 that enhances all healing spells and cantrips — and notably, **Aura of Vitality**:
-
-```
-Conditions: HealDoneGreaterThan(0) and (IsSpell() or IsCantrip()) 
-            or SpellId('Target_AuraOfVitality_Activate')
-```
-
-When you cast a healing spell, Disciple of Life adds bonus healing on top of the base amount. The bonus scales with spell level — higher slots return more.
+A passive gained at Level 3. When a spell you cast restores Hit Points to a creature, that creature regains an extra **2 + the spell slot's level** Hit Points, so a higher slot returns more. It also applies to healing cantrips and to **Aura of Vitality**.
 
 ### Preserve Life — Channel Divinity
 
-**Preserve Life** is a completely new Channel Divinity implementation with **6 variants**, each distributing a fixed healing pool across a different number of targets. The total healing pool is `5 × Cleric Level`, split mathematically:
+An Action that spends one Channel Divinity use and spreads a healing pool of **5 × your Cleric level** across up to six creatures within 9 m. You pick the split when you cast it:
 
-| VARIANT | TARGETS | HEALING PER TARGET | FORMULA |
-|---|---|---|---|
-| Preserve Life 1 | 1 | 5 × Cleric Level | `5 * ClassLevel(Cleric)` |
-| Preserve Life 2 | 2 | 2.5 × Cleric Level | `2.5 * ClassLevel(Cleric)` |
-| Preserve Life 3 | 3 | ~1.67 × Cleric Level | `1.6667 * ClassLevel(Cleric)` |
-| Preserve Life 4 | 4 | 1.25 × Cleric Level | `1.25 * ClassLevel(Cleric)` |
-| Preserve Life 5 | 5 | 1 × Cleric Level | `ClassLevel(Cleric)` |
-| Preserve Life 6 | 6 | ~0.83 × Cleric Level | `0.8333 * ClassLevel(Cleric)` |
+| VARIANT | TARGETS | HEALING PER TARGET |
+|---|---|---|
+| Preserve Life 1 | 1 | 5 × Cleric level |
+| Preserve Life 2 | 2 | 2.5 × Cleric level |
+| Preserve Life 3 | 3 | ~1.67 × Cleric level |
+| Preserve Life 4 | 4 | 1.25 × Cleric level |
+| Preserve Life 5 | 5 | 1 × Cleric level |
+| Preserve Life 6 | 6 | ~0.83 × Cleric level |
 
-**Critical detail:** Preserve Life only targets creatures with the **Bloodied** condition (`Blooded()`) — meaning at or below 50% HP. You cannot use it to top off healthy allies. It is a triage tool, not a maintenance heal.
+**It only targets Bloodied creatures** — at or below 50% Hit Points. You cannot use it to top off a healthy ally; it is a triage tool.
 
-> *At Cleric Level 10, Preserve Life 1 heals for 50 HP on a single target, or Preserve Life 6 heals 6 allies for ~8 HP each. The pool is the same. The distribution is your choice. In a fight where your whole party is struggling, spreading the heal wins. In a fight where one ally is about to die, concentrating it wins.*
+At Cleric Level 10 that is 50 Hit Points on one target, or roughly 8 each across six allies. The pool is the same either way, so concentrate it when one ally is about to go down and spread it when the whole party is worn down.
 
-The action costs **1 ActionPoint + 1 ChannelDivinity charge** — meaning it competes with your attack, but not with your spells.
+It costs an Action rather than a spell slot, so it competes with your attack but not with your casting.
 
 ## Level 6 Features
 
 ### Blessed Healer
 
-When you cast a healing spell that restores HP to another creature, you also **regain HP yourself**.
-
-`BlessedHealer` is a passive that triggers automatically — no action cost, no decision required. Every time you heal an ally with a spell, you receive healing as well.
-
-Blessed Healer returns HP to you whenever you restore HP to another creature with a spell, providing passive self-sustain during extended fights.
+When you cast a healing spell on another creature, you also regain **2 + the spell slot's level** Hit Points. It is fully passive — no action cost and no decision — so every ally heal doubles as self-sustain.
 
 ## Playstyle Summary
 

@@ -29,11 +29,11 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 | 7 | Guardian of Faith, Wall of Fire |
 | 9 | Flame Strike, Destructive Wave |
 
-> **10 spells total** — a damage-focused Domain spell list. At Level 9, **Flame Strike** and **Destructive Wave** are always prepared.
+**11 spells total** — a damage-focused Domain spell list. At Level 9, **Flame Strike** and **Destructive Wave** are always prepared.
 
 ### Warding Flare
 
-A **reaction interrupt** that fires when a creature you can see within 30 feet attacks you or an ally. When triggered, you impose **Disadvantage** on that attack roll. Two interrupt variants unlock together at Level 3 — a basic version and an "Improved" version that additionally casts a bonus retaliation spell against the attacker — so you already choose between them on every trigger, well before Level 6.
+A **Reaction** that fires when a creature you can see within 9 m makes an attack roll against you or an ally. When triggered, you impose **Disadvantage** on that attack roll. Both the self-defence and the protect-an-ally version are available from Level 3.
 
 **Warding Flare charges scale with Wisdom:**
 
@@ -62,7 +62,7 @@ Your Channel Divinity option at Level 3. As a Magic action, you emit a flash of 
 
 ### Improved Warding Flare
 
-At Level 6, you gain `WardingFlare_Improved`, which upgrades your existing Warding Flare reaction in two ways — it does **not** add radiant damage to the attacker:
+Level 6 upgrades Warding Flare in two ways. It does **not** add Radiant damage to the attacker:
 
 - **Faster recharge:** Your Warding Flare charges now refresh on a **Short Rest** instead of a Long Rest.
 - **Temporary HP:** Whenever you trigger either Warding Flare interrupt, the protected creature (you or the ally you defended) gains **Temporary HP equal to 2d6 + your Wisdom modifier**.
