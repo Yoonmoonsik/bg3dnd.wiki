@@ -2,7 +2,7 @@
 
 ## What Is the Hellspeaker?
 
-The Hellspeaker is an **Illrigger subclass** built around the Charmed condition. Its seals charm the creatures they mark, its attacks against Charmed creatures gain automatic Advantage, a limited once-per-Short-Rest Reaction can force a guaranteed critical hit, and its Level 11 feature briefly weakens a freshly-sealed creature's mental saving throws.
+The Hellspeaker is an **Illrigger subclass** built around the Charmed condition. Its seals charm the creatures they mark, its attacks against Charmed creatures gain automatic Advantage, a limited once-per-Short-Rest interrupt can force a guaranteed critical hit on a weapon attack, and its Level 11 feature briefly weakens a freshly-sealed creature's mental saving throws.
 
 ## Class Features
 
@@ -32,9 +32,11 @@ Charm Enemy converts Baleful Interdict into a Charm setup: the seal you were pla
 
 Weapon attacks against a **Charmed** creature automatically gain **Advantage** on the attack roll — this part is passive and always on.
 
-Turning a hit into a **Critical Hit** is a separate, limited Reaction, not an automatic upgrade: after your roll against a Charmed target, you can spend a Reaction plus your one **Honey-Sweet Blades charge** to set that roll to a natural 20. This charge is capped at **once per Short Rest** — you can't do this on every hit, only once between rests.
+Turning a hit into a **Critical Hit** is a separate, limited interrupt, not an automatic upgrade: after you roll a **weapon attack** against a Charmed target, a prompt lets you set that roll to a natural 20. The only resource it spends is your one **Honey-Sweet Blades charge**, capped at **once per Short Rest** — you can't do this on every hit, only once between rests. The prompt only appears while you are able to react, and it only ever fires on a weapon attack roll.
 
-The loop: place a seal (Bonus Action) → the target is Charmed → attack it with automatic Advantage → once per Short Rest, spend the Reaction to force a natural-20 result on one of those hits. Save the guaranteed crit for the swing that matters most, since you only get it once per Short Rest.
+The loop: place a seal (Bonus Action) → the target is Charmed → attack it with automatic Advantage → once per Short Rest, take the prompt to force a natural-20 result on one of those hits. Save the guaranteed crit for the swing that matters most, since you only get it once between rests.
+
+**It does not apply to burning seals.** Burning seals is a separate spell cast, not a weapon attack — it makes no attack roll at all, so it can never be a Critical Hit and Honey-Sweet Blades can never be spent on it. The forced natural 20 doubles the damage dice of the weapon swing it is used on, and nothing else.
 
 ## Level 7 Features
 
@@ -58,7 +60,7 @@ The Hellspeaker is a **Charm-loop striker** that neutralizes a priority target a
 
 **Your combat identity:**
 1. **Baleful Interdict + Charm Enemy** — place a seal as a Bonus Action; the target is Charmed for 10 turns
-2. **Honey-Sweet Blades** — attack the Charmed target with automatic Advantage; once per Short Rest, spend the Reaction to force a natural-20 hit
-3. **Burn seals on the forced crit** — seal damage dice benefit from the Critical Hit as well, so line it up with your one guaranteed critical
+2. **Honey-Sweet Blades** — attack the Charmed target with automatic Advantage; once per Short Rest, take the prompt to force a natural-20 hit on one **weapon attack**
+3. **Stack seals, then burn them** — with Baleful Interdict toggled on, each weapon hit on the Charmed target spends a Seal charge to add another seal, and burning wipes them all at once for damage per seal; the burn is its own spell with no attack roll, so it cannot crit and cannot be combined with the Honey-Sweet Blades critical
 4. **Intransigent** at Level 7 — you cannot be Charmed back, and your checks/Charisma saves have a free floor of 10
 5. **Incontrovertible** at Level 11 — placing a fresh seal gives that target Disadvantage on Wisdom and Charisma saves for 2 turns; coordinate with party casters to land their save-based spells in that window
