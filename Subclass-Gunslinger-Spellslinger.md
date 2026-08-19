@@ -18,9 +18,9 @@ The Spellslinger is a **Gunslinger subclass** that fuses arcane spellcasting wit
 
 ### Spellcasting
 
-You gain the ability to cast spells using the **Wizard spell list**.
+You gain the ability to cast spells from the **Wizard spell list**, using **Intelligence** as your spellcasting ability.
 
-Spellcasting gives the Spellslinger access to Wizard cantrips and levelled spells that interact with the attack sequence from Level 6 onward. You're treated as having Wizard spellcasting ability for this purpose.
+At Level 3 you learn **two Wizard cantrips** and **three Level 1 spells** from the Abjuration and Evocation schools, and you start with two Level 1 spell slots. The pool grows to Level 2 spells and slots at Level 7, and you gain a third cantrip at Level 10.
 
 ### Bang, You're Dead!
 
@@ -44,12 +44,12 @@ Spellshot is a direct cantrip-for-attack substitution within the Extra Attack se
 
 ### Counter-Mage
 
-Your experience in combating spellcasters grants you the following two benefits — there is no third "Antimagic Shot" effect tied to Gut Shot; that isn't implemented anywhere in the mod's data, despite sometimes being described that way.
+Your experience in combating spellcasters grants you two benefits:
 
-- **Concentration-Breaker.** Whenever you **deal damage** with a ranged attack to a target that is Concentrating, you automatically break its concentration. This requires an actual hit, not just an attack roll.
+- **Concentration-Breaker.** Whenever you **deal damage** with a ranged attack to a Concentrating target, its Concentration breaks automatically. It keys off damage, so the shot has to land.
 - **Inured to Magic.** When you **fail** a saving throw against a spell or magical effect, you can take a **Reaction** to roll a **d6** and add it to the result, potentially turning the failure into a success.
 
-Counter-Mage provides automatic concentration-breaking on ranged hits and a reactive save improvement. Against enemy casters, both features apply simultaneously. Gut Shot itself (from the base Gunslinger class) still only halves Speed and imposes Disadvantage on the target's attack rolls — it doesn't gain any spellcasting-suppression effect from this subclass.
+Counter-Mage provides automatic Concentration-breaking on ranged hits and a reactive save improvement. Against enemy casters, both features apply at once: their control spell drops the moment you land a shot, and their own save-or-suck spells become harder to land on you.
 
 ## Playstyle Summary
 

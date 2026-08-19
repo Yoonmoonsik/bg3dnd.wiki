@@ -2,7 +2,7 @@
 
 ## What Is the White Hat?
 
-The White Hat is a **Gunslinger subclass** that trades variance and trickery for **reliability and control** — protecting allies with reactive fire, fear immunity, and a capstone that Restrains targets on a hit. Its Level 6 feature, Reach for the Skies, is currently unimplemented (see below).
+The White Hat is a **Gunslinger subclass** that trades variance and trickery for **reliability and control** — protecting allies with reactive fire, fear immunity, and a capstone that Restrains targets on a hit. Its Level 6 feature, Reach for the Skies, does nothing in the current build.
 
 ## Class Features
 
@@ -32,7 +32,9 @@ Steely-Eyed is complete immunity to the Frightened condition. Fear-based encount
 
 ### Reach for the Skies
 
-**This feature is not implemented in the current mod data.** The `WhiteHat_6_ReachForTheSkies` passive exists only as a flavor entry — it has an icon, display name, and description, but no `Boosts`, `Conditions`, or `StatsFunctors` field, and no companion spell or interrupt anywhere in the mod implements a crit-triggered Frightened save. In practice, taking White Hat at Level 6 currently grants nothing mechanically beyond the passive showing up in your character sheet.
+The feature reads: when you score a Critical Hit, the target must succeed on a Wisdom saving throw against your Maneuver save DC or be Frightened for 1 minute, repeating the save at the end of each of its turns.
+
+**It does nothing in the current build.** The passive appears on your character sheet with its description, but nothing in the mod's data applies the saving throw or the Frightened condition, so Level 6 is mechanically empty for a White Hat right now.
 
 ## Level 10 Features
 
@@ -40,7 +42,7 @@ Steely-Eyed is complete immunity to the Frightened condition. Fear-based encount
 
 Once per turn when you **hit** a creature with a ranged weapon attack, you can force the target to make a **Strength saving throw against your Maneuver Save DC**. On a failed save, the target has the **Restrained condition for 2 turns**.
 
-Long Arm of the Law adds a Restrained condition to one hit per turn at no resource cost. Restrained halves Speed, imposes Disadvantage on attack rolls, and grants Advantage to attackers. Combined with Gut Shot, the White Hat can stack multiple conditions on the same target — though not by way of Reach for the Skies, since that feature currently does nothing.
+Long Arm of the Law adds a Restrained condition to one hit per turn at no resource cost. Restrained halves Speed, imposes Disadvantage on attack rolls, and grants Advantage to attackers. Combined with Gut Shot, the White Hat can stack multiple conditions on the same target.
 
 ## Playstyle Summary
 
