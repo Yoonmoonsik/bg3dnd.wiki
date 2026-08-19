@@ -32,19 +32,17 @@ After you take the Attack action with your sanctified blade, you can take a Bonu
 
 ### Level 9
 
-**Chains of Judgement**
-You can expend 1 Divine Point to make a melee weapon attack with your sanctified blade that binds the target in holy chains. On a hit, it deals your normal weapon damage plus Radiant damage equal to your Wisdom modifier, and unless it succeeds on a Strength saving throw, it gains the Restrained condition until the end of your next turn.
+An Action costing 1 Divine Point: a melee weapon attack with your sanctified blade. On a hit it deals your normal weapon damage plus Radiant damage equal to your Wisdom modifier, and unless the target succeeds on a Strength saving throw it is **Restrained** for 2 turns.
 
 **Divine Retaliation**
 As a Reaction when a creature damages you with a melee attack, you can expend 1 Divine Point to make a melee attack against it. You gain a bonus to the damage roll equal to your Wisdom modifier.
 
-**Erupting Blades**
-You can expend 2 Divine Points and a Sneak Attack use (so it shares Sneak Attack's once-per-turn limit) to call down radiant blades in a 40-foot-long Line. Each creature in the Line must make a Dexterity saving throw, taking Radiant damage equal to your Sneak Attack damage on a failed save, or half as much damage on a successful one.
+An Action costing 2 Divine Points and your Sneak Attack for the turn: radiant blades erupt along a 12 m line. Each creature caught in it makes a Dexterity saving throw, taking Radiant damage equal to your Sneak Attack damage on a failure and half as much on a success.
 
 ## Playstyle Notes
 
 The Blade of Radiance is the **Wisdom-fueled holy warrior Rogue**. Sanctified Champion converts your Sneak Attack weapon into a Finesse, Radiant-damage blade, letting a Dexterity-based Rogue lean on a secondary Wisdom score to fund the rest of the subclass without abandoning the normal Rogue attack pattern.
 
-Divine Points are the subclass's action economy: Armor of the Faithful and Divine Retaliation give you Reaction options on both sides of combat (forcing a retarget when you're attacked, or striking back when you're hit), while Rend the Blasphemous and Chains of Judgement turn a normal hit into a Bonus Action follow-up attack or a Restrain rider. With only 1 point at minimum and Reactions and Bonus Actions both drawing from the same pool, spending is a turn-by-turn trade-off rather than a "use everything" resource.
+Divine Points are the subclass's action economy: Armor of the Faithful and Divine Retaliation give you Reaction options on both sides of combat (forcing a retarget when you're attacked, or striking back when you're hit), while Rend the Blasphemous and Chains of Judgement turn a normal hit into a Bonus Action follow-up attack or a Restrain rider. With as few as 2 points and both Reactions and Bonus Actions drawing on the same pool, spending is a turn-by-turn trade-off rather than a "use everything" resource.
 
 Erupting Blades at Level 9 is the subclass's AoE option: a Radiant line attack that scales off Sneak Attack damage against every enemy that fails its Dexterity save.

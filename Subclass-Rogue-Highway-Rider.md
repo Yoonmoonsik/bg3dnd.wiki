@@ -2,7 +2,7 @@
 
 ## What Is the Highway Rider?
 
-The Highway Rider is a **Rogue subclass** built around firearms, mounted combat, and Intelligence. Firearm Expert at Level 3 grants a firearm attack bonus, and Hair Trigger grants a free weapon attack on the first turn of combat (once per combat). Trusty Mount provides always-prepared Find Steed using Intelligence as the spellcasting ability. Ride Them Down grants Sneak Attack without needing Advantage or an ally while mounted. Horse Lord at Level 9 heals the steed out of combat.
+The Highway Rider is a **Rogue subclass** built around firearms, mounted combat, and Intelligence. Firearm Expert at Level 3 adds your ability modifier to firearm damage, and Hair Trigger grants Expertise with Firearms plus a free weapon attack on the first turn of combat. Trusty Mount provides always-prepared Find Steed using Intelligence as the spellcasting ability. Ride Them Down grants Sneak Attack without needing Advantage or an ally while mounted. Horse Lord at Level 9 heals the steed out of combat.
 
 ## Class Features
 
@@ -16,10 +16,10 @@ The Highway Rider is a **Rogue subclass** built around firearms, mounted combat,
 ### Level 3
 
 **Firearm Expert**
-You gain a bonus to your firearm attacks, applied automatically to any firearm you have equipped (the same shared bonus Gunslingers get from their own Firearm Expert feature).
+You can add your ability modifier to the damage rolls of weapon attacks made with firearms — the same passive the Gunslinger gets at Level 1.
 
 **Hair Trigger**
-You can make one weapon attack on the first turn of combat without using an action (once per combat).
+You gain **Expertise with Firearms**, and you can make one weapon attack on the first turn of combat without using an action.
 
 **Trusty Mount**
 You always have the Find Steed spell prepared. With this feature, you can cast it without a spell slot or components, and your spellcasting ability for it is Intelligence.

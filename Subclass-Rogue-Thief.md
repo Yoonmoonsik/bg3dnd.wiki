@@ -1,6 +1,6 @@
 ## What Is the Thief?
 
-The Thief is the **simplest and most action-efficient Rogue subclass** — it multiplies Bonus Action options. Fast Hands at Level 3 adds using a Spell Scroll as a Bonus Action, and enables using items, picking locks, and searching as Bonus Actions (in addition to the normal Cunning Action options). Second-Story Work grants a Climb Speed equal to your Speed, half damage from falling, and lets you Throw as a Bonus Action. Supreme Sneak at Level 9 provides Advantage on Stealth checks when you move no more than half your Speed and allows taking the Hide action as a Bonus Action.
+The Thief is the **Bonus Action** Rogue subclass. Fast Hands at Level 3 lets you cast from a Spell Scroll as a Bonus Action, Second-Story Work adds a Bonus Action Throw and halves falling damage, and Supreme Sneak at Level 9 turns you Invisible for a Bonus Action with no cooldown at all.
 
 ## Class Features
 
@@ -14,26 +14,22 @@ The Thief is the **simplest and most action-efficient Rogue subclass** — it mu
 ### Level 3
 
 **Fast Hands**
-You can use your Cunning Action to make a Dexterity (Sleight of Hand) check, use your thieves' tools to pick a lock or disarm a trap, or take the Use an Object action. Additionally, you can use a **Spell Scroll** as a Bonus Action. Using a Spell Scroll this way doesn't change what you're allowed to use it on — the [class and spell slot restrictions](Rules#spell-scrolls) still apply as normal.
+A toggle, on by default, that makes **Spell Scrolls cost a Bonus Action** instead of an Action. It does not change what you are allowed to use a scroll on — the [class and spell slot restrictions](Rules#spell-scrolls) still apply.
 
 **Second-Story Work**
-You gain a Climb Speed equal to your Speed, take only half damage from falling, and can use **Throw** as a Bonus Action.
+You take only **half damage from falling**, and you can use **Throw** as a Bonus Action.
 
 ### Level 9
 
 **Supreme Sneak**
-You have Advantage on a Dexterity (Stealth) check if you move no more than half your Speed on the same turn. Additionally, you can take the Hide action as a Bonus Action.
+A Bonus Action that turns you **Invisible** for 10 turns. It has no cooldown and costs no resource, so it is available every turn — the invisibility breaks on the usual conditions, when you attack or cast.
 
 ## Playstyle Notes
 
-The Thief is the **Bonus Action maximizer** Rogue subclass. At Level 3, you have the most Bonus Action options of any subclass: Dash, Disengage, Hide (Cunning Action), Throw, Spell Scroll, Use Object, Sleight of Hand checks, and thieves' tools use. Each turn has more decision points than a standard Rogue.
+The Thief spends its Bonus Action better than any other Rogue. Cunning Action already offers Dash, Disengage, and Hide; Fast Hands and Second-Story Work add scroll casting and throwing to the same slot. A Thief turn is a full Attack action plus whichever of those matters most.
 
-Throw as a Bonus Action is a significant addition. In BG3, throwing enemies off ledges or throwing heavy objects deals significant falling damage — and the Thief can do this as a Bonus Action while taking the full Attack action.
+Casting from a scroll as a Bonus Action is the standout. It stacks a scroll's effect on top of a full Attack action or another spell in the same turn, and since this mod gives most spells a scroll, the Thief effectively has a second, disposable spell list — subject to the same [scroll restrictions](Rules#spell-scrolls) as anyone else.
 
-Casting from a Spell Scroll as a Bonus Action lets the Thief stack a scroll's effect on top of a full Attack action or another spell in the same turn. This doesn't grant access to scrolls you couldn't otherwise use — see [Spell Scroll restrictions](Rules#spell-scrolls) — but it makes any scroll you do qualify for far more efficient to use.
+Throw as a Bonus Action turns terrain into damage. Throwing an enemy off a ledge or lobbing a heavy object costs you nothing from your Action, and half falling damage means you can follow them down.
 
-Fast Hands' Use Object covers all throwable items, consumable items, and interactable objects in the environment. In BG3's item-rich environment, this substantially increases the Thief's per-turn output.
-
-Second-Story Work gives full Climb Speed — no difficult terrain penalties when climbing, no Athletics checks, and effective vertical movement at walking speed. This is primarily a traversal advantage in BG3's multi-level dungeons. It also halves fall damage, which pairs with the Bonus Action Throw it grants: shove or throw an enemy off a ledge, and you're better equipped than most to follow them down or survive a fall of your own.
-
-Supreme Sneak at Level 9 gives the Thief the best stealth re-entry: Hide as a Bonus Action after each attack (on turns where you use Cunning Action for Dash or Withdraw rather than Hide). Combined with Stealth Advantage on half-Speed movement, the Thief can maintain stealth positioning turn-to-turn more reliably than any other subclass.
+Supreme Sneak at Level 9 is the strongest re-entry into stealth in the game: no cooldown, no resource, Bonus Action, and it hands you Invisible rather than a Stealth check. Attack, vanish, reposition, attack again with Advantage — the loop only costs your Bonus Action each turn.

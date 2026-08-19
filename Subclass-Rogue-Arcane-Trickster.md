@@ -1,6 +1,6 @@
 ## What Is the Arcane Trickster?
 
-The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spellcasting onto the Rogue's core. Mage Hand Legerdemain at Level 3 lets you cast Mage Hand as a Bonus Action, turn the spectral hand invisible, and use it to pick a creature's pocket at range. Spellcasting gives access to the Wizard spell list, mostly restricted to Illusion and Enchantment spells. Magical Ambush at Level 9 applies Disadvantage on saving throws against your spells when you're hidden or Invisible.
+The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spellcasting onto the Rogue's core. Mage Hand Legerdemain at Level 3 lets you cast Mage Hand as a Bonus Action, turn the spectral hand invisible, and use it to pick a creature's pocket at range. Spellcasting gives access to the Illusion and Enchantment schools of the Wizard spell list. Magical Ambush at Level 9 applies Disadvantage on saving throws against your spells when you're hidden or Invisible.
 
 ## Class Features
 
@@ -20,7 +20,9 @@ When you cast Mage Hand, you can cast it as a Bonus Action and make the spectral
 The hand's pickpocketing check uses your own Dexterity (Sleight of Hand) modifier as the Arcane Trickster, since the spectral hand has no ability scores of its own. Targeting a creature with the hand opens the pickpocket interface as normal.
 
 **Spellcasting**
-You augment your Rogue skills with the ability to cast spells using Intelligence as your spellcasting ability. You're treated as having Wizard spellcasting ability for this purpose. Most of your spell choices from Level 3 onward are restricted to the Illusion and Enchantment schools of the Wizard spell list.
+You augment your Rogue skills with spells, using **Intelligence** as your spellcasting ability. At Level 3 you learn **two Wizard cantrips** and **three Level 1 spells**, and you gain a Level 1 spell slot; Level 2 spells and slots arrive at Level 7.
+
+Every levelled pick is restricted to the **Illusion and Enchantment** schools of the Wizard list.
 
 ### Level 9
 
