@@ -8,11 +8,16 @@ The Evoker is a **Wizard subclass** built around raw Evocation damage maximizati
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Potent Cantrip |
+| 3 | Savant, Potent Cantrip |
 | 6 | Sculpt Spells |
 | 10 | Empowered Evocation |
 
 ### Level 3
+
+**Savant**
+Choose two Evocation spells from the Wizard spell list, each no higher than Level 2, and add them to your spellbook for free. You add one more Evocation spell whenever a new tier of spell slots opens — at Levels 5, 7, 9, and 11 — and that spell may be of any level you have slots for.
+
+The picker draws from every Evocation spell on the Wizard list, 37 in total — the largest pool of any school, so you will never run short of choices.
 
 **Potent Cantrip**
 When you cast a cantrip at a creature and you miss with the attack roll or the target succeeds on a saving throw against the cantrip, the target takes half the cantrip's damage (if any) but suffers no additional effect from the cantrip.

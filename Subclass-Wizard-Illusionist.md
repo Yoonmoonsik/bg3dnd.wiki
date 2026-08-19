@@ -8,11 +8,16 @@ The Illusionist is a **Wizard subclass** that pushes Illusion magic into combat 
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Improved Illusions |
+| 3 | Savant, Improved Illusions |
 | 6 | Phantasmal Creatures |
 | 10 | Illusory Self |
 
 ### Level 3
+
+**Savant**
+Choose two Illusion spells from the Wizard spell list, each no higher than Level 2, and add them to your spellbook for free. You add one more Illusion spell whenever a new tier of spell slots opens — at Levels 5, 7, 9, and 11 — and that spell may be of any level you have slots for.
+
+The picker draws from every Illusion spell on the Wizard list, 16 in total. If you have already learned all of them by other means, such as scribing scrolls, a placeholder **Dummy Spell** appears so the level-up can still be confirmed. It does nothing if cast.
 
 **Improved Illusions**
 You can cast Illusion spells without providing Verbal components. In addition, when you cast an Illusion spell with a range of 10 feet or greater, its range increases by 50%.

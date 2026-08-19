@@ -2,6 +2,8 @@
 
 Your Tradition is chosen at **Level 3** and defines your school of magical specialization.
 
+Every Tradition except Bladesinger also grants **Savant**: two free spells of its own school at Level 3, and one more each time a new tier of spell slots opens at Levels 5, 7, 9, and 11.
+
 - [Abjurer](Subclass-Wizard-Abjurer) — Arcane Ward, Projected Ward, Spell Resistance
 - [Bladesinger](Subclass-Wizard-Bladesinger) — Bladesong, Training in War and Song, Extra Attack, Song of Defense
 - [Conjurer](Subclass-Wizard-Conjurer) — Minor Conjuration, Benign Transposition, Focused Conjuration
