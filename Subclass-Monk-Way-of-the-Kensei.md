@@ -22,7 +22,7 @@ Your Slashing and Piercing attacks ignore resistance to those damage types. This
 
 ## Level 6: Deft Strike
 
-An interrupt that can trigger whenever you hit with a weapon attack (melee or ranged, any weapon). Spend 1 Ki Point to deal an extra `Martial Arts die` damage in your weapon's damage type. The Ki is only spent if the attack actually hits.
+A prompt that appears **once per turn** when you hit with a weapon attack, melee or ranged. Spend 1 Ki Point to deal an extra **Martial Arts die** of damage in that weapon's damage type. The Ki is only spent if the attack lands, and it does not fire on a killing blow.
 
 ## Level 11: Sharpen the Blade
 
@@ -35,7 +35,7 @@ The Way of the Kensei is a precision weapon striker that mixes unarmed strikes a
 Your combat loop:
 1. Sharpen the Blade before a fight — 1 Ki for a 10-turn +1 weapon enchantment (dagger/longsword/rapier/scimitar/shortsword/sickle only)
 2. Attack with your weapon and mix in unarmed strikes — any melee attack triggers Agile Parry's +2 AC
-3. Deft Strike — when a weapon attack lands, spend 1 Ki for bonus Martial Arts die damage
+3. Deft Strike — once per turn, when a weapon attack lands, spend 1 Ki for bonus Martial Arts die damage
 4. Flurry of Blows — mix unarmed and weapon strikes
 5. Stunning Strike — still available and still devastating; save Ki for it
 6. Kensei's Shot — with a Longbow or Shortbow equipped, spend a Bonus Action for +1d4 on your next shot

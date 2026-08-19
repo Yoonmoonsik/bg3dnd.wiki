@@ -1,12 +1,12 @@
 ## What Is the Way of the Four Elements?
 
-The Way of the Four Elements is a Monk subclass built around elemental attunement — freely switching which element you deal damage with and dealing elemental damage with every strike. This rework gives the Four Elements Monk a scaling elemental burst at Level 6 and Fly/Swim Speed at Level 11.
+The Way of the Four Elements is a Monk subclass built around elemental attunement — freely switching which element you deal damage with and dealing elemental damage with every strike. This rework gives the Four Elements Monk a scaling elemental burst at Level 6 and flight at Level 11.
 
-At Level 3 you gain access to all five elemental attunements at once, and can freely switch which one is active between attacks — your elemental identity isn't locked in.
+At Level 3, one Ki Point puts you into Elemental Attunement for the rest of the fight, and from there you can freely switch which of the five elements is active between attacks — your elemental identity isn't locked in.
 
 ## Level 3: Elemental Attunement
 
-At Level 3, you gain Elemental Attunement, which grants several hotbar toggles at once:
+Elemental Attunement is an action costing **1 Ki Point**. It imbues you with elemental energy for 100 turns and, while it is up, adds several toggles to your hotbar:
 
 - **Element toggles** — five toggles, one for each of Acid, Cold, Fire, Lightning, and Thunder. Only one can be active at a time, but you can switch between them freely at any point, including between attacks. Whichever is active replaces the normal Bludgeoning damage of your unarmed strikes and monk weapon attacks with that element.
 - **Reach** — a toggle (on by default) that extends your Unarmed Strike's reach to 15 feet.
@@ -30,7 +30,7 @@ Spend 2 Ki Points as an Action to target a point within 18 meters and release a 
 
 ## Level 11: Stride of the Elements
 
-While your Elemental Attunement is active, you gain a Fly Speed and a Swim Speed equal to your Speed.
+While your Elemental Attunement is active, you gain a **Fly** action, letting you cross the battlefield over anything in the way.
 
 ## Playstyle Summary
 
@@ -41,6 +41,6 @@ Your combat loop:
 2. Flurry of Blows — 2-3 additional hits, same element applied
 3. **Stunning Strike** — still your most powerful Ki spend at Level 5
 4. **Elemental Burst** at Level 6 — target a cluster of enemies within 18m, choose an element, 2 Ki for area damage
-5. **Stride of the Elements** at Level 11 — Fly and Swim Speed while attuned, for repositioning
+5. **Stride of the Elements** at Level 11 — a Fly action while attuned, for repositioning
 
 > *Your element isn't locked in — switch freely between Acid, Cold, Fire, Lightning, and Thunder to answer whatever's in front of you.*

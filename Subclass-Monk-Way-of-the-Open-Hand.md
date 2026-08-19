@@ -14,7 +14,7 @@ When you use Flurry of Blows, you choose one of three variants before making it.
 
 ## Level 6: Wholeness of Body
 
-Once per Short Rest, as a Bonus Action, restore `Martial Arts die + Wisdom modifier` HP to yourself.
+As a Bonus Action, restore **Martial Arts die + Wisdom modifier** HP to yourself. You can do this a number of times equal to your Wisdom modifier (minimum once), and the uses come back on a Long Rest.
 
 ## Level 11: Fleet Step
 
@@ -27,5 +27,5 @@ The Way of the Open Hand is a battlefield controller that turns every Flurry of 
 Your combat loop:
 1. Attack with your Action — land hits, apply Stunning Strike when Ki allows
 2. Flurry of Blows — choose your technique based on the fight: Knock for advantage setup, Push for terrain control, No Reactions before a critical play
-3. Wholeness of Body on Short Rest — sustain through multiple encounters
+3. Wholeness of Body — Wisdom-modifier self-heals per Long Rest, each only a Bonus Action
 4. Fleet Step at Level 11 — move freely, Disengage freely, Flurry freely

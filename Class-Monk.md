@@ -4,6 +4,8 @@ Your Subclass is chosen at **Level 3** and defines your Monk's combat identity �
 
 - [Way of the Open Hand](Subclass-Monk-Way-of-the-Open-Hand) — Control, Battlefield Dominance, Wholeness
 - [Way of Mercy](Subclass-Monk-Way-of-Mercy) — Harm and Heal, Ki as Medicine and Poison
+- [Way of Shadow](Subclass-Monk-Way-of-Shadow) — Shadow Arts, Shadow Step, stealth and darkness
+- [Way of the Drunken Master](Subclass-Monk-Way-of-the-Drunken-Master) — Drunkard's Luck, evasive movement, Redirect Attack
 - [Way of the Four Elements](Subclass-Monk-Way-of-the-Four-Elements) — Elemental Attunement, Aura Combat
 - [Way of the Kensei](Subclass-Monk-Way-of-the-Kensei) — Weapon Mastery, Precision, Sword Saint
 
@@ -109,3 +111,5 @@ Subclass defines the combat identity:
 - **Mercy** — healing and Poisoned application; Ki as medicine and poison simultaneously
 - **Four Elements** — elemental attacks convert Ki into spell-like ranged and area damage
 - **Kensei** — weapon-based Monk with Rapier/Longsword/Longbow proficiency plus Ki-fueled weapon techniques
+- **Shadow** — stealth and darkness; Shadow Arts casts utility spells with Ki, Shadow Step teleports between shadows
+- **Drunken Master** — evasive melee; Drunkard's Luck and Redirect Attack turn enemy attacks against each other
