@@ -1,6 +1,6 @@
 ## What Is the Oath of Vengeance?
 
-The Oath of Vengeance is a **Paladin subclass** built around relentless single-target pursuit and Opportunity Attack punishment. Vow of Enmity at Level 3 uses Channel Oath to grant Advantage on all attacks against one target for 1 minute. Relentless Avenger at Level 7 reduces a struck enemy's Speed to 0 on an Opportunity Attack hit, and grants you increased movement on your next turn.
+The Oath of Vengeance is a **Paladin subclass** built around relentless single-target pursuit and Opportunity Attack punishment. Vow of Enmity at Level 3 spends a Channel Oath use, and no action, to grant Advantage on all attacks against one target. Relentless Avenger at Level 7 reduces a struck enemy's Speed to 0 on an Opportunity Attack hit, and grants you increased movement on your next turn.
 
 ## Class Features
 
@@ -20,8 +20,7 @@ The following spells are always prepared and don't count against your prepared s
 *Level 5:* Hold Person, Misty Step  
 *Level 9:* Haste, Protection from Energy  
 
-**Vow of Enmity**
-As a Bonus Action, you can expend one use of your Channel Oath to make a vow of enmity against a creature you can see within 30 feet of you. You gain Advantage on attack rolls against the creature for 1 minute or until it drops to 0 Hit Points or falls Unconscious.
+Expend one use of your Channel Oath — no action required — to make a vow of enmity against a creature you can see within 30 feet. You gain Advantage on attack rolls against it for 10 turns.
 
 ### Level 7
 

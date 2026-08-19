@@ -39,6 +39,6 @@ Aura of Hate at Level 7 adds Charisma modifier to melee weapon damage for every 
 
 Dreadful Aspect covers the battlefield with a 30-foot Frightened aura on a Channel Oath use. Unlike most Frightened effects, this re-fires every turn: each hostile creature that starts its turn within range saves or becomes Frightened. This creates a persistent fear zone that accumulates Frightened creatures over multiple turns.
 
-The Oathbreaker Spell list supports the necromantic theme: *Animate Dead* at Level 7 provides the undead that benefit from Aura of Hate. *Inflict Wounds* at Level 3 deals 3d10 Necrotic on a hit (large burst, high risk). *Bestow Curse* imposes Disadvantage on ability checks and saves for the duration.
+The Oathbreaker Spell list supports the necromantic theme: *Animate Dead* at Level 9 provides the undead that benefit from Aura of Hate. *Inflict Wounds* at Level 3 deals 3d10 Necrotic on a hit (large burst, high risk). *Bestow Curse* imposes Disadvantage on ability checks and saves for the duration.
 
 Control Undead allows you to convert enemy undead into allies mid-combat — using the battlefield's own constructs against it.

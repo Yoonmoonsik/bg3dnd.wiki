@@ -41,7 +41,7 @@ Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 ### Level 1
 
 **Lay on Hands**
-Unlike tabletop 5e's flowing HP pool, this mod implements Lay on Hands as a set of **discrete charges** (the `LayOnHandsCharge` resource) spent on fixed-size heal spells rather than a pool you draw an arbitrary amount from. You start with **3 charges** at Level 1, gaining a 4th at Level 4 and a 5th at Level 10 (capping there), all restored on Long Rest.
+Lay on Hands is a set of **charges** spent on fixed-size heals rather than a pool of Hit Points you draw from freely. You start with **3 charges** at Level 1, gaining a fourth at Level 4 and a fifth at Level 10, all restored on a Long Rest.
 
 As a Bonus Action, you touch a creature and spend charges on one of several Lay on Hands variants (a small heal and a "Big Heal" that costs 2 charges instead of 1, among others) — you're choosing from a menu of fixed heals, not freely allocating HP from a shared pool.
 

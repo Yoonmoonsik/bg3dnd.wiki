@@ -64,4 +64,4 @@ Abjure the Extraplanar is narrower but hits hard where it applies. Its target li
 
 Aura of the Sentinel is a small, permanent edge. A flat +3 initiative for the whole party more often than not decides who acts first, and going first is what makes Watcher's Will land before the enemy caster moves.
 
-One implementation note: the oath reuses the Oath of Conquest dialogue tag, because the engine doesn't expose tags for new oaths. Conquest-flagged dialogue options will appear for a Watchers Paladin.
+Note that a Watchers Paladin sees Oath of Conquest dialogue options, since the oath shares that dialogue tag.

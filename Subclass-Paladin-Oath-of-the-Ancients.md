@@ -16,8 +16,8 @@ The Oath of the Ancients is a **Paladin subclass** that channels ancient nature 
 **Oath of the Ancients Spells**
 The following spells are always prepared and don't count against your prepared spell limit.
 
-*Level 3:* Ensnaring Strike, Speak with Animals  
-*Level 5:* Moonbeam, Misty Step  
+*Level 3:* Ensnaring Strike (Nature's Wrath is granted alongside them)  
+*Level 5:* Misty Step, Moonbeam  
 *Level 9:* Plant Growth, Protection from Energy  
 
 **Nature's Wrath**
@@ -32,7 +32,7 @@ You and your allies have Resistance to spell damage while in your Aura.
 
 The Oath of the Ancients is the **spell-defensive and control** Paladin. Nature's Wrath at Level 3 is a reliable Channel Oath use: Restrained enemies have Disadvantage on attacks, grant Advantage to attackers, and can't move — turning a single Channel Oath use into both offensive advantage and defensive positioning.
 
-The Oath Spells include *Ensnaring Strike* (Channel non-Channel Oath Restrain on hit), *Moonbeam* (sustained Radiant zone + movement debuff), and *Plant Growth* (extreme difficult terrain in a 100-foot radius at Level 7, one of the broadest area control spells available).
+The Oath Spells include *Ensnaring Strike* (a Restrain on hit that costs a spell slot rather than Channel Oath), *Moonbeam* (a sustained Radiant zone), and *Plant Growth* at Level 9 for wide-area difficult terrain.
 
 Aura of Warding at Level 7 is the defining defensive feature: Resistance to all spell damage for you and every ally within the Aura. Against spellcasting enemies (fireball, ice storm, magic missile), this halves all magical damage on your entire party. Combined with the base Aura of Protection's save bonus, the Level 7+ Ancients Paladin provides strong passive defense against spellcasting enemies.
 

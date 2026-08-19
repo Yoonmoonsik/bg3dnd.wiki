@@ -38,4 +38,4 @@ Since Sacred Weapon uses a Channel Oath use (Short Rest recharge), you can activ
 
 Aura of Devotion at Level 7 provides blanket Charmed immunity. Charmed is one of the most debilitating conditions (prevents attacking the Charmer, can't benefit from Aura of Courage when Charmed by the enemy). Immunity in a 10-foot radius means the Devotion Paladin serves as a safe anchor point against mass-charm effects like *Dominate Person* AOE variants.
 
-The Oath Spells cover utility and protection: *Shield of Faith* (+2 AC Concentration), *Aid* (increases HP maximum for three creatures), *Beacon of Hope* (grants Advantage on Wisdom saves + death saves), and *Freedom of Movement* (immunity to difficult terrain and slowing effects). These provide flexible battlefield support without relying on nova burst damage.
+The Oath Spells cover utility and protection: *Shield of Faith* (+2 AC on Concentration), *Aid* (raises maximum Hit Points), *Beacon of Hope* (Advantage on Wisdom and death saving throws), and *Remove Curse*. These provide flexible battlefield support without relying on nova burst damage.
