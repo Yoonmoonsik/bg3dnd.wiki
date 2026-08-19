@@ -28,7 +28,9 @@ When you reach certain Artificer levels, you thereafter always have specific spe
 **Experimental Elixir**
 Whenever you finish a Long Rest while holding Alchemist's Supplies, you can use that tool to magically produce two elixirs.
 
-**Creating Additional Elixirs.** You can expend one spell slot to create another elixir.
+Each elixir is chosen from a fixed list rather than rolled at random: Potion of Healing, Speed, Feather Fall, Flying, Glorious Vaulting, or Invisibility, and Elixir of Hill Giant Strength, Bloodlust, Heroism, Peerless Focus, the Colossus, or Vigilance. The Potion of Healing you produce upgrades at Artificer Levels 5 and 9.
+
+**Creating Additional Elixirs.** Arcane Alchemy lets you expend one spell slot to regain an elixir use.
 
 When you reach certain Artificer levels, you can make an additional elixir at the end of each Long Rest: a total of three at level 5, four at level 9.
 
@@ -44,7 +46,7 @@ You can cast Lesser Restoration without expending a spell slot and without prepa
 
 ## Playstyle Notes
 
-The Alchemist is the most **support-oriented** of the four Artificer subclasses. Alchemical Savant at Level 5 adds your Intelligence modifier to every healing roll or Acid/Fire/Poison damage roll cast through your Supplies — making every spell more effective through the same stat that powers your save DC. Restorative Reagents at Level 9 provides free Lesser Restoration uses, removing conditions without consuming spell slots.
+The Alchemist is the most **support-oriented** of the four Artificer subclasses. Alchemical Savant at Level 5 adds your Intelligence modifier to every healing roll or Acid/Fire/Necrotic/Poison damage roll — making every spell more effective through the same stat that powers your save DC. Restorative Reagents at Level 9 provides free Lesser Restoration uses, removing conditions without consuming spell slots.
 
 What defines the Alchemist:
 - **Experimental Elixir** provides useful consumables every Long Rest independent of spell slots

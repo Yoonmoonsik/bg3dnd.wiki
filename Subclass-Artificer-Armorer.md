@@ -31,7 +31,13 @@ If the armor normally has a Strength requirement, the Arcane Armor lacks this re
 You also gain **Heavy Armor proficiency** at this level.
 
 **Armor Model**
-You can customize your Arcane Armor. When you do so, choose one of the following armor models: **Dreadnaught**, **Guardian**, or **Infiltrator**. The model you choose gives you special benefits while you wear it.
+Armor Model is an Action that applies one of three models — **Dreadnaught**, **Guardian**, or **Infiltrator** — to the weapon you already have equipped. Each model overrides that weapon's damage die and damage type and lets you use **Intelligence** instead of Strength or Dexterity for its attack and damage rolls. Using the Action again switches models.
+
+| MODEL | WEAPON | DAMAGE | ALSO GRANTS |
+|---|---|---|---|
+| **Dreadnaught** | Force Demolisher — main-hand melee | 1d10 Force | Your melee attack becomes Force Demolisher: Pull, dragging a Large or smaller target 3 m toward you, and you gain a separate Force Demolisher: Push that shoves it 3 m away. **Giant Stature** — Bonus Action, once per Short Rest, enlarges you for 10 turns |
+| **Guardian** | Thunder Pulse — main-hand melee | 1d8 Thunder | A creature you hit is **Sapped**: Disadvantage on its next attack roll. **Defensive Field** — Bonus Action while Bloodied, grants Temporary Hit Points equal to your Artificer level |
+| **Infiltrator** | Lightning Launcher — main-hand ranged | 1d6 Lightning | Once per turn a hit deals an extra 1d6 Lightning damage. Movement +1.5 m, and Advantage on Stealth checks |
 
 ### Level 5
 
@@ -41,11 +47,17 @@ You can attack twice, instead of once, whenever you take the Attack action on yo
 ### Level 9
 
 **Improved Armorer**
-Your Arcane Armor gains additional benefits based on its model, as detailed below.
+Your Arcane Armor gains additional benefits based on its model:
+
+| MODEL | UPGRADE |
+|---|---|
+| **Dreadnaught** | Force Demolisher deals 2d6 Force, and its reach increases |
+| **Guardian** | Thunder Pulse deals 1d10 Thunder, and you can make an opportunity attack against a creature that moves into your reach |
+| **Infiltrator** | Lightning Launcher deals 2d6 Lightning, and creatures it damages become Shocked |
 
 ## Playstyle Notes
 
-The Armorer is the **frontline martial Artificer**. Heavy Armor removes the Artificer's normally soft durability, and the Armor Model system at Level 3 lets you specialize immediately — toward tanking (Guardian), damage (Dreadnaught), or mobility (Infiltrator). Extra Attack at Level 5 puts the Armorer's action economy on par with Fighter and Ranger, making it the only multi-attack Intelligence caster in the mod.
+The Armorer is the **frontline martial Artificer**. Heavy Armor removes the Artificer's normally soft durability, and the Armor Model system at Level 3 lets you specialize immediately — toward tanking (Guardian), damage (Dreadnaught), or mobility (Infiltrator). Extra Attack at Level 5 puts the Armorer's action economy on par with Fighter and Ranger, and the Armor Model weapon runs off Intelligence, so attack and damage scale with your casting stat.
 
 What defines the Armorer:
 - **Heavy Armor + no Strength requirement** — durable at any build

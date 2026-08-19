@@ -26,7 +26,8 @@ Your Subclass is chosen at **Level 3** and defines your Artificer's approach to 
 
 | LEVEL | FEATURE |
 |---|---|
-| 2 | Spellcasting, Replicate Magic Item |
+| 1 | Spellcasting (cantrips) |
+| 2 | Spell slots, Replicate Magic Item |
 | 3 | Subclass |
 | 4 | Ability Score Improvement |
 | 6 | Magic Item Tinker |
@@ -34,10 +35,15 @@ Your Subclass is chosen at **Level 3** and defines your Artificer's approach to 
 | 10 | Magic Item Adept |
 | 11 | Spell-Storing Item |
 
-### Level 2
+### Level 1
 
 **Spellcasting**
-The Artificer is a half-caster. You prepare spells from the Artificer spell list each Long Rest, using Intelligence for all spell rolls and DCs. Spell slots begin at Level 2.
+The Artificer is a half-caster. You choose two Artificer cantrips at Level 1, and they are always prepared. Intelligence is your spellcasting ability for all Artificer spell rolls and DCs.
+
+### Level 2
+
+**Spell Slots**
+Spell slots and prepared spells begin at Level 2. You prepare spells from the Artificer spell list each Long Rest.
 
 | ARTIFICER LEVEL | SPELL SLOTS |
 |---|---|
@@ -57,7 +63,7 @@ When you reach 6th and 10th level in this class, the number of magic items you c
 
 ### Level 3
 
-You choose a **Subclass** that defines your area of invention. See [Subclasses](#artificer-specialists) below.
+You choose a **Subclass** that defines your area of invention.
 
 ### Level 6
 
@@ -83,12 +89,12 @@ You gain one additional spell slot of 1st, 2nd, and 3rd level each.
 
 ## Playstyle Notes
 
-The Artificer's daily loop is **Replicate Magic Item into Flash of Genius**. The item pool (2 items at Level 2, scaling to 4 at Level 10) provides utility that spell slots can't cover — infusions refresh each Long Rest to match what the next session demands. Flash of Genius at Level 7 converts the same Intelligence investment into a Reaction save-booster: when an ally within 30 feet is about to fail a saving throw, your INT modifier can flip the result.
+The Artificer's daily loop is **Replicate Magic Item into Flash of Genius**. The item pool (2 items at Level 2, scaling to 4 at Level 10) provides utility that spell slots can't cover, and the items refresh each Long Rest to match what the next session demands. Flash of Genius at Level 7 converts the same Intelligence investment into a Reaction save-booster: when an ally within 30 feet is about to fail a saving throw, your INT modifier can flip the result.
 
 Spell-Storing Item at Level 11 adds a flat expansion to the spell slot pool — additional 1st, 2nd, and 3rd level slots that don't require preparation trade-offs.
 
 Subclass defines the combat identity:
-- **Alchemist** — Experimental Elixir produces a random potion effect each Long Rest; Alchemical Savant adds INT modifier to healing and damage spells
+- **Alchemist** — Experimental Elixir creates a potion of your choice from a fixed list; Alchemical Savant adds INT modifier to healing and Acid/Fire/Necrotic/Poison damage
 - **Armorer** — Arcane Armor with three distinct models (Dreadnaught melee damage, Guardian tanking, Infiltrator stealth/ranged); Extra Attack at Level 5
-- **Artillerist** — Eldritch Cannon summon provides persistent damage independent of your action; Arcane Firearm adds a bonus die to any spell cast through it
+- **Artillerist** — Eldritch Cannon gives three Bonus Action options (Force Ballista, Flamethrower, Protector); Arcane Firearm adds a d8 to spell damage
 - **Battle Smith** — Steel Defender companion acts independently each turn; Arcane Jolt converts hits into healing for allies or bonus damage

@@ -35,6 +35,8 @@ You gain two benefits.
 **Steel Defender**
 You have a mechanical companion: a Steel Defender. It is friendly to you and your companions, and it obeys your commands. If it has died, you can use your smith's tools as an action and expend a spell slot of 1st level or higher to revive it.
 
+Summoning it costs an **Action** and a **1st-level spell slot**, and it stays until killed or dismissed. Its statistics improve at Artificer Levels 5, 7, 9, and 11. It has its own Action, Bonus Action, Reaction, and 12 m of movement, is immune to Poison and to being Charmed, and its **Deflect Attack** Reaction imposes Disadvantage on an attack made against an ally next to it.
+
 ### Level 5
 
 **Extra Attack**
