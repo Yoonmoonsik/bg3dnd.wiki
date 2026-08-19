@@ -19,25 +19,25 @@ The Path of the Giant is a **Barbarian subclass** that draws on the primal power
 Giant's Rage replaces the standard Rage. While Raging you grow one size category, and your Rage damage bonus is **doubled on Throw attacks**. You keep everything base Rage gives you — the damage bonus, the physical damage Resistances, and Advantage on Strength checks and saves.
 
 **Vaprak's Greed**
-Your carrying capacity is increased by a quarter. Growing a size while Raging raises it further on top of this.
+Your carrying capacity is increased by a quarter — or by half if you are a Human. Growing a size while Raging raises it a further quarter on top of that.
 
 **Thaumaturgy**
-You gain Advantage on Intimidation and Performance checks.
+An Action that grants you Advantage on Intimidation and Performance checks for 10 turns.
 
 ### Level 5
 
 **Boot of the Giants**
-Kick a target away from you. The attempt is resolved against your Athletics, and your chances improve if you are Hidden or Invisible.
+A Bonus Action kick that shoves a target away and deals your Unarmed Strike damage. The attempt is resolved against your Athletics, your chances improve if you are Hidden or Invisible, and you can kick targets up to twice the weight you could Shove.
 
 ### Level 6
 
 **Elemental Cleaver**
-Channel primordial might into your weapon. Until your Rage ends, the weapon deals additional Acid, Cold, Fire, Lightning, or Thunder damage — you pick the type — and gains the Thrown property. A weapon thrown this way reappears in your hand immediately.
+Channel primordial might into your weapon. It can only be used while Raging. For 10 turns the weapon deals additional Acid, Cold, Fire, Lightning, or Thunder damage — you pick the type — and gains the Thrown property. A weapon thrown this way reappears in your hand immediately.
 
 ### Level 10
 
 **Mighty Impel**
-Throw a creature or object that is Medium-sized or smaller.
+A Bonus Action, usable while Raging, that throws a creature or object of Medium size or smaller up to 9 m. Heavier targets deal more damage on impact.
 
 ## Playstyle Notes
 

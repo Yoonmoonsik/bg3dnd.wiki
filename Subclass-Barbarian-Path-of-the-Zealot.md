@@ -22,7 +22,7 @@ On each of your turns while your Rage is active, the first creature you hit with
 **Warrior of the Gods**
 You have a pool of four d12s that you can spend to heal yourself. As a Bonus Action, you can expend dice from the pool, roll them, and regain a number of Hit Points equal to the roll's total.
 
-Your pool regains all expended dice when you finish a Long Rest. The pool's maximum number of dice increases by one when you reach Barbarian levels 6 (5 dice), 12 (6 dice), and beyond.
+Your pool regains all expended dice when you finish a Long Rest. The pool's maximum number of dice increases by one at Barbarian Level 6 (5 dice) and again at Level 12 (6 dice).
 
 ### Level 6
 

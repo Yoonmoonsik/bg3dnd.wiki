@@ -23,10 +23,14 @@ While you are raging, once per turn, you can emit tendrils of shadow smoke. The 
 
 You also gain immunity to the Blinded condition and Darkvision with a minimum range of 12 meters.
 
+The smoke is a Fog Cloud surface created where you stand. It does not travel with you — moving out of it leaves it behind, and you can emit a fresh one once per turn.
+
 ### Level 6
 
 **Creeping Fog**
 While raging, as an action, you magically teleport, along with any equipment you are wearing or carrying, up to 30 feet to an unoccupied and obscured space you can see. Before or after teleporting, you can make one attack.
+
+The destination has to be obscured — the space cannot be in clear light — and it can be used once per turn.
 
 ### Level 10
 
@@ -35,6 +39,6 @@ While raging, in dim light or darkness, you can use a bonus action to regain hit
 
 ## Playstyle Notes
 
-The Shadow Gnawer is the **battlefield control** Barbarian. Shadow Smoke at Level 3 creates a moving Blinded zone centered on you — any enemy that enters or stays in melee range is Blinded, which means they attack with Disadvantage and targets have Advantage against them. Combined with Reckless Attack giving you Advantage offensively, the Blinded zone inverts the usual Reckless trade-off: you have Advantage against everything near you, and they have Disadvantage against you.
+The Shadow Gnawer is the **battlefield control** Barbarian. Shadow Smoke at Level 3 drops a Blinded zone on your position — any enemy standing in it is Blinded, which means it attacks with Disadvantage and everyone has Advantage against it. You are immune to Blinded yourself, so only the enemies inside pay for it. Combined with Reckless Attack giving you Advantage offensively, the Blinded zone inverts the usual Reckless trade-off: you have Advantage against everything near you, and they have Disadvantage against you.
 
-Creeping Fog at Level 6 gives the Barbarian something they usually lack: mobility without provoking Opportunity Attacks. Teleport 30 feet, attack, then Shadow Smoke follows you to the new position. Consume Darkness at Level 10 provides sustain — if you're fighting in dim light or darkness (which Shadow Smoke naturally creates around you), you heal every Bonus Action while Raging.
+Creeping Fog at Level 6 gives the Barbarian something they usually lack: mobility without provoking Opportunity Attacks. Teleport 30 feet, then emit a fresh Shadow Smoke at the new position. Consume Darkness at Level 10 provides sustain — if you're fighting in dim light or darkness (which Shadow Smoke naturally creates around you), you heal every Bonus Action while Raging.

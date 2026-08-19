@@ -34,9 +34,11 @@ Your Subclass is chosen at **Level 3** and defines what your Rage draws from.
 | 4 | Ability Score Improvement, Weapon Mastery |
 | 5 | Extra Attack, Fast Movement |
 | 7 | Feral Instinct, Instinctive Pounce |
+| 8 | Ability Score Improvement |
 | 9 | Brutal Strike |
-| 10 | Ability Score Improvement, Weapon Mastery |
+| 10 | Weapon Mastery |
 | 11 | Relentless Rage |
+| 12 | Ability Score Improvement |
 
 ### Level 1
 
@@ -48,7 +50,9 @@ As a Bonus Action, you can enter a Rage that lasts for 1 minute. While raging, y
 - Resistance to Bludgeoning, Piercing, and Slashing damage
 - You can't wear or don Heavy Armor while Raging
 
-You start with 2 Rage uses per Long Rest. You gain additional uses at Levels 3, 6, and 12.
+You start with 2 Rage uses, and gain another at Levels 3, 6, and 12. You regain one expended use on a Short Rest and all of them on a Long Rest.
+
+While Raging you also gain **Extend Rage**, a Bonus Action that keeps the Rage going, and **End Rage**, which drops it early.
 
 **Unarmored Defense**
 While not wearing armor, your Armor Class equals 10 + your Dexterity modifier + your Constitution modifier. You can use a Shield and still gain this benefit.

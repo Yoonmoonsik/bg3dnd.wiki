@@ -41,7 +41,7 @@ Choose one permanent Aspect. Unlike the Rages, this one is always active and wor
 | **Crocodile** | Faster in water-based surfaces; Advantage on saves against being knocked Prone on slippery ground |
 | **Eagle** | Darkvision and Advantage on Perception checks |
 | **Elk** | Grants the Aspect of the Elk action, giving you and nearby allies extra movement |
-| **Stallion** | Dashing grants temporary hit points equal to twice your Barbarian level |
+| **Stallion** | Dashing in combat grants temporary hit points equal to twice your Barbarian level |
 | **Tiger** | Add a second Strength modifier to attack rolls against Bleeding or Poisoned targets; Survival proficiency |
 | **Wolf** | Stealth proficiency and the Aspect of the Wolf action |
 | **Wolverine** | Attacking a Bleeding or Poisoned target also Maims it for 1 turn |
@@ -66,6 +66,6 @@ Eagle and Elk cover mobility. Eagle's Bonus Action Dash and Disengage let you re
 
 Wolf Heart is the party-facing pick. The aura is only 2m, so it pays off when you are standing in the enemy line and the rest of the party is attacking into it — since it applies to attack rolls rather than melee attack rolls, ranged and spell attackers benefit too. Tiger Heart is the movement pick: Long Jump plus the half-again jump distance covers ground the party would otherwise walk around.
 
-The Aspects work whether or not you are Raging. Bear's doubled carry capacity and Eagle's Darkvision are exploration features; Stallion's temporary hit points on Dash and Wolverine's Maim are combat features.
+The Aspects work whether or not you are Raging. Bear's doubled carry capacity and Eagle's Darkvision are exploration features; Stallion's temporary hit points on Dash (in combat only) and Wolverine's Maim are combat features.
 
 Note that this mod grants all five totem Rages outright at Level 3. In the unmodded game you also pick a Bestial Heart passive and can swap it on later level-ups; here the passive selection is gone and the Rages themselves carry the subclass.

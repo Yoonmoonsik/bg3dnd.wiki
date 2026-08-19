@@ -19,12 +19,12 @@ The Path of Wild Magic is a **Barbarian subclass** infused with untamed magic. E
 Magical energy roils inside you. Every time you enter a Rage, a random magical effect triggers. The effect is chosen for you and lasts as long as the Rage.
 
 **Magic Awareness**
-As a Bonus Action, once per Short Rest, everyone within 3m adds their Proficiency Bonus to saving throws against spells until the start of your next turn.
+A Bonus Action, usable once per turn, that lets everyone within 3 m add their Proficiency Bonus to saving throws against spells until the start of your next turn.
 
 ### Level 6
 
 **Bolstering Magic**
-Once per Long Rest you can spend an Action to bolster yourself or an ally with one of the following:
+Once per Long Rest you can spend an Action to bolster yourself or an ally you are standing next to with one of the following:
 
 - **Boon** — a +1d4 bonus to Attack Rolls and Ability Checks
 - **Level 1 Spell Slot** — recover an expended Level 1 spell slot
@@ -48,4 +48,4 @@ Wild Magic Surge is deliberately out of your hands. You don't pick the effect, s
 
 Unstable Backlash at Level 10 is the one feature that cuts both ways. It rerolls the surge whenever you take damage or fail a save, which is often — a Barbarian in melee is being hit constantly. If you rolled an effect you liked, it will not survive long. It's best understood as more chances at a good effect rather than as a way to fix a bad one.
 
-Magic Awareness is easy to forget and worth remembering before an enemy caster's turn. A party clustered inside 3m all adding Proficiency Bonus to spell saves is a large swing against a single big area spell, and it costs only a Bonus Action.
+Magic Awareness is easy to forget and worth remembering before an enemy caster's turn. A party clustered inside 3 m all adding Proficiency Bonus to spell saves is a large swing against a single big area spell, and this mod puts it on a once-per-turn cooldown rather than once per Short Rest, so it is available in every round you can spare the Bonus Action.
