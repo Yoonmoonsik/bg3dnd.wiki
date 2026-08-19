@@ -42,7 +42,7 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 ### Level 2
 
 **Fighting Style**
-Choose one fighting style to define your combat approach.
+Choose one Fighting Style: Archery, Blind Fighting, Defense, Dueling, Great Weapon Fighting, Interception, Protection, Thrown Weapon Fighting, Two-Weapon Fighting, or Unarmed Fighting.
 
 **Studied Response**
 When a creature targets you or an ally with an attack, you can take a Reaction before the attack roll to strike back with your main-hand weapon. The range depends on which weapon you're using to retaliate: if you counter with a **ranged** weapon, the attacker can be up to **60 feet** away; if you counter with a **melee** weapon, the attacker must be within your own melee reach (about 6–7 feet), not 60 feet.

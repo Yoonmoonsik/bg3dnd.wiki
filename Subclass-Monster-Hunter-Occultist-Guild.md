@@ -2,7 +2,7 @@
 
 ## What Is the Occultist Guild?
 
-The Occultist Guild is a **Monster Hunter subclass** that specializes in hunting spellcasters. At Level 3, it gains limited arcane spellcasting alongside **Arcane Interference** — extending Studied Response to trigger on spellcasts, not just attacks. Mage Hunter at Level 7 grants Advantage on saving throws against spells and **automatically breaks a Concentrating target's Concentration** (no save) whenever you deal it damage. Occult Knowledge at Level 10 expands your spell list from a shared Bard/Cleric/Druid/Wizard "Magical Secrets" pool.
+The Occultist Guild is a **Monster Hunter subclass** that specializes in hunting spellcasters. At Level 3, it gains limited arcane spellcasting alongside **Arcane Interference** — extending Studied Response to trigger on spellcasts, not just attacks. Mage Hunter at Level 7 grants Advantage on saving throws against spells and **automatically breaks a Concentrating target's Concentration** (no save) whenever you deal it damage. Occult Knowledge at Level 10 adds two spells from the Bard, Cleric, Druid, and Wizard lists.
 
 ## Class Features
 
@@ -20,7 +20,7 @@ The Occultist Guild is a **Monster Hunter subclass** that specializes in hunting
 You gain proficiency in the Arcana skill.
 
 **Spellcasting**
-You gain the ability to cast spells. You learn spells from the Wizard list and gain 2 first-level spell slots at Level 3. Your spell slots scale as you gain Occultist Guild levels. You're treated as having Wizard spellcasting ability for this purpose.
+At Level 3 you learn **two Wizard cantrips** and **three Level 1 spells** from the Abjuration and Evocation schools, and you gain two Level 1 spell slots. You learn more spells at most levels, and reach Level 2 spells and slots at Level 7.
 
 > Spellcasting ability: **Intelligence** — the same stat that powers Studied Response and Expert Strike.
 
@@ -30,12 +30,12 @@ When an enemy you can see casts any spell (regardless of who or what it targets)
 ### Level 7
 
 **Mage Hunter**
-You have Advantage on saving throws against spells. Additionally, **whenever you deal any damage to a creature that is Concentrating, its Concentration breaks automatically — no saving throw involved.** This is stronger than the "Disadvantage on the Concentration save" framing might suggest: `BreakConcentration()` fires unconditionally on damage, guaranteeing the break rather than just making the target's own save harder.
+You have Advantage on saving throws against spells, and whenever you deal damage to a Concentrating creature its Concentration breaks automatically, with no saving throw.
 
 ### Level 10
 
 **Occult Knowledge**
-You learn two spells of your choice. This selector actually draws from the mod's shared "Magical Secrets" spell pool, which includes **Bard, Cleric, Druid, and Wizard** spells (all levels and cantrips) — one class wider than just Cleric/Druid/Wizard.
+You learn two more spells of your choice, drawn from the **Bard, Cleric, Druid, and Wizard** lists — the same Magical Secrets pool a Bard picks from.
 
 ## Playstyle Notes
 

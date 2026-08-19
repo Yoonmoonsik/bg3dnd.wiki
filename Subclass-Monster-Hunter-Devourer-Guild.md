@@ -19,11 +19,11 @@ The Devourer Guild is a **Monster Hunter subclass** built around the practice of
 **Transmuting Metabolism**
 You can consume the remains of monsters to gain temporary mutations (choices include Acid Blood, Acumen, Flight, Infused, Invisibility, Might, Regeneration, and Resistance). After finishing a Long Rest, you regain the ability to consume portions. You can benefit from multiple portions simultaneously, but you can't gain the same mutation more than once at the same time.
 
-Your number of charges follows a fixed table by Intelligence score (roughly, but not exactly, "1 + Intelligence modifier"):
+Your number of charges scales with your Intelligence score:
 
 | INTELLIGENCE SCORE | CHARGES |
 |---|---|
-| 13 or lower | 1 |
+| 13 or lower | 2 |
 | 14–15 | 3 |
 | 16–17 | 4 |
 | 18–19 | 5 |
