@@ -27,7 +27,7 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 *Level 9:* Cone of Cold, Conjure Elemental
 
 **Frozen Body**
-Your Hit Point maximum increases by an amount equal to your current Sorcerer level (not a flat "+3, then +1 per level" as in tabletop 5e — it's a single value that scales directly with level). You're also immune to being knocked Prone by ice. In addition, when you walk on a frozen water surface, you spend only 1 foot of movement for every 4 feet you move (a 75% reduction, not 50%).
+Your Hit Point maximum increases by an amount equal to your Sorcerer level, and you can't be knocked Prone by ice. Icy ground also costs you only a quarter of the usual movement.
 
 ### Level 6
 

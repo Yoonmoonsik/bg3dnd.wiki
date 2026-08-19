@@ -1,6 +1,6 @@
 ## What Is the Wild Magic Sorcery?
 
-The Wild Magic Sorcery is a **Sorcerer subclass** where casting spells risks triggering random magical effects from a Wild Magic Surge table. Wild Magic Surge at Level 3 rolls a d20 after casting a Sorcerer spell — on a 20, a random surge fires. Tides of Chaos gives you guaranteed Advantage on one d20 roll, but the next spell you cast (with a slot) automatically re-triggers a Wild Magic Surge check. Bend Luck at Level 6 spends 2 Sorcery Points to add or subtract 1d4 from any d20 roll you can see. Controlled Chaos at Level 11 rolls the Wild Magic Surge table twice and picks the result.
+The Wild Magic Sorcery is a **Sorcerer subclass** where casting spells risks triggering random magical effects from a Wild Magic Surge table. Wild Magic Surge at Level 3 rolls a d20 after casting a Sorcerer spell — on a 20, a random surge fires. Tides of Chaos gives you guaranteed Advantage on one d20 roll, but the next spell you cast (with a slot) automatically re-triggers a Wild Magic Surge check. Bend Luck at Level 6 spends 2 Sorcery Points to add or subtract 1d4 from any d20 roll you can see. The subclass's features are all in place by Level 6.
 
 ## Class Features
 
@@ -10,7 +10,6 @@ The Wild Magic Sorcery is a **Sorcerer subclass** where casting spells risks tri
 |---|---|
 | 3 | Wild Magic Surge, Tides of Chaos |
 | 6 | Bend Luck |
-| 11 | Controlled Chaos |
 
 ### Level 3
 
@@ -26,11 +25,6 @@ You can give yourself Advantage on one D20 Test before you roll the d20. Once yo
 
 **Bend Luck**
 When another creature you can see makes an attack roll, an ability check, or a saving throw, you can use your Reaction and spend 2 Sorcery Points to roll 1d4 and apply the number rolled as a bonus or penalty (your choice) to the creature's roll.
-
-### Level 11
-
-**Controlled Chaos**
-Whenever you roll on the Wild Magic Surge table, you can roll twice and use either number.
 
 ## Wild Magic Surge Table
 
@@ -84,5 +78,3 @@ Tides of Chaos is the subclass's most reliable combat tool: guaranteed Advantage
 The key to Wild Magic Sorcery is that Tides of Chaos recharges when you cast a spell (with a slot). This means you can: use Tides of Chaos for Advantage → cast any spell (activates Wild Surge check) → Tides of Chaos recharges → repeat. The Wild Surge risk is the "cost" of keeping Tides of Chaos perpetually available.
 
 Bend Luck at Level 6 is a consistent 2-Sorcery-Point investment for ±1d4 on any roll. Used on an enemy's saving throw (subtract 1d4) or on an ally's death save (add 1d4), it converts near-failures into successes at a higher rate than the raw probabilities suggest — critical at Level 6+ when encounters are decided by a handful of key rolls.
-
-Controlled Chaos at Level 11 removes the worst Wild Magic Surge outcomes — rolling twice and choosing the better result filters out the most catastrophic effects while preserving the beneficial ones.

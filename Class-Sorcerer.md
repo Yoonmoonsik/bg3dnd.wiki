@@ -33,7 +33,6 @@ Your Subclass is chosen at **Level 3** and defines the magical heritage that sha
 | 1 | Innate Sorcery, Spellcasting |
 | 2 | Font of Magic, Metamagic |
 | 3 | Subclass |
-| 5 | Sorcerous Restoration |
 | 7 | Sorcery Incarnate |
 
 ### Level 1
@@ -49,7 +48,7 @@ You cast spells using Charisma as your spellcasting ability. You know a fixed nu
 ### Level 2
 
 **Font of Magic**
-You have Sorcery Points equal to your Sorcerer level. You can use Sorcery Points to create spell slots, and you can convert spell slots into Sorcery Points.
+You have Sorcery Points equal to your Sorcerer level, and they come back on a **Long Rest**. You can spend Sorcery Points to create spell slots, or convert spell slots back into Sorcery Points.
 
 *Creating a spell slot costs: 2 Points (Lv1), 3 (Lv2), 5 (Lv3). Converting a spell slot gives: 1 Point (Lv1), 2 (Lv2), 3 (Lv3).*
 
@@ -88,11 +87,6 @@ On Magic Missile, Scorching Ray, Snowball Swarm, and Darkbolt this adds a dart, 
 
 **Subclass**
 At Level 3, you choose a Subclass, which defines your bonus spell list and passive features. See **Subclasses** below.
-
-### Level 5
-
-**Sorcerous Restoration**
-*Not currently implemented.* Tabletop 5e grants partial Sorcery Point recovery on a Short Rest at this level, but Sorcery Points in this mod use the "Rest" (Long Rest only) replenish type with no Short Rest recovery mechanism anywhere in the data — there is no Level 5 passive granting this feature.
 
 ### Level 7
 

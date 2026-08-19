@@ -30,12 +30,12 @@ Each time you reach Sorcerer level 3, 5, 7, and 9, you pick additional spells fr
 | 7 | 2 Level 4 spells | Banishment, Death Ward, Freedom of Movement, Guardian of Faith |
 | 9 | 2 Level 5 spells | Circle of Power, Contagion, Dawn, Dispel Evil and Good, Flame Strike, Greater Restoration, Holy Weapon, Insect Plague, Mass Cure Wounds, Planar Binding, Summon Celestial |
 
-The two cantrips are always prepared. This is a set of fixed selections at those five levels rather than tabletop 5e's open-ended "choose from the Cleric list whenever you learn or replace a spell" — the engine cannot merge two class spell lists into one selection, so the picks are handed out level by level instead. The affinity bonus spell (good/evil/law/chaos/neutrality) from tabletop 5e is not implemented.
+The two cantrips are always prepared. The picks are made at those levels rather than freely whenever you learn a spell.
 
 **Favored by the Gods**
 When you fail a saving throw or miss with an attack roll, you can roll 2d4 and add it to the roll, possibly turning the failure into a success. You get one use, and it returns on a **Short Rest**.
 
-This is implemented as two interrupts — one for saving throws, one for attack rolls — that share a single `FavoredByTheGods` resource. Both prompt with a Yes/No decision and are enabled by default. The prompt only appears when the roll missed by a margin 2d4 could actually cover (within 8), so it will not offer itself on a roll it cannot save.
+It prompts you on both saving throws and attack rolls, and only offers itself when 2d4 could actually cover the margin, so it is never wasted on a roll it cannot save.
 
 ### Level 6
 

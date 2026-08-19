@@ -1,6 +1,6 @@
 ## What Is the Shadow Magic?
 
-The Shadow Magic Sorcerer is a **darkness-themed Sorcerer subclass**. Shadow Spells at Level 3 provides a dark-themed spell list including Bane, Darkness, and Hunger of Hadar. Power of Shadow grants Eyes of the Dark (120ft Darkvision + a Sorcery-Point-cost Darkness cast) and Strength of the Grave (survive lethal hits with a Charisma save). Beasts of Ill Omen, the tabletop Level 6 feature that summons a Hound of Ill Omen, **is not implemented in this mod** — there is no Progressions entry, passive, or spell for it anywhere in the data.
+The Shadow Magic Sorcerer is a **darkness-themed Sorcerer subclass**. Shadow Spells at Level 3 provides a dark-themed spell list including Bane, Darkness, and Hunger of Hadar. Power of Shadow grants Eyes of the Dark (120ft Darkvision + a Sorcery-Point-cost Darkness cast) and Strength of the Grave (survive lethal hits with a Charisma save). At Level 6 you gain the **Hound of Ill Omen**, a Bonus Action summon that costs 3 Sorcery Points.
 
 ## Class Features
 
@@ -9,7 +9,7 @@ The Shadow Magic Sorcerer is a **darkness-themed Sorcerer subclass**. Shadow Spe
 | LEVEL | FEATURE |
 |---|---|
 | 3 | Shadow Spells, Power of Shadow |
-| 6 | *(none — Beasts of Ill Omen is unimplemented)* |
+| 6 | Hound of Ill Omen |
 
 ### Level 3
 
@@ -34,11 +34,12 @@ You gain the following two abilities:
 
 ### Level 6
 
-**Beasts of Ill Omen** — *Not implemented.* Tabletop 5e grants a Bonus Action Hound of Ill Omen summon here that imposes Disadvantage on saves against your spells while adjacent to its target, but no such passive, spell, or summon exists anywhere in this mod's data. A Shadow Magic Sorcerer currently gains no Level 6 feature.
+**Hound of Ill Omen**
+A Bonus Action costing **3 Sorcery Points** that summons a shadow hound to fight for you. It is always prepared and needs no spell slot.
 
 ## Playstyle Notes
 
-The Shadow Magic Sorcerer is built around **survivability and stealth utility** rather than the "save-or-suck amplifier" identity tabletop 5e gives it via Beasts of Ill Omen — since that feature doesn't exist in this mod, the subclass's actual power ceiling is lower than its tabletop counterpart from Level 6 onward.
+The Shadow Magic Sorcerer is built around **survivability and stealth utility**, with the Hound of Ill Omen at Level 6 turning spare Sorcery Points into a body on the field.
 
 Strength of the Grave provides a functional "second life" once per Long Rest — making the Shadow Sorcerer harder to kill outright than a Sorcerer without it. The Charisma save (your primary stat) makes success likely except on very high damage spikes.
 

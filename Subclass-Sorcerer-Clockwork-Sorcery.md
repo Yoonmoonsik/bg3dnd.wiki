@@ -26,7 +26,7 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 **Restore Balance**
 When a creature you can see within 60 feet of yourself is about to roll a d20 with Advantage or Disadvantage, you can take a Reaction to prevent the roll from being affected by Advantage and Disadvantage.
 
-*Uses per Short Rest equal your Charisma modifier (minimum 1).*
+*Uses per Long Rest equal your Charisma modifier (minimum 1).*
 
 ### Level 6
 
@@ -37,7 +37,7 @@ As a Magic action, you can expend 1 to 5 Sorcery Points to create a magical ward
 
 ## Playstyle Notes
 
-The Clockwork Sorcery is the **support and anti-chaos** Sorcerer subclass. Restore Balance is an efficient Reaction: canceling Advantage on an enemy's attack roll (e.g., preventing an enemy archer from making an attack roll with Advantage against a Prone ally) doesn't cost a spell slot — only a Reaction and a Restore Balance use. Its Charisma-modifier uses per Short Rest (typically 3–5) means you can deploy it frequently.
+The Clockwork Sorcery is the **support and anti-chaos** Sorcerer subclass. Restore Balance is an efficient Reaction: canceling Advantage on an enemy's attack roll (e.g., preventing an enemy archer from making an attack roll with Advantage against a Prone ally) doesn't cost a spell slot — only a Reaction and a Restore Balance use. Its Charisma-modifier uses per Long Rest (typically 3–5) mean it is worth saving for rolls that decide a fight.
 
 Bastion of Law at Level 6 is a variable-cost damage shield. Spending 3 Sorcery Points creates a 3d8 (average 13.5 HP) absorbing ward, comparable to a Shield spell's AC effect spread over multiple hits. Because the ward absorbs damage of any type (no damage type restriction), it's universally applicable to any ally.
 
