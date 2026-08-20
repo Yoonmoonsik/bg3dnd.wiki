@@ -2,7 +2,7 @@
 
 Your Subclass is chosen at **Level 3** and defines your hunting specialization.
 
-- [Beast Master](Subclass-Ranger-Beast-Master) — Primal Companion, Exceptional Training, Bestial Fury
+- [Beast Master](Subclass-Ranger-Beast-Master) — Ranger's Companion, Companion's Bond, Exceptional Training, Bestial Fury
 - [Fey Wanderer](Subclass-Ranger-Fey-Wanderer) — Dreadful Strikes, Otherworldly Glamour, Beguiling Twist, Misty Wanderer
 - [Gloom Stalker](Subclass-Ranger-Gloom-Stalker) — Dread Ambusher, Umbral Sight, Iron Mind, Stalker's Flurry
 - [Hollow Warden](Subclass-Ranger-Hollow-Warden) — Wrath of the Wild, Hungering Might, Rot and Violence
