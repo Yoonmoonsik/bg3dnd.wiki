@@ -329,7 +329,7 @@
 
 ### Orcish Fury
 
-*(Half-Orc only)*
+*(Orc only)*
 
 - +1 to Strength or Constitution.
 - When you land a Critical Hit with a melee weapon attack, deal an extra die of weapon damage.
