@@ -43,7 +43,14 @@ rem        desynchronises goto/call parsing and corrupts the script.
 rem ============================================================================
 
 set "WIKI_RES=%~dp0"
-set "MOD_ROOT=D:\BG3\Bg3_Toolkit_Projects\DnD2024_897914ef-5c96-053c-44af-0be823f895fe"
+
+rem The mod repo is checked out next to this wiki repo (...\bg3dnd and
+rem ...\bg3dnd.wiki), so work it out from this script's own location rather
+rem than hard-coding it - the project folders have been moved once already.
+rem Set BG3DND_ROOT to point somewhere else.
+set "MOD_ROOT="
+if defined BG3DND_ROOT if exist "%BG3DND_ROOT%\" set "MOD_ROOT=%BG3DND_ROOT%"
+if not defined MOD_ROOT for %%P in ("%~dp0..\..\..\bg3dnd") do set "MOD_ROOT=%%~fP"
 set "MOD_GUI=%MOD_ROOT%\Mods\DnD2024_897914ef-5c96-053c-44af-0be823f895fe\GUI"
 set "RESDEF=%MOD_ROOT%\Public\DnD2024_897914ef-5c96-053c-44af-0be823f895fe\ActionResourceDefinitions\ActionResourceDefinitions.lsx"
 
@@ -122,6 +129,13 @@ if not defined DIVINE (
 where magick >nul 2>&1
 if errorlevel 1 (
     echo [ERROR] ImageMagick 'magick' is not on PATH.
+    set "RC=1"
+    goto :finish
+)
+
+if not exist "%MOD_ROOT%\" (
+    echo [ERROR] mod project folder not found: %MOD_ROOT%
+    echo         Set BG3DND_ROOT to the bg3dnd checkout and retry.
     set "RC=1"
     goto :finish
 )
