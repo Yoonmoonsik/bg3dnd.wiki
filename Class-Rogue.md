@@ -48,7 +48,7 @@ Once per turn, you can deal extra damage to one creature you hit with an attack 
 *Sneak Attack damage scales with Rogue level: 1d6 at Lv1 → 2d6 at Lv3 → 3d6 at Lv5 → 4d6 at Lv7 → 5d6 at Lv9 → 7d6 at Lv11 (the jump from 5d6 to 7d6 includes Improved Sneak Attack's +1d6).*
 
 **Weapon Mastery**
-Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices when you finish a Long Rest.
+Choose two weapons whose Mastery properties you can apply when you attack with them. Mastery choices are made in the level-up screen and are locked in afterwards — they can't be swapped on a Long Rest.
 
 ### Level 2
 

@@ -42,7 +42,7 @@ You always have the Hunter's Mark spell prepared. You can cast it twice without 
 *The number of free casts scales: twice at Level 1, three times at Level 5, four times at Level 9.*
 
 **Weapon Mastery**
-Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices when you finish a Long Rest.
+Choose two weapons whose Mastery properties you can apply when you attack with them. Mastery choices are made in the level-up screen and are locked in afterwards — they can't be swapped on a Long Rest.
 
 ### Level 2
 

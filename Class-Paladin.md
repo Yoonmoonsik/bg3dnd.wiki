@@ -46,7 +46,7 @@ Lay on Hands is a set of **charges** spent on fixed-size heals rather than a poo
 As a Bonus Action, you touch a creature and spend charges on one of several Lay on Hands variants (a small heal and a "Big Heal" that costs 2 charges instead of 1, among others) — you're choosing from a menu of fixed heals, not freely allocating HP from a shared pool.
 
 **Weapon Mastery**
-Choose two weapons whose Mastery properties you can apply when you attack with them.
+Choose two weapons whose Mastery properties you can apply when you attack with them. Mastery choices are made in the level-up screen and are locked in afterwards — they can't be swapped on a Long Rest.
 
 ### Level 2
 

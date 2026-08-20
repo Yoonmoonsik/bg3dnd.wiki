@@ -1,6 +1,14 @@
 Every martial character has access to **Weapon Mastery** — a set of special properties tied to specific weapon types.
 
-Eight martial classes gain Weapon Mastery at **Level 1**: Barbarian, Fighter, Paladin, Ranger, Rogue, Gunslinger, Illrigger, and Monster Hunter. Most activate **2 weapon masteries**; **Fighter** activates **3** and gains more through class features.
+Eight martial classes gain Weapon Mastery. Most activate **2 weapon masteries**; **Fighter** activates **3**, and Barbarian, Fighter, and Monster Hunter gain further choices as they level.
+
+| CLASS | GAINED AT | ACTIVE MASTERIES |
+| :--- | :--- | :--- |
+| **Fighter** | Level 1 | 3, +1 at Levels 4 and 10 (5 total) |
+| **Barbarian** | Level 1 | 2, +1 at Levels 4 and 10 (4 total) |
+| **Monster Hunter** | Level 1 | 2, +1 at Levels 5 and 11 (4 total) |
+| **Paladin, Ranger, Rogue, Illrigger** | Level 1 | 2 |
+| **Gunslinger** | Level 2 | 2 |
 
 ## Mastery Properties
 
@@ -17,9 +25,9 @@ Eight martial classes gain Weapon Mastery at **Level 1**: Barbarian, Fighter, Pa
 
 ## How It Works
 
-Each weapon type has one Mastery property assigned to it. When your class grants Weapon Mastery, you **activate one property per weapon** you're proficient with — chosen when you finish a Long Rest.
+Each weapon type has one Mastery property assigned to it. When your class grants Weapon Mastery, you **activate one property per weapon** you're proficient with — chosen in the level-up screen. **Those choices are permanent**: unlike the tabletop 5.5 rules, you can't swap them on a Long Rest.
 
-This adds a layer of pre-combat decision making: do you want Cleave for crowd control, Vex for consistent damage, or Topple to set up your allies?
+That makes Mastery a build decision rather than a daily one — pick for the weapons you actually expect to carry from that level on: Cleave for crowd control, Vex for consistent damage, or Topple to set up your allies.
 
 **Class synergies:**
 

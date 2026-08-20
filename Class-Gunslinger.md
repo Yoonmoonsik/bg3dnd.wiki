@@ -48,7 +48,7 @@ You gain a **flat +5 bonus to Initiative rolls** (not Advantage).
 Choose one Fighting Style.
 
 **Weapon Mastery**
-Choose two firearms whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest.
+Choose two firearms whose Mastery properties you can apply when you attack with them. Mastery choices are made in the level-up screen and are locked in afterwards — they can't be swapped on a Long Rest.
 
 **Critical Shot**
 Your attack rolls with Ranged weapons can score a Critical Hit on a roll of 19 or 20 on the d20.

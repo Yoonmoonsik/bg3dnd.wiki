@@ -37,7 +37,7 @@ Your Subclass is chosen at **Level 3** and defines your Monster Hunter's profess
 ### Level 1
 
 **Weapon Mastery**
-Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest. You gain one additional choice at Level 5 and again at Level 11.
+Choose two weapons whose Mastery properties you can apply when you attack with them. You gain one additional choice at Level 5 and again at Level 11. Mastery choices are made in the level-up screen and are locked in afterwards — they can't be swapped on a Long Rest.
 
 ### Level 2
 

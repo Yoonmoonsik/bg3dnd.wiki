@@ -58,7 +58,7 @@ While Raging you also gain **Extend Rage**, a Bonus Action that keeps the Rage g
 While not wearing armor, your Armor Class equals 10 + your Dexterity modifier + your Constitution modifier. You can use a Shield and still gain this benefit.
 
 **Weapon Mastery**
-Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest. You gain one additional choice at Levels 4 and 10.
+Choose two weapons whose Mastery properties you can apply when you attack with them. You gain one additional choice at Levels 4 and 10. Mastery choices are made in the level-up screen and are locked in afterwards — they can't be swapped on a Long Rest.
 
 ### Level 2
 

@@ -49,7 +49,7 @@ As a Bonus Action, you can use it to regain Hit Points equal to 1d10 plus your F
 You start with **2 charges** of Second Wind at Level 1, gaining a 3rd at Level 4 and a 4th at Level 10. Finishing a Short Rest restores only **1** expended charge (not the full pool); finishing a Long Rest restores all of them.
 
 **Weapon Mastery**
-Choose **three** weapons whose Mastery properties you can apply when you attack with them, and one more at Levels 4 and 10 for five in total. You can change your Mastery choices when you finish a Long Rest.
+Choose **three** weapons whose Mastery properties you can apply when you attack with them, and one more at Levels 4 and 10 for five in total. Mastery choices are made in the level-up screen and are locked in afterwards — they can't be swapped on a Long Rest.
 
 ### Level 2
 

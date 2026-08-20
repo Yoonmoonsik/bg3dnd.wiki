@@ -35,7 +35,7 @@ You have three seals at Level 1, four at Level 3, and five at Level 7. You regai
 **If an interdicted creature dies**, every seal on it returns to your pool, so a kill never wastes the seals you invested in the target. Those seals go back out one at a time in the usual way — there is no separate action that moves them all onto a new creature at once.
 
 **Weapon Mastery**
-Choose two weapons whose Mastery properties you can apply when you attack with them. You can change your Mastery choices on a Long Rest.
+Choose two weapons whose Mastery properties you can apply when you attack with them. Mastery choices are made in the level-up screen and are locked in afterwards — they can't be swapped on a Long Rest.
 
 ### Level 2
 
