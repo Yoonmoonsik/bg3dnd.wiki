@@ -24,7 +24,7 @@ You gain proficiency in one skill of your choice from **Arcana, History, Nature,
 
 ### Spellcasting
 
-Your **Intelligence** fuels your spellcasting, and you draw on the Wizard spell list.
+Your **Charisma** fuels your spellcasting, and you draw on the Wizard spell list.
 
 At Level 3 you learn **two Wizard cantrips** and **three Level 1 spells** from the Abjuration and Evocation schools, and you gain two Level 1 spell slots. You learn more spells at almost every level, reach Level 2 spells and slots at Illrigger 7, and gain a third cantrip at Level 10.
 
