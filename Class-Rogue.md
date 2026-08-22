@@ -63,7 +63,7 @@ As a Bonus Action, you give yourself Advantage on your next attack roll on the c
 ### Level 5
 
 **Cunning Strike**
-When you deal Sneak Attack damage, you can toggle on one of the following Cunning Strike effects to apply alongside it. Unlike tabletop 5e, applying a Cunning Strike effect doesn't cost any Sneak Attack damage dice in this mod — you deal full Sneak Attack damage and the rider effect together.
+When you deal Sneak Attack damage, you can toggle on one of the following Cunning Strike effects to apply alongside it. Unlike tabletop 5.5e, applying a Cunning Strike effect doesn't cost any Sneak Attack damage dice in this mod — you deal full Sneak Attack damage and the rider effect together.
 
 **Cunning Strike: Poison** — You add a toxin to your strike, forcing the target to make a Constitution saving throw. On a failed save, the target has the Poisoned condition for 1 minute. At the end of each of its turns, the Poisoned target repeats the save, ending the effect on itself on a success.
 
