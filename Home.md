@@ -7,7 +7,7 @@
 | FEATURE | DESCRIPTION |
 | :--- | :--- |
 | [Backgrounds](Backgrounds) | 40 backgrounds, each granting a unique Origin Feat |
-| Classes | 16 overhauled and expanded classes, 119 subclasses |
+| Classes | 16 overhauled and expanded classes, 120 subclasses |
 | [Feats](Feats) | 90+ feats spanning every playstyle |
 | [Fighting Styles](Fighting-Styles) | 10 combat styles selectable by Fighting Initiate or a class feature |
 | [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 7 new subraces |
@@ -27,7 +27,7 @@
 | **[Fighter](Class-Fighter)** | [Arcane Archer](Subclass-Fighter-Arcane-Archer), [Banneret](Subclass-Fighter-Banneret), [Battle Master](Subclass-Fighter-Battle-Master), [Cavalier](Subclass-Fighter-Cavalier), [Champion](Subclass-Fighter-Champion), [Eldritch Knight](Subclass-Fighter-Eldritch-Knight), [Psi Warrior](Subclass-Fighter-Psi-Warrior), [Rune Knight](Subclass-Fighter-Rune-Knight), [Viking](Subclass-Fighter-Viking) |
 | **[Gunslinger](Class-Gunslinger)** | [High Roller](Subclass-Gunslinger-High-Roller), [Spellslinger](Subclass-Gunslinger-Spellslinger), [White Hat](Subclass-Gunslinger-White-Hat) |
 | **[Illrigger](Class-Illrigger)** | [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin), [Hellspeaker](Subclass-Illrigger-Hellspeaker), [Painkiller](Subclass-Illrigger-Painkiller), [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight), [Shadowmaster](Subclass-Illrigger-Shadowmaster) |
-| **[Monk](Class-Monk)** | [Way of the Open Hand](Subclass-Monk-Way-of-the-Open-Hand), [Way of Mercy](Subclass-Monk-Way-of-Mercy), [Way of the Four Elements](Subclass-Monk-Way-of-the-Four-Elements), [Way of the Kensei](Subclass-Monk-Way-of-the-Kensei), [Way of Shadow](Subclass-Monk-Way-of-Shadow), [Way of the Drunken Master](Subclass-Monk-Way-of-the-Drunken-Master) |
+| **[Monk](Class-Monk)** | [Way of the Open Hand](Subclass-Monk-Way-of-the-Open-Hand), [Way of Mercy](Subclass-Monk-Way-of-Mercy), [Way of the Four Elements](Subclass-Monk-Way-of-the-Four-Elements), [Way of the Kensei](Subclass-Monk-Way-of-the-Kensei), [Way of Shadow](Subclass-Monk-Way-of-Shadow), [Way of the Drunken Master](Subclass-Monk-Way-of-the-Drunken-Master), [Way of the Sun Soul](Subclass-Monk-Way-of-the-Sun-Soul) |
 | **[Monster Hunter](Class-Monster-Hunter)** | [Carver Guild](Subclass-Monster-Hunter-Carver-Guild), [Devourer Guild](Subclass-Monster-Hunter-Devourer-Guild), [Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild) |
 | **[Paladin](Class-Paladin)** | [Oath of the Ancients](Subclass-Paladin-Oath-of-the-Ancients), [Oath of Conquest](Subclass-Paladin-Oath-of-Conquest), [Oath of the Crown](Subclass-Paladin-Oath-of-the-Crown), [Oath of Devotion](Subclass-Paladin-Oath-of-Devotion), [Oath of Glory](Subclass-Paladin-Oath-of-Glory), [Oath of the Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies), [Oath of Vengeance](Subclass-Paladin-Oath-of-Vengeance), [Oath of the Watchers](Subclass-Paladin-Oath-of-the-Watchers), [Oathbreaker](Subclass-Paladin-Oathbreaker) |
 | **[Ranger](Class-Ranger)** | [Beast Master](Subclass-Ranger-Beast-Master), [Fey Wanderer](Subclass-Ranger-Fey-Wanderer), [Gloom Stalker](Subclass-Ranger-Gloom-Stalker), [Hollow Warden](Subclass-Ranger-Hollow-Warden), [Hunter](Subclass-Ranger-Hunter), [Swarm Keeper](Subclass-Ranger-Swarm-Keeper), [Winter Walker](Subclass-Ranger-Winter-Walker) |
