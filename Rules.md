@@ -1,3 +1,11 @@
+## Dice Rolls
+
+### Critical Failures
+
+A natural 1 is an automatic failure only on attack rolls and death saving throws. On ability checks, skill checks, and all other saving throws it is treated as a 2, and the roll is resolved against the DC like any other — matching the 5.5 rules, where a natural 1 on a check carries no built-in penalty of its own.
+
+A natural 20 still succeeds automatically on every d20 roll.
+
 ## Common Actions
 
 ### Distract
