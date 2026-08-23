@@ -2,6 +2,8 @@
 
 The Beast Master is a **Ranger subclass** built around an animal companion that takes its own turn in initiative. Ranger's Companion at Level 3 summons a beast of your choice, and Companion's Bond — also at Level 3 — adds your Wisdom modifier to its Armour Class, attack rolls, and damage rolls. Exceptional Training at Level 7 frees the companion's Bonus Action for Dash, Disengage, and Help, and Bestial Fury at Level 11 grants Extra Attack along with a Hunter's Mark rider.
 
+Every beast runs on one shared stat block rather than its own creature entry: a single melee attack, a Charge, and the same ability scores, Hit Points, and Armour Class. The species you pick changes the flavour of the attack and how the beast moves, not its numbers.
+
 ## Class Features
 
 ### Progression Overview
@@ -17,13 +19,18 @@ The Beast Master is a **Ranger subclass** built around an animal companion that 
 **Ranger's Companion**
 An Action that spends your single **Ranger's Companion** charge to summon a beast within 9m. The charge returns on a Long Rest.
 
-| COMPANION | ROLE |
-|---|---|
-| **Bear** | The toughest option, and its Goading Roar pulls attacks onto itself |
-| **Boar** | Charges through the battlefield and knocks enemies Prone |
-| **Wolf Spider** | Ranged Webs and a poisonous Bite |
-| **Dire Raven** | Flies, and can Blind its target |
-| **Wolf** | A Lunging Bite that wounds and knocks down |
+| COMPANION | ATTACK | MOVEMENT | NOTES |
+|---|---|---|---|
+| **Bear** | Claws — 1d8 Slashing | 12m | Charge |
+| **Boar** | Tusk — 1d8 Bludgeoning | 12m | Charge |
+| **Wolf Spider** | Bite — 1d8 Piercing | 12m | Charge, Jump, Darkvision, immune to Web, Perception +5 and Stealth +7 |
+| **Dire Raven** | Beak — 1d4 Piercing | 9m, flying | No Charge; doesn't provoke Opportunity Attacks when it flies out of reach |
+| **Wolf** | Bite — 1d8 Piercing | 12m | Charge |
+
+Every attack adds the beast's melee ability modifier on top of the die, plus your Wisdom modifier from Companion's Bond.
+
+**Charge**
+An Action plus **6m of movement**. The beast rushes up to 6m and slams into the first creature in its path for **1d8 + 1d6 + its melee ability modifier** Bludgeoning damage. On a failed **Strength saving throw**, the target is also knocked **Prone**. The Dire Raven is the one companion without it.
 
 The companion has its own place in the initiative order and acts on its own turn, so commanding it costs you nothing.
 
@@ -58,7 +65,9 @@ Your companion gains **Extra Attack**, making two attacks when it takes the Atta
 
 The Beast Master's advantage is **action economy**: the companion has its own turn, so its attack costs you nothing. Two characters' worth of attacks come out of one party slot, and the companion also soaks attacks that would otherwise land on you.
 
-The pick matters more than the numbers. The **Bear** is the durable one and can pull attacks onto itself with Goading Roar. The **Wolf Spider** brings ranged control through Webs, the **Dire Raven** flies and blinds, and the **Boar** and **Wolf** both knock targets down.
+Because all five beasts share one stat block, the pick is about positioning rather than power. The four ground beasts move **12m** — a third further than most enemies — and all of them carry the same Charge, so the practical question is whether you want a body that closes the distance or one that ignores the ground entirely. The **Dire Raven** flies at 9m, doesn't provoke Opportunity Attacks when it leaves an enemy's reach, and hits for a smaller die in exchange; the **Wolf Spider** brings Darkvision, Jump, and the best Stealth of the group.
+
+Charge is the reason to hold the companion's Action rather than spend it on a plain attack. It costs the Action plus 6m of movement and lands more damage than the beast's own attack, and a failed Strength save leaves the target Prone for your party to swing at with Advantage. With 12m of movement to set it up, the beast can start well outside the enemy line and still open the turn with a knockdown.
 
 Companion's Bond arriving at Level 3 rather than later means the beast is never a stat block you have to carry. It runs on Wisdom — the ability you are already maximising for spell save DC and Hunter's Mark uptime — so at 20 Wisdom the companion attacks and defends at +5 from the moment you summon it. Its Hit Points climb with your Ranger level as well, so it stays a real body on the field rather than a one-hit summon.
 
