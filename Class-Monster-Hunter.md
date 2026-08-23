@@ -45,7 +45,7 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 Choose one Fighting Style: Archery, Blind Fighting, Defense, Dueling, Great Weapon Fighting, Interception, Protection, Thrown Weapon Fighting, Two-Weapon Fighting, or Unarmed Fighting.
 
 **Studied Response**
-When a creature targets you or an ally with an attack, you can take a Reaction before the attack roll to strike back with your main-hand weapon. The range depends on which weapon you're using to retaliate: if you counter with a **ranged** weapon, the attacker can be up to **60 feet** away; if you counter with a **melee** weapon, the attacker must be within your own melee reach (about 6–7 feet), not 60 feet.
+When a creature targets you or an ally with an attack, you can take a Reaction to strike back with your main-hand weapon. The range depends on which weapon you're using to retaliate: if you counter with a **ranged** weapon, the attacker can be up to **60 feet** away; if you counter with a **melee** weapon, the attacker must be within your own melee reach (about 6–7 feet), not 60 feet.
 
 ### Level 5
 
@@ -71,7 +71,7 @@ You can attack twice, instead of once, whenever you take the Attack action on yo
 
 The Monster Hunter's defining trait is **single-stat scaling**: Intelligence applies simultaneously to Studied Response (Reaction attack trigger), Expert Strike (attack and damage rolls), and Knowledgeable Defense (all saving throws). Every INT point increase multiplies across offense, reaction value, and survivability — a tighter stat consolidation than most martial classes.
 
-Studied Response at Level 2 changes the action economy in a specific way: your Reaction attack fires *before* the incoming hit resolves. A kill or condition application on that Reaction can prevent the original attack from landing at all — just remember the range only reaches 60 feet if you're countering with a ranged weapon; a melee counter requires the attacker to already be within your own reach.
+Studied Response at Level 2 adds a Reaction attack every time an enemy attacks you or an ally. The counter does not stop the triggering attack, which still resolves as normal, so the value is the extra attack itself — just remember the range only reaches 60 feet if you're countering with a ranged weapon; a melee counter requires the attacker to already be within your own reach.
 
 Subclass defines the combat identity:
 - **Carver** — heavy armor access; Terrorize the Terrors turns the Frightened condition into a mutual damage multiplier

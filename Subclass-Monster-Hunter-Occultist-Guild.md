@@ -25,7 +25,7 @@ At Level 3 you learn **two Wizard cantrips** and **three Level 1 spells** from t
 > Spellcasting ability: **Intelligence** — the same stat that powers Studied Response and Expert Strike.
 
 **Arcane Interference**
-When an enemy you can see casts any spell (regardless of who or what it targets), you can use Studied Response against that caster before the spell resolves. As with base Studied Response, the range depends on which weapon you counter with: up to 60 feet if you retaliate with a ranged weapon, but only your own melee reach (~6–7 feet) if you retaliate with a melee weapon.
+When an enemy you can see casts any spell (regardless of who or what it targets), you can use Studied Response against that caster. As with base Studied Response, the range depends on which weapon you counter with: up to 60 feet if you retaliate with a ranged weapon, but only your own melee reach (~6–7 feet) if you retaliate with a melee weapon.
 
 ### Level 7
 
@@ -39,6 +39,6 @@ You learn two more spells of your choice, drawn from the **Bard, Cleric, Druid, 
 
 ## Playstyle Notes
 
-The Occultist Guild is the **anti-caster specialist** of the three guilds. Arcane Interference is the defining feature — it extends Studied Response beyond physical attacks to cover all spellcasting. Any spellcaster who tries to cast now triggers your Reaction counter before the spell resolves (subject to Studied Response's usual melee-vs-ranged range rules). Combined with Mage Hunter's automatic Concentration break, a single melee or ranged hit from an Occultist can both interrupt the current spell and unconditionally end the enemy caster's ongoing Concentration effect.
+The Occultist Guild is the **anti-caster specialist** of the three guilds. Arcane Interference is the defining feature — it extends Studied Response beyond physical attacks to cover all spellcasting. Any spellcaster who tries to cast now triggers your Reaction counter (subject to Studied Response's usual melee-vs-ranged range rules). The counter does not stop the spell, but combined with Mage Hunter's automatic Concentration break, a single melee or ranged hit from an Occultist unconditionally ends the enemy caster's ongoing Concentration effect.
 
 Mage Hunter at Level 7 also gives personal resilience: Advantage on all spell saving throws makes the Occultist notably durable against magical enemies. The limited spellcasting (Intelligence-based, drawn from the Wizard list) provides utility and defense while staying true to the martial identity.
