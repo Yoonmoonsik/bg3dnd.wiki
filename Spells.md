@@ -345,6 +345,8 @@ For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-l
   - [Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild)
   - [Spellslinger](Subclass-Gunslinger-Spellslinger)
 
+- Half-caster classes ([Artificer](Class-Artificer), [Paladin](Class-Paladin), and [Ranger](Class-Ranger)) contribute half their levels, rounded down, when combined with other casters. On their own they use their class's own spell slot table instead — a level 5 Paladin has 2nd-level spell slots and can therefore use 3rd-level scrolls such as Blinding Smite.
 - Cantrip scrolls are never restricted, since cantrips cannot normally be inscribed onto a scroll and exist here only as a handful of special cases.
 - Restrictions apply to scrolls of any spell level, from 1st level upward.
 - Scrolls of Revivify are always exempt from this restriction and can be used by any character, regardless of class.
+- Scrolls of Detect Thoughts are also exempt. Their use condition was removed because Act 3 dialogues that offer a Detect Thoughts option crashed the game as soon as the option appeared.
