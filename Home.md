@@ -6,7 +6,7 @@
 
 | FEATURE | DESCRIPTION |
 | :--- | :--- |
-| [Backgrounds](Backgrounds) | 40 backgrounds, each granting a unique Origin Feat |
+| [Backgrounds](Backgrounds) | 41 backgrounds, each granting a unique Origin Feat |
 | Classes | 16 overhauled and expanded classes, 120 subclasses |
 | [Feats](Feats) | 90+ feats spanning every playstyle |
 | [Fighting Styles](Fighting-Styles) | 10 combat styles selectable by Fighting Initiate or a class feature |

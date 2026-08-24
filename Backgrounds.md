@@ -1,4 +1,4 @@
-40 backgrounds are available. Each grants 2 skill proficiencies and an Origin Feat at character creation. Backgrounds marked ✓ in the Inspiration column don't gain Inspiration from in-game events — instead, they have a chance to gain it after every Long Rest (see [Inspiration from Background](Rules#inspiration-from-background)).
+41 backgrounds are available. Each grants 2 skill proficiencies and an Origin Feat at character creation. Backgrounds marked ✓ in the Inspiration column don't gain Inspiration from in-game events — instead, they have a chance to gain it after every Long Rest (see [Inspiration from Background](Rules#inspiration-from-background)).
 
 | Background | Skills | Origin Feat | Inspiration |
 |---|---|---|:---:|
@@ -15,6 +15,7 @@
 | Flaming Fist Mercenary | Intimidation, Perception | [Tough](Feats#tough) | ✓ |
 | Folk Hero | Animal Handling, Survival | [Tough](Feats#tough) | |
 | Genie Touched | Perception, Persuasion | [Magic Initiate (Wizard)](Feats#magic-initiate-wizard) | ✓ |
+| Giant Foundling | Intimidation, Survival | [Strike of the Giants](Feats#strike-of-the-giants) | ✓ |
 | Guide | Stealth, Survival | [Magic Initiate (Druid)](Feats#magic-initiate-druid) | ✓ |
 | Guild Artisan | Insight, Persuasion | [Skilled](Feats#skilled) | |
 | Harper | Performance, Sleight of Hand | [Harper Agent](Feats#harper-agent) | ✓ |

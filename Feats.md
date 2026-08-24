@@ -1,4 +1,4 @@
-91 feats drawn from multiple sourcebooks.
+92 feats drawn from multiple sourcebooks.
 
 ### Actor
 
@@ -458,6 +458,17 @@
 
 - +1 to Strength or Dexterity.
 - +5 speed. Proficiency in Acrobatics or Athletics (your choice), and Advantage on checks made with it to escape being Restrained.
+
+### Strike of the Giants
+
+- +1 to Strength or Constitution.
+- Choose one giant strike below - the choice is permanent. Once per turn, when you hit with a melee weapon, an Unarmed Strike, or a thrown weapon, you add its effect. Uses equal to your Proficiency Bonus per Long Rest. Saves are DC 8 + Proficiency Bonus + your Strength or Constitution modifier, whichever is higher.
+- Cloud Strike: +1d4 Thunder damage, and you turn Invisible until the start of your next turn or until you attack or cast a spell.
+- Fire Strike: +1d10 Fire damage.
+- Frost Strike: +1d6 Cold damage, and the target's Speed drops to 0 until the start of your next turn on a failed Constitution save.
+- Hill Strike: +1d6 Force damage, and the target is knocked Prone on a failed Strength save.
+- Stone Strike: +1d6 Force damage, and the target is pushed 10 ft in a straight line on a failed Strength save.
+- Storm Strike: +1d6 Lightning damage, and the target has Disadvantage on attack rolls until the start of your next turn on a failed Constitution save.
 
 ### Swift Witchcraft
 
