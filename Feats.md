@@ -1,4 +1,4 @@
-93 feats drawn from multiple sourcebooks.
+94 feats drawn from multiple sourcebooks.
 
 ### Actor
 
@@ -191,6 +191,12 @@
 - +1 to Intelligence or Charisma.
 - Reroll any 1s rolled on a spell's Fire damage dice.
 - Whenever you cast a spell that deals Fire damage, you can wreathe yourself in flames until the end of your next turn — any creature that hits you with a melee attack while the flames last takes 1d4 Fire damage.
+
+### Fury of the Frost Giant
+
+- +1 to Strength, Constitution, or Wisdom.
+- Born of Ice: you have Resistance to Cold damage.
+- Frigid Retaliation: Reaction when a creature within 30 ft hits you with an attack and deals damage — it takes 1d8 + Proficiency Bonus Cold damage and its Speed drops to 0 until the end of its next turn on a failed Constitution save. Uses equal to your Proficiency Bonus per Long Rest. Save DC is 8 + Proficiency Bonus + your Strength or Wisdom modifier, whichever is higher.
 
 ### Genie Magic
 
