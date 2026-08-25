@@ -220,6 +220,11 @@
 - Heavy Weapon Mastery: when you hit with a Heavy weapon, deal extra damage equal to your Proficiency Bonus.
 - Hew: immediately after you score a Critical Hit with a melee weapon, or reduce a creature to 0 HP with one, make one attack with that weapon as a Bonus Action.
 
+### Guile of the Cloud Giant
+
+- +1 to Strength, Constitution, or Charisma.
+- Cloudy Escape: Reaction when a creature you can see hits you with an attack and deals damage — you gain Resistance to that attack's damage, then teleport to an unoccupied space you can see within 30 ft. Uses equal to your Proficiency Bonus per Long Rest.
+
 ### Harper Agent
 
 - +1 to Dexterity or Charisma.
