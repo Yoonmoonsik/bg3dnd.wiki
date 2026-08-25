@@ -1,4 +1,4 @@
-92 feats drawn from multiple sourcebooks.
+93 feats drawn from multiple sourcebooks.
 
 ### Actor
 
@@ -137,6 +137,12 @@
 
 - +1 to Dexterity, Intelligence, Wisdom, or Charisma.
 - Triple Advantage reroll on attacks.
+
+### Ember of the Fire Giant
+
+- +1 to Strength, Constitution, or Wisdom.
+- Born of Flame: you have Resistance to Fire damage.
+- Searing Ignition: when you take the Attack action, you can replace one of the attacks with a burst of flame. Each creature you choose within 15 ft takes 1d8 + Proficiency Bonus Fire damage and is Blinded until the start of your next turn on a failed Dexterity save, or half damage on a success. Once per turn, with uses equal to your Proficiency Bonus per Long Rest. Save DC is 8 + Proficiency Bonus + your Strength or Wisdom modifier, whichever is higher.
 
 ### Emerald Enclave Fledgling
 
