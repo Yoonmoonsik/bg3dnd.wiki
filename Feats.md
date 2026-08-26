@@ -1,4 +1,4 @@
-94 feats drawn from multiple sourcebooks.
+96 feats drawn from multiple sourcebooks.
 
 ### Actor
 
@@ -263,6 +263,12 @@
 
 - +1 to Intelligence, Wisdom, or Charisma.
 - Once per Short Rest, grant temporary HP equal to your character level + Proficiency Bonus to each ally within 30 ft.
+
+### Keenness of the Stone Giant
+
+- +1 to Strength, Constitution, or Wisdom.
+- Cavernous Sight: you gain Darkvision up to 60 ft.
+- Stone Throw: Bonus Action ranged attack up to 60 ft that deals 1d10 Force damage and knocks the target Prone on a failed Strength save. You choose between two versions — a Ranged Unarmed Attack that uses your Strength, or a Ranged Spell Attack that uses your spellcasting ability. Uses equal to your Proficiency Bonus per Long Rest.
 
 ### Lightly Armored
 
