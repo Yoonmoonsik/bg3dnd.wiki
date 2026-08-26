@@ -1,4 +1,4 @@
-96 feats drawn from multiple sourcebooks.
+97 feats drawn from multiple sourcebooks.
 
 ### Actor
 
@@ -451,6 +451,11 @@
 
 - +1 to Strength or Dexterity.
 - On a hit, reduce the target's speed by 10 ft. On a critical hit, impose Disadvantage on attacks until your next turn.
+
+### Soul of the Storm Giant
+
+- +1 to Strength, Wisdom, or Charisma.
+- Maelstrom Aura: Bonus Action aura with a 10 ft radius that lasts until the start of your next turn. While it holds you gain Resistance to Lightning and Thunder damage, and attack rolls against you have Disadvantage. Enemies that start their turn inside must succeed on a Strength saving throw (DC 8 + Proficiency Bonus + your Wisdom or Charisma modifier, whichever is higher) or have their Speed halved until the start of their next turn. Uses equal to your Proficiency Bonus per Long Rest.
 
 ### Speedy
 
