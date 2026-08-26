@@ -74,6 +74,10 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - Level 3: Ice Knife
 - Level 5: Gust of Wind
 
+### Shadar-kai
+- **Necrotic Resistance** — Resistance to Necrotic damage
+- **Blessing of the Raven Queen** *(Level 1)* — As a Bonus Action, teleport up to 30 ft to an unoccupied space you can see. Uses equal to your Proficiency Bonus (2 at Level 1, 3 at Level 5, 4 at Level 9); recharge on Long Rest. From Level 3, teleporting this way also grants Resistance to all damage until the start of your next turn.
+
 ### Wood Elf
 - Level 1: Speed 35 ft
 - Level 3: Longstrider
@@ -81,7 +85,7 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 
 ## Githyanki
 - **Martial Prodigy** — Proficiency with Light and Medium Armour, and with Shortsword, Longsword, and Greatsword
-- **Psychic Resilience** — Resistance to Psychic damage
+- **Psychic Resistance** — Resistance to Psychic damage
 - Level 1: Mage Hand; Intelligence-based Psionic Leap (always prepared)
 - Level 3: Jump
 - Level 5: Misty Step
