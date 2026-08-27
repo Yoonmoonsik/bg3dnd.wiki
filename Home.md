@@ -48,5 +48,6 @@
 | [ANizamutdinov](https://github.com/ANizamutdinov) | Russian |
 | [incolhermex-droid](https://github.com/incolhermex-droid) | Spanish / Latin Spanish |
 | [batuhansekban](https://github.com/batuhansekban) | Turkish |
+| [TableTop BRAMA community](https://github.com/CrioNIK) | Ukrainian |
 | **Assets** | |
 | [skirbie](https://mod.io/g/baldursgate3/u/skirbie) | [Viper Carbine Steampunk Rifle Gun](https://mod.io/g/baldursgate3/m/viper-carbine-steampunk-rifle-gun), [Hand Cannon Gunslinger Weapon](https://mod.io/g/baldursgate3/m/hand-cannon-gunslinger-weapon) |
