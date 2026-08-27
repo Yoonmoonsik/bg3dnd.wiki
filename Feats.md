@@ -1,4 +1,4 @@
-97 feats drawn from multiple sourcebooks.
+98 feats drawn from multiple sourcebooks.
 
 ### Actor
 
@@ -517,6 +517,12 @@
 
 - +1 to Strength, Wisdom, or Charisma.
 - Stand as One: Reaction to prevent an ally within 5 ft from being pushed or pulled.
+
+### Vigor of the Hill Giant
+
+- +1 to Strength, Constitution, or Wisdom.
+- Bulwark: Reaction to negate an effect that would knock you Prone.
+- Iron Stomach: whenever you restore Hit Points to yourself, you regain additional Hit Points equal to your Constitution modifier.
 
 ### War Caster
 
