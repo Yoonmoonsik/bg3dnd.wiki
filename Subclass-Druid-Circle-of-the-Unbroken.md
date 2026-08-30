@@ -1,6 +1,6 @@
 ## What Is the Circle of the Unbroken?
 
-The Circle of the Unbroken is a **Druid subclass** built around the Shillelagh cantrip as a melee weapon and spellcasting focus simultaneously. Improved Shillelagh at Level 3 expands Shillelagh to any melee weapon you're holding, lets you retain the weapon's normal damage die, and allows you to use any proficient weapon as a Spellcasting Focus. Wild Recovery provides Bonus Action healing from Wild Shape uses. Shillelagh Mastery at Level 6 grants Extra Attack. War Druid at Level 10 allows you to replace an attack with a Druid cantrip.
+The Circle of the Unbroken is a **Druid subclass** built around the Shillelagh cantrip as a melee weapon and spellcasting focus simultaneously. Improved Shillelagh at Level 3 expands Shillelagh to any melee weapon you're holding and allows you to use any proficient weapon as a Spellcasting Focus. Wild Recovery provides Bonus Action healing from Wild Shape uses. Shillelagh Mastery at Level 6 grants Extra Attack. War Druid at Level 10 allows you to replace an attack with a Druid cantrip.
 
 ## Class Features
 
@@ -15,7 +15,7 @@ The Circle of the Unbroken is a **Druid subclass** built around the Shillelagh c
 ### Level 3
 
 **Improved Shillelagh**
-When you cast Shillelagh, you can cause any Melee weapon you are holding to be imbued with nature's power; you can choose for the weapon to retain its normal damage die instead of becoming a d8. In addition, you can use any weapon with which you have proficiency as a Spellcasting Focus for your Druid spells.
+When you cast Improved Shillelagh, you can cause any Melee weapon you are holding to be imbued with nature's power, not just a Club or Quarterstaff. In addition, you can use any weapon with which you have proficiency as a Spellcasting Focus for your Druid spells.
 
 **Circle of the Unbroken Spells**
 The following spells are always prepared and don't count against your prepared spell limit.
@@ -40,7 +40,7 @@ When you take the Attack action on your turn, you can replace one of the attacks
 
 ## Playstyle Notes
 
-The Circle of the Unbroken is the **melee spellcaster** Druid — the most martially-oriented of the eight circles. The core identity centers on Shillelagh, a cantrip that lets you use Wisdom (not Strength) for melee attacks. Improved Shillelagh removes two limitations: you can use any melee weapon (not just a club), and you can keep the weapon's normal damage die instead of reducing to d8.
+The Circle of the Unbroken is the **melee spellcaster** Druid — the most martially-oriented of the eight circles. The core identity centers on Shillelagh, a cantrip that lets you use Wisdom (not Strength) for melee attacks. Improved Shillelagh removes the weapon restriction: you can use any melee weapon, not just a club or quarterstaff. The weapon's damage die still becomes a d8, and its damage becomes Force damage.
 
 The key mechanical consequence is that any proficient melee weapon becomes a spellcasting focus while Shillelagh is active. This means a Warden Druid (Primal Order: Warden) with a greatsword can use that same greatsword to cast Druid spells — no need to swap between weapon and focus during combat.
 
