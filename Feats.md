@@ -8,7 +8,8 @@
 ### Alert
 
 - +1 to Dexterity or Constitution.
-- +5 to Initiative. Can't be surprised while conscious.
+- Initiative Proficiency: add your Proficiency Bonus to Initiative rolls.
+- Initiative Swap is not implemented; a further +1 to Initiative stands in for it.
 
 ### Altered
 
