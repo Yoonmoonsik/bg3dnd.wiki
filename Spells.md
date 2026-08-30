@@ -1,4 +1,4 @@
-**69 new spells and 33 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**69 new spells and 34 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -323,7 +323,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_Heal.png) | Heal | Evocation | Cleric, Druid |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Heal.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_HeroesFeast.png) | Heroes Feast | Conjuration | Bard, Cleric, Druid |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_HeroesFeast.png) |
 | ![icon](icons/action/4_Readme_48/Spell_OttosIrresistibleDance.png) | Irresistible Dance | Enchantment | Bard, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_IrresistibleDance.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Conjuration_PlanarAlly.png) | Planar Ally | Conjuration | Cleric |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_PlanarAlly.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Conjuration_PlanarAlly.png) | Planar Ally | Conjuration | Cleric | Now Concentration; summon a Cambion, Deva, or Djinni to fight alongside you | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_PlanarAlly.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_Sunbeam.png) | Sunbeam | Evocation | Cleric, Druid, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Sunbeam.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_WallOfIce.png) | Wall of Ice | Evocation | Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_WallOfIce.png) |
 | ![icon](icons/action/4_Readme_48/Spell_WallOfThorns.png) | Wall of Thorns | Conjuration | Druid |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_WallOfThorns.png) |
