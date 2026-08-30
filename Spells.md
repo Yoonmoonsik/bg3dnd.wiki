@@ -1,4 +1,4 @@
-**69 new spells and 34 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**70 new spells and 34 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -240,13 +240,14 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 4
 
-*25 spells total, 25 with a scroll*
+*26 spells total, 26 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_Banishment.png) | Banishment | Abjuration | Cleric, Sorcerer, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Banishment.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_EvardsBlackTentacles.png) | Black Tentacles | Conjuration | Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_EvardsBlackTentacles.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_Blight.png) | Blight | Necromancy | Druid, Sorcerer, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Blight.png) |
+| ![icon](icons/action/4_Readme_48/Spell_CharmMonster.png) | Charm Monster | Enchantment | Bard, Druid, Sorcerer, Warlock, Wizard | Wisdom save, made with Advantage if you or your allies are fighting the target; on a failure the target is Charmed and Friendly to you until you or your allies damage it; targets one additional creature at 5th and 6th level | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CharmMonster.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_Confusion.png) | Confusion | Enchantment | Bard, Druid, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Confusion.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_ConjureMinorElementals.png) | Conjure Minor Elementals | Conjuration | Druid, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ConjureMinorElemental.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_ConjureWoodlandBeings.png) | Conjure Woodland Beings | Conjuration | Druid | Conjure nature spirits in a 10-ft Emanation for the duration; Wisdom save or Force damage (half on success) whenever a creature enters the Emanation, or ends its turn there (once per turn); can Disengage as a Bonus Action | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ConjureWoodlandBeings.png) |
