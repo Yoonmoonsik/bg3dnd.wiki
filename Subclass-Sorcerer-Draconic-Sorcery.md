@@ -1,6 +1,6 @@
 ## What Is the Draconic Sorcery?
 
-The Draconic Sorcery is a **Sorcerer subclass** descended from a draconic bloodline. Draconic Resilience at Level 3 provides natural armor: base AC = 10 + Dexterity + Charisma, removing the need for Mage Armor. Elemental Affinity at Level 6 adds Charisma modifier to damage rolls of spells matching your dragon ancestor's damage type, and lets you spend 1 Sorcery Point to gain Resistance to that type. At Level 9, Summon Dragon joins the always-prepared list.
+The Draconic Sorcery is a **Sorcerer subclass** descended from a draconic bloodline. Draconic Resilience at Level 3 provides natural armor: base AC = 10 + Dexterity + Charisma, removing the need for Mage Armor. Elemental Affinity at Level 6 adds Charisma modifier to damage rolls of spells matching your dragon ancestor's damage type, and lets you spend 1 Sorcery Point to gain Resistance to that type. At Level 7, Charm Monster joins the always-prepared list, and Summon Dragon follows at Level 9.
 
 ## Class Features
 
@@ -11,6 +11,7 @@ The Draconic Sorcery is a **Sorcerer subclass** descended from a draconic bloodl
 | 3 | Draconic Ancestry, Draconic Resilience, bonus spells |
 | 5 | Bonus spells |
 | 6 | Elemental Affinity |
+| 7 | Bonus spell |
 | 9 | Bonus spell |
 
 ### Level 3
@@ -24,7 +25,7 @@ While you aren't wearing armor, your base Armor Class equals 10 plus your Dexter
 *Example: at 20 Dex (+5) and 20 Cha (+5), your unarmored AC is 20 — matching full plate with no armour and no Dexterity cap.*
 
 **Bonus Spells**
-At Sorcerer level 3, you always have [Chromatic Orb](Spells), Command, and [Dragon's Breath](Spells) prepared, and they don't count against your number of prepared spells. At level 5, [Fear](Spells) and [Fly](Spells) are added the same way, and at level 9, **Summon Dragon**.
+At Sorcerer level 3, you always have [Chromatic Orb](Spells), Command, and [Dragon's Breath](Spells) prepared, and they don't count against your number of prepared spells. At level 5, [Fear](Spells) and [Fly](Spells) are added the same way, at level 7 [Charm Monster](Spells), and at level 9 **Summon Dragon**.
 
 ### Level 6
 
