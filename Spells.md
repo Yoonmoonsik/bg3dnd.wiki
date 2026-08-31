@@ -2,6 +2,17 @@
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
+## Contents
+
+- [Cantrips](#cantrips)
+- [Level 1](#level-1)
+- [Level 2](#level-2)
+- [Level 3](#level-3)
+- [Level 4](#level-4)
+- [Level 5](#level-5)
+- [Level 6](#level-6)
+- [Spell Scroll Restrictions](#spell-scroll-restrictions)
+
 ## Cantrips
 
 *40 spells total, 39 with a scroll*
