@@ -5,6 +5,7 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 - [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain) — Destruction, Doom, Annihilation
 - [Astral Domain](Subclass-Cleric-Astral-Domain) — Planes, Void, Spatial Magic
 - [Death Domain](Subclass-Cleric-Death-Domain) — Necromancy, Undeath, Dark Power
+- [Dragon Domain](Subclass-Cleric-Dragon-Domain) — Draconic Power, Elemental Damage, Dread Presence
 - [Forge Domain](Subclass-Cleric-Forge-Domain) — Artisans, Magic Items, Fire
 - [Grave Domain](Subclass-Cleric-Grave-Domain) — Balance, Death's Edge, Protection
 - [Knowledge Domain](Subclass-Cleric-Knowledge-Domain) — Lore, Mind Magic, Insight
