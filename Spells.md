@@ -1,4 +1,4 @@
-**70 new spells and 34 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**70 new spells and 35 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -144,7 +144,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_Aid.png) | Aid | Abjuration | Bard, Cleric, Druid, Paladin, Ranger, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Aid.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_ArcaneLock.png) | Arcane Lock | Abjuration | Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ArcaneLock.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_ArcaneVigor.png) | Arcane Vigor | Abjuration | Sorcerer, Wizard, Artificer | Bonus Action; expend a spell slot and roll 1 or 2 of your unexpended Hit Point Dice (choose die size: d6/d8/d10/d12), regaining HP equal to the roll plus your spellcasting ability modifier; those Hit Dice are expended; upcast: the number of Hit Dice you can roll increases by 1 per spell slot level above 2nd | ❌ |
-| ![icon](icons/action/4_Readme_48/Spell_Transmutation_Barkskin.png) | Barkskin | Transmutation | Druid, Ranger |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Barkskin.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Transmutation_Barkskin.png) | Barkskin | Transmutation | Druid, Ranger | Now costs a Bonus Action instead of an Action | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Barkskin.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_Blindness.png) | Blindness | Transmutation | Bard, Cleric, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Blindness.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_Blur.png) | Blur | Illusion | Sorcerer, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Blur.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_BrandingSmite_Melee.png) | Branding Smite | Evocation | Paladin |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_BrandingSmite.png) |

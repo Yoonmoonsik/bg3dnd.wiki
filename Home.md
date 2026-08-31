@@ -12,7 +12,7 @@
 | [Fighting Styles](Fighting-Styles) | 10 combat styles selectable by Fighting Initiate or a class feature |
 | [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 15 new subraces |
 | [Rules](Rules) | 17 rule changes affecting every character |
-| [Spells](Spells) | 70 new spells and 34 revised spells, full spell lists by level, and scroll rules |
+| [Spells](Spells) | 70 new spells and 35 revised spells, full spell lists by level, and scroll rules |
 | [Weapon Mastery](Weapon-Mastery) | 8 combat properties tied to weapon types |
 
 ## Classes
