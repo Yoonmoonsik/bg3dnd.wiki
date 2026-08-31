@@ -1,4 +1,4 @@
-**70 new spells and 35 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**70 new spells and 36 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -329,7 +329,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_Disintegrate.png) | Disintegrate | Transmutation | Sorcerer, Wizard | Creatures that succeed on the save still take 40 Force damage | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Disintegrate.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Eyebite_Asleep.png) | Eyebite | Necromancy | Bard, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Eyebite.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_FleshToStone.png) | Flesh to Stone | Transmutation | Druid, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FleshToStone.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Evocation_OtilukesFreezingSphere_Launch.png) | Freezing Sphere | Evocation | Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FreezingSphere.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Evocation_OtilukesFreezingSphere_Launch.png) | Freezing Sphere | Evocation | Sorcerer, Wizard | Now explodes in a 60-ft radius and can be hurled up to 300 ft; freezes the water surface where it lands | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FreezingSphere.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_GlobeOfInvulnerability.png) | Globe of Invulnerability | Abjuration | Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_GlobeOfInvulnerability.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_Harm.png) | Harm | Necromancy | Cleric |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Harm.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_Heal.png) | Heal | Evocation | Cleric, Druid |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Heal.png) |
