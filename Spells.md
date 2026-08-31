@@ -1,4 +1,4 @@
-**70 new spells and 36 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**70 new spells and 37 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -251,10 +251,11 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 4
 
-*26 spells total, 26 with a scroll*
+*27 spells total, 27 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
+| ![icon](icons/action/4_Readme_48/Spell_Divination_ArcaneEye.png) | Arcane Eye | Divination | Wizard | Concentration; summons an invisible floating eye that scouts ahead until the spell ends; now a Divination spell rather than Conjuration, with no once-per-short-rest limit | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ArcaneEye.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_Banishment.png) | Banishment | Abjuration | Cleric, Sorcerer, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Banishment.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_EvardsBlackTentacles.png) | Black Tentacles | Conjuration | Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_EvardsBlackTentacles.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_Blight.png) | Blight | Necromancy | Druid, Sorcerer, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Blight.png) |

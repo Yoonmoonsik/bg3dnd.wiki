@@ -1,4 +1,4 @@
-## What Is the Diviner?
+﻿## What Is the Diviner?
 
 The Diviner is a **Wizard subclass** that bends fate using foreknowledge. Portent at Level 3 rolls two d20s each Long Rest — you can replace any attack roll, saving throw, or ability check (yours or another creature's) with one of those numbers. Expert Divination at Level 6 recovers a lower-level spell slot each time you cast a Level 2+ Divination spell. The Third Eye at Level 10 grants a permanent vision enhancement — darkvision, ethereal sight, or see invisibility.
 
@@ -17,7 +17,7 @@ The Diviner is a **Wizard subclass** that bends fate using foreknowledge. Porten
 **Savant**
 Choose two Divination spells from the Wizard spell list, each no higher than Level 2, and add them to your spellbook for free. You add one more Divination spell whenever a new tier of spell slots opens — at Levels 5, 7, 9, and 11 — and that spell may be of any level you have slots for.
 
-The Wizard list holds only three Divination spells: Detect Thoughts, Mind Spike, and See Invisibility. Once you know all three, the picker offers a placeholder **Dummy Spell** instead so the level-up can still be confirmed; it does nothing if cast. Every Diviner runs into this by Level 7 at the latest.
+The Wizard list holds only four Divination spells: Detect Thoughts, Mind Spike, See Invisibility, and Arcane Eye. Arcane Eye is Level 4, so it only becomes selectable at Level 7 when 4th-level slots open. Once you know all four, the picker offers a placeholder **Dummy Spell** instead so the level-up can still be confirmed; it does nothing if cast. Every Diviner runs into this by Level 9 at the latest.
 
 **Portent**
 When you finish a Long Rest, roll two d20s and record the numbers rolled. You can replace any attack roll, saving throw, or ability check made by you or a creature that you can see with one of these foretelling rolls. You must choose to do so before the roll, and you can replace a roll in this way only once per turn. Each foretelling roll can be used only once. When you finish a Long Rest, you lose any unused foretelling rolls.

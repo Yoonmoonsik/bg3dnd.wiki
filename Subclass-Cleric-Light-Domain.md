@@ -1,6 +1,6 @@
-## What Is the Light Domain?
+﻿## What Is the Light Domain?
 
-The Light Domain is a **Cleric subclass** built around Radiant and Fire damage. The spell list includes Fireball, Wall of Fire, Flame Strike, and Destructive Wave alongside its unique Channel Divinity and a reaction system — **Warding Flare** — that scales directly with your Wisdom modifier.
+The Light Domain is a **Cleric subclass** built around Radiant and Fire damage. The spell list includes Fireball, Wall of Fire, and Flame Strike alongside its unique Channel Divinity and a reaction system — **Warding Flare** — that scales directly with your Wisdom modifier.
 
 The 5.5e rework gives the Light Domain a fixed Warding Flare scaling system that rewards Wisdom investment, a Channel Divinity that pushes undead and damages them simultaneously, and a progression that turns the Cleric into a legitimate damage dealer without sacrificing the class's identity.
 
@@ -26,10 +26,10 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 |---|---|
 | 3 | Scorching Ray, See Invisibility, Burning Hands, Faerie Fire, Radiance of the Dawn |
 | 5 | Daylight, Fireball |
-| 7 | Guardian of Faith, Wall of Fire |
-| 9 | Flame Strike, Destructive Wave |
+| 7 | Arcane Eye, Wall of Fire |
+| 9 | Flame Strike |
 
-**11 spells total** — a damage-focused Domain spell list. At Level 9, **Flame Strike** and **Destructive Wave** are always prepared.
+**10 spells total** — a damage-focused Domain spell list. At Level 9, **Flame Strike** is always prepared.
 
 ### Warding Flare
 
@@ -79,4 +79,4 @@ The Light Domain is a **radiant damage dealer with a reaction-based defensive sy
 3. **Fireball** at Level 5 — always prepared, no slot tax on a core offensive spell
 4. **Improved Warding Flare** at Level 6 — charges refresh on Short Rest instead of Long Rest, and every trigger now grants the protected creature Temporary HP
 5. **Wall of Fire** at Level 7 — area denial always prepared; lock down chokepoints for free
-6. **Flame Strike + Destructive Wave** at Level 9 — two of the strongest AoE spells in the game, always available
+6. **Flame Strike** at Level 9 — one of the strongest AoE spells in the game, always available

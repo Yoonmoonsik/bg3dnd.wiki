@@ -1,6 +1,6 @@
-## What Is the Draconic Sorcery?
+﻿## What Is the Draconic Sorcery?
 
-The Draconic Sorcery is a **Sorcerer subclass** descended from a draconic bloodline. Draconic Resilience at Level 3 provides natural armor: base AC = 10 + Dexterity + Charisma, removing the need for Mage Armor. Elemental Affinity at Level 6 adds Charisma modifier to damage rolls of spells matching your dragon ancestor's damage type, and lets you spend 1 Sorcery Point to gain Resistance to that type. At Level 7, Charm Monster joins the always-prepared list, and Summon Dragon follows at Level 9.
+The Draconic Sorcery is a **Sorcerer subclass** descended from a draconic bloodline. Draconic Resilience at Level 3 provides natural armor: base AC = 10 + Dexterity + Charisma, removing the need for Mage Armor. Elemental Affinity at Level 6 adds Charisma modifier to damage rolls of spells matching your dragon ancestor's damage type, and lets you spend 1 Sorcery Point to gain Resistance to that type. At Level 7, Arcane Eye and Charm Monster join the always-prepared list, and Summon Dragon follows at Level 9.
 
 ## Class Features
 
@@ -25,7 +25,7 @@ While you aren't wearing armor, your base Armor Class equals 10 plus your Dexter
 *Example: at 20 Dex (+5) and 20 Cha (+5), your unarmored AC is 20 — matching full plate with no armour and no Dexterity cap.*
 
 **Bonus Spells**
-At Sorcerer level 3, you always have [Chromatic Orb](Spells), Command, and [Dragon's Breath](Spells) prepared, and they don't count against your number of prepared spells. At level 5, [Fear](Spells) and [Fly](Spells) are added the same way, at level 7 [Charm Monster](Spells), and at level 9 **Summon Dragon**.
+At Sorcerer level 3, you always have [Chromatic Orb](Spells), Command, and [Dragon's Breath](Spells) prepared, and they don't count against your number of prepared spells. At level 5, [Fear](Spells) and [Fly](Spells) are added the same way, at level 7 [Arcane Eye](Spells) and [Charm Monster](Spells), and at level 9 **Summon Dragon**.
 
 ### Level 6
 

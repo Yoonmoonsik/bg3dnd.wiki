@@ -1,4 +1,4 @@
-## What Is the Knowledge Domain?
+﻿## What Is the Knowledge Domain?
 
 The Knowledge Domain is a **Cleric subclass** built around skills, information, and psychic spells.
 
@@ -30,10 +30,10 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 |---|---|
 | 3 | Calm Emotions, Detect Thoughts, Mind Spike, Command, Sleep |
 | 5 | Counterspell, Blink, Speak with Dead |
-| 7 | Banishment, Confusion |
+| 7 | Arcane Eye, Banishment, Confusion |
 | 9 | Dominate Person, Synaptic Static |
 
-> **12 spells total** — and two of them, **Mind Spike** and **Synaptic Static**, are exclusive to this Domain. No other Cleric subclass gets access to them as Domain spells.
+> **13 spells total** — and two of them, **Mind Spike** and **Synaptic Static**, are exclusive to this Domain. No other Cleric subclass gets access to them as Domain spells.
 
 **Mind Spike** (Level 2) deals psychic damage and reveals the target's location — it cuts through invisibility and hiding. **Synaptic Static** (Level 5) is a psychic explosion that impairs concentration and forces a penalty die on all subsequent ability checks. Both are exclusive Domain spells for this subclass.
 
