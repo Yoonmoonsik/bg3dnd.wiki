@@ -94,6 +94,8 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Gnome Cunning** — Advantage on Intelligence, Wisdom, and Charisma saving throws against magic
 
 ### Deep Gnome
+- **Superior Darkvision** — See in darkness up to 120 ft
+- **Stone Camouflage** — Advantage on Stealth checks
 
 ### Forest Gnome
 - **Darkvision** — See in darkness up to 60 ft
@@ -138,8 +140,10 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Brave** — Advantage on saving throws against being Charmed and Frightened
 
 ### Lightfoot
+- **Naturally Stealthy** — Advantage on Stealth checks
 
 ### Strongheart
+- **Strongheart Resilience** — Advantage on saving throws against Poison; Resistance to Poison damage
 
 ## Human
 - **Resourceful** — Gain Heroic Inspiration after a Long Rest; can reroll any die when inspired
