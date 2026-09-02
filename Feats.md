@@ -316,10 +316,12 @@
 ### Martial Adept
 
 - +1 to Strength or Dexterity.
+- Learn 2 Battle Master maneuvers and gain 1 Superiority Die to fuel them. Expended Superiority Dice return after a Short or Long Rest.
 
 ### Medium Armor Master
 
 - +1 to Strength or Dexterity.
+- While wearing Medium Armor, it no longer imposes Disadvantage on Stealth Checks, and the maximum Armor Class bonus from your Dexterity modifier becomes +3 instead of +2.
 
 ### Metamagic Adept
 
