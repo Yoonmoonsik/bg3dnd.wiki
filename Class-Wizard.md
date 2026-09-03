@@ -8,7 +8,7 @@ Every Tradition except Bladesinger also grants **Savant**: two free spells of it
 - [Bladesinger](Subclass-Wizard-Bladesinger) — Bladesong, Training in War and Song, Extra Attack, Song of Defense
 - [Conjurer](Subclass-Wizard-Conjurer) — Benign Transposition, Distant Transposition, Durable Summons, Focused Conjuration
 - [Diviner](Subclass-Wizard-Diviner) — Portent, Expert Divination, The Third Eye
-- [Enchanter](Subclass-Wizard-Enchanter) — Hypnotic Gaze, Instinctive Charm, Split Enchantment
+- [Enchanter](Subclass-Wizard-Enchanter) — Enchanting Conversationalist, Hypnotic Presence, Split Enchantment, Instinctive Charm
 - [Evoker](Subclass-Wizard-Evoker) — Potent Cantrip, Sculpt Spells, Empowered Evocation
 - [Illusionist](Subclass-Wizard-Illusionist) — Improved Illusions, Phantasmal Creatures, Illusory Self
 - [Necromancer](Subclass-Wizard-Necromancer) — Grim Harvest, Undead Thralls, Inured to Undeath
@@ -66,6 +66,6 @@ Subclass defines the secondary identity:
 - **Bladesinger** — Melee-magic hybrid with Intelligence AC bonus and Extra Attack at Level 6
 - **Illusionist** — Silent illusion spells + summons + near-miss immunity at Level 10
 - **Conjurer** — Bonus Action teleports on an Intelligence-scaling resource; Temporary Hit Points and Resistance for summons
-- **Enchanter** — Mind control and charm manipulation
+- **Enchanter** — Charm lockdown on an Intelligence-scaling resource; a Metamagic-style toggle that splits single-target Enchantment spells
 - **Necromancer** — Undead army building with improved undead thralls
 - **Transmuter** — Adaptive combat buffs via Transmuter's Stone
