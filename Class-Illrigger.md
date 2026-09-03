@@ -62,6 +62,7 @@ At Level 2 you also pick one **Interdiction Boon**, a separate choice from Infer
 - **Bedevil** — When you burn a seal, the target also has a penalty equal to your Proficiency Bonus to saving throws for 2 turns.
 - **Soul Eater** — When you burn a seal, you gain Temporary HP equal to your Illrigger level.
 - **Styx's Apathy** — When you burn a seal, the target can't take bonus actions or reactions until the end of its next turn.
+- **Swift Retribution** — When an interdicted creature provokes an opportunity attack from you, you can make that attack without spending your reaction, once per turn.
 
 At **Level 7** you gain access to five more Interdiction Boons: Acheron's Chain, Conflagrant Channel, Shadow Shroud, Unleash Hell, and Vengeful Shot.
 
