@@ -9,6 +9,7 @@ Your Subclass is chosen at **Level 3** and defines your Monk's combat identity �
 - [Way of the Four Elements](Subclass-Monk-Way-of-the-Four-Elements) — Elemental Attunement, Aura Combat
 - [Way of the Kensei](Subclass-Monk-Way-of-the-Kensei) — Weapon Mastery, Precision, Sword Saint
 - [Way of the Sun Soul](Subclass-Monk-Way-of-the-Sun-Soul) — Radiant Sun Bolt, ranged Ki attacks, radiant bursts
+- [Warrior of the Mystic Arts](Subclass-Monk-Warrior-of-the-Mystic-Arts) — Sorcerer spells on Wisdom, Mystic Focus, War Magic
 
 ## Core Monk Traits
 
@@ -114,3 +115,5 @@ Subclass defines the combat identity:
 - **Kensei** — weapon-based Monk with Rapier/Longsword/Longbow proficiency plus Ki-fueled weapon techniques
 - **Shadow** — stealth and darkness; Shadow Arts casts utility spells with Ki, Shadow Step teleports between shadows
 - **Drunken Master** — evasive melee; Drunkard's Luck and Redirect Attack turn enemy attacks against each other
+- **Sun Soul** — ranged Monk; Radiant Sun Bolt at will, with Ki bought fire cones and radiant bursts
+- **Mystic Arts** — Sorcerer cantrips and spells on a Wisdom DC; Mystic Focus trades spell slots and Ki for each other
