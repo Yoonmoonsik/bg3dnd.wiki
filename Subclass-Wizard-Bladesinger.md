@@ -1,6 +1,6 @@
 ## What Is the Bladesinger?
 
-The Bladesinger is a **Wizard subclass** that combines elven melee martial arts with arcane magic. Training in War and Song at Level 3 grants proficiency with all non-Heavy, non-Two-Handed melee weapons and allows using them as a spellcasting focus. Bladesong lets you activate a magical state that adds your Intelligence modifier to AC and Constitution saves, switches your weapon attack and damage rolls to Intelligence, and grants extra Speed and Advantage on Acrobatics. Extra Attack at Level 6 gives a second weapon attack per attack action. Song of Defense at Level 10 lets you expend a spell slot to reduce incoming damage while Bladesong is active.
+The Bladesinger is a **Wizard subclass** that combines elven melee martial arts with arcane magic. Training in War and Song at Level 3 grants proficiency with all non-Heavy, non-Two-Handed melee weapons and allows using them as a spellcasting focus. Bladesong lets you activate a magical state that adds your Intelligence modifier to AC and Constitution saves, switches your weapon attack and damage rolls to Intelligence when it's higher than Strength and Dexterity, and grants extra Speed and Advantage on Acrobatics. Extra Attack at Level 6 gives a second weapon attack per attack action. Song of Defense at Level 10 lets you expend a spell slot to reduce incoming damage while Bladesong is active.
 
 ## Class Features
 
@@ -23,7 +23,7 @@ As a Bonus Action, you invoke an elven magic called the Bladesong, provided you'
 - Your Armor Class increases by your Intelligence modifier (minimum +1)
 - Your Speed increases by 10 feet
 - You have Advantage on Acrobatics checks
-- Attacks with the weapons you're wielding use your Intelligence modifier for the attack and damage rolls instead of Strength or Dexterity, and those weapons can't be disarmed
+- Attacks with the weapons you're wielding use your Intelligence modifier for the attack and damage rolls instead of Strength or Dexterity when your Intelligence modifier is higher than both, and those weapons can't be disarmed
 - Add your Intelligence modifier to your Constitution saving throws, including saves to maintain Concentration
 
 The Bladesong ends early if you equip armor, a Shield, a Two-Handed weapon, or a weapon you aren't proficient with.
@@ -49,6 +49,6 @@ The Bladesinger is the **Intelligence melee-spellcaster** Wizard subclass — th
 
 The Constitution save bonus is the Bladesinger's strongest non-obvious synergy: your Intelligence modifier is added to every Constitution saving throw, including Concentration saves. At 20 Intelligence, that's +5 on top of your Constitution modifier, which makes Concentration spells such as Hold Monster and Hypnotic Pattern much harder to break while you fight in melee.
 
-Bladesong also moves your weapon attack and damage rolls to Intelligence, so the same ability score drives your spells, your weapon attacks, and your Bladesong AC bonus. Extra Attack and War Magic at Level 6 then give you two weapon attacks per Attack action, or one weapon attack and one cantrip such as Fire Bolt.
+Bladesong also moves your weapon attack and damage rolls to Intelligence whenever your Intelligence modifier is higher than your Strength and Dexterity modifiers, so the same ability score drives your spells, your weapon attacks, and your Bladesong AC bonus. Extra Attack and War Magic at Level 6 then give you two weapon attacks per Attack action, or one weapon attack and one cantrip such as Fire Bolt.
 
 Song of Defense at Level 10 converts spell slots into damage reduction: a Level 5 slot reduces incoming damage by 25. As a Reaction, this doesn't consume your action — you attack on your turn and absorb damage on theirs.
