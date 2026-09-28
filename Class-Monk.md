@@ -50,6 +50,10 @@ Your unarmed strikes and monk weapons deal damage based on your Martial Arts die
 
 You can use Dexterity instead of Strength for attack and damage rolls with unarmed strikes and monk weapons. When you use the Shove or Grapple option of your Unarmed Strike, you can also use your Dexterity modifier instead of Strength to set the save DC (only if your Dexterity is at least as high as your Strength).
 
+### Unarmored Defense
+
+Gained at Level 1. While you aren't wearing armor or wielding a Shield, your Armor Class equals 10 + your Dexterity modifier + your Wisdom modifier.
+
 ### Ki
 
 At Level 2, you gain **Ki Points** equal to your Monk level. Ki powers your core combat abilities and replenishes on Short Rest.
