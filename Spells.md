@@ -1,4 +1,4 @@
-﻿**70 new spells and 39 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**71 new spells and 39 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -199,7 +199,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 3
 
-*45 spells total, 44 with a scroll*
+*46 spells total, 45 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -244,6 +244,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_SpiritGuardians.png) | Spirit Guardians | Conjuration | Cleric |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SpiritGuardians.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_StinkingCloud.png) | Stinking Cloud | Conjuration | Bard, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_StinkingCloud.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_SummonFey.png) | Summon Fey | Conjuration | Druid, Warlock, Wizard, Ranger | Conjure a fey spirit with multiple mood options | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SummonFey.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Necromancy_AnimateDead_Zombie.png) | Summon Undead | Necromancy | Warlock, Wizard | Conjure an Undead Spirit ally in the form of a ghoul whose Rotting Claw paralyzes Poisoned targets and whose Festering Aura can poison nearby enemies | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SummonUndead.png) |
 | ![icon](icons/action/4_Readme_48/Spell_TidalWave.png) | Tidal Wave | Conjuration | Druid, Sorcerer, Wizard | Conjure a wave of water crashing down on a 30x10x10 ft area; Dexterity save; 4d8 Bludgeoning damage and Prone on a failed save, half damage on success; douses fire and removes Burning | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_TidalWave.png) |
 | ![icon](icons/action/4_Readme_48/Spell_TrollbloodInfusion.png) | Trollblood Infusion | Transmutation | Bard, Cleric, Druid, Warlock | Touch a creature to infuse it with regenerative troll blood; it regains 5 HP at the start of each of its turns and has Advantage on Death Saving Throws | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_TrollbloodInfusion.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_VampiricTouch.png) | Vampiric Touch | Necromancy | Sorcerer, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_VampiricTouch.png) |
