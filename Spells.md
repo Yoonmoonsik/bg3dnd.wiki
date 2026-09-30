@@ -1,4 +1,4 @@
-﻿**70 new spells and 38 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**70 new spells and 39 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -203,7 +203,7 @@ Each table below lists every spell available at that level across all classes, i
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
-| ![icon](icons/action/4_Readme_48/Spell_Necromancy_AnimateDead.png) | Animate Dead | Necromancy | Cleric, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_AnimateDead.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Necromancy_AnimateDead.png) | Animate Dead | Necromancy | Cleric, Warlock, Wizard | Raise Medium or Small corpses within 30 ft as Skeleton or Zombie allies (2024 stat blocks) that last through Long Rests; upcast: two more undead per slot level above 3rd | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_AnimateDead.png) |
 | ![icon](icons/action/4_Readme_48/Spell_AshardalonsStride.png) | Ashardalon's Stride | Transmutation | Sorcerer, Wizard, Ranger, Artificer | Concentration; your Speed increases by 20 ft and you don't provoke Opportunity Attacks from moving; enemies you move within 5 ft of take 1d6 Fire damage, once per creature per turn | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_AshardalonsStride.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_AstralFlood.png) | Astral Flood | Evocation | Bard, Cleric, Sorcerer, Warlock, Wizard | 30-ft Cone; choose Cold or Radiant energy; Dexterity save; on a failed save Cold gives Disadvantage on the target's next D20 Test, Radiant applies Blinded, until the end of your next turn | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_AstralFlood.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_AuraOfVitality.png) | Aura of Vitality | Abjuration | Cleric, Druid, Paladin | Concentration; grants a Bonus Action each turn to cast Restore Vitality and heal yourself or nearby allies | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_AuraOfVitality.png) |
