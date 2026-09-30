@@ -11,7 +11,7 @@ Every Tradition except Bladesinger also grants **Savant**: two free spells of it
 - [Enchanter](Subclass-Wizard-Enchanter) — Enchanting Conversationalist, Hypnotic Presence, Split Enchantment, Instinctive Charm
 - [Evoker](Subclass-Wizard-Evoker) — Potent Cantrip, Sculpt Spells, Empowered Evocation
 - [Illusionist](Subclass-Wizard-Illusionist) — Improved Illusions, Phantasmal Creatures, Illusory Self
-- [Necromancer](Subclass-Wizard-Necromancer) — Grim Harvest, Undead Thralls, Inured to Undeath
+- [Necromancer](Subclass-Wizard-Necromancer) — Necromancy Spellbook, Grave Power, Undead Thralls, Harvest Undead
 - [Transmuter](Subclass-Wizard-Transmuter) — Minor Alchemy, Transmuter's Stone, Master Transmuter
 
 ## Core Wizard Traits
@@ -67,5 +67,5 @@ Subclass defines the secondary identity:
 - **Illusionist** — Silent illusion spells + summons + near-miss immunity at Level 10
 - **Conjurer** — Bonus Action teleports on an Intelligence-scaling resource; Temporary Hit Points and Resistance for summons
 - **Enchanter** — Charm lockdown on an Intelligence-scaling resource; a Metamagic-style toggle that splits single-target Enchantment spells
-- **Necromancer** — Undead army building with improved undead thralls
+- **Necromancer** — Undead familiar and extra Animate Dead undead that gain Hit Points and Necrotic damage; destroy one to heal when Bloodied
 - **Transmuter** — Adaptive combat buffs via Transmuter's Stone
