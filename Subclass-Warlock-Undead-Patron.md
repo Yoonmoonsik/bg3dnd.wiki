@@ -48,7 +48,7 @@ Your pact grants you a permanently expanded spell list that grows as you level. 
 | WARLOCK LEVEL | SPELLS ADDED |
 |---|---|
 | 3 | Bane, Blindness, Phantasmal Force, Ray of Sickness |
-| 5 | Speak with Dead, Animate Dead |
+| 5 | Speak with Dead, Summon Undead |
 | 7 | Greater Invisibility, Phantasmal Killer |
 | 9 | Danse Macabre, Cloudkill |
 
