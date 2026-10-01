@@ -1,4 +1,4 @@
-﻿**71 new spells and 39 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**71 new spells and 40 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -225,7 +225,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_Fly.png) | Fly | Transmutation | Sorcerer, Warlock, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Fly.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_GaseousForm.png) | Gaseous Form | Transmutation | Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_GaseousForm.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_GlyphOfWarding_ExplosiveRunes.png) | Glyph of Warding | Abjuration | Bard, Cleric, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_GlyphOfWarding.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Transmutation_Haste.png) | Haste | Transmutation | Sorcerer, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Haste.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Transmutation_Haste.png) | Haste | Transmutation | Sorcerer, Wizard, Artificer | Concentration; the target's Speed is doubled and it gains +2 AC, Advantage on Dexterity saves, and an extra action each turn that can only make one weapon or unarmed attack, throw, Dash, Disengage, or Hide; when the spell ends, the target is Lethargic for 1 turn | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Haste.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_HungerOfHadar.png) | Hunger of Hadar | Conjuration | Warlock |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_HungerOfHadar.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_HypnoticPattern.png) | Hypnotic Pattern | Illusion | Bard, Sorcerer, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_HypnoticPattern.png) |
 | ![icon](icons/action/4_Readme_48/Spell_LaeralsSilverLance.png) | Laeral's Silver Lance | Evocation | Cleric, Sorcerer, Wizard | Strength save; each creature you choose in a 120-ft-long, 5-ft-wide Line takes 3d10 Force damage and falls Prone on a failed save, half damage and no Prone on success (upcast: +1d10 per slot level above 3rd) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_LaeralsSilverLance.png) |
