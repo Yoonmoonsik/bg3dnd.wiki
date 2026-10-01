@@ -34,13 +34,13 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 ### Level 6
 
 **Absorb Spells**
-Whenever your Counterspell successfully counters a spell, you regain 1d4 Sorcery Points. (Counterspell doesn't involve a saving throw — it's either automatic against lower-level spells or a won spellcasting ability check against higher-level ones — so this triggers on a successful counter, not a "failed save.")
+Whenever a creature fails the Constitution saving throw against a Counterspell you cast, you regain 1d4 Sorcery Points.
 
 ## Playstyle Notes
 
 The Spellfire Sorcery is the **Metamagic amplifier + Counterspell economy** Sorcerer subclass. Spellfire Burst fires specifically off Metamagic use, not off Sorcery Point spending in general — Font of Magic slot conversion doesn't trigger it. A Metamagic-heavy Sorcerer using Quicken, Empower, Heighten, or Twin on nearly every spell still activates Spellfire Burst almost every turn at no additional cost, since the trigger is the Metamagic tag itself.
 
-Absorb Spells at Level 6 creates a Counterspell economy loop: any spell you successfully counter (automatic against lower-level spells, a won ability check against equal-or-higher-level ones) refunds 1d4 Sorcery Points. Against enemies who cast multiple spells per encounter, this sustains your Sorcery Point pool.
+Absorb Spells at Level 6 creates a Counterspell economy loop: every spell you counter (the caster fails its Constitution save, whatever the spell's level) refunds 1d4 Sorcery Points. Against enemies who cast multiple spells per encounter, this sustains your Sorcery Point pool.
 
 Counterspell is on the Spellfire Spells list (always prepared at Level 5), ensuring you always have it ready without sacrificing a known spell slot.
 
