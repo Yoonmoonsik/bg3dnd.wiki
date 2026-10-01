@@ -1,4 +1,4 @@
-﻿**71 new spells and 41 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**72 new spells and 41 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -15,7 +15,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Cantrips
 
-*40 spells total, 39 with a scroll*
+*41 spells total, 39 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -41,6 +41,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_MinorIllusion.png) | Minor Illusion | Illusion | Bard, Sorcerer, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_MinorIllusion.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_PoisonSpray.png) | Poison Spray | Necromancy | Druid, Sorcerer, Warlock, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_PoisonSpray.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_MagicCircle_Elemental.png) | Prestidigitation | Transmutation | Bard, Sorcerer, Warlock, Wizard, Artificer |  | ❌ |
+| ![icon](icons/action/4_Readme_48/Spell_PrimalSavagery.png) | Primal Savagery | Transmutation | Druid | Melee spell attack against a creature within 5 ft; Acid damage | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_ProduceFlame_Light.png) | Produce Flame | Conjuration | Druid |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ProduceFlame.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_RayOfFrost.png) | Ray of Frost | Evocation | Sorcerer, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_RayOfFrost.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_Resistance.png) | Resistance | Abjuration | Cleric, Druid, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Resistance.png) |
