@@ -1,4 +1,4 @@
-﻿**72 new spells and 41 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**73 new spells and 41 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -136,13 +136,14 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 2
 
-*57 spells total, 56 with a scroll*
+*58 spells total, 57 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_MelfsAcidArrow.png) | Acid Arrow | Evocation | Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_AcidArrow.png) |
 | ![icon](icons/action/4_Readme_48/Spell_AganazzarsScorcher.png) | Aganazzar's Scorcher | Evocation | Sorcerer, Wizard | 30-ft line; Dexterity save; 3d8 Fire damage on a failed save, half on success; ignites surfaces; upcast: +1d8 Fire per slot level above 2nd | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_AganazzarsScorcher.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_Aid.png) | Aid | Abjuration | Bard, Cleric, Druid, Paladin, Ranger, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Aid.png) |
+| ![icon](icons/action/4_Readme_48/Spell_AlterSelf.png) | Alter Self | Transmutation | Sorcerer, Wizard, Artificer | Concentration; Natural Weapons only; until your next Long Rest, make Unarmed Strikes with claws, fangs or horns, or hooves for 1d6 + spellcasting modifier Slashing, Piercing, or Bludgeoning damage, using your spellcasting modifier to hit | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_AlterSelf.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_ArcaneLock.png) | Arcane Lock | Abjuration | Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ArcaneLock.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_ArcaneVigor.png) | Arcane Vigor | Abjuration | Sorcerer, Wizard, Artificer | Bonus Action; expend a spell slot and roll 1 or 2 of your unexpended Hit Point Dice (choose die size: d6/d8/d10/d12), regaining HP equal to the roll plus your spellcasting ability modifier; those Hit Dice are expended; upcast: the number of Hit Dice you can roll increases by 1 per spell slot level above 2nd | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_Barkskin.png) | Barkskin | Transmutation | Druid, Ranger | Now costs a Bonus Action instead of an Action | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Barkskin.png) |

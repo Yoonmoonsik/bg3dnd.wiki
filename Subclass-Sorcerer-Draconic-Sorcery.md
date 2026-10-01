@@ -25,7 +25,7 @@ While you aren't wearing armor, your base Armor Class equals 10 plus your Dexter
 *Example: at 20 Dex (+5) and 20 Cha (+5), your unarmored AC is 20 — matching full plate with no armour and no Dexterity cap.*
 
 **Bonus Spells**
-At Sorcerer level 3, you always have [Chromatic Orb](Spells), Command, and [Dragon's Breath](Spells) prepared, and they don't count against your number of prepared spells. At level 5, [Fear](Spells) and [Fly](Spells) are added the same way, at level 7 [Arcane Eye](Spells) and [Charm Monster](Spells), and at level 9 **Summon Dragon**.
+At Sorcerer level 3, you always have [Alter Self](Spells), [Chromatic Orb](Spells), Command, and [Dragon's Breath](Spells) prepared, and they don't count against your number of prepared spells. At level 5, [Fear](Spells) and [Fly](Spells) are added the same way, at level 7 [Arcane Eye](Spells) and [Charm Monster](Spells), and at level 9 **Summon Dragon**.
 
 ### Level 6
 
