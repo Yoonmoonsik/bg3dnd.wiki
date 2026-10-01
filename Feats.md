@@ -416,8 +416,8 @@
 ### Sentinel
 
 - +1 to Strength or Dexterity.
-- Reaction: when an enemy within melee range attacks a creature other than you, make a melee weapon attack against that enemy with Advantage.
-- If you hit a creature with this attack, its Speed becomes 0 for the rest of the turn.
+- Guardian: Reaction to make an Opportunity Attack against an enemy within melee range that takes the Disengage action (or uses another action that lets it move without provoking Opportunity Attacks, such as Step of the Wind), or that attacks an ally with a melee attack. The ally can't have Sentinel itself.
+- Halt: when you hit a creature with an Opportunity Attack, its Speed becomes 0 for the rest of the turn.
 
 ### Shadow Touched
 
