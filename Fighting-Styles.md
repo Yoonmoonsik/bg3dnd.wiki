@@ -1,8 +1,13 @@
-Granted by the Fighting Initiate feat or a class feature that lets you choose a Fighting Style.
+Granted by the Fighting Initiate feat or a class feature that lets you choose a Fighting Style. Blessed Warrior is available only to Paladins and Druidic Warrior only to Rangers.
 
 ## Archery
 
 - +2 bonus to ranged weapon attacks.
+
+## Blessed Warrior
+
+- Paladin only.
+- Learn two cantrips of your choice from the Cleric spell list. Cantrips already learned through Magic Initiate, Pact of the Tome, or Druidic Warrior cannot be chosen again.
 
 ## Blind Fighting
 
@@ -11,6 +16,11 @@ Granted by the Fighting Initiate feat or a class feature that lets you choose a 
 ## Defense
 
 - +1 bonus to AC while wearing armor.
+
+## Druidic Warrior
+
+- Ranger only.
+- Learn two cantrips of your choice from the Druid spell list. Cantrips already learned through Magic Initiate, Pact of the Tome, or Blessed Warrior cannot be chosen again.
 
 ## Dueling
 

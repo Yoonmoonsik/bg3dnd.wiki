@@ -51,7 +51,7 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 ### Level 2
 
 **Fighting Style**
-Choose a Fighting Style from the Fighter list.
+Choose a Fighting Style from the Fighter list, or the Paladin-only Blessed Warrior: learn two Cleric cantrips of your choice.
 
 **Paladin's Smite**
 You always have the Divine Smite spell prepared. In addition, you can cast it without expending a spell slot, but you must finish a Long Rest before you can cast it in this way again.

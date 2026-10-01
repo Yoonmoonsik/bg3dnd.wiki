@@ -50,7 +50,7 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 You gain Expertise in one of your skill proficiencies, and you learn two languages of your choice.
 
 **Fighting Style**
-Choose a Fighting Style from the Fighter list (Archery, Defense, Dueling, Great Weapon Fighting, Protection, Two-Weapon Fighting, Blind Fighting, Unarmed Fighting, Interception, or Thrown Weapon Fighting).
+Choose a Fighting Style from the Fighter list (Archery, Defense, Dueling, Great Weapon Fighting, Protection, Two-Weapon Fighting, Blind Fighting, Unarmed Fighting, Interception, or Thrown Weapon Fighting), or the Ranger-only Druidic Warrior: learn two Druid cantrips of your choice.
 
 **Spellcasting**
 You have learned to cast spells using Wisdom as your spellcasting ability. You prepare a number of Ranger spells equal to half your Ranger level (rounded down) + your Wisdom modifier.
