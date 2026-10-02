@@ -23,7 +23,7 @@ Your pact grants you an expanding spell list. These spells are always prepared a
 
 | WARLOCK LEVEL | SPELLS ADDED |
 |---|---|
-| 3 | Arcane Vigor, Hex, Shield, Wrathful Smite |
+| 3 | Arcane Vigor, Hex, Magic Weapon, Shield, Wrathful Smite |
 | 5 | Bestow Curse, Conjure Barrage |
 | 7 | Freedom of Movement, Staggering Smite |
 | 9 | Steel Wind Strike |

@@ -19,7 +19,7 @@ The Clockwork Sorcery is a **support-oriented Sorcerer subclass**. Clockwork Spe
 When you reach certain Sorcerer levels, you always have the listed spells prepared.
 
 *Level 3:* Aid, Cure Wounds, Lesser Restoration, Protection from Evil and Good  
-*Level 5:* Dispel Magic, Protection from Energy  
+*Level 5:* Counterspell, Protection from Energy  
 *Level 7:* Freedom of Movement  
 *Level 9:* Greater Restoration
 
@@ -41,6 +41,6 @@ The Clockwork Sorcery is the **support and anti-chaos** Sorcerer subclass. Resto
 
 Bastion of Law at Level 6 is a variable-cost damage shield. Spending 3 Sorcery Points creates a 3d8 (average 13.5 HP) absorbing ward, comparable to a Shield spell's AC effect spread over multiple hits. Because the ward absorbs damage of any type (no damage type restriction), it's universally applicable to any ally.
 
-The Clockwork Spells list is fully protective: Aid (HP maximum increase), Lesser Restoration (condition removal), Dispel Magic, Freedom of Movement, Greater Restoration. Combined with the Sorcerer's full spellcasting list, the Clockwork Sorcery can fill a hybrid support-offensive role without sacrificing damage potential.
+The Clockwork Spells list is fully protective: Aid (HP maximum increase), Lesser Restoration (condition removal), Counterspell, Freedom of Movement, Greater Restoration. Combined with the Sorcerer's full spellcasting list, the Clockwork Sorcery can fill a hybrid support-offensive role without sacrificing damage potential.
 
 Restore Balance works offensively too: cancel an enemy's Advantage on their saving throw against your spell (e.g., a creature with Advantage on Wisdom saves about to roll against your Hold Person). This converts a likely-success into a normal-probability roll.

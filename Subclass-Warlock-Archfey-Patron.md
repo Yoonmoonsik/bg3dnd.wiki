@@ -23,7 +23,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 | 3 | Faerie Fire, Sleep, Calm Emotions, Misty Step, Phantasmal Force |
 | 5 | Blink, Plant Growth |
 | 7 | Dominate Beast, Greater Invisibility |
-| 9 | Dominate Person |
+| 9 | Dominate Person, Seeming |
 
 ### Steps of the Fey
 
