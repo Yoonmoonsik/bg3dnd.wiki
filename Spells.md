@@ -1,4 +1,4 @@
-﻿**73 new spells and 41 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**74 new spells and 41 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -254,7 +254,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 4
 
-*27 spells total, 27 with a scroll*
+*28 spells total, 28 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -283,6 +283,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_OtilukesResilientSphere.png) | Resilient Sphere | Abjuration | Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ResilientSphere.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_SpellfireStorm.png) | Spellfire Storm | Evocation | Sorcerer, Wizard | 6m-radius area; Constitution save; 4d10 Radiant on a failed save (half on success); spellcasting inside requires a Constitution save or the spell is wasted | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SpellfireStorm.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_Stoneskin.png) | Stoneskin | Transmutation | Druid, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_StoneSkin.png) |
+| ![icon](icons/action/4_Readme_48/Spell_ConjureUs.png) | Summon Aberration | Conjuration | Warlock, Wizard | Conjure an Aberrant Spirit ally in the form of an intellect devourer, a spectator, or a mind flayer; the mind flayer's Whispering Aura deals Psychic damage to adjacent enemies that fail a Wisdom save at the start of its turn | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SummonAberration.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_VitriolicSphere.png) | Vitriolic Sphere | Evocation | Sorcerer, Wizard | Dexterity save; 10d4 Acid in a 20-ft Sphere; damage on a failed save and again at end of next turn; half damage on success | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_VitriolicSphere.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_WallOfFire.png) | Wall of Fire | Evocation | Druid, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_WallOfFire.png) |
 

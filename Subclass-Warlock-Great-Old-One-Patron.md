@@ -22,7 +22,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 |---|---|
 | 3 | Dissonant Whispers, Hideous Laughter, Detect Thoughts, Phantasmal Force |
 | 5 | Fear, Hunger of Hadar |
-| 7 | Confusion, Death Ward |
+| 7 | Confusion, Summon Aberration |
 | 9 | Telekinesis |
 
 ### Psychic Spells
@@ -43,7 +43,7 @@ Some damage is deliberately left alone:
 
 - **Weapon damage keeps the weapon's own type.** With Booming Blade or Green-Flame Blade, the weapon swing stays Slashing or Piercing and only the spell's added damage becomes Psychic. True Strike is the exception — it already replaces the weapon's damage type with Radiant, so that converts too.
 - **Spells that already deal Psychic damage** are unaffected, since there is nothing to convert: Mind Sliver, Dissonant Whispers, Tide of Darkness, Mind Spike, Phantasmal Force, Shadow Blade, Dream, Synaptic Static.
-- **Summoning spells** keep their damage. Animate Dead, Summon Fey and Danse Macabre deal damage through the creature they summon, not through the spell.
+- **Summoning spells** keep their damage. Animate Dead, Summon Aberration, Summon Fey and Danse Macabre deal damage through the creature they summon, not through the spell.
 - **Telekinesis** keeps its Bludgeoning damage, which comes from the thrown object's weight rather than from the spell.
 
 **Subtle casting.** `GreatOldOne_3_PsychicSpells_Subtle` — a hidden passive that removes the Verbal component from your Enchantment and Illusion spells and lets you cast them without breaking Stealth.

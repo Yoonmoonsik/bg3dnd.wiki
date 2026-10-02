@@ -22,7 +22,7 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 |---|---|
 | 3 | Mind Sliver, Arms of Hadar, Dissonant Whispers, Calm Emotions, Detect Thoughts |
 | 5 | Hunger of Hadar |
-| 7 | Evard's Black Tentacles |
+| 7 | Evard's Black Tentacles, Summon Aberration |
 | 9 | Telekinesis |
 
 ### Level 6
