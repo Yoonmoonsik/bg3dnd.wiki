@@ -27,7 +27,7 @@ You can also cast Minor Illusion as a Bonus Action (in addition to its normal ca
 ### Level 6
 
 **Phantasmal Creatures**
-You always have the Summon Beast and Summon Fey spells prepared. You can cast the Illusion version of each spell without expending a spell slot. Once you cast either spell without a spell slot, you must finish a Long Rest before you can cast the spell in that way again.
+You always have the Summon Beast and Summon Fey spells prepared. You can cast the Illusion version of each spell without expending a spell slot. The Illusion version summons the creature as if you cast the spell with the highest-level spell slot your Wizard levels grant. Once you cast either spell without a spell slot, you must finish a Long Rest before you can cast the spell in that way again.
 
 ### Level 10
 
@@ -40,6 +40,6 @@ Once you use this feature, you can't use it again until you finish a Short or Lo
 
 The Illusionist is the **free summoning + automatic miss defense** Wizard subclass. Improved Illusions at Level 3 changes the action economy of illusion casting: Minor Illusion as a Bonus Action means you can combine it with any spell or action without losing efficiency. Silent illusion casting is valuable in BG3's stealth sections — no Verbal component means illusions in no-sound zones.
 
-Phantasmal Creatures at Level 6 gives two free summons per Long Rest — no spell slot. A Summon Fey or Summon Beast from an Illusionist is a free 4th-level equivalent action without touching your slot economy. These phantasmal creatures are slightly weaker than the real versions (they're illusions) but still function as valid combat entities with HP and attacks.
+Phantasmal Creatures at Level 6 gives two free summons per Long Rest — no spell slot. Each free summon scales with your Wizard level: it comes out as the 3rd-level version at Wizard level 6, the 4th-level version at levels 7 and 8, the 5th-level version at levels 9 and 10, and the 6th-level version from level 11. A phantasmal creature has the same stats as a creature summoned with a slot of that level, so the free cast keeps pace with your slot economy without touching it. Summon Beast lets you choose a giant eagle or a wolf.
 
 Illusory Self at Level 10 turns one incoming hit into an automatic miss for the cost of a Reaction. The free use comes back on a Short Rest, and once it is spent you can keep reacting by paying a level 2+ spell slot, so in a long fight the limit is your slot economy rather than a once-per-rest cap.
