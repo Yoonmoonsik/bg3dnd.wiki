@@ -1,4 +1,4 @@
-﻿**75 new spells and 42 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**76 new spells and 42 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -63,7 +63,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 1
 
-*66 spells total, 62 with a scroll*
+*67 spells total, 63 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -88,6 +88,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_DisguiseSelf.png) | Disguise Self | Illusion | Bard, Sorcerer, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DisguiseSelf.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_DissonantWhispers.png) | Dissonant Whispers | Enchantment | Bard | No longer applies Frightened; on a failed save the target instead flees as far from you as it can | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DissonantWhispers.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_DivineFavor.png) | Divine Favor | Transmutation | Paladin |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DivineFavor.png) |
+| ![icon](icons/action/4_Readme_48/Spell_EarthTremor.png) | Earth Tremor | Evocation | Bard, Druid, Sorcerer, Wizard | Dexterity save; each creature other than you within 10 ft takes 1d6 Bludgeoning damage and is knocked Prone on a failed save; the area becomes Difficult Terrain for 10 turns (upcast: +1d6 per slot level above 1st) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_EarthTremor.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_EnsnaringStrikeMelee.png) | Ensnaring Strike | Conjuration | Ranger |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_EnsnaringStrike.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_Entangled.png) | Entangle | Conjuration | Druid, Ranger |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Entangle.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Divination_ExpeditiousRetreat.png) | Expeditious Retreat | Transmutation | Sorcerer, Warlock, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ExpeditiousRetreat.png) |
