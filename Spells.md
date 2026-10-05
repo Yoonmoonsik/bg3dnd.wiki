@@ -1,4 +1,4 @@
-﻿**76 new spells and 43 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**76 new spells and 44 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -96,7 +96,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_FalseLife.png) | False Life | Necromancy | Sorcerer, Wizard, Artificer | Now grants 2d4 + 4 temporary hit points (up from 1d4 + 4), plus 5 additional temporary HP per spell slot level above 1st | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FalseLife.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_FeatherFall.png) | Feather Fall | Transmutation | Bard, Sorcerer, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FeatherFall.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_FindFamiliar.png) | Find Familiar | Conjuration | Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FindFamiliar.png) |
-| ![icon](icons/action/4_Readme_48/Spell_Conjuration_FogCloud.png) | Fog Cloud | Conjuration | Druid, Sorcerer, Wizard, Ranger |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FogCloud.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Conjuration_FogCloud.png) | Fog Cloud | Conjuration | Druid, Sorcerer, Wizard, Ranger | Fog radius is now 20 ft (up from 15 ft) and grows by 20 ft per slot level above 1; range is now 120 ft (up from 60 ft) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_FogCloud.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_Goodberry.png) | Goodberry | Transmutation | Druid, Ranger |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Goodberry.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_Grease.png) | Grease | Conjuration | Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Grease.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_GuidingBolt.png) | Guiding Bolt | Evocation | Cleric |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_GuidingBolt.png) |
