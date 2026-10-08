@@ -56,7 +56,11 @@ Recovering from the Down condition also restores your Action Points.
 
 ### Prone
 
-Falling Prone does not break Concentration. Attack rolls against a Prone creature have Disadvantage if the attacker is more than 10 feet away. Standing up from Prone costs half your movement speed.
+Falling Prone does not break Concentration. A Prone creature has Disadvantage on its own attack rolls. Attack rolls against it have Advantage if the attacker is within 10 feet of it, and Disadvantage otherwise.
+
+You can crawl while Prone instead of standing up. As in difficult terrain, every foot you crawl costs 2 feet of movement. Standing up is an action of its own that costs 15 feet (4.5m) of movement, or 5 feet (1.5m) with the Athlete feat or Leap to Your Feet. That cost is shown on its tooltip and is not doubled for being Prone.
+
+A Prone creature stays down on the ground. It crawls when it moves, and it attacks, casts spells and reacts to hits without getting up. It only rises when it stands up.
 
 ## Rest and Recovery
 
