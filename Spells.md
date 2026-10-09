@@ -1,4 +1,4 @@
-﻿**80 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**81 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -63,7 +63,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 1
 
-*71 spells total, 63 with a scroll*
+*72 spells total, 63 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -135,6 +135,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_Thunderwave.png) | Thunderwave | Evocation | Bard, Druid, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Thunderwave.png) |
 | ![icon](icons/action/4_Readme_48/Spell_TideOfDarkness.png) | Tide of Darkness | Conjuration | Sorcerer, Warlock, Wizard | Wisdom save; each creature in a 10-ft Cube of Darkness originating from you takes 2d8 Psychic damage and is Blinded until the start of your next turn on a failed save, half damage and no Blind on success; upcast: cube grows 5 ft per slot level above 1st | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_TideOfDarkness.png) |
 | ![icon](icons/action/4_Readme_48/Spell_UmbralTendril.png) | Umbral Tendril | Evocation | Sorcerer, Warlock, Wizard | Ranged spell attack; 2d8 Necrotic damage on a hit, then roll the damage dice again and gain that much Temporary HP; upcast: +1d8 per slot level above 1st (applies to both the damage and the Temporary HP roll) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_UmbralTendril.png) |
+| ![icon](icons/action/4_Readme_48/Spell_VibratingHumors.png) | Vibrating Humors | Evocation | Bard, Sorcerer, Wizard | Concentration; expend a spell slot and one of your Hit Point Dice (choose die size: d6/d8/d10/d12); a creature within 30 ft makes a Constitution save or takes Thunder damage equal to a roll of that die and has Disadvantage on Dexterity (Stealth) checks, repeating the save at the end of each of its turns to end the spell; upcast: expend 1 more Hit Point Die per slot level above 1st for more damage | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Wardaway.png) | Wardaway | Abjuration | Bard, Cleric, Wizard, Paladin | Constitution save; 2d4 Force damage (scales +2d4 per slot level above 1st); on a failed save, target's Speed is halved and it can take only an Action or Bonus Action (not both) until the start of your next turn | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Wardaway.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_WitchBolt.png) | Witch Bolt | Evocation | Sorcerer, Warlock, Wizard | Initial hit now deals 2d12 Lightning damage; linked lightning deals bonus damage each subsequent turn | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_WitchBolt.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_WrathfulSmite_Custom.png) | Wrathful Smite | Necromancy | Paladin | Bonus Action; imbue your next melee weapon attack with 1d6 Necrotic damage; target must succeed on a Wisdom save or be Frightened until the end of your next turn (upcast: +1d6 Necrotic per slot level above 1st) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_WrathfulSmite.png) |
