@@ -1,4 +1,4 @@
-﻿**78 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**79 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -63,7 +63,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 1
 
-*69 spells total, 63 with a scroll*
+*70 spells total, 63 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -77,6 +77,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_BloodRush.png) | Blood Rush | Transmutation | Druid, Ranger | Bonus Action; expend a spell slot and one of your Hit Point Dice (choose die size: d6/d8/d10/d12), roll that die twice, and regain HP equal to the total plus your spellcasting ability modifier; upcast: expend 1 more Hit Point Die per slot level above 1st | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_BloodbaneRune.png) | Bloodbane Rune | Transmutation | Cleric | Concentration; expend a spell slot and one of your Hit Point Dice (choose die size: d6/d8/d10/d12) to inscribe a blood rune on a weapon; once per turn, when you damage an Undead creature with it, deal extra Radiant damage equal to a roll of the expended die; upcast: expend 1 more Hit Point Die per slot level above 1st, and the duration lasts up to 10 minutes with a 2nd-level slot or 1 hour with a 3rd-level or higher slot | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_BodyWarpingOfGorgoroth.png) | Body Warping of Gorgoroth | Transmutation | Sorcerer, Warlock, Wizard | Concentration; choose a Humanoid of your size that you can see; physically transform into an exact duplicate of that creature for the duration, defeating physical examination | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_BodyWarpingOfGorgoroth.png) |
+| ![icon](icons/action/4_Readme_48/Spell_BoilBlood.png) | Boil Blood | Transmutation | Cleric, Druid, Ranger, Sorcerer, Warlock | Touch a willing creature; expend a spell slot and one of your Hit Point Dice (choose die size: d6/d8/d10/d12); the target takes Fire damage equal to a roll of that die and its Poisoned condition ends | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_BurningHands.png) | Burning Hands | Evocation | Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_BurningHands.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Catapult.png) | Catapult | Transmutation | Sorcerer, Wizard, Artificer | Hurl a nearby unattended 1-5 lb object up to 60 ft at a target; Dexterity save; 3d8 Bludgeoning damage to both the target and the object on a failed save (upcast: +1d8 per slot level above 1st) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Catapult.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_CharmPerson.png) | Charm Person | Enchantment | Bard, Druid, Sorcerer, Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CharmPerson.png) |
