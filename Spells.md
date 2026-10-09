@@ -1,4 +1,4 @@
-﻿**79 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**80 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -63,7 +63,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 1
 
-*70 spells total, 63 with a scroll*
+*71 spells total, 63 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -86,6 +86,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_ColorSpray.png) | Color Spray | Illusion | Bard, Sorcerer, Wizard | Constitution save in a 15 ft cone; Blinded until end of next turn on a failed save | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ColorSpray.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_CommandHalt.png) | Command | Enchantment | Bard, Cleric, Paladin | Can now target Undead, per the 5.5e rules; the ally restriction is also lifted | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Command.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_CompelledDuel.png) | Compelled Duel | Enchantment | Paladin |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CompelledDuel.png) |
+| ![icon](icons/action/4_Readme_48/Spell_Consumption.png) | Consumption | Evocation | Druid, Sorcerer, Wizard | Bonus Action; Concentration; expend a spell slot and one of your Hit Point Dice (choose die size: d6/d8/d10/d12); a creature within 60 ft takes Necrotic damage equal to a roll of that die, then repeats a Constitution save at the end of each of its turns, taking the same damage on a failure and ending the spell on a success; upcast: +1 target per slot level above 1st | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_CreateWater.png) | Create Destroy Water | Transmutation | Cleric, Druid |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CreateDestroyWater.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_CureWounds.png) | Cure Wounds | Abjuration | Bard, Cleric, Druid, Paladin, Ranger, Artificer | Now restores 2d8 + spellcasting modifier HP (up from 1d8) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CureWounds.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_DisguiseSelf.png) | Disguise Self | Illusion | Bard, Sorcerer, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DisguiseSelf.png) |
