@@ -1,4 +1,4 @@
-﻿**83 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**84 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -63,7 +63,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 1
 
-*74 spells total, 63 with a scroll*
+*75 spells total, 63 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -88,6 +88,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_CompelledDuel.png) | Compelled Duel | Enchantment | Paladin |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CompelledDuel.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Consumption.png) | Consumption | Evocation | Druid, Sorcerer, Wizard | Bonus Action; Concentration; expend a spell slot and one of your Hit Point Dice (choose die size: d6/d8/d10/d12); a creature within 60 ft takes Necrotic damage equal to a roll of that die, then repeats a Constitution save at the end of each of its turns, taking the same damage on a failure and ending the spell on a success; upcast: +1 target per slot level above 1st | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_CreateWater.png) | Create Destroy Water | Transmutation | Cleric, Druid |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CreateDestroyWater.png) |
+| ![icon](icons/action/4_Readme_48/Spell_CrimsonLash.png) | Crimson Lash | Conjuration | Warlock, Wizard | Bonus Action; expend a spell slot and one of your Hit Point Dice (choose die size: d6/d8/d10/d12) to conjure a blood lash for 10 turns: a Simple Light, Finesse, Reach weapon that uses your spellcasting ability and deals Necrotic damage with that die; upcast: attack twice with it at slot level 3-4, three times at 5+ | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_CureWounds.png) | Cure Wounds | Abjuration | Bard, Cleric, Druid, Paladin, Ranger, Artificer | Now restores 2d8 + spellcasting modifier HP (up from 1d8) | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CureWounds.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_DisguiseSelf.png) | Disguise Self | Illusion | Bard, Sorcerer, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DisguiseSelf.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_DissonantWhispers.png) | Dissonant Whispers | Enchantment | Bard | No longer applies Frightened; on a failed save the target instead flees as far from you as it can | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_DissonantWhispers.png) |
