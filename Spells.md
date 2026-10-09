@@ -1,4 +1,4 @@
-﻿**82 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**83 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -63,7 +63,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 1
 
-*73 spells total, 63 with a scroll*
+*74 spells total, 63 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -126,6 +126,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Shield.png) | Shield | Abjuration | Sorcerer |  | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Shield.png) | Shield | Abjuration | Wizard |  | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_ShieldOfFaith.png) | Shield of Faith | Abjuration | Cleric, Paladin |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ShieldOfFaith.png) |
+| ![icon](icons/action/4_Readme_48/Spell_ShroudBlood.png) | Shroud Blood | Illusion | Bard, Druid, Ranger, Wizard | Concentration; expend a spell slot and one of your Hit Point Dice (choose die size: d6/d8/d10/d12); you or a willing creature within 30 ft becomes Invisible for turns equal to the die's average (3/4/5/6), ending early if it attacks, deals damage, or casts a spell; upcast: +1 target per slot level above 1st | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_Sleep.png) | Sleep | Enchantment | Bard, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Sleep.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Somnolence.png) | Somnolence | Enchantment | Bard, Warlock | Expend a spell slot and Hit Point Dice (choose die size: d6/d8/d10/d12) to put a creature within 30 ft to magical sleep for 10 turns if its current HP is at most the average of the roll (the expended dice plus 2d12); it repeats a Wisdom save at the end of each of its turns and wakes on damage; upcast: +1d12 and 2 more Hit Point Dice per slot level above 1st | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Divination_SpeakWithAnimals.png) | Speak With Animals | Divination | Bard, Druid, Warlock, Ranger |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SpeakWithAnimals.png) |
