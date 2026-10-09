@@ -1,5 +1,7 @@
 ## [Home](Home)
 
+## [Announcements and FAQ](https://github.com/Yoonmoonsik/bg3dnd/discussions/1499)
+
 ## Reference
 - [Backgrounds](Backgrounds)
 - [Feats](Feats)
