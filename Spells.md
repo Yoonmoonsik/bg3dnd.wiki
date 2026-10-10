@@ -1,4 +1,4 @@
-﻿**85 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**86 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -145,7 +145,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 2
 
-*59 spells total, 57 with a scroll*
+*60 spells total, 57 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -198,6 +198,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_ScorchingRay.png) | Scorching Ray | Evocation | Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ScorchingRay.png) |
 | ![icon](icons/action/4_Readme_48/Spell_SearingOrb.png) | Searing Orb | Evocation | Cleric, Paladin | Ranged spell attack; 3d4 Radiant damage; the target and creatures within 10 ft of it that fail a Constitution save are Blinded until the end of their next turn | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SearingOrb.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Divination_SeeInvisibility.png) | See Invisibility | Divination | Bard, Sorcerer, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SeeInvisibility.png) |
+| ![icon](icons/action/4_Readme_48/Spell_SenseLifeblood.png) | Sense Lifeblood | Divination | Druid, Sorcerer, Ranger | Bonus Action; Concentration; expend a spell slot and 2 Hit Point Dice (choose die size: d6/d8/d10/d12); once per turn, when you hit a Bloodied creature with an attack roll, deal extra Necrotic damage equal to a roll of those 2 dice; Undead, Constructs, and Elementals are immune; upcast: Concentration lasts up to 1 hour (level 3-4) or 8 hours (level 5+) | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_ShadowBlade.png) | Shadow Blade | Illusion | Sorcerer, Warlock, Wizard | Create a psychic weapon from shadow | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ShadowBlade.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_Shatter.png) | Shatter | Evocation | Bard, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Shatter.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_Silence.png) | Silence | Illusion | Bard, Cleric, Ranger |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Silence.png) |
