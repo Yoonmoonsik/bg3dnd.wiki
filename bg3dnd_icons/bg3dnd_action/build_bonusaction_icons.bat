@@ -18,7 +18,7 @@ rem          AssetsLowRes/Tooltips/Icons           192x192
 rem          AssetsLowRes/ControllerUIIcons/skills_png  72x72
 rem     3) register the atlas entries in GUI/metadata.lsf
 rem     4) archive the source PNG into done/
-rem     5) print the newAtlas.lsx snippet for the manual atlas step
+rem     5) print the bg3dnd_hotbarIcons.lsx snippet for the manual atlas step
 rem
 rem  Usage: drop <IconName>.png in this folder and run this file.
 rem         The file name becomes the icon name and must match the
@@ -56,7 +56,7 @@ set "MOD_ROOT="
 if defined BG3DND_ROOT if exist "%BG3DND_ROOT%\" set "MOD_ROOT=%BG3DND_ROOT%"
 if not defined MOD_ROOT for %%P in ("%~dp0..\..\..\bg3dnd") do set "MOD_ROOT=%%~fP"
 set "MOD_GUI=%MOD_ROOT%\Mods\DnD2024_897914ef-5c96-053c-44af-0be823f895fe\GUI"
-set "ATLAS_LSX=%MOD_ROOT%\Public\DnD2024_897914ef-5c96-053c-44af-0be823f895fe\GUI\newAtlas.lsx"
+set "ATLAS_LSX=%MOD_ROOT%\Public\DnD2024_897914ef-5c96-053c-44af-0be823f895fe\GUI\bg3dnd_hotbarIcons.lsx"
 set "STATS_DIR=%MOD_ROOT%\Public\DnD2024_897914ef-5c96-053c-44af-0be823f895fe\Stats\Generated\Data"
 
 rem Full / low resolution sizes. LowRes = half, rounded up to a multiple of 4.
@@ -431,11 +431,11 @@ try {
     # The atlas is a 4096x4096 sheet of 64x64 tiles, 64 per row, addressed by a
     # half-texel-inset UV rectangle. Slots are filled in order, so the next free
     # index is simply the current entry count. This only prints - the texture
-    # and newAtlas.lsx are still updated by hand.
+    # and bg3dnd_hotbarIcons.lsx are still updated by hand.
     if ($mode -eq 'atlas') {
         $lsxPath = $env:BAI_ATLAS_LSX
         if (-not (Test-Path $lsxPath)) {
-            Write-Output "  [warn] newAtlas.lsx not found, skipping the atlas hint: $lsxPath"
+            Write-Output "  [warn] bg3dnd_hotbarIcons.lsx not found, skipping the atlas hint: $lsxPath"
             exit 0
         }
         $nodes = Get-AtlasKeys $lsxPath
@@ -453,12 +453,12 @@ try {
 
         $todo = @($names | Where-Object { -not $keys.ContainsKey($_) })
         if ($todo.Count -eq 0) {
-            Write-Output "  all icons are already in newAtlas.lsx, nothing to do."
+            Write-Output "  all icons are already in bg3dnd_hotbarIcons.lsx, nothing to do."
             exit 0
         }
 
-        Write-Output "  newAtlas.lsx has $($nodes.Count) entries. Add the tiles by hand:"
-        Write-Output "    texture : Public/.../Assets/Textures/Icons/newAtlas.dds  (4096x4096, 64x64 grid)"
+        Write-Output "  bg3dnd_hotbarIcons.lsx has $($nodes.Count) entries. Add the tiles by hand:"
+        Write-Output "    texture : Public/.../Assets/Textures/Icons/bg3dnd_hotbarIcons.dds  (4096x4096, 64x64 grid)"
         Write-Output "    tiles   : $env:BAI_ATLAS_DIR"
         Write-Output ""
         $slot = 0
@@ -527,7 +527,7 @@ try {
         if (Test-Path $env:BAI_ATLAS_LSX) {
             $keys = @(Get-AtlasKeys $env:BAI_ATLAS_LSX |
                       ForEach-Object { $_.SelectSingleNode("attribute[@id='MapKey']").GetAttribute('value') })
-            Report "deployed but not in newAtlas.lsx" ($modBig | Where-Object { $keys -notcontains $_ })
+            Report "deployed but not in bg3dnd_hotbarIcons.lsx" ($modBig | Where-Object { $keys -notcontains $_ })
         }
 
         # icon names should be referenced by a data "Icon" value somewhere
