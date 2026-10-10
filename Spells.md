@@ -1,4 +1,4 @@
-﻿**84 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**85 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -145,7 +145,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 2
 
-*58 spells total, 57 with a scroll*
+*59 spells total, 57 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -157,6 +157,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_ArcaneVigor.png) | Arcane Vigor | Abjuration | Sorcerer, Wizard, Artificer | Bonus Action; expend a spell slot and roll 1 or 2 of your unexpended Hit Point Dice (choose die size: d6/d8/d10/d12), regaining HP equal to the roll plus your spellcasting ability modifier; those Hit Dice are expended; upcast: the number of Hit Dice you can roll increases by 1 per spell slot level above 2nd | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Transmutation_Barkskin.png) | Barkskin | Transmutation | Druid, Ranger | Now costs a Bonus Action instead of an Action | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Barkskin.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_Blindness.png) | Blindness | Transmutation | Bard, Cleric, Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Blindness.png) |
+| ![icon](icons/action/4_Readme_48/Spell_BloodWisp.png) | Blood Wisp | Evocation | Bard, Sorcerer, Wizard | Expend a spell slot and Hit Point Dice equal to the slot level (choose die size: d6/d8/d10/d12); until your next Long Rest, a blood wisp with 2 + that many charges circles you; once per turn, when a spell damages an enemy, it deals extra Necrotic damage equal to a roll of that die and spends a charge (toggleable); upcast: expend 1 more Hit Point Die and gain 1 more charge per slot level above 2nd | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Illusion_Blur.png) | Blur | Illusion | Sorcerer, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Blur.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_BrandingSmite_Melee.png) | Branding Smite | Evocation | Paladin |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_BrandingSmite.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_CalmEmotions.png) | Calm Emotions | Enchantment | Bard, Cleric |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_CalmEmotions.png) |
