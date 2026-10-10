@@ -1,4 +1,4 @@
-﻿**88 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**89 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -145,7 +145,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 2
 
-*62 spells total, 57 with a scroll*
+*63 spells total, 57 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -195,6 +195,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_ProtectionFromPoison.png) | Protection from Poison | Abjuration | Cleric, Druid, Paladin, Ranger, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ProtectionFromPoison.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Necromancy_RayOfInfeeblement.png) | Ray of Enfeeblement | Necromancy | Warlock, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_RayOfEnfeeblement.png) |
 | ![icon](icons/action/4_Readme_48/Spell_RimesBindingIce.png) | Rime's Binding Ice | Evocation | Sorcerer, Wizard | 30-ft Cone; Constitution save; 3d8 Cold damage and Speed reduced to 0 for 1 turn on a failed save, half damage and no ice on success; freezes surfaces and douses flames; upcast: +1d8 Cold per slot level above 2nd | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_RimesBindingIce.png) |
+| ![icon](icons/action/4_Readme_48/Spell_SanguineShield.png) | Sanguine Shield | Abjuration | Sorcerer, Wizard | Concentration; expend a spell slot and 2 Hit Point Dice (choose die size: d6/d8/d10/d12); gain Temporary Hit Points equal to a roll of those dice plus the average of one die; while they last, +2 bonus to AC and Dexterity saving throws; upcast: expend 1 more Hit Point Die per slot level | ❌ |
 | ![icon](icons/action/4_Readme_48/Spell_Evocation_ScorchingRay.png) | Scorching Ray | Evocation | Sorcerer, Wizard |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_ScorchingRay.png) |
 | ![icon](icons/action/4_Readme_48/Spell_SearingOrb.png) | Searing Orb | Evocation | Cleric, Paladin | Ranged spell attack; 3d4 Radiant damage; the target and creatures within 10 ft of it that fail a Constitution save are Blinded until the end of their next turn | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SearingOrb.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Divination_SeeInvisibility.png) | See Invisibility | Divination | Bard, Sorcerer, Wizard, Artificer |  | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_SeeInvisibility.png) |
