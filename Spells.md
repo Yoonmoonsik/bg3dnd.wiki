@@ -1,4 +1,4 @@
-﻿**90 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**91 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -215,7 +215,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 3
 
-*47 spells total, 45 with a scroll*
+*48 spells total, 45 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -236,6 +236,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_Daylight.png) | Daylight | Evocation | Cleric, Druid, Sorcerer, Paladin, Ranger |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Daylight.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_ElementalExhalation.png) | Elemental Exhalation | Evocation | Druid, Sorcerer | 30-ft Cone; choose the damage type: Air (Thunder, pushes creatures 10 ft away on a failed save), Coldfire (Cold, Frightened until the start of your next turn), Earth (Bludgeoning, Speed reduced to 0 until the end of its next turn), Fire (Fire, burns for extra damage at the end of its next turn), or Water (Acid, Prone); Dexterity save, 5d6 damage on a failed save (half on success, no secondary effect); upcast: +1d6 per slot level above 3rd | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ElementalExhalation.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_ElementalWeapon.png) | Elemental Weapon | Transmutation | Druid, Paladin, Ranger, Artificer |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ElementalWeapon.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_ExtractIron.png) | Extract Iron | Transmutation | Bard, Cleric, Druid, Wizard | Expend three Hit Point Dice (choose die size: d6/d8/d10/d12) to extract iron from your blood and create three nonmagical daggers; one more die and dagger per slot level above 3 | ❌ |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Illusion_Fear.png) | Fear | Illusion | Bard, Sorcerer, Warlock, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Fear.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Necromancy_FeignDeath.png) | Feign Death | Necromancy | Bard, Cleric, Druid, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FeignDeath.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_Fireball.png) | Fireball | Evocation | Sorcerer, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Fireball.png) |
