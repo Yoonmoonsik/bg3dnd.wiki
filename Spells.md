@@ -1,4 +1,4 @@
-﻿**89 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**90 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -215,7 +215,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 3
 
-*46 spells total, 45 with a scroll*
+*47 spells total, 45 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -225,6 +225,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_AuraOfVitality.png) | Aura of Vitality | Abjuration | Cleric, Druid, Paladin | Concentration; grants a Bonus Action each turn to cast Restore Vitality and heal yourself or nearby allies | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_AuraOfVitality.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_BeaconOfHope.png) | Beacon of Hope | Abjuration | Cleric |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_BeaconOfHope.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Necromancy_BestowCurse.png) | Bestow Curse | Necromancy | Bard, Cleric, Wizard | Touch; choose: Disadvantage on checks/saves/attacks, deal bonus damage, or rob target of its actions | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_BestowCurse.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_BloodBond.png) | Blood Bond | Enchantment | Druid | Touch; expend three Hit Point Dice (choose die size: d6/d8/d10/d12), roll them, and the target gains Temporary Hit Points equal to the total until a Long Rest, plus a +1 bonus to AC and saving throws for 100 turns; upcast: at 5th level or higher, the bonus lasts until a Long Rest | ❌ |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_BlindingSmite.png) | Blinding Smite | Evocation | Paladin |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_BlindingSmite.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_Blink.png) | Blink | Transmutation | Sorcerer, Wizard, Artificer |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Blink.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_CacophonicShield.png) | Cacophonic Shield | Evocation | Bard, Sorcerer, Wizard | Concentration; 10-ft Emanation around you for the duration; enemies entering it or ending their turn there make a Constitution save or take 3d6 Thunder damage (half on success), once per creature per turn; you gain Resistance to Thunder damage and ranged attacks against you are made with Disadvantage | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_CacophonicShield.png) |
