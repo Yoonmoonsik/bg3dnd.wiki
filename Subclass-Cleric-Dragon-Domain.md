@@ -1,4 +1,4 @@
-![DragonDomain](icons/class/300/done/DragonDomain.png)
+![DragonDomain](bg3dnd_icons/bg3dnd_class/300/done/DragonDomain.png)
 
 ## What Is the Dragon Domain?
 

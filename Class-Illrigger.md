@@ -1,4 +1,4 @@
-![Illrigger](icons/class/300/done/Illrigger.png)
+![Illrigger](bg3dnd_icons/bg3dnd_class/300/done/Illrigger.png)
 
 ## Subclasses
 
@@ -15,7 +15,7 @@ Your Subclass is chosen at **Level 3** and defines your Illrigger's approach to 
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Strength or Charisma |
-| **Hit Point Die** | ![D10](icons/action/4_Readme_48/HitPointDice10.png) D10 per Illrigger level |
+| **Hit Point Die** | ![D10](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice10.png) D10 per Illrigger level |
 | **Saving Throw Proficiencies** | Constitution and Charisma |
 | **Skill Proficiencies** | *Choose 2:* Arcana, Athletics, Deception, Insight, Intimidation, Investigation, Persuasion, Religion, or Stealth |
 | **Weapon Proficiencies** | Simple and Martial weapons |

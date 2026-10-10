@@ -1,4 +1,4 @@
-![GraveDomain](icons/class/300/done/GraveDomain.png)
+![GraveDomain](bg3dnd_icons/bg3dnd_class/300/done/GraveDomain.png)
 
 ## What Is the Grave Domain?
 

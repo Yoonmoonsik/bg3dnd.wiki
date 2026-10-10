@@ -1,4 +1,4 @@
-![TwilightDomain](icons/class/300/done/TwilightDomain.png)
+![TwilightDomain](bg3dnd_icons/bg3dnd_class/300/done/TwilightDomain.png)
 
 ## What Is the Twilight Domain?
 

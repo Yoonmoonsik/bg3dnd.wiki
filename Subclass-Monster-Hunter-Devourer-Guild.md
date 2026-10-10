@@ -1,4 +1,4 @@
-![DevourerGuild](icons/class/300/done/DevourerGuild.png)
+![DevourerGuild](bg3dnd_icons/bg3dnd_class/300/done/DevourerGuild.png)
 
 ## What Is the Devourer Guild?
 

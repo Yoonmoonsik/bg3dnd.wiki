@@ -1,4 +1,4 @@
-![Watchers](icons/class/300/done/Watchers.png)
+![Watchers](bg3dnd_icons/bg3dnd_class/300/done/Watchers.png)
 
 ## What Is the Oath of the Watchers?
 

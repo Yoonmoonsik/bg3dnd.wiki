@@ -1,4 +1,4 @@
-![Shadowmaster](icons/class/300/done/Shadowmaster.png)
+![Shadowmaster](bg3dnd_icons/bg3dnd_class/300/done/Shadowmaster.png)
 
 ## What Is the Shadowmaster?
 

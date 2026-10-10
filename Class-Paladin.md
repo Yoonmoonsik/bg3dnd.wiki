@@ -17,7 +17,7 @@ Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Strength or Dexterity, and Charisma |
-| **Hit Point Die** | ![D10](icons/action/4_Readme_48/HitPointDice10.png) D10 per Paladin level |
+| **Hit Point Die** | ![D10](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice10.png) D10 per Paladin level |
 | **Saving Throw Proficiencies** | Wisdom and Charisma |
 | **Skill Proficiencies** | *Choose 2:* Athletics, Insight, Intimidation, Medicine, Persuasion, or Religion |
 | **Weapon Proficiencies** | Simple and Martial weapons |

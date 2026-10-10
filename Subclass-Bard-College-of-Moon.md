@@ -1,4 +1,4 @@
-![MoonCollege](icons/class/300/done/MoonCollege.png)
+![MoonCollege](bg3dnd_icons/bg3dnd_class/300/done/MoonCollege.png)
 
 ## What Is the College of Moon?
 

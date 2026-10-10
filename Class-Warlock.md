@@ -14,7 +14,7 @@ Your Subclass is chosen at **Level 3** and defines everything about your Warlock
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Charisma |
-| **Hit Point Die** | ![D8](icons/action/4_Readme_48/HitPointDice08.png) D8 per Warlock level |
+| **Hit Point Die** | ![D8](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice08.png) D8 per Warlock level |
 | **Saving Throw Proficiencies** | Wisdom and Charisma |
 | **Skill Proficiencies** | *Choose 2:* Arcana, Deception, History, Intimidation, Investigation, Nature, or Religion |
 | **Weapon Proficiencies** | Simple weapons |

@@ -1,4 +1,4 @@
-![Spellfire](icons/class/300/done/Spellfire.png)
+![Spellfire](bg3dnd_icons/bg3dnd_class/300/done/Spellfire.png)
 
 ## What Is the Spellfire Sorcery?
 

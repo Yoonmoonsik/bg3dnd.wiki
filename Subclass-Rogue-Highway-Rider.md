@@ -1,4 +1,4 @@
-![HighwayRider](icons/class/300/done/HighwayRider.png)
+![HighwayRider](bg3dnd_icons/bg3dnd_class/300/done/HighwayRider.png)
 
 ## What Is the Highway Rider?
 

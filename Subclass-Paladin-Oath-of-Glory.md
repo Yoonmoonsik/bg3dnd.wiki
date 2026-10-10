@@ -1,4 +1,4 @@
-![Glory](icons/class/300/done/Glory.png)
+![Glory](bg3dnd_icons/bg3dnd_class/300/done/Glory.png)
 
 ## What Is the Oath of Glory?
 

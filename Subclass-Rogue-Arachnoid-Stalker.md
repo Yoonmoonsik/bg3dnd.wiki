@@ -1,4 +1,4 @@
-![ArachnoidStalker](icons/class/300/done/ArachnoidStalker.png)
+![ArachnoidStalker](bg3dnd_icons/bg3dnd_class/300/done/ArachnoidStalker.png)
 
 ## What Is the Arachnoid Stalker?
 

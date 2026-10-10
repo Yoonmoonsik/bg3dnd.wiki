@@ -1,4 +1,4 @@
-![Mystic Arts](icons/class/300/done/MysticArts.png)
+![Mystic Arts](bg3dnd_icons/bg3dnd_class/300/done/MysticArts.png)
 
 ## What Is the Warrior of the Mystic Arts?
 

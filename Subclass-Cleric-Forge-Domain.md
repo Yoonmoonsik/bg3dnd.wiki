@@ -1,4 +1,4 @@
-![ForgeDomain](icons/class/300/done/ForgeDomain.png)
+![ForgeDomain](bg3dnd_icons/bg3dnd_class/300/done/ForgeDomain.png)
 
 ## What Is the Forge Domain?
 

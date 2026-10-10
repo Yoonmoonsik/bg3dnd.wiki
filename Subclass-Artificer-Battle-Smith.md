@@ -1,4 +1,4 @@
-![BattleSmith](icons/class/300/done/BattleSmith.png)
+![BattleSmith](bg3dnd_icons/bg3dnd_class/300/done/BattleSmith.png)
 
 ## What Is the Battle Smith?
 

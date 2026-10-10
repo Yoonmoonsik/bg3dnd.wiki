@@ -1,4 +1,4 @@
-![RuneKnight](icons/class/300/done/RuneKnight.png)
+![RuneKnight](bg3dnd_icons/bg3dnd_class/300/done/RuneKnight.png)
 
 ## What Is the Rune Knight?
 

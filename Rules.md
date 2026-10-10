@@ -66,7 +66,7 @@ A Prone creature stays down on the ground. It crawls when it moves, and it attac
 
 ### Hit Point Dice
 
-![D6](icons/action/4_Readme_48/HitPointDice06.png) ![D8](icons/action/4_Readme_48/HitPointDice08.png) ![D10](icons/action/4_Readme_48/HitPointDice10.png) ![D12](icons/action/4_Readme_48/HitPointDice12.png)
+![D6](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice06.png) ![D8](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice08.png) ![D10](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice10.png) ![D12](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice12.png)
 
 A Short Rest no longer restores half of your maximum Hit Points. Instead, you can spend Hit Point Dice outside of combat to recover Hit Points. You gain Hit Point Dice equal to your character level — with a die size determined by your class.
 

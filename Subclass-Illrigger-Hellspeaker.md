@@ -1,4 +1,4 @@
-![Hellspeaker](icons/class/300/done/Hellspeaker.png)
+![Hellspeaker](bg3dnd_icons/bg3dnd_class/300/done/Hellspeaker.png)
 
 ## What Is the Hellspeaker?
 

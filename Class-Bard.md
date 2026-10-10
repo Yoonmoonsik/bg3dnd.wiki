@@ -16,7 +16,7 @@ Your Subclass is chosen at **Level 3** and defines how your Bardic Inspiration w
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Charisma |
-| **Hit Point Die** | ![D8](icons/action/4_Readme_48/HitPointDice08.png) D8 per Bard level |
+| **Hit Point Die** | ![D8](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice08.png) D8 per Bard level |
 | **Saving Throw Proficiencies** | Dexterity and Charisma |
 | **Skill Proficiencies** | *Choose 3:* Any skill |
 | **Weapon Proficiencies** | Simple weapons |

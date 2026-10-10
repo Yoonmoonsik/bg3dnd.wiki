@@ -1,4 +1,4 @@
-![SpiritsCollege](icons/class/300/done/SpiritsCollege.png)
+![SpiritsCollege](bg3dnd_icons/bg3dnd_class/300/done/SpiritsCollege.png)
 
 ## What Is the College of Spirits?
 

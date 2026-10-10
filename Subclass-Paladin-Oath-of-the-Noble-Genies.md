@@ -1,4 +1,4 @@
-![NobleGenie](icons/class/300/done/NobleGenie.png)
+![NobleGenie](bg3dnd_icons/bg3dnd_class/300/done/NobleGenie.png)
 
 ## What Is the Oath of the Noble Genies?
 

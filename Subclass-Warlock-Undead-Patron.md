@@ -1,4 +1,4 @@
-![UndeadPatron](icons/class/300/done/UndeadPatron.png)
+![UndeadPatron](bg3dnd_icons/bg3dnd_class/300/done/UndeadPatron.png)
 
 ## What Is the Undead Patron?
 

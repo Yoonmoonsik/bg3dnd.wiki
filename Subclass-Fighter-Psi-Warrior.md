@@ -1,4 +1,4 @@
-![PsiWarrior](icons/class/300/done/PsiWarrior.png)
+![PsiWarrior](bg3dnd_icons/bg3dnd_class/300/done/PsiWarrior.png)
 
 ## What Is the Psi Warrior?
 

@@ -1,4 +1,4 @@
-![Mercy](icons/class/300/done/Mercy.png)
+![Mercy](bg3dnd_icons/bg3dnd_class/300/done/Mercy.png)
 
 ## What Is the Way of Mercy?
 

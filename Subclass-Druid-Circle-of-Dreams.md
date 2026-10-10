@@ -1,4 +1,4 @@
-![CircleOfDreams](icons/class/300/done/CircleOfDreams.png)
+![CircleOfDreams](bg3dnd_icons/bg3dnd_class/300/done/CircleOfDreams.png)
 
 ## What Is the Circle of Dreams?
 

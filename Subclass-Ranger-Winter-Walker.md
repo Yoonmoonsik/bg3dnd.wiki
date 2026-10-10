@@ -1,4 +1,4 @@
-![WinterWalker](icons/class/300/done/WinterWalker.png)
+![WinterWalker](bg3dnd_icons/bg3dnd_class/300/done/WinterWalker.png)
 
 ## What Is the Winter Walker?
 

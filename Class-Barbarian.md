@@ -16,7 +16,7 @@ Your Subclass is chosen at **Level 3** and defines what your Rage draws from.
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Strength |
-| **Hit Point Die** | ![D12](icons/action/4_Readme_48/HitPointDice12.png) D12 per Barbarian level |
+| **Hit Point Die** | ![D12](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice12.png) D12 per Barbarian level |
 | **Saving Throw Proficiencies** | Strength and Constitution |
 | **Skill Proficiencies** | *Choose 2:* Animal Handling, Athletics, Intimidation, Nature, Perception, or Survival |
 | **Weapon Proficiencies** | Simple and Martial weapons |

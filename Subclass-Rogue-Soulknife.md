@@ -1,4 +1,4 @@
-![Soulknife](icons/class/300/done/Soulknife.png)
+![Soulknife](bg3dnd_icons/bg3dnd_class/300/done/Soulknife.png)
 
 ## What Is the Soulknife?
 

@@ -1,4 +1,4 @@
-![SanguineKnight](icons/class/300/done/SanguineKnight.png)
+![SanguineKnight](bg3dnd_icons/bg3dnd_class/300/done/SanguineKnight.png)
 
 ## What Is the Sanguine Knight?
 

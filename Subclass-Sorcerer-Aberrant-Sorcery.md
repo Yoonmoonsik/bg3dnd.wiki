@@ -1,4 +1,4 @@
-![Aberrant](icons/class/300/done/Aberrant.png)
+![Aberrant](bg3dnd_icons/bg3dnd_class/300/done/Aberrant.png)
 
 ## What Is the Aberrant Sorcery?
 

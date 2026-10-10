@@ -1,4 +1,4 @@
-![FrostSorcery](icons/class/300/done/FrostSorcery.png)
+![FrostSorcery](bg3dnd_icons/bg3dnd_class/300/done/FrostSorcery.png)
 
 ## What Is the Frost Sorcery?
 

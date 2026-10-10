@@ -1,4 +1,4 @@
-![CircleOfDragons](icons/class/300/done/CircleOfDragons.png)
+![CircleOfDragons](bg3dnd_icons/bg3dnd_class/300/done/CircleOfDragons.png)
 
 ## What Is the Circle of Dragons?
 

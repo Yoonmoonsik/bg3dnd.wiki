@@ -16,7 +16,7 @@ Your Subclass is chosen at **Level 3** and defines what natural force you draw p
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Wisdom |
-| **Hit Point Die** | ![D8](icons/action/4_Readme_48/HitPointDice08.png) D8 per Druid level |
+| **Hit Point Die** | ![D8](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice08.png) D8 per Druid level |
 | **Saving Throw Proficiencies** | Intelligence and Wisdom |
 | **Skill Proficiencies** | *Choose 2:* Arcana, Animal Handling, Insight, Medicine, Nature, Perception, Religion, or Survival |
 | **Weapon Proficiencies** | Simple weapons |

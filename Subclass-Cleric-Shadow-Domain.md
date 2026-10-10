@@ -1,4 +1,4 @@
-![ShadowDomain](icons/class/300/done/ShadowDomain.png)
+![ShadowDomain](bg3dnd_icons/bg3dnd_class/300/done/ShadowDomain.png)
 
 ## What Is the Shadow Domain?
 

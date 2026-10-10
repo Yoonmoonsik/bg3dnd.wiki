@@ -1,4 +1,4 @@
-![MonsterHunter](icons/class/300/done/MonsterHunter.png)
+![MonsterHunter](bg3dnd_icons/bg3dnd_class/300/done/MonsterHunter.png)
 
 ## Subclasses
 
@@ -13,7 +13,7 @@ Your Subclass is chosen at **Level 3** and defines your Monster Hunter's profess
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Intelligence |
-| **Hit Point Die** | ![D10](icons/action/4_Readme_48/HitPointDice10.png) D10 per Monster Hunter level |
+| **Hit Point Die** | ![D10](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice10.png) D10 per Monster Hunter level |
 | **Saving Throw Proficiencies** | Dexterity and Intelligence |
 | **Skill Proficiencies** | *Choose 3:* Athletics, History, Investigation, Medicine, Nature, Perception, Religion, or Survival |
 | **Weapon Proficiencies** | Simple and Martial weapons |

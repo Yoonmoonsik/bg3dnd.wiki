@@ -1,4 +1,4 @@
-![Artillerist](icons/class/300/done/Artillerist.png)
+![Artillerist](bg3dnd_icons/bg3dnd_class/300/done/Artillerist.png)
 
 ## What Is the Artillerist?
 

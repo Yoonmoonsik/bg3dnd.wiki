@@ -16,7 +16,7 @@ Your Subclass is chosen at **Level 3** and defines your Monk's combat identity â
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Dexterity and Wisdom |
-| **Hit Point Die** | ![D8](icons/action/4_Readme_48/HitPointDice08.png) D8 per Monk level |
+| **Hit Point Die** | ![D8](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice08.png) D8 per Monk level |
 | **Saving Throw Proficiencies** | Strength and Dexterity |
 | **Skill Proficiencies** | *Choose 2:* Acrobatics, Athletics, History, Insight, Religion, or Stealth |
 | **Weapon Proficiencies** | Simple weapons, Shortswords, and Scimitars |

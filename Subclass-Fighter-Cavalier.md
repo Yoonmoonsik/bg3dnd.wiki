@@ -1,4 +1,4 @@
-![Cavalier](icons/class/300/done/Cavalier.png)
+![Cavalier](bg3dnd_icons/bg3dnd_class/300/done/Cavalier.png)
 
 ## What Is the Cavalier?
 

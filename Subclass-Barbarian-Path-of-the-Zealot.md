@@ -1,4 +1,4 @@
-![ZealotPath](icons/class/300/done/ZealotPath.png)
+![ZealotPath](bg3dnd_icons/bg3dnd_class/300/done/ZealotPath.png)
 
 ## What Is the Path of the Zealot?
 

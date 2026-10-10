@@ -1,4 +1,4 @@
-![CircleOfTheSea](icons/class/300/done/CircleOfTheSea.png)
+![CircleOfTheSea](bg3dnd_icons/bg3dnd_class/300/done/CircleOfTheSea.png)
 
 ## What Is the Circle of the Sea?
 

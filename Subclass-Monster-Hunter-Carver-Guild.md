@@ -1,4 +1,4 @@
-![CarverGuild](icons/class/300/done/CarverGuild.png)
+![CarverGuild](bg3dnd_icons/bg3dnd_class/300/done/CarverGuild.png)
 
 ## What Is the Carver Guild?
 

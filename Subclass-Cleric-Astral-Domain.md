@@ -1,4 +1,4 @@
-![AstralDomain](icons/class/300/done/AstralDomain.png)
+![AstralDomain](bg3dnd_icons/bg3dnd_class/300/done/AstralDomain.png)
 
 ## What Is the Astral Domain?
 

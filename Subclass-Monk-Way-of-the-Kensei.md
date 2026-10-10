@@ -1,4 +1,4 @@
-![Kensei](icons/class/300/done/Kensei.png)
+![Kensei](bg3dnd_icons/bg3dnd_class/300/done/Kensei.png)
 
 ## What Is the Way of the Kensei?
 

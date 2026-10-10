@@ -19,7 +19,7 @@ Every Tradition except Bladesinger also grants **Savant**: two free spells of it
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Intelligence |
-| **Hit Point Die** | ![D6](icons/action/4_Readme_48/HitPointDice06.png) D6 per Wizard level |
+| **Hit Point Die** | ![D6](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice06.png) D6 per Wizard level |
 | **Saving Throw Proficiencies** | Intelligence and Wisdom |
 | **Skill Proficiencies** | *Choose 2:* Arcana, History, Insight, Investigation, Medicine, or Religion |
 | **Weapon Proficiencies** | Simple weapons |

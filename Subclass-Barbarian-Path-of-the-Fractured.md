@@ -1,4 +1,4 @@
-![Fractured](icons/class/300/done/Fractured.png)
+![Fractured](bg3dnd_icons/bg3dnd_class/300/done/Fractured.png)
 
 ## What Is the Path of the Fractured?
 

@@ -1,4 +1,4 @@
-![WorldTreePath](icons/class/300/done/WorldTreePath.png)
+![WorldTreePath](bg3dnd_icons/bg3dnd_class/300/done/WorldTreePath.png)
 
 ## What Is the Path of the World Tree?
 

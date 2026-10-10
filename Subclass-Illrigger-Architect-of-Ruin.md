@@ -1,4 +1,4 @@
-![ArchitectOfRuin](icons/class/300/done/ArchitectOfRuin.png)
+![ArchitectOfRuin](bg3dnd_icons/bg3dnd_class/300/done/ArchitectOfRuin.png)
 
 ## What Is the Architect of Ruin?
 

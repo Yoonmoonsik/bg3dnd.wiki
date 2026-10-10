@@ -1,4 +1,4 @@
-![BladeOfRadiance](icons/class/300/done/BladeOfRadiance.png)
+![BladeOfRadiance](bg3dnd_icons/bg3dnd_class/300/done/BladeOfRadiance.png)
 
 ## What Is the Blade of Radiance?
 

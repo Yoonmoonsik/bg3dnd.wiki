@@ -1,4 +1,4 @@
-![ShadowGnawer](icons/class/300/done/ShadowGnawer.png)
+![ShadowGnawer](bg3dnd_icons/bg3dnd_class/300/done/ShadowGnawer.png)
 
 ## What Is the Shadow Gnawer?
 

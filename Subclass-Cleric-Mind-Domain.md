@@ -1,4 +1,4 @@
-![MindDomain](icons/class/300/done/MindDomain.png)
+![MindDomain](bg3dnd_icons/bg3dnd_class/300/done/MindDomain.png)
 
 ## What Is the Mind Domain?
 

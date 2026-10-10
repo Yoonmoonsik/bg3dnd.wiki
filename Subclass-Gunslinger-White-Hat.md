@@ -1,4 +1,4 @@
-![WhiteHat](icons/class/300/done/WhiteHat.png)
+![WhiteHat](bg3dnd_icons/bg3dnd_class/300/done/WhiteHat.png)
 
 ## What Is the White Hat?
 

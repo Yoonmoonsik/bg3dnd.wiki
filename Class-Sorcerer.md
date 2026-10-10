@@ -18,7 +18,7 @@ Your Subclass is chosen at **Level 3** and defines the magical heritage that sha
 | TRAIT | DETAIL |
 |---|---|
 | **Primary Ability** | Charisma |
-| **Hit Point Die** | ![D6](icons/action/4_Readme_48/HitPointDice06.png) D6 per Sorcerer level |
+| **Hit Point Die** | ![D6](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice06.png) D6 per Sorcerer level |
 | **Saving Throw Proficiencies** | Constitution and Charisma |
 | **Skill Proficiencies** | *Choose 2:* Arcana, Deception, Insight, Intimidation, Persuasion, or Religion |
 | **Weapon Proficiencies** | Simple weapons |

@@ -1,4 +1,4 @@
-![Clockwork](icons/class/300/done/Clockwork.png)
+![Clockwork](bg3dnd_icons/bg3dnd_class/300/done/Clockwork.png)
 
 ## What Is the Clockwork Sorcery?
 

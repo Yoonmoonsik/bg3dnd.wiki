@@ -1,4 +1,4 @@
-![Viking](icons/class/300/done/Viking.png)
+![Viking](bg3dnd_icons/bg3dnd_class/300/done/Viking.png)
 
 ## What Is the Viking?
 

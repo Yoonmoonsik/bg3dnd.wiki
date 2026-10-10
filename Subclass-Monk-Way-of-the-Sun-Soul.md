@@ -1,4 +1,4 @@
-![Sun Soul](icons/class/300/done/SunSoul.png)
+![Sun Soul](bg3dnd_icons/bg3dnd_class/300/done/SunSoul.png)
 
 ## What Is the Way of the Sun Soul?
 

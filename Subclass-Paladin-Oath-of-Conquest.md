@@ -1,4 +1,4 @@
-![Conquest](icons/class/300/done/Conquest.png)
+![Conquest](bg3dnd_icons/bg3dnd_class/300/done/Conquest.png)
 
 ## What Is the Oath of Conquest?
 
