@@ -1,4 +1,4 @@
-﻿**91 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**92 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -215,7 +215,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 3
 
-*48 spells total, 45 with a scroll*
+*49 spells total, 45 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -254,6 +254,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Illusion_PhantomSteed.png) | Phantom Steed | Illusion | Wizard | Ritual; summons a mount that can Dash, Disengage, or Dodge each turn; when taking 4+ damage while mounted, the rider makes a DC 8 Dexterity save or falls off, is Prone for 1 turn, and the spell ends; only you can see it | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_PhantomSteed.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_PlantGrowth.png) | Plant Growth | Transmutation | Bard, Druid, Ranger |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_PlantGrowth.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_ProtectionFromEnergy.png) | Protection from Energy | Abjuration | Cleric, Druid, Sorcerer, Wizard, Ranger, Artificer |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ProtectionFromEnergy.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Reanimate.png) | Reanimate | Evocation | Druid | Touch; expend three Hit Point Dice (choose die size: d6/d8/d10/d12) to return a dead creature to life with 1 HP plus Temporary Hit Points equal to the roll; it loses 1 of them at the end of each turn, and while any remain it gains +2 to ability checks, attack rolls, and saving throws | ❌ |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_RemoveCurse.png) | Remove Curse | Abjuration | Cleric, Warlock, Wizard, Paladin |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_RemoveCurse.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Necromancy_Revivify.png) | Revivify | Necromancy | Cleric, Druid, Paladin, Ranger, Artificer |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Revivify.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_SleetStorm.png) | Sleet Storm | Conjuration | Druid, Sorcerer, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SleetStorm.png) |
