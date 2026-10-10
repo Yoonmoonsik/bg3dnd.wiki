@@ -1,4 +1,4 @@
-﻿**86 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**87 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -145,7 +145,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 2
 
-*60 spells total, 57 with a scroll*
+*61 spells total, 57 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -209,6 +209,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](icons/action/4_Readme_48/Spell_Enchantment_MindWhip.png) | Tasha's Mind Whip | Enchantment | Sorcerer, Wizard | Intelligence save; Psychic damage; failed save: target loses its reaction and must choose Action or Bonus Action (not both) on its next turn | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_MindWhip.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Abjuration_WardingBond.png) | Warding Bond | Abjuration | Cleric, Paladin | Link to an ally to share damage and grant resistances | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_WardingBond.png) |
 | ![icon](icons/action/4_Readme_48/Spell_Conjuration_Web.png) | Web | Conjuration | Sorcerer, Wizard | Now forces a Dexterity saving throw when cast; a creature that fails is immediately Enwebbed instead of only when it enters the webs | ![icon](icons/item/scrolls/48/Item_LOOT_SCROLL_Web.png) |
+| ![icon](icons/action/4_Readme_48/Spell_WiltingSmite.png) | Wilting Smite | Transmutation | Paladin | Bonus Action after a melee weapon hit; expend a spell slot and 2 Hit Point Dice (choose die size: d6/d8/d10/d12); the target takes extra Necrotic damage equal to a roll of those 2 dice and has Vulnerability to Necrotic damage until the start of your next turn | ❌ |
 
 ## Level 3
 
