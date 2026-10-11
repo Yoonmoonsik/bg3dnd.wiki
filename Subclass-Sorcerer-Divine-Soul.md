@@ -40,20 +40,20 @@ It prompts you on both saving throws and attack rolls, and only offers itself wh
 ### Level 6
 
 **Empowered Healing**
-When a spell restores Hit Points to a creature, that creature regains **2 + the spell slot's level** extra Hit Points.
+When a spell you cast **with a spell slot** restores Hit Points to a creature, that creature regains **2 + the spell slot's level** extra Hit Points.
 
 ```
-Conditions: HealDoneGreaterThan(0) and (IsSpell() or IsCantrip())
-            and not SpellId('Target_AuraOfVitality_Activate')
+Conditions: HealDoneGreaterThan(0) and (HasUseCosts('SpellSlot',true)
+            or HasUseCosts('WarlockSpellSlot',true) or HasUseCosts('ShadowSpellSlot',true))
 ```
 
-As with the Life Domain's Disciple of Life, this covers healing cantrips as well as slotted spells. The Bonus Action heals from **Aura of Vitality** are not spell casts, so they do not trigger it.
+It works the same as the Life Domain's Disciple of Life. Cantrips, spells cast without a slot, and the Bonus Action heals from **Aura of Vitality** do not trigger it.
 
 ## Playstyle Notes
 
 The Divine Soul is the **support-caster** Sorcerer. Every other Sorcerer subclass narrows the class toward a damage or control identity; this one widens the spell list instead, and Cleric picks reach places the Sorcerer list simply does not go — Revivify, Greater Restoration, Death Ward, Freedom of Movement, Aura of Vitality.
 
-The healing side compounds. Empowered Healing pays out per healing instance, so multi-target and repeated-tick healing benefits most: Mass Healing Word hits three or more allies for +5 each at a Level 3 slot.
+The healing side compounds. Empowered Healing pays out per creature healed, so multi-target healing benefits most: Mass Healing Word hits three or more allies for +5 each at a Level 3 slot.
 
 Metamagic is what separates this from just playing a Cleric. Twinned Healing Word doubles a Bonus Action heal; Quickened turns Mass Cure Wounds into a Bonus Action; Careful on Spirit Guardians is not needed, but Extended doubles its duration for the whole fight. Distant Cure Wounds heals from across the battlefield.
 

@@ -31,7 +31,7 @@ Like every other Domain, all of its Domain spells (including Bless and Cure Woun
 
 ### Disciple of Life
 
-A passive gained at Level 3. When a spell you cast restores Hit Points to a creature, that creature regains an extra **2 + the spell slot's level** Hit Points, so a higher slot returns more. It also applies to healing cantrips. The Bonus Action heals from **Aura of Vitality** are not spell casts, so they do not trigger it.
+A passive gained at Level 3. When a spell you cast **with a spell slot** restores Hit Points to a creature, that creature regains an extra **2 + the spell slot's level** Hit Points, so a higher slot returns more. Cantrips, spells cast without a slot, and the Bonus Action heals from **Aura of Vitality** do not trigger it.
 
 ### Preserve Life — Channel Divinity
 
@@ -64,7 +64,7 @@ The Life Domain is a **dedicated healer** that makes every healing action return
 
 1. **Bless** from Level 3 — a strong party buff, always prepared
 2. **Preserve Life** — when multiple allies are Bloodied, distribute the healing pool across targets
-3. **Disciple of Life** — every healing spell returns bonus HP automatically
+3. **Disciple of Life** — every healing spell cast with a slot returns bonus HP automatically
 4. **Blessed Healer** — healing others also heals you
 5. **Revivify** at Level 5 — always prepared
 6. **Greater Restoration + Mass Cure Wounds** at Level 9 — your entire Domain spell list frees up prepared slots for damage and control
