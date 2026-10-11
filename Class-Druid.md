@@ -8,15 +8,6 @@
 
 Your Subclass is chosen at **Level 3** and defines what natural force you draw power from.
 
-- [Circle of Dragons](Subclass-Druid-Circle-of-Dragons) — Draconic Lore, Dragon Shape, Improved Dragon Shape, Draconic Magic
-- [Circle of Dreams](Subclass-Druid-Circle-of-Dreams) — Balm of the Summer Court, Hearth of Moonlight and Shadow, Hidden Paths
-- [Circle of the Land](Subclass-Druid-Circle-of-the-Land) — Circle of the Land Spells, Land's Aid, Natural Recovery, Nature's Ward
-- [Circle of the Moon](Subclass-Druid-Circle-of-the-Moon) — Circle Forms, Improved Circle Forms, Moonlight Step
-- [Circle of the Sea](Subclass-Druid-Circle-of-the-Sea) — Circle of the Sea Spells, Wrath of the Sea, Aquatic Affinity, Stormborn
-- [Circle of the Spores](Subclass-Druid-Circle-of-the-Spores) — Symbiotic Entity, Fungal Infestation, Spreading Spores
-- [Circle of the Stars](Subclass-Druid-Circle-of-the-Stars) — Starry Form, Cosmic Omen, Twinkling Constellations
-- [Circle of the Unbroken](Subclass-Druid-Circle-of-the-Unbroken) — Improved Shillelagh, Wild Recovery, Shillelagh Mastery, War Druid
-
 ## Core Druid Traits
 
 | TRAIT | DETAIL |

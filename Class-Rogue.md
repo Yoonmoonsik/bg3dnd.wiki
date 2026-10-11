@@ -10,16 +10,6 @@
 
 Your Subclass is chosen at **Level 3** and defines your specialty.
 
-- [Arachnoid Stalker](Subclass-Rogue-Arachnoid-Stalker) — Webbing, Venomous Strike, Paralytic Venom
-- [Arcane Trickster](Subclass-Rogue-Arcane-Trickster) — Mage Hand Legerdemain, Magical Ambush
-- [Assassin](Subclass-Rogue-Assassin) — Assassinate, Assassin's Tools, Roving Aim
-- [Blade of Radiance](Subclass-Rogue-Blade-of-Radiance) — Sanctified Champion, Divine Blessings, Chains of Judgement
-- [Highway Rider](Subclass-Rogue-Highway-Rider) — Hair Trigger, Trusty Mount, Ride Them Down, Horse Lord
-- [Scion of the Three](Subclass-Rogue-Scion-of-the-Three) — Bloodthirst, Dread Allegiance, Strike Fear
-- [Soulknife](Subclass-Rogue-Soulknife) — Psionic Power, Psychic Blades, Soul Blades
-- [Swashbuckler](Subclass-Rogue-Swashbuckler) — Fancy Footwork, Rakish Audacity, Panache
-- [Thief](Subclass-Rogue-Thief) — Fast Hands, Second-Story Work, Supreme Sneak
-
 ## Core Rogue Traits
 
 | TRAIT | DETAIL |

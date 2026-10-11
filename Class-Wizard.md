@@ -12,17 +12,6 @@ Your Tradition is chosen at **Level 3** and defines your school of magical speci
 
 Every Tradition except Bladesinger also grants **Savant**: two free spells of its own school at Level 3, and one more each time a new tier of spell slots opens at Levels 5, 7, 9, and 11.
 
-- [Abjurer](Subclass-Wizard-Abjurer) — Arcane Ward, Projected Ward, Spell Resistance
-- [Bladesinger](Subclass-Wizard-Bladesinger) — Bladesong, Training in War and Song, Extra Attack, Song of Defense
-- [Conjurer](Subclass-Wizard-Conjurer) — Benign Transposition, Distant Transposition, Durable Summons, Focused Conjuration
-- [Diviner](Subclass-Wizard-Diviner) — Portent, Expert Divination, The Third Eye
-- [Enchanter](Subclass-Wizard-Enchanter) — Enchanting Conversationalist, Hypnotic Presence, Split Enchantment, Instinctive Charm
-- [Evoker](Subclass-Wizard-Evoker) — Potent Cantrip, Sculpt Spells, Empowered Evocation
-- [Illusionist](Subclass-Wizard-Illusionist) — Improved Illusions, Phantasmal Creatures, Illusory Self
-- [Necromancer](Subclass-Wizard-Necromancer) — Necromancy Spellbook, Grave Power, Undead Thralls, Harvest Undead
-- [Sangromancer](Subclass-Wizard-Sangromancer) — Sangromancy Savant, Full-Blooded, Sanguine Vigor, Blood for Blood
-- [Transmuter](Subclass-Wizard-Transmuter) — Transmuter's Stone, Wondrous Alteration, Empowered Transmutation, Potent Stone, Shape-Shifter
-
 ## Core Wizard Traits
 
 | TRAIT | DETAIL |

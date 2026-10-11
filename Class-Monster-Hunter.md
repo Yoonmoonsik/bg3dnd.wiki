@@ -8,10 +8,6 @@
 
 Your Subclass is chosen at **Level 3** and defines your Monster Hunter's professional specialization.
 
-- [Carver Guild](Subclass-Monster-Hunter-Carver-Guild) — Heavy Armor, Close Quarters, Frightened immunity, Terrorize the Terrors
-- [Devourer Guild](Subclass-Monster-Hunter-Devourer-Guild) — Monster consumption, Transmuting Metabolism, Synchronized Response, Gnawing Hunger
-- [Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild) — Arcane knowledge, Spellcasting, Arcane Interference, Mage Hunter
-
 ## Core Monster Hunter Traits
 
 | TRAIT | DETAIL |

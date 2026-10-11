@@ -8,13 +8,6 @@
 
 Your Subclass is chosen at **Level 3** and defines everything about your Warlock's identity — your expanded spell list, your unique features, and the nature of your pact.
 
-- [Archfey Patron](Subclass-Warlock-Archfey-Patron) — Fey magic, Charm, Fear, Steps of the Fey
-- [Celestial Patron](Subclass-Warlock-Celestial-Patron) — Sacred flame, Healing light, Radiant power
-- [Fiend Patron](Subclass-Warlock-Fiend-Patron) — Dark One's Blessing, Hellish power, Fire and darkness
-- [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron) — Psychic Spells, Entropic Ward, Eldritch Hex
-- [Hexblade Patron](Subclass-Warlock-Hexblade-Patron) — Hexblade Manifest, Mark Effects, Armor of Hexes
-- [Undead Patron](Subclass-Warlock-Undead-Patron) — Form of Dread, Grave Touched, Necrotic Husk
-
 ## Core Warlock Traits
 
 | TRAIT | DETAIL |

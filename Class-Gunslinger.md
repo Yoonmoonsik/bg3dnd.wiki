@@ -8,10 +8,6 @@
 
 Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity beyond raw marksmanship.
 
-- [High Roller](Subclass-Gunslinger-High-Roller) — Poker Face, Liar's Dice, Risky Business, Risk Taker
-- [Spellslinger](Subclass-Gunslinger-Spellslinger) — Spellcasting, Bang You're Dead!, Spellshot, Counter-Mage
-- [White Hat](Subclass-Gunslinger-White-Hat) — Lay Down the Law, Steely-Eyed, Reach for the Skies, Long Arm of the Law
-
 ## Core Gunslinger Traits
 
 | TRAIT | DETAIL |

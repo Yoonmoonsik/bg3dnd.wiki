@@ -12,23 +12,6 @@
 
 Your Domain is chosen at **Level 3** and defines everything about your Cleric's identity — your expanded spell list, your Channel Divinity options, and your higher-level features.
 
-- [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain) — Destruction, Doom, Annihilation
-- [Astral Domain](Subclass-Cleric-Astral-Domain) — Planes, Void, Spatial Magic
-- [Death Domain](Subclass-Cleric-Death-Domain) — Necromancy, Undeath, Dark Power
-- [Dragon Domain](Subclass-Cleric-Dragon-Domain) — Draconic Power, Elemental Damage, Dread Presence
-- [Forge Domain](Subclass-Cleric-Forge-Domain) — Artisans, Magic Items, Fire
-- [Grave Domain](Subclass-Cleric-Grave-Domain) — Balance, Death's Edge, Protection
-- [Knowledge Domain](Subclass-Cleric-Knowledge-Domain) — Lore, Mind Magic, Insight
-- [Life Domain](Subclass-Cleric-Life-Domain) — Healing, Restoration, Preservation
-- [Light Domain](Subclass-Cleric-Light-Domain) — Radiance, Dawn, Sacred Fire
-- [Mind Domain](Subclass-Cleric-Mind-Domain) — Psionic Power, Mental Dominance, Psychic Force
-- [Nature Domain](Subclass-Cleric-Nature-Domain) — Wilderness, Beasts, Natural Order
-- [Shadow Domain](Subclass-Cleric-Shadow-Domain) — Darkness, Stealth, Shadow Control
-- [Tempest Domain](Subclass-Cleric-Tempest-Domain) — Storm, Thunder, Lightning
-- [Trickery Domain](Subclass-Cleric-Trickery-Domain) — Deception, Stealth, Illusion
-- [Twilight Domain](Subclass-Cleric-Twilight-Domain) — Darkvision, Sanctuary, Sustain
-- [War Domain](Subclass-Cleric-War-Domain) — Combat, Strength, Victory
-
 ## Core Cleric Traits
 
 | TRAIT | DETAIL |

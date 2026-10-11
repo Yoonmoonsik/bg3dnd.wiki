@@ -10,12 +10,6 @@
 
 Your Subclass is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.
 
-- [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin) — Spellblade, Hellish Versatility, Axiomatic Seals, Submit
-- [Hellspeaker](Subclass-Illrigger-Hellspeaker) — Charm Enemy, Honey-Sweet Blades, Incontrovertible
-- [Painkiller](Subclass-Illrigger-Painkiller) — Devastator, Grand Strategist, You Die on My Command!
-- [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight) — Exsanguinate, Embolden Allies, Bloodstroke
-- [Shadowmaster](Subclass-Illrigger-Shadowmaster) — Marked for Death, Strike from the Dark, Umbral Killer
-
 ## Core Illrigger Traits
 
 | TRAIT | DETAIL |
