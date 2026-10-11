@@ -1,5 +1,11 @@
 ## Subclasses
 
+| ![OpenHand](bg3dnd_icons/bg3dnd_class/140/done/OpenHand.png) | ![Mercy](bg3dnd_icons/bg3dnd_class/140/done/Mercy.png) | ![Shadow](bg3dnd_icons/bg3dnd_class/140/done/Shadow.png) | ![DrunkenMaster](bg3dnd_icons/bg3dnd_class/140/done/DrunkenMaster.png) |
+|:---:|:---:|:---:|:---:|
+| [Way of the Open Hand](Subclass-Monk-Way-of-the-Open-Hand) | [Warrior of Mercy](Subclass-Monk-Way-of-Mercy) | [Way of Shadow](Subclass-Monk-Way-of-Shadow) | [Way of the Drunken Master](Subclass-Monk-Way-of-the-Drunken-Master) |
+| ![FourElements](bg3dnd_icons/bg3dnd_class/140/done/FourElements.png) | ![Kensei](bg3dnd_icons/bg3dnd_class/140/done/Kensei.png) | ![SunSoul](bg3dnd_icons/bg3dnd_class/140/done/SunSoul.png) | ![MysticArts](bg3dnd_icons/bg3dnd_class/140/done/MysticArts.png) |
+| [Way of the Four Elements](Subclass-Monk-Way-of-the-Four-Elements) | [Way of the Kensei](Subclass-Monk-Way-of-the-Kensei) | [Way of the Sun Soul](Subclass-Monk-Way-of-the-Sun-Soul) | [Warrior of the Mystic Arts](Subclass-Monk-Warrior-of-the-Mystic-Arts) |
+
 Your Subclass is chosen at **Level 3** and defines your Monk's combat identity — how you use Ki, what additional features you gain, and what role you fill in a party.
 
 - [Way of the Open Hand](Subclass-Monk-Way-of-the-Open-Hand) — Control, Battlefield Dominance, Wholeness

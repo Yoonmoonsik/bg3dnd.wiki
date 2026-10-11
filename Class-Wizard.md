@@ -1,5 +1,13 @@
 ## Subclasses
 
+| ![AbjurationSchool](bg3dnd_icons/bg3dnd_class/140/done/AbjurationSchool.png) | ![BladesingingSchool](bg3dnd_icons/bg3dnd_class/140/done/BladesingingSchool.png) | ![ConjurationSchool](bg3dnd_icons/bg3dnd_class/140/done/ConjurationSchool.png) | ![DivinationSchool](bg3dnd_icons/bg3dnd_class/140/done/DivinationSchool.png) |
+|:---:|:---:|:---:|:---:|
+| [Abjurer](Subclass-Wizard-Abjurer) | [Bladesinger](Subclass-Wizard-Bladesinger) | [Conjurer](Subclass-Wizard-Conjurer) | [Diviner](Subclass-Wizard-Diviner) |
+| ![EnchantmentSchool](bg3dnd_icons/bg3dnd_class/140/done/EnchantmentSchool.png) | ![EvocationSchool](bg3dnd_icons/bg3dnd_class/140/done/EvocationSchool.png) | ![IllusionSchool](bg3dnd_icons/bg3dnd_class/140/done/IllusionSchool.png) | ![NecromancySchool](bg3dnd_icons/bg3dnd_class/140/done/NecromancySchool.png) |
+| [Enchanter](Subclass-Wizard-Enchanter) | [Evoker](Subclass-Wizard-Evoker) | [Illusionist](Subclass-Wizard-Illusionist) | [Necromancer](Subclass-Wizard-Necromancer) |
+| ![Sangromancer](bg3dnd_icons/bg3dnd_class/140/done/Sangromancer.png) | ![TransmutationSchool](bg3dnd_icons/bg3dnd_class/140/done/TransmutationSchool.png) |  |  |
+| [Sangromancer](Subclass-Wizard-Sangromancer) | [Transmuter](Subclass-Wizard-Transmuter) |  |  |
+
 Your Tradition is chosen at **Level 3** and defines your school of magical specialization.
 
 Every Tradition except Bladesinger also grants **Savant**: two free spells of its own school at Level 3, and one more each time a new tier of spell slots opens at Levels 5, 7, 9, and 11.

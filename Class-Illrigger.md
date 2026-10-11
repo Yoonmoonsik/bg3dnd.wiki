@@ -2,6 +2,12 @@
 
 ## Subclasses
 
+| ![ArchitectOfRuin](bg3dnd_icons/bg3dnd_class/140/done/ArchitectOfRuin.png) | ![Hellspeaker](bg3dnd_icons/bg3dnd_class/140/done/Hellspeaker.png) | ![Painkiller](bg3dnd_icons/bg3dnd_class/140/done/Painkiller.png) | ![SanguineKnight](bg3dnd_icons/bg3dnd_class/140/done/SanguineKnight.png) |
+|:---:|:---:|:---:|:---:|
+| [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin) | [Hellspeaker](Subclass-Illrigger-Hellspeaker) | [Painkiller](Subclass-Illrigger-Painkiller) | [Sanguine Knight](Subclass-Illrigger-Sanguine-Knight) |
+| ![Shadowmaster](bg3dnd_icons/bg3dnd_class/140/done/Shadowmaster.png) |  |  |  |
+| [Shadowmaster](Subclass-Illrigger-Shadowmaster) |  |  |  |
+
 Your Subclass is chosen at **Level 3** and defines your Illrigger's approach to infernal judgment.
 
 - [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin) — Spellblade, Hellish Versatility, Axiomatic Seals, Submit

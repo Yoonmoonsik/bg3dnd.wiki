@@ -1,5 +1,11 @@
 ## Subclasses
 
+| ![BerserkerPath](bg3dnd_icons/bg3dnd_class/140/done/BerserkerPath.png) | ![Fractured](bg3dnd_icons/bg3dnd_class/140/done/Fractured.png) | ![GiantPath](bg3dnd_icons/bg3dnd_class/140/done/GiantPath.png) | ![TotemWarriorPath](bg3dnd_icons/bg3dnd_class/140/done/TotemWarriorPath.png) |
+|:---:|:---:|:---:|:---:|
+| [Path of the Berserker](Subclass-Barbarian-Path-of-the-Berserker) | [Path of the Fractured](Subclass-Barbarian-Path-of-the-Fractured) | [Path of the Giant](Subclass-Barbarian-Path-of-the-Giant) | [Path of the Wild Heart](Subclass-Barbarian-Path-of-the-Wild-Heart) |
+| ![WorldTreePath](bg3dnd_icons/bg3dnd_class/140/done/WorldTreePath.png) | ![ZealotPath](bg3dnd_icons/bg3dnd_class/140/done/ZealotPath.png) | ![WildMagicPath](bg3dnd_icons/bg3dnd_class/140/done/WildMagicPath.png) | ![ShadowGnawer](bg3dnd_icons/bg3dnd_class/140/done/ShadowGnawer.png) |
+| [Path of the World Tree](Subclass-Barbarian-Path-of-the-World-Tree) | [Path of the Zealot](Subclass-Barbarian-Path-of-the-Zealot) | [Path of Wild Magic](Subclass-Barbarian-Path-of-Wild-Magic) | [Shadow Gnawer](Subclass-Barbarian-Shadow-Gnawer) |
+
 Your Subclass is chosen at **Level 3** and defines what your Rage draws from.
 
 - [Path of the Berserker](Subclass-Barbarian-Path-of-the-Berserker) — Frenzy, Mindless Rage, Retaliation

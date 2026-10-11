@@ -1,5 +1,11 @@
 ## Druid Circles
 
+| ![CircleOfDragons](bg3dnd_icons/bg3dnd_class/140/done/CircleOfDragons.png) | ![CircleOfDreams](bg3dnd_icons/bg3dnd_class/140/done/CircleOfDreams.png) | ![CircleOfTheLand](bg3dnd_icons/bg3dnd_class/140/done/CircleOfTheLand.png) | ![CircleOfTheMoon](bg3dnd_icons/bg3dnd_class/140/done/CircleOfTheMoon.png) |
+|:---:|:---:|:---:|:---:|
+| [Circle of Dragons](Subclass-Druid-Circle-of-Dragons) | [Circle of Dreams](Subclass-Druid-Circle-of-Dreams) | [Circle of the Land](Subclass-Druid-Circle-of-the-Land) | [Circle of the Moon](Subclass-Druid-Circle-of-the-Moon) |
+| ![CircleOfTheSea](bg3dnd_icons/bg3dnd_class/140/done/CircleOfTheSea.png) | ![CircleOfTheSpores](bg3dnd_icons/bg3dnd_class/140/done/CircleOfTheSpores.png) | ![CircleOfStars](bg3dnd_icons/bg3dnd_class/140/done/CircleOfStars.png) | ![CircleOfTheUnbroken](bg3dnd_icons/bg3dnd_class/140/done/CircleOfTheUnbroken.png) |
+| [Circle of the Sea](Subclass-Druid-Circle-of-the-Sea) | [Circle of the Spores](Subclass-Druid-Circle-of-the-Spores) | [Circle of the Stars](Subclass-Druid-Circle-of-the-Stars) | [Circle of the Unbroken](Subclass-Druid-Circle-of-the-Unbroken) |
+
 Your Subclass is chosen at **Level 3** and defines what natural force you draw power from.
 
 - [Circle of Dragons](Subclass-Druid-Circle-of-Dragons) — Draconic Lore, Dragon Shape, Improved Dragon Shape, Draconic Magic

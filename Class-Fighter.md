@@ -1,5 +1,13 @@
 ## Subclasses
 
+| ![ArcaneArcher](bg3dnd_icons/bg3dnd_class/140/done/ArcaneArcher.png) | ![Banneret](bg3dnd_icons/bg3dnd_class/140/done/Banneret.png) | ![BattleMaster](bg3dnd_icons/bg3dnd_class/140/done/BattleMaster.png) | ![Cavalier](bg3dnd_icons/bg3dnd_class/140/done/Cavalier.png) |
+|:---:|:---:|:---:|:---:|
+| [Arcane Archer](Subclass-Fighter-Arcane-Archer) | [Banneret](Subclass-Fighter-Banneret) | [Battle Master](Subclass-Fighter-Battle-Master) | [Cavalier](Subclass-Fighter-Cavalier) |
+| ![Champion](bg3dnd_icons/bg3dnd_class/140/done/Champion.png) | ![EldritchKnight](bg3dnd_icons/bg3dnd_class/140/done/EldritchKnight.png) | ![PsiWarrior](bg3dnd_icons/bg3dnd_class/140/done/PsiWarrior.png) | ![RuneKnight](bg3dnd_icons/bg3dnd_class/140/done/RuneKnight.png) |
+| [Champion](Subclass-Fighter-Champion) | [Eldritch Knight](Subclass-Fighter-Eldritch-Knight) | [Psi Warrior](Subclass-Fighter-Psi-Warrior) | [Rune Knight](Subclass-Fighter-Rune-Knight) |
+| ![Viking](bg3dnd_icons/bg3dnd_class/140/done/Viking.png) |  |  |  |
+| [Viking](Subclass-Fighter-Viking) |  |  |  |
+
 Your Subclass is chosen at **Level 3** and defines what approach to combat you've mastered.
 
 - [Arcane Archer](Subclass-Fighter-Arcane-Archer) — Arcane Shot, Magic Arrow, Ever-Ready Shot

@@ -1,5 +1,13 @@
 ## Subclasses
 
+| ![ArachnoidStalker](bg3dnd_icons/bg3dnd_class/140/done/ArachnoidStalker.png) | ![ArcaneTrickster](bg3dnd_icons/bg3dnd_class/140/done/ArcaneTrickster.png) | ![Assassin](bg3dnd_icons/bg3dnd_class/140/done/Assassin.png) | ![BladeOfRadiance](bg3dnd_icons/bg3dnd_class/140/done/BladeOfRadiance.png) |
+|:---:|:---:|:---:|:---:|
+| [Arachnoid Stalker](Subclass-Rogue-Arachnoid-Stalker) | [Arcane Trickster](Subclass-Rogue-Arcane-Trickster) | [Assassin](Subclass-Rogue-Assassin) | [Blade of Radiance](Subclass-Rogue-Blade-of-Radiance) |
+| ![HighwayRider](bg3dnd_icons/bg3dnd_class/140/done/HighwayRider.png) | ![DeadThree](bg3dnd_icons/bg3dnd_class/140/done/DeadThree.png) | ![Soulknife](bg3dnd_icons/bg3dnd_class/140/done/Soulknife.png) | ![Swashbuckler](bg3dnd_icons/bg3dnd_class/140/done/Swashbuckler.png) |
+| [Highway Rider](Subclass-Rogue-Highway-Rider) | [Scion of the Three](Subclass-Rogue-Scion-of-the-Three) | [Soulknife](Subclass-Rogue-Soulknife) | [Swashbuckler](Subclass-Rogue-Swashbuckler) |
+| ![Thief](bg3dnd_icons/bg3dnd_class/140/done/Thief.png) |  |  |  |
+| [Thief](Subclass-Rogue-Thief) |  |  |  |
+
 Your Subclass is chosen at **Level 3** and defines your specialty.
 
 - [Arachnoid Stalker](Subclass-Rogue-Arachnoid-Stalker) — Webbing, Venomous Strike, Paralytic Venom

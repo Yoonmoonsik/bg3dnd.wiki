@@ -2,6 +2,10 @@
 
 ## Subclasses
 
+| ![CarverGuild](bg3dnd_icons/bg3dnd_class/140/done/CarverGuild.png) | ![DevourerGuild](bg3dnd_icons/bg3dnd_class/140/done/DevourerGuild.png) | ![OccultistGuild](bg3dnd_icons/bg3dnd_class/140/done/OccultistGuild.png) |  |
+|:---:|:---:|:---:|:---:|
+| [Carver Guild](Subclass-Monster-Hunter-Carver-Guild) | [Devourer Guild](Subclass-Monster-Hunter-Devourer-Guild) | [Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild) |  |
+
 Your Subclass is chosen at **Level 3** and defines your Monster Hunter's professional specialization.
 
 - [Carver Guild](Subclass-Monster-Hunter-Carver-Guild) — Heavy Armor, Close Quarters, Frightened immunity, Terrorize the Terrors

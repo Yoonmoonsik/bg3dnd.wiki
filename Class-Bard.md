@@ -1,5 +1,11 @@
 ## Subclasses
 
+| ![ChoreographyCollege](bg3dnd_icons/bg3dnd_class/140/done/ChoreographyCollege.png) | ![DanceCollege](bg3dnd_icons/bg3dnd_class/140/done/DanceCollege.png) | ![GlamourCollege](bg3dnd_icons/bg3dnd_class/140/done/GlamourCollege.png) | ![LoreCollege](bg3dnd_icons/bg3dnd_class/140/done/LoreCollege.png) |
+|:---:|:---:|:---:|:---:|
+| [College of Choreography](Subclass-Bard-College-of-Choreography) | [College of Dance](Subclass-Bard-College-of-Dance) | [College of Glamour](Subclass-Bard-College-of-Glamour) | [College of Lore](Subclass-Bard-College-of-Lore) |
+| ![MoonCollege](bg3dnd_icons/bg3dnd_class/140/done/MoonCollege.png) | ![SpiritsCollege](bg3dnd_icons/bg3dnd_class/140/done/SpiritsCollege.png) | ![SwordsCollege](bg3dnd_icons/bg3dnd_class/140/done/SwordsCollege.png) | ![ValorCollege](bg3dnd_icons/bg3dnd_class/140/done/ValorCollege.png) |
+| [College of the Moon](Subclass-Bard-College-of-Moon) | [College of Spirits](Subclass-Bard-College-of-Spirits) | [College of Swords](Subclass-Bard-College-of-Swords) | [College of Valour](Subclass-Bard-College-of-Valor) |
+
 Your Subclass is chosen at **Level 3** and defines how your Bardic Inspiration works and what secondary role you fill.
 
 - [College of Choreography](Subclass-Bard-College-of-Choreography) — Fast Movement, Inspirational Dance, Entrancing Movement

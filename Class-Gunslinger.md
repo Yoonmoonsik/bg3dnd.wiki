@@ -2,6 +2,10 @@
 
 ## Subclasses
 
+| ![HighRoller](bg3dnd_icons/bg3dnd_class/140/done/HighRoller.png) | ![Spellslinger](bg3dnd_icons/bg3dnd_class/140/done/Spellslinger.png) | ![WhiteHat](bg3dnd_icons/bg3dnd_class/140/done/WhiteHat.png) |  |
+|:---:|:---:|:---:|:---:|
+| [High Roller](Subclass-Gunslinger-High-Roller) | [Spellslinger](Subclass-Gunslinger-Spellslinger) | [White Hat](Subclass-Gunslinger-White-Hat) |  |
+
 Your Subclass is chosen at **Level 3** and defines your Gunslinger's identity beyond raw marksmanship.
 
 - [High Roller](Subclass-Gunslinger-High-Roller) — Poker Face, Liar's Dice, Risky Business, Risk Taker

@@ -1,5 +1,13 @@
 ## Subclasses
 
+| ![Aberrant](bg3dnd_icons/bg3dnd_class/140/done/Aberrant.png) | ![Clockwork](bg3dnd_icons/bg3dnd_class/140/done/Clockwork.png) | ![DivineSoul](bg3dnd_icons/bg3dnd_class/140/done/DivineSoul.png) | ![DraconicBloodline](bg3dnd_icons/bg3dnd_class/140/done/DraconicBloodline.png) |
+|:---:|:---:|:---:|:---:|
+| [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery) | [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery) | [Divine Soul](Subclass-Sorcerer-Divine-Soul) | [Draconic Bloodline](Subclass-Sorcerer-Draconic-Sorcery) |
+| ![FrostSorcery](bg3dnd_icons/bg3dnd_class/140/done/FrostSorcery.png) | ![HeroicSorcery](bg3dnd_icons/bg3dnd_class/140/done/HeroicSorcery.png) | ![ShadowMagic](bg3dnd_icons/bg3dnd_class/140/done/ShadowMagic.png) | ![Spellfire](bg3dnd_icons/bg3dnd_class/140/done/Spellfire.png) |
+| [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery) | [Heroic Sorcery](Subclass-Sorcerer-Heroic-Sorcery) | [Shadow Sorcery](Subclass-Sorcerer-Shadow-Magic) | [Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery) |
+| ![StormSorcery](bg3dnd_icons/bg3dnd_class/140/done/StormSorcery.png) | ![WildMagic](bg3dnd_icons/bg3dnd_class/140/done/WildMagic.png) |  |  |
+| [Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery) | [Wild Magic Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery) |  |  |
+
 Your Subclass is chosen at **Level 3** and defines the magical heritage that shaped your power.
 
 - [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery) — Psionic Spells, Psionic Sorcery, Psychic Defenses

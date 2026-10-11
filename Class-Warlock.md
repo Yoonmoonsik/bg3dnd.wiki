@@ -1,5 +1,11 @@
 ## Subclasses
 
+| ![Archfey](bg3dnd_icons/bg3dnd_class/140/done/Archfey.png) | ![Celestial](bg3dnd_icons/bg3dnd_class/140/done/Celestial.png) | ![Fiend](bg3dnd_icons/bg3dnd_class/140/done/Fiend.png) | ![GreatOldOne](bg3dnd_icons/bg3dnd_class/140/done/GreatOldOne.png) |
+|:---:|:---:|:---:|:---:|
+| [Archfey Patron](Subclass-Warlock-Archfey-Patron) | [Celestial Patron](Subclass-Warlock-Celestial-Patron) | [Fiend Patron](Subclass-Warlock-Fiend-Patron) | [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron) |
+| ![Hexblade](bg3dnd_icons/bg3dnd_class/140/done/Hexblade.png) | ![UndeadPatron](bg3dnd_icons/bg3dnd_class/140/done/UndeadPatron.png) |  |  |
+| [Hexblade Patron](Subclass-Warlock-Hexblade-Patron) | [Undead Patron](Subclass-Warlock-Undead-Patron) |  |  |
+
 Your Subclass is chosen at **Level 3** and defines everything about your Warlock's identity — your expanded spell list, your unique features, and the nature of your pact.
 
 - [Archfey Patron](Subclass-Warlock-Archfey-Patron) — Fey magic, Charm, Fear, Steps of the Fey

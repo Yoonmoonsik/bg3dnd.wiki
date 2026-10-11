@@ -1,5 +1,13 @@
 ## Subclasses
 
+| ![Ancients](bg3dnd_icons/bg3dnd_class/140/done/Ancients.png) | ![Conquest](bg3dnd_icons/bg3dnd_class/140/done/Conquest.png) | ![Crown](bg3dnd_icons/bg3dnd_class/140/done/Crown.png) | ![Devotion](bg3dnd_icons/bg3dnd_class/140/done/Devotion.png) |
+|:---:|:---:|:---:|:---:|
+| [Oath of the Ancients](Subclass-Paladin-Oath-of-the-Ancients) | [Oath of Conquest](Subclass-Paladin-Oath-of-Conquest) | [Oath of the Crown](Subclass-Paladin-Oath-of-the-Crown) | [Oath of Devotion](Subclass-Paladin-Oath-of-Devotion) |
+| ![Glory](bg3dnd_icons/bg3dnd_class/140/done/Glory.png) | ![NobleGenie](bg3dnd_icons/bg3dnd_class/140/done/NobleGenie.png) | ![Vengeance](bg3dnd_icons/bg3dnd_class/140/done/Vengeance.png) | ![Watchers](bg3dnd_icons/bg3dnd_class/140/done/Watchers.png) |
+| [Oath of Glory](Subclass-Paladin-Oath-of-Glory) | [Oath of the Noble Genies](Subclass-Paladin-Oath-of-the-Noble-Genies) | [Oath of Vengeance](Subclass-Paladin-Oath-of-Vengeance) | [Oath of the Watchers](Subclass-Paladin-Oath-of-the-Watchers) |
+| ![Oathbreaker](bg3dnd_icons/bg3dnd_class/140/done/Oathbreaker.png) |  |  |  |
+| [Oathbreaker](Subclass-Paladin-Oathbreaker) |  |  |  |
+
 Your Oath is chosen at **Level 3** and defines the divine covenant you've sworn.
 
 - [Oath of the Ancients](Subclass-Paladin-Oath-of-the-Ancients) — Nature's Wrath, Aura of Warding

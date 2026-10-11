@@ -1,5 +1,11 @@
 ## Subclasses
 
+| ![BeastMaster](bg3dnd_icons/bg3dnd_class/140/done/BeastMaster.png) | ![FeyWanderer](bg3dnd_icons/bg3dnd_class/140/done/FeyWanderer.png) | ![GloomStalker](bg3dnd_icons/bg3dnd_class/140/done/GloomStalker.png) | ![HollowWarden](bg3dnd_icons/bg3dnd_class/140/done/HollowWarden.png) |
+|:---:|:---:|:---:|:---:|
+| [Beast Master](Subclass-Ranger-Beast-Master) | [Fey Wanderer](Subclass-Ranger-Fey-Wanderer) | [Gloom Stalker](Subclass-Ranger-Gloom-Stalker) | [Hollow Warden](Subclass-Ranger-Hollow-Warden) |
+| ![Hunter](bg3dnd_icons/bg3dnd_class/140/done/Hunter.png) | ![Swarmkeeper](bg3dnd_icons/bg3dnd_class/140/done/Swarmkeeper.png) | ![WinterWalker](bg3dnd_icons/bg3dnd_class/140/done/WinterWalker.png) |  |
+| [Hunter](Subclass-Ranger-Hunter) | [Swarmkeeper](Subclass-Ranger-Swarm-Keeper) | [Winter Walker](Subclass-Ranger-Winter-Walker) |  |
+
 Your Subclass is chosen at **Level 3** and defines your hunting specialization.
 
 - [Beast Master](Subclass-Ranger-Beast-Master) — Ranger's Companion, Companion's Bond, Exceptional Training, Bestial Fury

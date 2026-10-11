@@ -1,5 +1,15 @@
 ## Subclasses
 
+| ![ApocalypseDomain](bg3dnd_icons/bg3dnd_class/140/done/ApocalypseDomain.png) | ![AstralDomain](bg3dnd_icons/bg3dnd_class/140/done/AstralDomain.png) | ![DeathDomain](bg3dnd_icons/bg3dnd_class/140/done/DeathDomain.png) | ![DragonDomain](bg3dnd_icons/bg3dnd_class/140/done/DragonDomain.png) |
+|:---:|:---:|:---:|:---:|
+| [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain) | [Astral Domain](Subclass-Cleric-Astral-Domain) | [Death Domain](Subclass-Cleric-Death-Domain) | [Dragon Domain](Subclass-Cleric-Dragon-Domain) |
+| ![ForgeDomain](bg3dnd_icons/bg3dnd_class/140/done/ForgeDomain.png) | ![GraveDomain](bg3dnd_icons/bg3dnd_class/140/done/GraveDomain.png) | ![KnowledgeDomain](bg3dnd_icons/bg3dnd_class/140/done/KnowledgeDomain.png) | ![LifeDomain](bg3dnd_icons/bg3dnd_class/140/done/LifeDomain.png) |
+| [Forge Domain](Subclass-Cleric-Forge-Domain) | [Grave Domain](Subclass-Cleric-Grave-Domain) | [Knowledge Domain](Subclass-Cleric-Knowledge-Domain) | [Life Domain](Subclass-Cleric-Life-Domain) |
+| ![LightDomain](bg3dnd_icons/bg3dnd_class/140/done/LightDomain.png) | ![MindDomain](bg3dnd_icons/bg3dnd_class/140/done/MindDomain.png) | ![NatureDomain](bg3dnd_icons/bg3dnd_class/140/done/NatureDomain.png) | ![ShadowDomain](bg3dnd_icons/bg3dnd_class/140/done/ShadowDomain.png) |
+| [Light Domain](Subclass-Cleric-Light-Domain) | [Mind Domain](Subclass-Cleric-Mind-Domain) | [Nature Domain](Subclass-Cleric-Nature-Domain) | [Shadow Domain](Subclass-Cleric-Shadow-Domain) |
+| ![TempestDomain](bg3dnd_icons/bg3dnd_class/140/done/TempestDomain.png) | ![TrickeryDomain](bg3dnd_icons/bg3dnd_class/140/done/TrickeryDomain.png) | ![TwilightDomain](bg3dnd_icons/bg3dnd_class/140/done/TwilightDomain.png) | ![WarDomain](bg3dnd_icons/bg3dnd_class/140/done/WarDomain.png) |
+| [Tempest Domain](Subclass-Cleric-Tempest-Domain) | [Trickery Domain](Subclass-Cleric-Trickery-Domain) | [Twilight Domain](Subclass-Cleric-Twilight-Domain) | [War Domain](Subclass-Cleric-War-Domain) |
+
 Your Domain is chosen at **Level 3** and defines everything about your Cleric's identity — your expanded spell list, your Channel Divinity options, and your higher-level features.
 
 - [Apocalypse Domain](Subclass-Cleric-Apocalypse-Domain) — Destruction, Doom, Annihilation

@@ -2,6 +2,10 @@
 
 ## Subclasses
 
+| ![Alchemist](bg3dnd_icons/bg3dnd_class/140/done/Alchemist.png) | ![Armorer](bg3dnd_icons/bg3dnd_class/140/done/Armorer.png) | ![Artillerist](bg3dnd_icons/bg3dnd_class/140/done/Artillerist.png) | ![BattleSmith](bg3dnd_icons/bg3dnd_class/140/done/BattleSmith.png) |
+|:---:|:---:|:---:|:---:|
+| [Alchemist](Subclass-Artificer-Alchemist) | [Armorer](Subclass-Artificer-Armorer) | [Artillerist](Subclass-Artificer-Artillerist) | [Battle Smith](Subclass-Artificer-Battle-Smith) |
+
 Your Subclass is chosen at **Level 3** and defines your Artificer's approach to magical invention.
 
 - [Alchemist](Subclass-Artificer-Alchemist) — Experimental Elixir, Alchemical Savant, Restorative Reagents
