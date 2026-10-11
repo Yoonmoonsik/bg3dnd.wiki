@@ -44,16 +44,16 @@ When a spell restores Hit Points to a creature, that creature regains **2 + the 
 
 ```
 Conditions: HealDoneGreaterThan(0) and (IsSpell() or IsCantrip())
-            or SpellId('Target_AuraOfVitality_Activate')
+            and not SpellId('Target_AuraOfVitality_Activate')
 ```
 
-As with the Life Domain's Disciple of Life, this covers healing cantrips as well as slotted spells, and it is wired to fire on **Aura of Vitality** specifically.
+As with the Life Domain's Disciple of Life, this covers healing cantrips as well as slotted spells. The Bonus Action heals from **Aura of Vitality** are not spell casts, so they do not trigger it.
 
 ## Playstyle Notes
 
 The Divine Soul is the **support-caster** Sorcerer. Every other Sorcerer subclass narrows the class toward a damage or control identity; this one widens the spell list instead, and Cleric picks reach places the Sorcerer list simply does not go — Revivify, Greater Restoration, Death Ward, Freedom of Movement, Aura of Vitality.
 
-The healing side compounds. Empowered Healing pays out per healing instance, so multi-target and repeated-tick healing benefits most: Mass Healing Word hits three or more allies for +5 each at a Level 3 slot, and Aura of Vitality is explicitly covered, adding the bonus to its healing rather than only to the initial cast.
+The healing side compounds. Empowered Healing pays out per healing instance, so multi-target and repeated-tick healing benefits most: Mass Healing Word hits three or more allies for +5 each at a Level 3 slot.
 
 Metamagic is what separates this from just playing a Cleric. Twinned Healing Word doubles a Bonus Action heal; Quickened turns Mass Cure Wounds into a Bonus Action; Careful on Spirit Guardians is not needed, but Extended doubles its duration for the whole fight. Distant Cure Wounds heals from across the battlefield.
 

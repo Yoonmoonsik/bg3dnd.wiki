@@ -31,7 +31,7 @@ Like every other Domain, all of its Domain spells (including Bless and Cure Woun
 
 ### Disciple of Life
 
-A passive gained at Level 3. When a spell you cast restores Hit Points to a creature, that creature regains an extra **2 + the spell slot's level** Hit Points, so a higher slot returns more. It also applies to healing cantrips and to **Aura of Vitality**.
+A passive gained at Level 3. When a spell you cast restores Hit Points to a creature, that creature regains an extra **2 + the spell slot's level** Hit Points, so a higher slot returns more. It also applies to healing cantrips. The Bonus Action heals from **Aura of Vitality** are not spell casts, so they do not trigger it.
 
 ### Preserve Life — Channel Divinity
 
