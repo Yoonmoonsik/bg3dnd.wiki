@@ -7,7 +7,7 @@
 | FEATURE | DESCRIPTION |
 | :--- | :--- |
 | [Backgrounds](Backgrounds) | 41 backgrounds, each granting a unique Origin Feat |
-| Classes | 16 overhauled and expanded classes, 122 subclasses |
+| Classes | 16 overhauled and expanded classes, 123 subclasses |
 | [Feats](Feats) | 90+ feats spanning every playstyle |
 | [Fighting Styles](Fighting-Styles) | 12 combat styles selectable by Fighting Initiate or a class feature |
 | [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 15 new subraces |
@@ -34,7 +34,7 @@
 | **[Rogue](Class-Rogue)** | [Arachnoid Stalker](Subclass-Rogue-Arachnoid-Stalker), [Arcane Trickster](Subclass-Rogue-Arcane-Trickster), [Assassin](Subclass-Rogue-Assassin), [Blade of Radiance](Subclass-Rogue-Blade-of-Radiance), [Highway Rider](Subclass-Rogue-Highway-Rider), [Scion of the Three](Subclass-Rogue-Scion-of-the-Three), [Soulknife](Subclass-Rogue-Soulknife), [Swashbuckler](Subclass-Rogue-Swashbuckler), [Thief](Subclass-Rogue-Thief) |
 | **[Sorcerer](Class-Sorcerer)** | [Aberrant Sorcery](Subclass-Sorcerer-Aberrant-Sorcery), [Clockwork Sorcery](Subclass-Sorcerer-Clockwork-Sorcery), [Divine Soul](Subclass-Sorcerer-Divine-Soul), [Draconic Sorcery](Subclass-Sorcerer-Draconic-Sorcery), [Frost Sorcery](Subclass-Sorcerer-Frost-Sorcery), [Heroic Sorcery](Subclass-Sorcerer-Heroic-Sorcery), [Shadow Magic](Subclass-Sorcerer-Shadow-Magic), [Spellfire Sorcery](Subclass-Sorcerer-Spellfire-Sorcery), [Storm Sorcery](Subclass-Sorcerer-Storm-Sorcery), [Wild Magic Sorcery](Subclass-Sorcerer-Wild-Magic-Sorcery) |
 | **[Warlock](Class-Warlock)** | [Archfey Patron](Subclass-Warlock-Archfey-Patron), [Celestial Patron](Subclass-Warlock-Celestial-Patron), [Fiend Patron](Subclass-Warlock-Fiend-Patron), [Great Old One Patron](Subclass-Warlock-Great-Old-One-Patron), [Hexblade Patron](Subclass-Warlock-Hexblade-Patron), [Undead Patron](Subclass-Warlock-Undead-Patron) |
-| **[Wizard](Class-Wizard)** | [Abjurer](Subclass-Wizard-Abjurer), [Bladesinger](Subclass-Wizard-Bladesinger), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Transmuter](Subclass-Wizard-Transmuter) |
+| **[Wizard](Class-Wizard)** | [Abjurer](Subclass-Wizard-Abjurer), [Bladesinger](Subclass-Wizard-Bladesinger), [Conjurer](Subclass-Wizard-Conjurer), [Diviner](Subclass-Wizard-Diviner), [Enchanter](Subclass-Wizard-Enchanter), [Evoker](Subclass-Wizard-Evoker), [Illusionist](Subclass-Wizard-Illusionist), [Necromancer](Subclass-Wizard-Necromancer), [Sangromancer](Subclass-Wizard-Sangromancer), [Transmuter](Subclass-Wizard-Transmuter) |
 
 ## Credits
 
