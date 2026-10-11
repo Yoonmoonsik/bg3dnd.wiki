@@ -1,4 +1,4 @@
-﻿**93 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**94 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -215,7 +215,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 3
 
-*50 spells total, 45 with a scroll*
+*51 spells total, 46 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -258,6 +258,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_RemoveCurse.png) | Remove Curse | Abjuration | Cleric, Warlock, Wizard, Paladin |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_RemoveCurse.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Necromancy_Revivify.png) | Revivify | Necromancy | Cleric, Druid, Paladin, Ranger, Artificer |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Revivify.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_SanguinePoppet.png) | Sanguine Poppet | Transmutation (Sangromancy) | Bard, Warlock | Concentration; expend 3 Hit Point Dice for a poppet with Necrotic unarmed strikes; detonate it for Necrotic equal to the roll (30 ft, DC 15 Dex save) | ❌ |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_SerpentTongue.png) | Serpent Tongue | Transmutation | Warlock, Wizard | Bonus Action; for 1 minute, Bonus Action melee spell attack within 10 ft: 1d12 Piercing and Poisoned; upcast: +1d12 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SerpentTongue.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_SleetStorm.png) | Sleet Storm | Conjuration | Druid, Sorcerer, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SleetStorm.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_Slow.png) | Slow | Transmutation | Bard, Sorcerer, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Slow.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Necromancy_SpeakWithDead.png) | Speak With Dead | Necromancy | Bard, Cleric, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SpeakWithDead.png) |
