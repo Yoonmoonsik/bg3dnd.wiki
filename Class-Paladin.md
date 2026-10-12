@@ -71,17 +71,17 @@ Choose a subclass. See **Subclasses** below.
 You can attack twice, instead of once, whenever you take the Attack action on your turn.
 
 **Faithful Steed**
-You always have the Find Steed spell prepared.
+You always have the Find Steed spell prepared, and you can cast it once without expending a spell slot. That free cast comes back when you finish a Long Rest.
 
 ### Level 6
 
 **Aura of Protection**
-You radiate a protective, magical Aura in a 10-foot Emanation. Whenever you or a creature in the Aura fails a saving throw, that creature can add your Charisma modifier to the saving throw, potentially turning it into a success. A creature can benefit from only one Aura of Protection at a time.
+You radiate a protective, magical Aura in a 10-foot Emanation. You and your allies in the Aura gain a bonus to saving throws (death saving throws included) equal to your Charisma modifier (minimum of +1). A creature can benefit from only one Aura of Protection at a time.
 
 ### Level 9
 
 **Abjure Foes**
-As an Action, you can expend one use of your Channel Oath to overwhelm creatures with divine power. Each creature of your choice in a 60-foot Cone must succeed on a Wisdom saving throw or become Frightened of you for 1 minute or until it takes any damage. The saving throw DC equals 8 + your Charisma modifier + your Proficiency Bonus.
+As an Action, you can expend one use of your Channel Oath to overwhelm foes with divine power. Choose a number of creatures up to your Charisma modifier (minimum one) within 60 feet; each must succeed on a Wisdom saving throw or become Frightened for 1 minute. The saving throw DC equals 8 + your Charisma modifier + your Proficiency Bonus.
 
 ### Level 10
 

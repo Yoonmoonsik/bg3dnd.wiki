@@ -16,7 +16,7 @@ The Oath of Glory is a **Paladin subclass** built around inspiring physical exce
 ### Level 3
 
 **Inspiring Glory**
-You can expend one use of your Channel Oath and distribute Temporary Hit Points to creatures of your choice within 30 feet of yourself, which can include you. The total number of Temporary Hit Points equals 2d8 plus your Paladin level, divided among the chosen creatures however you like.
+You can expend one use of your Channel Oath (no action required) to grant Temporary Hit Points to up to six allies within 30 feet of yourself, which can include you. The total number of Temporary Hit Points equals 2d8 plus your Paladin level, split evenly among the chosen creatures.
 
 **Oath of Glory Spells**
 The following spells are always prepared and don't count against your prepared spell limit.
@@ -37,7 +37,7 @@ Your Speed increases by 10 feet. Your allies within your aura gain the same spee
 
 The Oath of Glory is the **mobile and inspiring** Paladin. Its theme is physical and martial excellence — speed, athletics, and the ability to inspire those around you.
 
-Inspiring Glory at Level 3 converts a Channel Oath use into frontloaded Temporary Hit Points distributed freely among any creatures within 30 feet. This functions as a pre-combat buff or an emergency turn-start recovery tool. At Level 5, that's 2d8+5 total Temp HP (averaging ~14) split between the party.
+Inspiring Glory at Level 3 converts a Channel Oath use into frontloaded Temporary Hit Points split evenly among the allies you choose within 30 feet. This functions as a pre-combat buff or an emergency turn-start recovery tool. At Level 5, that's 2d8+5 total Temp HP (averaging ~14) split between the party.
 
 Peerless Athlete gives Advantage on all Athletics and Acrobatics checks — covering grappling, climbing, jumping, and any check involving physical feats. The jump extension is a mobility bonus that can cross terrain gaps and reach elevated positions.
 

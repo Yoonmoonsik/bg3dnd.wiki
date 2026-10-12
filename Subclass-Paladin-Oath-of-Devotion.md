@@ -1,6 +1,6 @@
 ## What Is the Oath of Devotion?
 
-The Oath of Devotion is the **archetypal Paladin subclass** — the lawful good holy warrior. Sacred Weapon at Level 3 uses Channel Oath to add Charisma modifier to attack rolls with a chosen weapon and cause it to emit bright light. The Oath of Devotion Spells provide protective and smiting options. Aura of Devotion at Level 7 makes you and nearby allies immune to the Charmed condition.
+The Oath of Devotion is the **archetypal Paladin subclass** — the lawful good holy warrior. Sacred Weapon at Level 3 uses Channel Oath to add Charisma modifier to attack rolls with your weapon, turn its damage Radiant, and cause it to emit bright light. The Oath of Devotion Spells provide protective and smiting options. Aura of Devotion at Level 7 makes you and nearby allies immune to the Charmed condition.
 
 ## Class Features
 
@@ -21,7 +21,7 @@ The following spells are always prepared and don't count against your prepared s
 *Level 9:* Beacon of Hope, Remove Curse  
 
 **Sacred Weapon**
-As a Free Action, you can expend one use of your Channel Oath to imbue one Simple or Martial weapon that you are holding with positive energy. For 1 minute, you add your Charisma modifier to attack rolls you make with that weapon (with a minimum bonus of +1). The weapon also emits Bright Light in a 20-foot radius and Dim Light 20 feet beyond that. If the weapon is not already magical, it becomes magical for the duration.
+As a Free Action, you can expend one use of your Channel Oath to imbue the weapon in your main hand with positive energy. For 10 minutes, you add your Charisma modifier to attack rolls you make with that weapon, and it deals Radiant damage instead of its normal damage type. The weapon also emits Bright Light in a 20-foot radius and Dim Light 20 feet beyond that. If the weapon is not already magical, it becomes magical for the duration.
 
 You can end this effect early as a Free Action. The effect ends if you sheathe the weapon.
 

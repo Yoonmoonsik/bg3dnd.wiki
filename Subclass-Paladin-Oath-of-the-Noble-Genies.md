@@ -16,12 +16,12 @@ The Oath of the Noble Genies is a **Paladin subclass** built around genie magic 
 ### Level 3
 
 **Elemental Smite**
-Immediately after you hit with a melee Smite Spell, you can expend one use of your Channel Oath and invoke one of the following genie effects. None of these deal elemental damage matching their genie's theme except Efreeti's Fury — the others are control or defensive effects:
+Immediately after you hit with a melee Smite Spell, you can expend one use of your Channel Oath and invoke one of the following genie effects. You can also invoke each effect straight from a melee weapon hit: that version also deals Divine Smite's Radiant damage and costs a Bonus Action and a spell slot on top of the Channel Oath use. None of these deal elemental damage matching their genie's theme except Efreeti's Fury — the others are control or defensive effects:
 
-- **Dao's Crush** *(Earth)* — The target must succeed on a Strength saving throw or become Restrained. No damage.
+- **Dao's Crush** *(Earth)* — The target becomes Restrained for 10 turns, with no saving throw. No damage.
 - **Djinni's Escape** *(Air)* — A self-buff, not an attack on the target: for 2 turns you gain Resistance to Bludgeoning, Piercing, and Slashing damage, immunity to Prone and Restrained, and unlock a teleport (movement) spell.
-- **Efreeti's Fury** *(Fire)* — Deals 2d4 Fire damage in an explosion centered on the target.
-- **Marid's Surge** *(Water)* — The target must succeed on a Strength saving throw or be forced back 5 meters and knocked Prone. No damage.
+- **Efreeti's Fury** *(Fire)* — The target takes an extra 2d4 Fire damage, and every enemy within 9 m also takes 2d4 Fire damage.
+- **Marid's Surge** *(Water)* — The target and every enemy within 3 m must succeed on a Strength saving throw or be forced back 5 meters and knocked Prone. No damage.
 
 **Genie Spells**
 The following spells are always prepared and don't count against your prepared spell limit:

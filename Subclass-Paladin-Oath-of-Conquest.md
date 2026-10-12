@@ -16,7 +16,7 @@ The Oath of Conquest is a **Paladin subclass** built around dominating the battl
 ### Level 3
 
 **Conquering Presence**
-You can expend one use of your Channel Oath to exude a terrifying presence. Each creature you choose that you can see within 30 feet of you must make a Wisdom saving throw. On a failed save, a creature becomes Frightened of you for 1 minute. The frightened creature can repeat this saving throw at the end of each of its turns, ending the effect on itself on a success.
+You can expend one use of your Channel Oath to exude a terrifying presence; it costs no action. Each enemy within 30 feet of you must make a Wisdom saving throw. On a failed save, a creature becomes Frightened of you for 1 minute. The frightened creature can repeat this saving throw at the end of each of its turns, ending the effect on itself on a success.
 
 **Oath of Conquest Spells**
 The following spells are always prepared and don't count against your prepared spell limit.

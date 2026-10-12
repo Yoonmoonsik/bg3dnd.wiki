@@ -20,6 +20,7 @@ The following spells are always prepared and don't count against your prepared s
 *Level 5:* Hold Person, Misty Step  
 *Level 9:* Haste, Protection from Energy  
 
+**Vow of Enmity**
 Expend one use of your Channel Oath — no action required — to make a vow of enmity against a creature you can see within 30 feet. You gain Advantage on attack rolls against it for 10 turns.
 
 ### Level 7
@@ -29,9 +30,9 @@ If you hit an enemy with an Opportunity Attack, you reduce the creature's Speed 
 
 ## Playstyle Notes
 
-The Oath of Vengeance is the **single-target damage** Paladin. Vow of Enmity at Level 3 is the defining feature: Advantage on every attack roll against one target for 1 minute. With Extra Attack at Level 5, you're making two Advantage attack rolls per turn against the marked target, significantly increasing Critical Hit frequency. Crits double all Smite damage dice — a Critical Divine Smite at Level 5 deals up to 4d8+modifier Radiant instead of 2d8+modifier.
+The Oath of Vengeance is the **single-target damage** Paladin. Vow of Enmity at Level 3 is the defining feature: Advantage on every attack roll against one target for 10 turns. With Extra Attack at Level 5, you're making two Advantage attack rolls per turn against the marked target, significantly increasing Critical Hit frequency. Crits double all Smite damage dice — a Critical Divine Smite at Level 5 deals up to 4d8+modifier Radiant instead of 2d8+modifier.
 
-*Hunter's Mark* at Level 3 (from Oath Spells) adds 1d6 per hit and layers with Smite damage for maximum per-hit burst. *Bane* imposes Disadvantage on saves and attacks for up to 3 enemies — useful for softening enemies before focusing them down.
+*Hunter's Mark* at Level 3 (from Oath Spells) adds 1d6 per hit and layers with Smite damage for maximum per-hit burst. *Bane* subtracts 1d4 from attack rolls and saves for up to 3 enemies — useful for softening enemies before focusing them down.
 
 *Hold Person* at Level 5 is the Vengeance Paladin's combo setup: Paralyze a target (Paralyzed = auto-critical within 5 feet), then spend your action attacking with Advantage. Every melee hit against a Paralyzed target within 5 feet is a guaranteed Critical — smiting on every attack doubles to quadruples Smite dice.
 
