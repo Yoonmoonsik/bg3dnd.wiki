@@ -2,7 +2,7 @@
 
 ## What Is the Alchemist?
 
-The Alchemist is an **Artificer subclass** built around elixirs, healing, and Acid/Fire/Necrotic/Poison spell amplification. This is the Artificer's dedicated support and healer specialization, built around Alchemist's Supplies as both a tool and a spellcasting focus.
+The Alchemist is an **Artificer subclass** built around elixirs, healing, and Acid/Fire/Necrotic/Poison spell amplification. This is the Artificer's dedicated support and healer specialization.
 
 ## Class Features
 
@@ -10,7 +10,7 @@ The Alchemist is an **Artificer subclass** built around elixirs, healing, and Ac
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Alchemist Spells, Experimental Elixir |
+| 3 | Alchemist Spells, Experimental Elixir, Experimental Alchemy |
 | 5 | Alchemical Savant |
 | 9 | Restorative Reagents |
 
@@ -26,23 +26,26 @@ When you reach certain Artificer levels, you thereafter always have specific spe
 | 9 | Gaseous Form, Mass Healing Word, Lesser Restoration |
 
 **Experimental Elixir**
-Whenever you finish a Long Rest while holding Alchemist's Supplies, you can use that tool to magically produce two elixirs.
+The Experimental Elixir action creates an elixir in your inventory. You can use it twice, and you regain all uses when you finish a Long Rest.
 
 Each elixir is chosen from a fixed list rather than rolled at random: Potion of Healing, Speed, Feather Fall, Flying, Glorious Vaulting, or Invisibility, and Elixir of Hill Giant Strength, Bloodlust, Heroism, Peerless Focus, the Colossus, or Vigilance. The Potion of Healing you produce upgrades at Artificer Levels 5 and 9.
 
 **Creating Additional Elixirs.** Arcane Alchemy lets you expend one spell slot to regain an elixir use.
 
-When you reach certain Artificer levels, you can make an additional elixir at the end of each Long Rest: a total of three at level 5, four at level 9.
+When you reach certain Artificer levels, you gain an additional elixir use per Long Rest: a total of three at level 5, four at level 9.
+
+**Experimental Alchemy**
+When you combine extracts, you can brew two alchemical solutions instead of one if you succeed on a DC 15 Medicine check.
 
 ### Level 5
 
 **Alchemical Savant**
-Whenever you cast a spell using your Alchemist's Supplies as the Spellcasting Focus, you gain a bonus to one roll of the spell. That roll must restore Hit Points or be a damage roll that deals Acid, Fire, Necrotic, or Poison damage. The bonus equals your Intelligence modifier (minimum bonus of +1).
+Your spells deal extra damage equal to your Intelligence modifier when they deal Acid, Fire, Necrotic, or Poison damage. When a level 1+ spell you cast restores Hit Points, it restores extra Hit Points equal to your Intelligence modifier.
 
 ### Level 9
 
 **Restorative Reagents**
-You can cast Lesser Restoration without expending a spell slot and without preparing the spell, provided you use Alchemist's Supplies as the Spellcasting Focus. You can do so a number of times equal to your Intelligence modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
+You can cast Lesser Restoration without expending a spell slot and without preparing the spell. You can do so a number of times equal to your Intelligence modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
 
 ## Playstyle Notes
 

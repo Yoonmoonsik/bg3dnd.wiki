@@ -96,4 +96,4 @@ Subclass defines the combat identity:
 - **Alchemist** — Experimental Elixir creates a potion of your choice from a fixed list; Alchemical Savant adds INT modifier to healing and Acid/Fire/Necrotic/Poison damage
 - **Armorer** — Arcane Armor with three distinct models (Dreadnaught melee damage, Guardian tanking, Infiltrator stealth/ranged); Extra Attack at Level 5
 - **Artillerist** — Eldritch Cannon gives three Bonus Action options (Force Ballista, Flamethrower, Protector); Arcane Firearm adds a d8 to spell damage
-- **Battle Smith** — Steel Defender companion acts independently each turn; Arcane Jolt converts hits into healing for allies or bonus damage
+- **Battle Smith** — Steel Defender companion acts independently each turn; Arcane Jolt adds Force damage to a hit or heals an ally

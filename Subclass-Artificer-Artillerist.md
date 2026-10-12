@@ -2,7 +2,7 @@
 
 ## What Is the Artillerist?
 
-The Artillerist is an **Artificer subclass** built around magical artillery — creating an Eldritch Cannon that acts as an autonomous weapon or support turret. The Artillerist also gains crossbow and longbow proficiencies and the Firearm Expert passive, making it the ranged-combat specialist of the four Artificer subclasses. At Level 5, Arcane Firearm adds a d8 to spell damage.
+The Artillerist is an **Artificer subclass** built around magical artillery — the Eldritch Cannon's Bonus Action blasts and protective field. The Artillerist also gains crossbow and longbow proficiencies and the Firearm Expert passive, making it the ranged-combat specialist of the four Artificer subclasses. At Level 5, Arcane Firearm adds a d8 to spell damage.
 
 ## Class Features
 
@@ -41,7 +41,7 @@ The cannon's damage rises to 3d8, and Protector's Temporary Hit Points to 2d8 + 
 ### Level 5
 
 **Arcane Firearm**
-You can use your Arcane Firearm as a Spellcasting Focus for your Artificer spells. When you cast an Artificer spell through the firearm, roll 1d8, and you gain a bonus to one of the spell's damage rolls equal to the number rolled.
+Your spells deal an extra 1d8 damage each time they deal damage. No firearm or other focus is required.
 
 ### Level 9
 
@@ -49,7 +49,7 @@ You can use your Arcane Firearm as a Spellcasting Focus for your Artificer spell
 The Eldritch Cannon you create is now more destructive:
 
 - **Firepower** — Force Ballista and Flamethrower deal 3d8 instead of 2d8, and Protector grants 2d8 + your Intelligence modifier.
-- **Detonate** — when you take damage, you can spend your Reaction to detonate the cannon. Each enemy within 6 m makes a Dexterity saving throw against your spell save DC, taking 3d10 Force damage on a failure and half as much on a success. Once per Short Rest.
+- **Detonate** — when an enemy within 6 m attacks you, you can spend your Reaction to detonate the cannon. Each enemy within 6 m makes a Dexterity saving throw against your spell save DC, taking 3d10 Force damage on a failure and half as much on a success. Once per Short Rest.
 
 ## Playstyle Notes
 
@@ -57,6 +57,6 @@ The Artillerist is the **blaster and area-control Artificer**. All three cannon 
 
 What defines the Artillerist:
 - **Eldritch Cannon** — three Bonus Action options: single-target damage, a Cone, or party Temporary Hit Points
-- **Arcane Firearm** — free +1d8 to one damage roll per spell cast through the firearm
+- **Arcane Firearm** — free +1d8 on your spell damage
 - **Explosive Cannon** at Level 9 — +1d8 on every cannon roll, plus a once-per-Short-Rest Reaction detonation
 - **Artillerist Spells** emphasize raw damage: Scorching Ray, Fireball, Lightning Arrow
