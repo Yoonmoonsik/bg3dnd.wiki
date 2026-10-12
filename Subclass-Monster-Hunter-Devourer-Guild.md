@@ -23,7 +23,7 @@ Your number of charges scales with your Intelligence score:
 
 | INTELLIGENCE SCORE | CHARGES |
 |---|---|
-| 13 or lower | 2 |
+| 13 or lower | 1 |
 | 14–15 | 3 |
 | 16–17 | 4 |
 | 18–19 | 5 |

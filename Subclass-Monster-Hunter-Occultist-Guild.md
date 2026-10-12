@@ -20,7 +20,7 @@ The Occultist Guild is a **Monster Hunter subclass** that specializes in hunting
 You gain proficiency in the Arcana skill.
 
 **Spellcasting**
-At Level 3 you learn **two Wizard cantrips** and **three Level 1 spells** from the Abjuration and Evocation schools, and you gain two Level 1 spell slots. You learn more spells at most levels, and reach Level 2 spells and slots at Level 7.
+At Level 3 you learn **two Wizard cantrips** and **three Level 1 Wizard spells**, and you gain two Level 1 spell slots. You learn more spells at most levels, reach Level 2 spells and slots at Level 7, and learn a third cantrip at Level 10.
 
 > Spellcasting ability: **Intelligence** — the same stat that powers Studied Response and Expert Strike.
 
