@@ -42,7 +42,7 @@ Paired with Pass Without Trace, a scout under this buff can clear most stealth c
 
 As a Bonus Action, place an illusory double of yourself at a spot you can see. It costs one Channel Divinity charge.
 
-The double looks identical to you and persists until destroyed or dismissed. It inherits none of your damage resistances, so it dies easily — but that isn't what it's for. Every attack aimed at the double is an attack that didn't land on you or your party, and from Level 6 it doubles as an escape route.
+The double looks identical to you and lasts 10 turns, or until it is destroyed or dismissed. While it lasts, **Move Duplicity** relocates it up to 9 m as a Bonus Action. It inherits none of your damage resistances, so it dies easily — but that isn't what it's for. Every attack aimed at the double is an attack that didn't land on you or your party, and from Level 6 it doubles as an escape route.
 
 ### Duplicitous Casting
 
@@ -70,10 +70,10 @@ The cantrip version exists so you aren't spending a slot to deliver Sacred Flame
 
 ### Trickster's Transposition
 
-Once per turn, swap places with your double as a Bonus Action. You appear where it stood, it appears where you stood, and it stays in play.
+Once per turn, swap places with your double. You appear where it stood, it appears where you stood, and it stays in play.
 
 - Range: 9 metres
-- Once per turn, Bonus Action
+- Once per turn, no action cost
 
 This is what makes the double an active tool rather than a decoy. Put it in melee, take your turn from safety, then swap in to flank — or swap out when something large turns toward you. Combined with Duplicitous Casting, a single round can place a spell at the double's position and then put you there too.
 

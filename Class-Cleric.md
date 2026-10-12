@@ -37,7 +37,7 @@ Your Domain is chosen at **Level 3** and defines everything about your Cleric's 
 
 ### Level 1 — Spellcasting
 
-The Cleric is a **full spellcaster** — you prepare spells from the entire Cleric list each Long Rest. Every spell you know is available to prepare. Your spell slots scale normally through Level 20, and your Domain adds spells that are **always prepared** and don't count against your limit.
+The Cleric is a **full spellcaster** — you prepare spells from the entire Cleric list each Long Rest. Every spell you know is available to prepare. Your spell slots follow the full caster progression, and your Domain adds spells that are **always prepared** and don't count against your limit.
 
 > Spellcasting ability: **Wisdom**. Every spell DC and attack roll scales with Wisdom.
 
@@ -81,4 +81,4 @@ Your deity restores a portion of your divine power: you gain one extra **Level 5
 
 The Cleric's core advantage is **spell preparation flexibility** layered on top of a fixed Domain identity. Domain spells are always prepared — they define the floor. Every Long Rest you build around them with the remaining slots: healing into damage, utility into control, or pure redundancy for the toughest encounters.
 
-Divine Order at Level 1 creates a second fork before the Domain enters play. Protector (Martial weapons + Heavy Armor) and Thaumaturge (extra cantrip + Religion Expertise) produce fundamentally different Clerics from the same Domain — a Protector Life Cleric is a frontline anchor; a Thaumaturge Life Cleric is a dedicated support caster.
+Divine Order at Level 1 creates a second fork before the Domain enters play. Protector (Martial weapons + Heavy Armor) and Thaumaturge (extra cantrip + Wisdom bonus to Arcana and Religion checks) produce fundamentally different Clerics from the same Domain — a Protector Life Cleric is a frontline anchor; a Thaumaturge Life Cleric is a dedicated support caster.

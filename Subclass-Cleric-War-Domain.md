@@ -59,10 +59,12 @@ A **Bonus Action attack** powered by its own resource, War Priest Action Points,
 
 A single Level 3 passive (`WarGodsBlessing`) unlocks **two** Channel Divinity Reaction options together — there is no separate Level 6 unlock for the ally version:
 
-- **Guided Strike:** When *you* make an attack roll, spend a Reaction + Channel Divinity charge to add **+10 to your own roll** — turning a near-miss into a hit.
+- **Guided Strike:** When *you* make an attack roll, spend a Channel Divinity charge to add **+10 to your own roll** — turning a near-miss into a hit. It doesn't use your Reaction.
 - **War God's Blessing:** When a nearby *ally* makes an attack roll, spend a Reaction + Channel Divinity charge to add **+10 to their roll** instead.
 
-Both are declared after seeing the roll, before knowing if it hits, and both cost one Channel Divinity charge. From Level 3 onward, every Channel Divinity charge can be spent on either your own attack or an ally's, whichever needs it more.
+Both are declared after seeing the roll, before knowing if it hits, and both cost one Channel Divinity charge.
+
+You also have the **Guided Strike** action, which spends a Channel Divinity charge in advance: you gain **+10** to your attack rolls until one of them hits. From Level 3 onward, every Channel Divinity charge can be spent on either your own attack or an ally's, whichever needs it more.
 
 > *+10 to an attack roll is the difference between hitting and missing on almost any result. A Rogue's Sneak Attack, a Paladin's Smite setup, or a Fighter's Action Surge attack can each be pushed to a near-guaranteed hit with your Reaction.*
 

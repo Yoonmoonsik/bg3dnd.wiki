@@ -37,7 +37,7 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 Your Channel Divinity option at Level 3. As a Bonus Action, you create a gravitational void at a point you choose, affecting everything in a 5 m radius. Each creature there makes a Dexterity saving throw against your spell save DC.
 
-- **Failed save:** 1d8 + your Cleric level Force damage, and the creature is dragged 4 m toward the centre of the void.
+- **Failed save:** 1d8 + your Cleric level Force damage, and the creature is dragged 4.5 m toward the centre of the void.
 - **Successful save:** half damage, and no movement.
 
 The damage scales with Cleric level, so at Level 10 a failed save takes 1d8+10. The pull is worth the most in corridors or near ledges, and it packs enemies together for a follow-up area spell.
@@ -52,7 +52,7 @@ You have one charge, plus another at each of Wisdom 14, 16, 18, 20, 22, and 24 �
 
 ### Spatial Exchange
 
-The defining Level 6 feature of the Astral Domain. As a Bonus Action, and for one Channel Divinity use, you swap positions with **any character** you can see — ally or enemy. The swap works across elevation differences.
+The defining Level 6 feature of the Astral Domain. As a Bonus Action, and for one Channel Divinity use, you swap positions with **any character** within 9 m — ally or enemy. The swap works across elevation differences.
 
 Level 6 also adds **Misty Step** to your spells.
 

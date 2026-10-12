@@ -2,7 +2,7 @@
 
 ## What Is the Shadow Domain?
 
-The Shadow Domain is a **Cleric subclass** built around darkness, stealth, and control. Its Level 3 features establish a strong identity immediately: Cover of Night turns you into a capable scout with bonus-action Hide, Lengthen Shadow extends every touch spell on your list to 15 feet, and Shadow Grasp gives you a Channel Divinity that restrains an enemy in place. At Level 6, Fade to Black adds a renewable source of bonus-action invisibility that scales with Wisdom.
+The Shadow Domain is a **Cleric subclass** built around darkness, stealth, and control. Its Level 3 features establish a strong identity immediately: Cover of Night turns you into a capable scout with bonus-action Hide, Lengthen Shadow extends every touch spell on your list to 15 feet, and Shadow Grasp gives you a Channel Divinity that restrains a creature in place. At Level 6, Fade to Black adds a renewable source of bonus-action invisibility that scales with Wisdom.
 
 The Shadow Domain is the only Cleric subclass with a meaningful Stealth investment.
 
@@ -53,13 +53,13 @@ When you cast a Cleric spell with a **range of Touch**, your shadow extends the 
 
 This applies to any touch spell in your Cleric spell list and your Domain spell list, including spells cast through your other features. The extension works even if you are in an area where you cast no shadow.
 
-> *Lengthen Shadow turns Inflict Wounds, Touch of Death, and other touch spells into viable ranged options without spending a feat on War Caster or Spell Sniper. At range 4.5m, you stay out of opportunity attack range while still landing the spell.*
+> *Lengthen Shadow turns Inflict Wounds and other touch spells into viable ranged options without spending a feat on War Caster or Spell Sniper. At range 4.5m, you stay out of opportunity attack range while still landing the spell.*
 
 ### Shadow Grasp — Channel Divinity
 
 Your Channel Divinity option at Level 3. As an Action, you target one creature you can see within 9 meters (30 feet) and cause its shadow to seize it in place.
 
-It applies **Restrained** for 2 turns:
+The target makes a Strength saving throw, but it is **Restrained** for 2 turns whether it succeeds or fails:
 - The target's Speed becomes 0
 - Attack rolls against the target have Advantage
 - The target's attack rolls have Disadvantage

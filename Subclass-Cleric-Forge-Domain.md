@@ -33,10 +33,10 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 ### Blessing of the Forge
 
-Once per Long Rest, as an **Action**, touch a nonmagical weapon or suit of armor within 1.5m (a dropped item, or one an ally is holding/wearing) to temporarily make it magical:
+Once per Long Rest, as an **Action**, bless a weapon or armor within 1.5 m to temporarily make it magical:
 
-- **Weapon:** grants a **+1 bonus to attack and damage rolls**
-- **Armor:** grants a **+1 bonus to AC** while it's worn
+- **Weapon:** a dropped weapon or an ally's main-hand weapon gains a **+1 bonus to attack and damage rolls**
+- **Armor:** a creature gains a **+1 bonus to AC** while it wears armor
 
 The bonus lasts until the end of your next Long Rest or until you die. You can't use this feature again until you finish a Long Rest.
 

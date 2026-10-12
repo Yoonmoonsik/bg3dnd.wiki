@@ -2,7 +2,7 @@
 
 The Light Domain is a **Cleric subclass** built around Radiant and Fire damage. The spell list includes Fireball, Wall of Fire, and Flame Strike alongside its unique Channel Divinity and a reaction system — **Warding Flare** — that scales directly with your Wisdom modifier.
 
-The 5.5e rework gives the Light Domain a fixed Warding Flare scaling system that rewards Wisdom investment, a Channel Divinity that pushes undead and damages them simultaneously, and a progression that turns the Cleric into a legitimate damage dealer without sacrificing the class's identity.
+The 5.5e rework gives the Light Domain a fixed Warding Flare scaling system that rewards Wisdom investment, a Channel Divinity that burns every enemy around you and clears magical darkness, and a progression that turns the Cleric into a legitimate damage dealer without sacrificing the class's identity.
 
 ## Class Features
 
@@ -54,7 +54,7 @@ The higher your Wisdom, the more attacks you can negate per rest. At 20 Wisdom, 
 Your Channel Divinity option at Level 3. As a Magic action, you emit a flash of light in a 30-foot Emanation:
 
 - Dispels magical darkness (such as the *Darkness* spell) in the area
-- Each creature of your choice in the area makes a Constitution saving throw, taking **2d10 + Cleric Level** Radiant damage on a failure or half as much on a success
+- Each enemy in the area makes a Constitution saving throw, taking **2d10 + Cleric Level** Radiant damage on a failure or half as much on a success
 
 > *Radiance of the Dawn always deals at least half damage — the action is never wasted.*
 
@@ -75,7 +75,7 @@ The Light Domain is a **radiant damage dealer with a reaction-based defensive sy
 
 **Your combat identity:**
 1. **Warding Flare** — every rest, negate Wisdom-modifier attacks. At 20 Wisdom, that's 5 per rest
-2. **Radiance of the Dawn** — open against undead encounters with damage + turn in one action
+2. **Radiance of the Dawn** — Radiant damage to every enemy within 9 m in one action, and it clears magical darkness
 3. **Fireball** at Level 5 — always prepared, no slot tax on a core offensive spell
 4. **Improved Warding Flare** at Level 6 — charges refresh on Short Rest instead of Long Rest, and every trigger now grants the protected creature Temporary HP
 5. **Wall of Fire** at Level 7 — area denial always prepared; lock down chokepoints for free

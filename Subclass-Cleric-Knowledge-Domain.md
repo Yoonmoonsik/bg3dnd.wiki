@@ -4,7 +4,7 @@ The Knowledge Domain is a **Cleric subclass** built around skills, information, 
 
 You gain Expertise in skills, access to psychic spells, and at Level 6, Intelligence save proficiency plus a bonus to non-proficient checks.
 
-This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 9, and a spell list that includes two spells — **Mind Spike** and **Synaptic Static** — that no other Cleric Domain can access.
+This is a **full progression subclass** with features at Levels 3, 5, 6, 7, and 9, and a spell list that includes the psychic spells **Mind Spike** and **Synaptic Static**.
 
 Since Domains are chosen at Cleric Level 3, all of this subclass's baseline features (Blessings of Knowledge, Mind Magic, and your skill Expertise) are granted together at Level 3 — there is no separate Level 1 tier.
 
@@ -33,9 +33,9 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 | 7 | Arcane Eye, Banishment, Confusion |
 | 9 | Dominate Person, Synaptic Static |
 
-> **13 spells total** — and two of them, **Mind Spike** and **Synaptic Static**, are exclusive to this Domain. No other Cleric subclass gets access to them as Domain spells.
+> **13 spells total**, including the psychic spells **Mind Spike** and **Synaptic Static**.
 
-**Mind Spike** (Level 2) deals psychic damage and reveals the target's location — it cuts through invisibility and hiding. **Synaptic Static** (Level 5) is a psychic explosion that impairs concentration and forces a penalty die on all subsequent ability checks. Both are exclusive Domain spells for this subclass.
+**Mind Spike** (Level 2) deals psychic damage and reveals the target's location — it cuts through invisibility and hiding. **Synaptic Static** (Level 5) is a psychic explosion that impairs concentration and forces a penalty die on all subsequent ability checks.
 
 ### Blessings of Knowledge
 

@@ -43,7 +43,7 @@ When you heal a creature that is **Downed** (at 0 HP), it regains an extra **HP 
 Channel Divinity option. As a **Bonus Action**, you curse a creature you can see within 9 meters (~30 ft).
 
 - **Effect:** The cursed creature has **Disadvantage on all saving throws and all its own attack rolls** until the start of your next turn.
-- **Payoff:** The first time a nearby ally's attack hits the cursed creature, you get a Reaction prompt to detonate the curse for a burst of extra damage (your choice of **Radiant** or **Necrotic**, equal to your Cleric level) on that hit. This consumes the curse.
+- **Payoff:** The first time an attack hits the cursed creature, you get a prompt to detonate the curse for a burst of extra damage (your choice of **Radiant** or **Necrotic**, equal to your Cleric level) on that hit. It doesn't use your Reaction, and it consumes the curse.
 
 Path to the Grave is a debuff-then-detonate tool, not a guaranteed-critical button — it weakens the target's defenses first, then lets you convert your allies' follow-up hit into bonus damage.
 
