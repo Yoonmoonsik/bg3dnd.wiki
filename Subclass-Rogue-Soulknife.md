@@ -2,7 +2,7 @@
 
 ## What Is the Soulknife?
 
-The Soulknife is a **Rogue subclass** built around Psionic Energy Dice — a resource that fuels skill checks, attack rerolls, and Psychic Blade attacks. Psionic Power at Level 3 establishes the Psionic Energy Die pool (four d6, scaling to eight d10 at Level 11) and restores one die per Short Rest. Psi-Bolstered Knack is a toggle that automatically spends a die to add to every ability/skill check while active, regardless of whether the check would have succeeded anyway. Homing Strikes lets you spend a die on a missed Psychic Blade attack to add that roll to the attack. Psychic Blades enchants an equipped Dagger, Shortsword, or Scimitar into a returning, un-disarmable, Psychic-damage thrown weapon, and also grants a separate Bonus Action thrown-blade attack (1d4 + Dexterity modifier Psychic, applies Vex) that needs no weapon equipped at all. Soul Blades at Level 9 adds Psychic Teleportation (teleport via thrown blade) and Psychic Veil (1-hour Invisibility).
+The Soulknife is a **Rogue subclass** built around Psionic Energy Dice — a resource that fuels skill checks, attack rerolls, and Psychic Blade attacks. Psionic Power at Level 3 establishes the Psionic Energy Die pool (four d6, scaling to eight d10 at Level 11) and restores one die per Short Rest. Psi-Bolstered Knack is a toggle that automatically spends a die to add to every ability/skill check while active, regardless of whether the check would have succeeded anyway. Homing Strikes lets you spend a die on a missed Psychic Blade attack to add that roll to the attack. Psychic Blades enchants an equipped Dagger, Shortsword, or Scimitar into a returning, un-disarmable, Psychic-damage thrown weapon, and also grants a separate Bonus Action thrown-blade attack (1d4 + Dexterity modifier Psychic, applies Vex) that needs no weapon equipped at all. Soul Blades at Level 9 adds Psychic Teleportation (teleport via thrown blade) and Psychic Veil (long-lasting Invisibility), each costing a Psionic Energy Die.
 
 ## Class Features
 
@@ -46,7 +46,7 @@ As a Bonus Action, you can also throw a manifested Psychic Blade directly at a c
 As a Bonus Action, you manifest a Psychic Blade, expend one Psionic Energy Die and roll it, and throw the blade at an unoccupied space you can see up to 30 feet away. You then teleport to that space, and the blade vanishes.
 
 **Soul Blades: Psychic Veil**
-As a Magic action, you gain the Invisible condition for 1 hour. This invisibility ends early immediately after you deal damage to a creature or you force a creature to make a saving throw.
+As a Magic action, you expend one Psionic Energy Die and gain the Invisible condition until you finish a Long Rest. This invisibility ends early immediately after you deal damage to a creature or you force a creature to make a saving throw. You can't use it while you're Concentrating.
 
 ## Playstyle Notes
 
@@ -56,6 +56,6 @@ Psionic Energy Dice are a flexible resource, but Psi-Bolstered Knack spends them
 
 The Short Rest restore (1 die per short rest) makes Psionic Energy Dice sustainable across a day, unlike Long-Rest-only resources.
 
-Psychic Veil at Level 9 provides 1-hour Invisibility as a Magic action — it doesn't end on movement, only on dealing damage or forcing a save. One cast gives stealth positioning for an extended period.
+Psychic Veil at Level 9 provides Invisibility with no practical time limit for a Magic action and one Psionic Energy Die — it doesn't end on movement, only on dealing damage or forcing a save. One cast gives stealth positioning for an extended period.
 
 Psychic Teleportation costs a Psionic Die but provides on-demand teleportation as a Bonus Action — escape grapples, reach elevated targets, or reposition after Sneak Attack from unexpected angles.

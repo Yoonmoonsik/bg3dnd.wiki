@@ -99,7 +99,7 @@ Evasion at Level 7 provides extreme AOE damage reduction: full immunity to area 
 Subclass defines the secondary identity:
 - **Arachnoid Stalker** — Bonus Action web options for pulling, swinging, and slot-free *Web*; Poison-typed Sneak Attack dice and a Paralysis rider
 - **Arcane Trickster** — Intelligence spellcasting layered on top of Rogue core, with enhanced Mage Hand
-- **Assassin** — Initiative burst and massive first-round bonus damage
+- **Assassin** — Initiative burst, first-round Advantage, and bonus damage on the first hit of each combat
 - **Blade of Radiance** — Wisdom-based holy warrior; sanctifies a weapon for Radiant damage and Finesse, and spends Divine Points on defensive and offensive reactions
 - **Soulknife** — Psionic Blades summoned at will, Psionic Energy Dice for skill and attack checks
 - **Thief** — Extra Bonus Action use via Fast Hands; bonus Throw and Spell Scroll use, stealth mastery
