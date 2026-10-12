@@ -6,7 +6,7 @@ At Level 3, one Ki Point puts you into Elemental Attunement for the rest of the 
 
 ## Level 3: Elemental Attunement
 
-Elemental Attunement is an action costing **1 Ki Point**. It imbues you with elemental energy for 100 turns and, while it is up, adds several toggles to your hotbar:
+Elemental Attunement costs **1 Ki Point** and no action. It imbues you with elemental energy for 100 turns and, while it is up, adds several toggles to your hotbar:
 
 - **Element toggles** — five toggles, one for each of Acid, Cold, Fire, Lightning, and Thunder. Only one can be active at a time, but you can switch between them freely at any point, including between attacks. Whichever is active replaces the normal Bludgeoning damage of your unarmed strikes and monk weapon attacks with that element.
 - **Reach** — a toggle (on by default) that extends your Unarmed Strike's reach to 15 feet.

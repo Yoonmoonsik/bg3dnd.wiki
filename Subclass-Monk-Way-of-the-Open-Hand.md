@@ -18,7 +18,7 @@ As a Bonus Action, restore **Martial Arts die + Wisdom modifier** HP to yourself
 
 ## Level 11: Fleet Step
 
-Step of the Wind no longer costs a Bonus Action — you can Disengage or Dash for free, leaving your Bonus Action open for Flurry of Blows, Patient Defense, or other class features.
+Step of the Wind no longer costs a Bonus Action (it still costs 1 Ki) — you can Dash and Disengage while leaving your Bonus Action open for Flurry of Blows, Patient Defense, or other class features.
 
 ## Playstyle Summary
 
@@ -28,4 +28,4 @@ Your combat loop:
 1. Attack with your Action — land hits, apply Stunning Strike when Ki allows
 2. Flurry of Blows — choose your technique based on the fight: Knock for advantage setup, Push for terrain control, No Reactions before a critical play
 3. Wholeness of Body — Wisdom-modifier self-heals per Long Rest, each only a Bonus Action
-4. Fleet Step at Level 11 — move freely, Disengage freely, Flurry freely
+4. Fleet Step at Level 11 — Step of the Wind without a Bonus Action, so you can still Flurry

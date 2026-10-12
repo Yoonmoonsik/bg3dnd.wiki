@@ -36,6 +36,6 @@ The Way of Shadow spends Ki on terrain rather than on extra strikes. One Darknes
 
 Shadow Step costing no Ki is what makes the subclass work in practice — every turn you can reposition for free out of one shadow into another and swing with Advantage, which pairs directly with Stunning Strike on the target you land next to.
 
-Shadow Strike at Level 11 folds the approach and the attack into a single Bonus Action, so a full turn becomes: teleport in and hit, then Flurry of Blows with your Action still spent on the Attack action.
+Shadow Strike at Level 11 folds the approach and the attack into a single Bonus Action, so a full turn becomes: teleport in and hit with your Bonus Action, then take the Attack action with your Action.
 
 Because everything keys off being out of clear light, a light source on an ally can switch the subclass off. Cast your own Darkness rather than relying on the room.

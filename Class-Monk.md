@@ -55,13 +55,15 @@ Gained at Level 1. While you aren't wearing armor or wielding a Shield, your Arm
 
 At Level 2, you gain **Ki Points** equal to your Monk level. Ki powers your core combat abilities and replenishes on Short Rest.
 
+You can also take the **Dash** or **Disengage** action as a Bonus Action without spending Ki.
+
 **Ki-powered actions:**
 
 **Flurry of Blows** — Spend 1 Ki: make 2 unarmed strikes as a Bonus Action. At Level 10+, this becomes **3 strikes**.
 
-**Patient Defense** — Spend 1 Ki: take the Dodge action as a Bonus Action. At Level 10 (Heightened Focus): also gain **temporary HP** equal to your Martial Arts die.
+**Patient Defense** — Spend 1 Ki: take both the Dodge and Disengage actions as a Bonus Action. At Level 10 (Heightened Focus): also gain **temporary HP** equal to two rolls of your Martial Arts die.
 
-**Step of the Wind** — Spend 1 Ki: take the Disengage or Dash action as a Bonus Action, and your jump distance doubles. At Level 10 (Heightened Focus): the Disengage option also gives **temporary HP**.
+**Step of the Wind** — Spend 1 Ki: take both the Dash and Disengage actions as a Bonus Action, and your jump distance doubles. At Level 10 (Heightened Focus): also gain the same **temporary HP** as Patient Defense.
 
 ### Deflect Missiles
 
@@ -77,11 +79,11 @@ Gained at Level 3. Your melee unarmed attack rolls get a bonus equal to half you
 
 ### Uncanny Metabolism
 
-Gained at Level 2. Once per Long Rest, when you roll Initiative, you can immediately:
+Gained at Level 2. Once per Long Rest, you can use Uncanny Metabolism (no action required) to:
 - Regain HP equal to `Martial Arts die + Monk level`
 - Restore **all expended Ki Points**
 
-> *Uncanny Metabolism is the emergency reset button. If you enter a fight depleted, this restores your full Ki before you take your first turn.*
+> *Uncanny Metabolism is the emergency reset button. If you enter a fight depleted, use it on your first turn to restore your full Ki.*
 
 ### Evasion
 

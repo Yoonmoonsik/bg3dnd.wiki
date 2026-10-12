@@ -17,11 +17,11 @@ You learn **two cantrips** and **three Level 1 spells** from the Sorcerer spell 
 | 5 | 4 | 3 | — |
 | 6 | 4 | 3 | — |
 | 7 | 5 | 4 | 2 |
-| 8 | 5 | 4 | 2 |
-| 9 | 5 | 4 | 2 |
-| 10 | 6 | 4 | 3 |
-| 11 | 7 | 4 | 3 |
-| 12 | 7 | 4 | 3 |
+| 8 | 6 | 4 | 2 |
+| 9 | 6 | 4 | 2 |
+| 10 | 7 | 4 | 3 |
+| 11 | 8 | 4 | 3 |
+| 12 | 8 | 4 | 3 |
 
 From Level 4 on, every level-up also lets you replace one spell you know with another from the same list.
 
