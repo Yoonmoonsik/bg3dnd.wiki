@@ -57,11 +57,11 @@ Psychic resistance is common on the higher-level enemies you meet, so the conver
 A Reaction, available in a free version on its own charge and in versions that spend a Pact Magic slot of Level 3, 4, or 5:
 
 - **Trigger:** A creature makes an attack roll against you
-- **Cost:** Your Reaction + one Warlock Pact Magic slot (Level 3, 4, or 5)
+- **Cost:** Your Reaction + the free charge (regained on a Short Rest), or your Reaction + one Warlock Pact Magic slot (Level 3, 4, or 5) once the charge is spent
 - **Effect:** The attack is made with Disadvantage
 - **On Miss:** You gain Advantage on your next attack roll against that creature
 
-The effect is identical regardless of which slot level you spend, so use the lowest one available. Pact Magic slots are scarce, which makes this worth saving for attacks you genuinely cannot afford to take.
+The effect is identical regardless of which slot level you spend, so use the free charge first and then the lowest slot available. Pact Magic slots are scarce, which makes the slot versions worth saving for attacks you genuinely cannot afford to take.
 
 ## Level 10 Features
 

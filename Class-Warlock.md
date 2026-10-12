@@ -85,55 +85,55 @@ That is **8 Invocations** by Level 12.
 
 **Agonizing Blast** — Add your Charisma modifier to the damage of any damaging Warlock cantrip, not just Eldritch Blast. Every Eldritch Blast beam benefits individually. Celestial Warlocks also get it on Sacred Flame, and Pact of the Tome adds it to Thorn Whip.
 
-**Devil's Sight** — See normally in magical and non-magical darkness up to 120 feet. Pairs with Darkness — you fight normally, enemies are blind.
+**Devil's Sight** — See normally in magical and non-magical darkness up to 24 m. Pairs with Darkness — you fight normally, enemies are blind.
 
-**Eldritch Spear** — Eldritch Blast range increases to 300 feet.
+**Eldritch Spear** — The range of your damaging Warlock cantrips increases by half (Eldritch Blast reaches 27 m instead of 18 m).
 
 **Fiendish Vigor** — Cast False Life on yourself at will.
 
 **Mask of Many Faces** — Cast Disguise Self at will.
 
-**Misty Visions** — Cast Silent Image at will.
 
 **Otherworldly Leap** — Cast Jump on yourself at will.
 
-**Repelling Blast** — Eldritch Blast pushes targets 10 feet on hit. Multiple beams can push up to 40 feet total.
+**Repelling Blast** — A toggle. When a Warlock cantrip that uses an attack roll hits a Large or smaller creature, it is pushed 10 feet away from you. With Eldritch Blast, each beam pushes separately.
 
-**Thief of Five Fates** — Cast Bane once per rest without a spell slot.
+**Lessons of the First Ones** — Gain one Origin feat: Alert, Healer, Lucky, Magic Initiate (Cleric, Druid, or Wizard), Musician, Savage Attacker, Skilled, Tavern Brawler, or Tough. Each appears as its own Invocation option.
+
+**Thief of Five Fates** — Cast Bane with a Warlock spell slot, once per Long Rest.
 
 #### Level 5 Invocations
 
 **Thirsting Blade** — Attack twice when taking the Attack action with your Pact of the Blade weapon.
 
-**Eldritch Smite** — Expend a Warlock spell slot on a Pact weapon hit to deal extra Force damage and knock the target Prone.
+**Eldritch Smite** — Requires Pact of the Blade. Once per turn when you hit with your pact weapon, expend a Pact Magic slot to deal an extra 1d8 Force damage plus 1d8 per slot level; a Large or smaller target must also succeed on a Constitution saving throw or fall Prone.
 
-**Investment of the Chain Master** — Your Pact of the Chain familiar gains enhanced AC, attack bonuses, and new action options.
 
-**Gift of the Depths** — Gain a swimming speed equal to walking speed and breathe underwater. Cast Water Breathing once per rest.
+**Gift of the Depths** — Requires Pact of the Tome. Cast Animate Dead, Call Lightning, and Haste once each per Long Rest without a spell slot, using Charisma.
 
-**Book of Ancient Secrets** — Cast any ritual spell from any class list from your Book of Shadows.
+**Book of Ancient Secrets** — Learn Chromatic Orb, Ray of Sickness, and Silence, and cast each once per Long Rest without a spell slot.
 
-**Mire the Mind** — Cast Slow once per rest.
+**Mire the Mind** — Learn Slow and cast it with your Warlock spell slots.
 
 **One with Shadows** — While in dim light or darkness, become Invisible as an Action.
 
-**Sign of Ill Omen** — Cast Bestow Curse once per rest.
+**Sign of Ill Omen** — Learn Bestow Curse and cast it with your Warlock spell slots.
 
 #### Level 7 Invocations
 
-**Dreadful Word** — Cast Confusion once per rest.
+**Dreadful Word** — Learn Confusion and cast it with your Warlock spell slots.
 
-**Sculptor of Flesh** — Cast Polymorph once per rest.
+**Sculptor of Flesh** — Learn Polymorph and cast it with your Warlock spell slots.
 
 **Whispers of the Grave** — Cast Speak with Dead at will.
 
 #### Level 9 Invocations
 
-**Lifedrinker** — Unlike tabletop 5e (Charisma-modifier Necrotic damage), this mod's version deals a flat 1d6 Necrotic damage and heals you 1d6 + Constitution modifier HP, once per turn, on a Pact of the Blade melee weapon hit.
+**Lifedrinker** — Requires Pact of the Blade. Once per turn when you hit with your pact weapon in melee, you deal an extra 1d6 damage of the weapon's type, and you can spend one Hit Point Die to regain Hit Points equal to the roll plus your Constitution modifier.
 
-**Gift of the Protectors** — When an ally drops to 0 HP, they drop to 1 HP instead — once per rest.
+**Gift of the Protectors** — Cast Death Ward on yourself or an ally you touch without a spell slot, once per Long Rest.
 
-**Minions of Chaos** — Cast Conjure Elemental once per rest.
+**Minions of Chaos** — Learn Conjure Elemental and cast it with your Warlock spell slots.
 
 #### Level 12 Invocations
 
@@ -141,21 +141,21 @@ That is **8 Invocations** by Level 12.
 
 #### Build Recommendations
 
-**Eldritch Blast builds:** Agonizing Blast + Repelling Blast is the core combination. Add Devil's Sight and cast Darkness on yourself for positional dominance. Add Eldritch Spear for 300-foot range.
+**Eldritch Blast builds:** Agonizing Blast + Repelling Blast is the core combination. Add Devil's Sight and cast Darkness on yourself for positional dominance. Add Eldritch Spear for half again as much range.
 
-**Blade Pact builds:** Pact of the Blade + Thirsting Blade (Level 5) + Lifedrinker (Level 9) is the complete martial Warlock kit — Lifedrinker adds sustain (1d6 Necrotic + a 1d6+Con HP heal, once per turn) rather than raw damage scaling. Add Eldritch Smite for burst damage. Devouring Blade at Level 12 is the payoff: a third weapon attack per Attack action on top of Thirsting Blade's second.
+**Blade Pact builds:** Pact of the Blade + Thirsting Blade (Level 5) + Lifedrinker (Level 9) is the complete martial Warlock kit — Lifedrinker adds sustain (an extra 1d6 damage and a Hit Point Die heal, once per turn) rather than raw damage scaling. Add Eldritch Smite for burst damage. Devouring Blade at Level 12 is the payoff: a third weapon attack per Attack action on top of Thirsting Blade's second.
 
-**Utility builds:** Pact of the Tome + Book of Ancient Secrets for ritual casting from any class list. Armor of Shadows + One with Shadows for free AC and invisibility. Beguiling Influence + Mask of Many Faces for social infiltration.
+**Utility builds:** Pact of the Tome + Gift of the Depths for daily Animate Dead, Call Lightning, and Haste casts. Armor of Shadows + One with Shadows for free AC and invisibility. Beguiling Influence + Mask of Many Faces for social infiltration.
 
 ### Magical Cunning
 
-Gained at Level 2. Once per Long Rest, as an Action, you can recover **1 expended Pact Magic slot** — not "half your expended slots rounded up" as in tabletop 5e. The mod's MagicalCunning spell fires a RestoreResource call at every Pact Magic slot tier (levels 1-5) simultaneously, but since your slots only ever exist at your one current highest tier (older tiers are overridden to 0 capacity as you level), only that one call actually restores anything, and it restores exactly 1 slot.
+Gained at Level 2. Once per Long Rest, as an Action outside combat, you can recover **1 expended Pact Magic slot** (2 slots from Level 11, when you have three).
 
 > *Magical Cunning is a middle-ground recovery tool — not as fast as Short Rest recovery, but available when a Short Rest isn't. In a long dungeon push without rest opportunities, Magical Cunning keeps you relevant.*
 
 ### Mystic Arcanum
 
-Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or higher** without expending a spell slot.
+Gained at Level 11. Choose one **6th-level** Warlock spell (Circle of Death, Arcane Gate, Eyebite, Flesh to Stone, or Create Undead). You can cast it once per Long Rest without expending a spell slot.
 
 > *Mystic Arcanum gives the Warlock access to high-level spell power that Pact Magic normally can't reach. At Level 11, this is a free 6th-level spell once per Long Rest — on top of your regular Pact Magic.*
 
@@ -163,10 +163,10 @@ Gained at Level 11. Once per Long Rest, you can cast one spell of **6th level or
 
 **Shadow Blade** has been added to the Warlock spell list at **Level 2**:
 
-- Creates a sword of solidified shadow
+- Creates a sword of solidified shadow as a Bonus Action (Concentration, 10 turns)
 - Deals **2d8 Psychic damage** per hit
 - Counts as a finesse weapon (Dex or Str)
-- Deals bonus damage against targets in dim light or darkness
+- Attack rolls with it have Advantage against targets in dim light or darkness
 - Pairs naturally with **Devil's Sight** and **One with Shadows** Invocations
 
 > *Shadow Blade gives Pact of the Blade Warlocks a powerful alternative weapon that synergizes with the class's darkness-adjacent identity.*

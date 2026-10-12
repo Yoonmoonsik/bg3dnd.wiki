@@ -38,11 +38,11 @@ Your Patron grants an expanding spell list that is **always prepared** and doesn
 | 7 | Guardian of Faith, Wall of Fire |
 | 9 | Greater Restoration, Summon Celestial |
 
-> **8 spells total** — a healing and radiant toolkit that no other Warlock Patron provides. **Revivify** at Level 5 is always prepared. **Greater Restoration** and **Summon Celestial** at Level 9 add a condition-cleanse and a Celestial Spirit ally to the toolkit.
+> **Two cantrips and ten levelled spells** — a healing and radiant toolkit that no other Warlock Patron provides. **Revivify** at Level 5 is always prepared. **Greater Restoration** and **Summon Celestial** at Level 9 add a condition-cleanse and a Celestial Spirit ally to the toolkit.
 
 ### Healing Light
 
-A new action resource — `HealingLight` — that starts at **4 charges** at Level 3 and gains **1 additional charge per Warlock level** thereafter (confirmed via Progressions.lsx: a +1 ActionResource(HealingLight,1,0) boost at every level from 4 through 12), reaching a maximum of **13 charges** at Level 12 — not 12, which undercounts the table's own +1-per-level entries by one.
+A pool of Healing Light charges that starts at **4 charges** at Level 3 and gains **1 additional charge per Warlock level** thereafter, reaching **13 charges** at Level 12.
 
 As a **Bonus Action**, spend **1-6 Healing Light charges** to restore HP to a creature you can see within 60 feet:
 - The heal is **Nd6 + your Charisma modifier**, where N is the number of charges spent (1d6+Cha for 1 charge, up to 6d6+Cha for 6 charges) — the Charisma modifier is added once per cast, not once per charge

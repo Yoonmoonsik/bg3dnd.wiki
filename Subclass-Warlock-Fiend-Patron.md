@@ -31,7 +31,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 Your signature Level 3 feature — a **reaction interrupt** that triggers automatically:
 
-Whenever an enemy dies within 3 m of you, you gain Temporary Hit Points equal to your **Charisma modifier + your Warlock level**. It costs nothing and fires by itself.
+Whenever an enemy dies within 3 m of you, or you reduce an enemy to 0 Hit Points anywhere, you gain Temporary Hit Points equal to your **Charisma modifier + your Warlock level**. It costs nothing and fires by itself.
 
 
 > *Dark One's Blessing means every enemy that dies within 10 feet of you makes you tankier. In a fight against multiple weak enemies, this can stack significant Temporary HP before the encounter even reaches its midpoint. The closer you fight, the more you benefit — this is a Fiend Patron that wants to be near the action, not behind it.*
@@ -48,7 +48,7 @@ When you make an ability check or a saving throw, you can add **1d10** to the ro
 
 ### Fiendish Resilience
 
-Choose one damage type after completing a rest. You gain **Resistance to that damage type** until your next rest.
+Once per Short Rest, without using an action, choose one damage type. You gain **Resistance to that damage type** until you choose again.
 
 > *Fiendish Resilience is adaptive armor based on prediction. Walking into a dragon's lair? Choose its breath damage type. Heading into an undead crypt? Choose Necrotic. The Fiend Patron rewards scouting and planning — choose correctly and an entire encounter becomes half as dangerous.*
 

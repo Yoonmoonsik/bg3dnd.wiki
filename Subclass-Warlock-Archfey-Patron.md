@@ -1,6 +1,6 @@
 ## What Is the Archfey Patron?
 
-The Archfey Patron is a **Warlock subclass** defined by mobility and repositioning. **Steps of the Fey** at Level 3 is a Misty Step-based system with four variants — teleport and taunt, teleport and terrify, teleport and refresh allies, or teleport and vanish. At Level 6, **Misty Escape** gives you a reaction teleport plus 2 turns of Invisibility when you take damage, spending a Steps of the Fey charge. At Level 10, **Beguiling Defenses** grants Charm immunity and a Reaction that reduces the damage of a hit against you.
+The Archfey Patron is a **Warlock subclass** defined by mobility and repositioning. **Steps of the Fey** at Level 3 is a Misty Step-based system that starts with two variants — teleport and taunt, or teleport and grant Temporary Hit Points — and adds teleport and terrify and teleport and vanish at Level 6. Also at Level 6, **Misty Escape** gives you 2 turns of Invisibility and a free Misty Step as a Reaction when an enemy hits you, spending a Steps of the Fey charge. At Level 10, **Beguiling Defenses** grants Charm immunity and a Reaction that halves the damage of a hit against you.
 
 ## Class Features
 
@@ -8,8 +8,8 @@ The Archfey Patron is a **Warlock subclass** defined by mobility and repositioni
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Archfey Spells, Steps of the Fey |
-| 6 | Misty Escape |
+| 3 | Archfey Spells, Steps of the Fey (Refreshing Step, Taunting Step) |
+| 6 | Misty Escape (adds Disappearing Step, Dreadful Step) |
 | 10 | Beguiling Defenses |
 
 ## Level 3 Features
@@ -27,7 +27,7 @@ Your Patron grants an always-prepared spell list that doesn't count against your
 
 ### Steps of the Fey
 
-Your defining Level 3 feature. You gain Steps of the Fey charges, powering a choice of four teleportation variants as a **Bonus Action**. Each variant teleports you to a target location and applies an additional effect.
+Your defining Level 3 feature. You gain Steps of the Fey charges, each powering a teleport as a **Bonus Action** that also applies an additional effect. You start with **Refreshing Step** and **Taunting Step**; Misty Escape at Level 6 adds **Disappearing Step** and **Dreadful Step**.
 
 **Steps of the Fey charges scale with Charisma:**
 
@@ -49,7 +49,7 @@ Your defining Level 3 feature. You gain Steps of the Fey charges, powering a cho
 
 > *Taunting Step is a hit-and-run control tool. Teleport away from a melee threat, apply Goading Attack from your origin point to lock them onto you, then deal with them on your terms.*
 
-#### Dreadful Step
+#### Dreadful Step (Level 6)
 
 - Teleport to target location
 - Launch a dreadful burst from origin — enemies who fail the Wisdom save take **2d10 Psychic damage** in addition to Goading Attack
@@ -59,12 +59,11 @@ Your defining Level 3 feature. You gain Steps of the Fey charges, powering a cho
 #### Refreshing Step
 
 - Teleport to target location
-- Apply Refreshing Step to yourself and all allies within **3 meters of your destination**
-- Duration: Indefinite (until removed)
+- You and one creature within **3 meters of your destination** gain **1d10 Temporary Hit Points**
 
-> *Refreshing Step is a support-oriented teleport. Position yourself near your party and apply a beneficial status to everyone in range as part of the movement. No action cost beyond the Bonus Action and one Steps of the Fey charge.*
+> *Refreshing Step is a support-oriented teleport. Position yourself next to an ally and shield both of you with Temporary Hit Points as part of the movement. No action cost beyond the Bonus Action and one Steps of the Fey charge.*
 
-#### Disappearing Step
+#### Disappearing Step (Level 6)
 
 - Teleport to target location
 - You become **Invisible** for 2 turns
@@ -78,18 +77,18 @@ Your defining Level 3 feature. You gain Steps of the Fey charges, powering a cho
 
 A **Reaction** that triggers when you take damage.
 
-- **Trigger:** You take damage from any source
+- **Trigger:** An enemy hits you with an attack that deals damage
 - **Cost:** your Reaction **and one Steps of the Fey charge** — the same pool as your Level 3 teleports
-- **Effect:** Immediately teleport up to 60 feet to an unoccupied space you can see, and gain the Invisible condition for 2 turns
+- **Effect:** You gain the Invisible condition for 2 turns and can cast Misty Step without a spell slot while it lasts
 
-> *Misty Escape turns incoming damage into a repositioning opportunity. The moment you're hit, you can be somewhere else — before the rest of the attack sequence resolves — and briefly invisible on top of that. Since it spends a Steps of the Fey charge, using it aggressively competes with your Bonus Action teleports for the same limited pool.*
+> *Misty Escape turns incoming damage into a repositioning opportunity. The moment you're hit, you turn invisible and get a free Misty Step to put distance between you and the attacker. Since it spends a Steps of the Fey charge, using it aggressively competes with your Bonus Action teleports for the same limited pool.*
 
 ## Level 10 Features
 
 ### Beguiling Defenses
 
 - **Passive:** You are **immune to the Charmed condition**
-- **Active:** a **Reaction that reduces the damage** of an attack that hits you. It is free once per Long Rest, and after that costs a Pact Magic slot.
+- **Active:** a **Reaction that halves the damage** of an attack that hits you. It is free once per Long Rest, and after that costs a Pact Magic slot.
 
 > *Beguiling Defenses gives you complete immunity to the condition your patron is most associated with, and its Reaction half softens one incoming hit — free once per rest, then at the price of a Pact Magic slot.*
 
@@ -100,8 +99,8 @@ The Archfey Patron is a **mobile controller** that fights through positioning, c
 **Your combat identity:**
 1. **Steps of the Fey** — every Bonus Action is a teleport with a combat effect; choose your variant based on the fight
 2. **Taunting/Dreadful Step** — when you need to lock an enemy down or deal psychic damage from your origin point
-3. **Refreshing Step** — when your party is clustered, teleport into them and buff everyone
+3. **Refreshing Step** — teleport next to an ally and give both of you Temporary Hit Points
 4. **Disappearing Step** — when you need to vanish, this is your instant exit
-5. **Misty Escape** — when you take a hit, teleport away before the next one
-6. **Beguiling Defenses** — immune to Charm; once per rest free (or via spell slot), reduce incoming attack damage as a Reaction
+5. **Misty Escape** — when you take a hit, turn invisible and Misty Step away before the next one
+6. **Beguiling Defenses** — immune to Charm; once per rest free (or via spell slot), halve incoming attack damage as a Reaction
 
