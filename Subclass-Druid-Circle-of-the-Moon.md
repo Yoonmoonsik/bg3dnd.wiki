@@ -26,7 +26,7 @@ The following spells are always prepared and don't count against your prepared s
 *Level 9:* Mass Cure Wounds
 
 **Circle Forms**
-You unlock the combat Wild Shape forms, and channelling lunar magic into a transformation gives you:
+Channelling lunar magic into a Wild Shape transformation gives you:
 
 - **Temporary Hit Points equal to three times your Druid level**, instead of the base one per level
 - An **Armour Class of 13 + your Wisdom modifier** while transformed, if that is higher than the beast's own AC
@@ -48,7 +48,7 @@ When the charges are gone you can still cast it by spending a **Level 2 or highe
 
 ## Playstyle Notes
 
-The Circle of the Moon is the **tanking Wild Shape** subclass. Circle Forms at Level 3 converts the base Wild Shape Temp HP formula (1× Druid level) into 3× Druid level — at Level 3, that's 9 Temp HP on entry instead of 3. At Level 10, it's 30 Temp HP on every transformation. Since Wild Shape can be used twice per Short Rest, a Moon Druid can cycle through substantial Temp HP buffers across an adventuring day.
+The Circle of the Moon is the **tanking Wild Shape** subclass. Circle Forms at Level 3 converts the base Wild Shape Temp HP formula (1× Druid level) into 3× Druid level — at Level 3, that's 9 Temp HP on entry instead of 3. At Level 10, it's 30 Temp HP on every transformation. Since Wild Shape has two uses (three from Level 6) and regains one on every Short Rest, a Moon Druid can cycle through substantial Temp HP buffers across an adventuring day.
 
 Wild Shape's core rules still apply: Concentration spells survive the transformation, allowing Moon Druids to enter Wild Shape with *Entangle* or *Spike Growth* active, absorb melee pressure as a beast, and keep the control spell running. The beast form is effectively a second body.
 

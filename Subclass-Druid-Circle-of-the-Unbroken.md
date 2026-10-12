@@ -1,6 +1,6 @@
 ## What Is the Circle of the Unbroken?
 
-The Circle of the Unbroken is a **Druid subclass** built around the Shillelagh cantrip as a melee weapon and spellcasting focus simultaneously. Improved Shillelagh at Level 3 expands Shillelagh to any melee weapon you're holding and allows you to use any proficient weapon as a Spellcasting Focus. Wild Recovery provides Bonus Action healing from Wild Shape uses. Shillelagh Mastery at Level 6 grants Extra Attack. War Druid at Level 10 allows you to replace an attack with a Druid cantrip.
+The Circle of the Unbroken is a **Druid subclass** built around the Shillelagh cantrip as a melee weapon. Improved Shillelagh at Level 3 expands Shillelagh to any melee weapon you're holding. Wild Recovery provides Bonus Action healing from Wild Shape uses. Shillelagh Mastery at Level 6 grants Extra Attack. War Druid at Level 10 allows you to replace an attack with a cantrip.
 
 ## Class Features
 
@@ -15,7 +15,7 @@ The Circle of the Unbroken is a **Druid subclass** built around the Shillelagh c
 ### Level 3
 
 **Improved Shillelagh**
-When you cast Improved Shillelagh, you can cause any Melee weapon you are holding to be imbued with nature's power, not just a Club or Quarterstaff. In addition, you can use any weapon with which you have proficiency as a Spellcasting Focus for your Druid spells.
+When you cast Improved Shillelagh, you can cause any Melee weapon you are holding to be imbued with nature's power, not just a Club or Quarterstaff. It costs a Bonus Action and lasts 10 turns.
 
 **Circle of the Unbroken Spells**
 The following spells are always prepared and don't count against your prepared spell limit.
@@ -36,16 +36,16 @@ You can attack twice with the weapon instead of once whenever you take the Attac
 ### Level 10
 
 **War Druid**
-When you take the Attack action on your turn, you can replace one of the attacks with a casting of one of your Druid cantrips that has a casting time of an action.
+When you take the Attack action on your turn, you can replace one of the attacks with a casting of a cantrip that has a casting time of an action.
 
 ## Playstyle Notes
 
-The Circle of the Unbroken is the **melee spellcaster** Druid — the most martially-oriented of the eight circles. The core identity centers on Shillelagh, a cantrip that lets you use Wisdom (not Strength) for melee attacks. Improved Shillelagh removes the weapon restriction: you can use any melee weapon, not just a club or quarterstaff. The weapon's damage die still becomes a d8, and its damage becomes Force damage.
+The Circle of the Unbroken is the **melee spellcaster** Druid — the most martially-oriented of the eight circles. The core identity centers on Shillelagh, a cantrip that lets you use Wisdom (not Strength) for melee attacks. Improved Shillelagh removes the weapon restriction: you can use any melee weapon, not just a club or quarterstaff. The weapon's damage die still becomes a d8 (d10 at level 5, d12 at level 10), and its damage becomes Force damage.
 
-The key mechanical consequence is that any proficient melee weapon becomes a spellcasting focus while Shillelagh is active. This means a Warden Druid (Primal Order: Warden) with a greatsword can use that same greatsword to cast Druid spells — no need to swap between weapon and focus during combat.
+The key mechanical consequence is that any melee weapon you pick up works with Shillelagh. A Warden Druid (Primal Order: Warden) can imbue a greatsword or longsword just as easily as a club.
 
 Wild Recovery converts Wild Shape charges into healing — at Level 3, that's 2d6 + level HP as a Bonus Action. With Wild Shape recovering on Short Rest, this is a sustainable combat resource.
 
 Shillelagh Mastery at Level 6 grants Extra Attack — unique among Druid subclasses. With Shillelagh converting a large weapon to Wisdom-based attacks, each hit uses the highest ability modifier in the build. Combined with Elemental Fury (Primal Strike) at Level 7, each hit also adds 1d8 elemental damage.
 
-War Druid at Level 10 adds the cantrip-replacement attack from the War Magic tradition. Replace one attack with a Druid cantrip — *Shillelagh* (to rebuff the weapon if it expired), *Thornwhip* (pull + damage), or any other cantrip with an action cast time. Combined with Extra Attack, this creates a per-turn pattern of: one weapon attack + one cantrip, all using the same weapon as a focus.
+War Druid at Level 10 adds the cantrip-replacement attack from the War Magic tradition. Replace one attack with a cantrip — *Thorn Whip* (pull + damage) or any other cantrip with an action cast time. Combined with Extra Attack, this creates a per-turn pattern of one weapon attack + one cantrip.

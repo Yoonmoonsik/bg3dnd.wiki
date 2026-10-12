@@ -26,7 +26,7 @@ The following spells are always prepared and don't count against your prepared s
 *Level 9:* Cloudkill, Contagion
 
 **Halo of Spores**
-A Reaction that unleashes necrotic spores on one creature within 6 m, dealing 1d4 Necrotic damage. The damage rises to 1d6 at Druid level 6 and 1d8 at level 10.
+A Reaction that unleashes necrotic spores on one creature within 6 m. The target makes a Constitution saving throw and takes 1d4 Necrotic damage on a failure. The damage rises to 1d6 at Druid level 6 and 1d8 at level 10.
 
 Using it spends your Reaction for the round, so it competes with everything else you might react with.
 
@@ -42,7 +42,7 @@ Your spores now give you the ability to animate corpses. When a Small or Medium 
 
 The zombie stays until your next Long Rest.
 
-You can use this feature a number of times equal to your Wisdom modifier (minimum once), and you regain all expended uses when you finish a Long Rest.
+You can use this feature four times, and you regain all expended uses when you finish a Long Rest.
 
 ### Level 10
 
@@ -55,6 +55,6 @@ The Circle of the Spores is the **necrotic-zone control** Druid. It is unusual a
 
 Symbiotic Entity's Temporary Hit Points scale quickly — 4× Druid level means 40 Temp HP at Level 10 per use. Since Wild Shape recovers on Short Rest, you can activate it several times a day without touching Long Rest resources. It costs your Action, so activate it before the enemy closes rather than in the middle of a melee round. The doubled Halo of Spores damage and the extra 1d6 on melee hits both run until those Temporary Hit Points are gone.
 
-Fungal Infestation at Level 6 is highly situational but powerful in the right encounters — any fight that kills multiple humanoids gives you Reaction-speed zombie reinforcements. With Wisdom modifier 4, that's 4 uses per Long Rest.
+Fungal Infestation at Level 6 is highly situational but powerful in the right encounters — any fight that kills multiple humanoids gives you Reaction-speed zombie reinforcements. You get 4 uses per Long Rest regardless of your Wisdom.
 
 Spreading Spores at Level 10 converts the single-target Halo Reaction into a persistent zone that does more damage than the Reaction ever did. Place it on a chokepoint or on top of a held enemy and it keeps working every turn without costing you anything further.

@@ -38,7 +38,7 @@ Your Subclass is chosen at **Level 3** and defines what natural force you draw p
 You cast Druid spells using Wisdom as your spellcasting modifier. You prepare a list of Druid spells from the full Druid spell list, choosing from spells whose level you have slots for.
 
 **Druidic**
-You know Druidic — the secret language of Druids.
+You always have *Speak with Animals* prepared.
 
 **Primal Order**
 You align yourself with one of the following natural disciplines at Level 1:
@@ -52,7 +52,7 @@ You align yourself with one of the following natural disciplines at Level 1:
 **Wild Shape**
 You can use a Bonus Action to transform into a known Beast form using Wild Shape. You can end the transformation early as a Bonus Action.
 
-You can use Wild Shape twice. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest. When you assume a Wild Shape form, you gain a number of Temporary Hit Points equal to your Druid level. You can't cast spells, but shape-shifting doesn't break your Concentration or otherwise interfere with a spell you've already cast.
+You can use Wild Shape twice, and three times from Level 6. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest. When you assume a Wild Shape form, you gain a number of Temporary Hit Points equal to your Druid level. You can't cast spells, but shape-shifting doesn't break your Concentration or otherwise interfere with a spell you've already cast.
 
 **Wild Companion**
 You can summon a Familiar using Find Familiar as a ritual.
@@ -71,7 +71,7 @@ A passive granted to all Druids at Level 3 that adds half your Proficiency Bonus
 You can restore one use of Wild Shape by expending a spell slot (no action required).
 
 **Wild Strike**
-An automatic passive granted at Level 5 and upgraded at Level 10 — unlike Elemental Fury, this is not a choice. It is unmodified base-game content.
+While you are in a beast Wild Shape form, you can make an additional attack after attacking with your Action. Improved Wild Strike at Level 10 raises this to two additional attacks. Both are automatic passives from the base game — unlike Elemental Fury, they are not a choice.
 
 ### Level 7
 
@@ -97,5 +97,5 @@ Subclass defines the secondary role:
 - **Circle of the Moon** — maximum Wild Shape survivability; triple Temp HP from Circle Forms, Moonlight Step for tactical repositioning
 - **Circle of the Sea** — ocean-spray combat aura with Cold and Lightning themed control spells
 - **Circle of the Spores** — necromantic flavor; Fungal Infestation animates corpses as fungal zombies
-- **Circle of the Stars** — three distinct buff forms via Starry Form; Cosmic Omen manipulates rolls each Short Rest
-- **Circle of the Unbroken** — melee caster using Shillelagh as spellcasting focus; Extra Attack at Level 6, War Magic at Level 10
+- **Circle of the Stars** — three distinct buff forms via Starry Form; Cosmic Omen manipulates rolls each Long Rest
+- **Circle of the Unbroken** — melee caster who puts Shillelagh on any melee weapon; Extra Attack at Level 6, War Magic at Level 10

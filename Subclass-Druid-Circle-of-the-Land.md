@@ -14,7 +14,7 @@ Alongside the terrain spells you get Land's Aid, a Wild Shape-fuelled burst that
 
 ## Level 3: Circle of the Land Spells
 
-Circle of the Land Spells is an Action you can use once per Long Rest. It opens a menu of the four lands, and the one you pick stays active until you use the ability again.
+Circle of the Land Spells is an Action you can use once per Long Rest, outside combat. It opens a menu of the four lands, and the one you pick stays active until you use the ability again.
 
 Your active land determines which spells you have prepared. Higher-level entries unlock as your Druid level reaches 5, 7, and 9 — swapping lands at Level 9 immediately gives you the full set for the new land, not a fresh start.
 
