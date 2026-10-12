@@ -2,7 +2,7 @@
 
 ## What Is the Cavalier?
 
-The Cavalier is a **Fighter subclass** built around mounted combat and martial marking. Born to the Saddle at Level 3 provides a permanent Find Steed (Intelligence-based) and Hunter's Mark prepared. Unwavering Mark lets you cast Hunter's Mark a Strength-modifier number of times per Long Rest without a spell slot. Warding Maneuver at Level 7 uses a Reaction to add 1d8 to a nearby creature's AC against an attack. Hold the Line at Level 10 extends your Opportunity Attack trigger to any 5-foot movement within reach, and reduces speed to 0 on a hit.
+The Cavalier is a **Fighter subclass** built around mounted combat and martial marking. Born to the Saddle at Level 3 provides a permanent Find Steed (Intelligence-based) and Hunter's Mark prepared. Unwavering Mark lets you cast Hunter's Mark a Strength-modifier number of times per Long Rest without a spell slot. Warding Maneuver at Level 7 uses a Reaction to add 1d8 to a nearby creature's AC against an attack. Hold the Line at Level 10 lets enemies provoke an Opportunity Attack by entering your reach, and reduces speed to 0 on a hit.
 
 ## Class Features
 
@@ -28,12 +28,12 @@ You always have the Hunter's Mark spell prepared. You can cast it without a spel
 ### Level 7
 
 **Warding Maneuver**
-If you or a creature you can see within 5 feet of you is hit by an attack, you can use your Reaction to roll 1d8 if you're wielding a melee weapon or a Shield. Add the number rolled to the target's AC against that attack, potentially causing it to miss.
+When an enemy attacks you or an ally within 2 m of you, you can use your Reaction to subtract 1d8 from that attack roll, potentially causing it to miss. It doesn't require a melee weapon or Shield.
 
 ### Level 10
 
 **Hold the Line**
-Creatures provoke an Opportunity Attack from you when they move 5 feet or more while within your reach, and if you hit a creature with an Opportunity Attack, the target's Speed is reduced to 0 until the end of the current turn.
+Enemies provoke an Opportunity Attack from you when they enter your reach, and if you hit with that attack, the target's Speed is reduced to 0 until the end of the current turn.
 
 ## Playstyle Notes
 
@@ -41,6 +41,6 @@ The Cavalier is the **zone control** Fighter. Unwavering Mark at Level 3 provide
 
 Born to the Saddle gives permanent mount access (via Find Steed) — in outdoor or large-room environments, mounted Cavaliers gain the mount's movement speed and can use the mount for trampling maneuvers.
 
-Hold the Line at Level 10 is the defining battlefield control feature: you now trigger Opportunity Attacks against any creature that moves even 5 feet while in your reach, rather than the standard "leaving reach" trigger. Against enemies that need to reposition, this turns you into a hard wall — hit them once and their speed drops to 0, preventing any further movement. Pair with Sentinel (if taking a feat) for maximum zone denial.
+Hold the Line at Level 10 is the defining battlefield control feature: enemies that step into your reach now provoke an Opportunity Attack, on top of the standard "leaving reach" trigger. Against enemies that need to reposition, this turns you into a hard wall — hit them once and their speed drops to 0, preventing any further movement. Pair with Sentinel (if taking a feat) for maximum zone denial.
 
-Warding Maneuver at Level 7 is a reliable reaction: a 1d8 AC roll averages 4.5, which often tips a marginal hit into a miss. It functions on yourself, your mount, or any adjacent creature.
+Warding Maneuver at Level 7 is a reliable reaction: a 1d8 penalty averages 4.5, which often tips a marginal hit into a miss. It functions on yourself or any ally beside you, including your mount.

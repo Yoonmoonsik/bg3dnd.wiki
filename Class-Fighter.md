@@ -55,7 +55,7 @@ Choose **three** weapons whose Mastery properties you can apply when you attack 
 Once per Short Rest, on your turn, you can take one additional action beyond your normal actions for the turn.
 
 **Tactical Mind**
-You can expend a use of your Second Wind to push yourself toward success. You roll 1d10 and add the number rolled to the ability check, potentially turning it into a success.
+Tactical Mind is a toggle. While it is on, your next ability check gains a 1d10 bonus and spends a use of your Second Wind, whether or not the check succeeds. Toggle it off when you want to keep Second Wind, such as before a dialogue check.
 
 ### Level 3
 
@@ -89,7 +89,7 @@ The Fighter's defining resource is **Second Wind** — a pool of 2 charges at Le
 
 Action Surge at Level 2 is the Fighter's high-impact turn. Used with Extra Attack at Level 5, it produces four attack rolls in a single turn — the highest single-turn attack count available at that level. At Level 11 with Two Extra Attacks, Action Surge produces six attack rolls.
 
-Tactical Master at Level 9 applies Push, Sap, or Slow to any weapon attack — not just attacks with mastery weapons. This means every attack in a multi-attack sequence can carry a secondary effect. Against a Sapped enemy (Disadvantage on saves against being Prone), Polearm Master trip becomes significantly more reliable.
+Tactical Master at Level 9 applies Push, Sap, or Slow to any weapon hit — not just hits with mastery weapons. This means every attack in a multi-attack sequence can carry a secondary effect. A Sapped enemy has Disadvantage on its next attack roll, so Sap on every hit keeps a dangerous attacker missing.
 
 Subclass defines the secondary identity:
 - **Champion** — critical hit expansion, bonus Fighting Style, and a reroll every turn; low complexity, high consistency
@@ -99,5 +99,5 @@ Subclass defines the secondary identity:
 - **Banneret** — party leadership and Second Wind sharing to allies
 - **Cavalier** — mounted combat and Hunter's Mark-based Unwavering Mark
 - **Rune Knight** — rune magic buffs and Large size transformation
-- **Viking** — harsh-land survivability and bonus damage with mastery weapons
+- **Viking** — harsh-land survivability and bonus damage with battleaxes, longswords, and spears
 - **Arcane Archer** — magical arrow effects attached to physical ranged attacks

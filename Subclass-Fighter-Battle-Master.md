@@ -8,7 +8,7 @@ The Battle Master is a **Fighter subclass** built around a library of **Maneuver
 
 | LEVEL | FEATURE |
 |---|---|
-| 3 | Combat Superiority (3 maneuvers, 4 dice), Student of War, Know Your Enemy |
+| 3 | Combat Superiority (3 maneuvers, 4 dice) |
 | 7 | +1 Superiority Die, +2 maneuvers |
 | 10 | Improved Combat Superiority (d10), +2 maneuvers |
 
@@ -35,12 +35,6 @@ You can use only one maneuver per attack. You regain your expended Superiority D
 - **Sweeping Attack** — When you hit with melee, deal Superiority Die damage to an adjacent creature.
 - **Trip Attack** — On hit, force Strength save or knock Prone.
 
-**Student of War**
-You gain proficiency with one type of Artisan's Tools of your choice.
-
-**Know Your Enemy**
-After spending at least 1 minute observing or interacting with a creature outside of combat, you can identify notable characteristics relative to your own stats: equal, superior, or inferior in each ability score.
-
 ### Level 7
 
 **Improved Combat Superiority**
@@ -58,5 +52,3 @@ The Battle Master is the **tactically flexible** Fighter subclass. The maneuver 
 Superiority Dice recover on Short Rest, meaning the Battle Master plays effectively in every encounter of a day. A Fighter with Action Surge and 4 Superiority Dice per Short Rest has distinct resources for both burst turns and sustained tactical variety.
 
 The strength of the maneuver system is that it doesn't require choosing between damage and tactics — Disarming Attack, Trip Attack, and Menacing Attack all add Superiority Die damage on top of their effect. The tactical benefit comes for free with the damage.
-
-At higher levels, Know Your Enemy provides information that informs which maneuvers to prioritize: if you know a creature has a low Strength save, Trip Attack becomes more reliable. If they have high Constitution, avoid maneuvers that target that save.

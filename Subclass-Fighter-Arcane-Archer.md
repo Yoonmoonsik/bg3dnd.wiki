@@ -18,7 +18,7 @@ The Arcane Archer is a **Fighter subclass** that infuses physical ranged attacks
 You gain proficiency in **Arcana and Nature**, and you learn one cantrip of your choice from **Guidance**, **Light**, or **True Strike**.
 
 **Arcane Shot**
-Each Arcane Shot is its own ranged attack that costs your **Action** and one **Arcane Shot** charge. All charges come back on a Short Rest.
+Each Arcane Shot is its own ranged attack that costs your **Action** and one **Arcane Shot** charge. The arrow shots spend the charge only when they hit; Piercing Arrow spends it whenever you use it. All charges come back on a Short Rest.
 
 - **Charges:** 4 at Level 3, 7 at Level 7, 10 at Level 10
 - **Options known:** 3 at Level 3, a fourth at Level 7, and a fifth at Level 10. At most other Fighter levels you can swap one option for another.
