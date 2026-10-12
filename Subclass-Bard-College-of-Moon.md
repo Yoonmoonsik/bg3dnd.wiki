@@ -2,7 +2,7 @@
 
 ## What Is the College of Moon?
 
-The College of Moon is a **Bard subclass** that blends nature magic with Bardic Inspiration into a hybrid support caster. Moon's Inspiration at Level 3 links Bardic Inspiration use to teleportation and healing-amplification. Primal Lore grants Druidic and a Druid cantrip, expanding the Bard's nature toolkit. Blessings of Moonlight at Level 6 gives always-prepared *Moonbeam* with built-in healing on cast.
+The College of Moon is a **Bard subclass** that blends nature magic with Bardic Inspiration into a hybrid support caster. Moon's Inspiration at Level 3 links Bardic Inspiration use to teleportation and healing-amplification. Primal Lore grants a Druid cantrip and a nature skill, expanding the Bard's nature toolkit. Blessings of Moonlight at Level 6 gives always-prepared *Moonbeam* with built-in healing on cast.
 
 ## Class Features
 
@@ -23,7 +23,7 @@ You gain the following benefits.
 **Lunar Vitality.** Once per turn when you restore Hit Points to a creature with a spell, you can expend a Bardic Inspiration die and increase the amount of Hit Points restored by a number equal to a roll of the Bardic Inspiration die. The creature's Speed also increases by 10 feet until the end of its next turn.
 
 **Primal Lore**
-You learn Druidic and one cantrip from the Druid spell list. It counts as a Bard spell for you but doesn't count against the number of cantrips you know.
+You learn one cantrip from the Druid spell list. It counts as a Bard spell for you but doesn't count against the number of cantrips you know.
 
 Additionally, choose one of the following skills: Animal Handling, Insight, Medicine, Nature, Perception, or Survival. You have proficiency in that skill.
 

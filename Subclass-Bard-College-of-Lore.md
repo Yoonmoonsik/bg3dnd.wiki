@@ -22,9 +22,9 @@ You gain proficiency in 3 additional skills of your choice from the Bard skill l
 ### Level 6
 
 **Magical Discoveries**
-You learn two spells of your choice from the **Bard, Cleric, Druid, and Wizard** spell lists — the same pool the class's Level 10 Magical Secrets draws from. A spell you choose must be a level you can cast.
+You learn two spells of your choice from the **Bard, Cleric, Druid, and Wizard** spell lists — the same pool the class's Level 10 Magical Secrets draws from — instead of the single Bard spell other Colleges learn at this level. A spell you choose must be a level you can cast, and it counts as a Bard spell for you.
 
-The chosen spells count as Bard spells for you but don't count against the number of Bard spells you know.
+From Level 7 on, every new spell you learn, and every spell you swap in on level-up, can come from that same pool.
 
 ## Playstyle Notes
 

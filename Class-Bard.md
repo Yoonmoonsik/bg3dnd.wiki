@@ -26,7 +26,7 @@ Your Subclass is chosen at **Level 3** and defines how your Bardic Inspiration w
 | LEVEL | FEATURE |
 |---|---|
 | 1 | Bardic Inspiration (d6), Spellcasting |
-| 2 | Expertise, Jack of All Trades |
+| 2 | Expertise, Jack of All Trades, Song of Rest |
 | 3 | Subclass |
 | 4 | Ability Score Improvement |
 | 5 | Font of Inspiration, Bardic Inspiration (d8) |
@@ -60,6 +60,9 @@ At Bard level 9, you gain Expertise in two more of your skill proficiencies of y
 
 **Jack of All Trades**
 You can add half your Proficiency Bonus (rounded down) to any ability check you make that doesn't already use your Proficiency Bonus.
+
+**Song of Rest**
+Once per Long Rest, as an Action, you and your allies recover as though you had taken a Short Rest. You can use it only when a Short Rest would be possible.
 
 ### Level 3
 

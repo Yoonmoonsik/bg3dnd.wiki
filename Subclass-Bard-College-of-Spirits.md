@@ -2,7 +2,7 @@
 
 ## What Is the College of Spirits?
 
-The College of Spirits channels random spirit effects through Bardic Inspiration. Channeler at Level 3 grants the Guidance cantrip, while Spirits from Beyond turns every use of Bardic Inspiration into a chance to channel one of ten random spirits — each with its own effect — which you then unleash on a target of your choice. Empowered Channeling at Level 6 adds a damage/healing boost to spellcasting and grants an always-prepared *Spirit Guardians*.
+The College of Spirits channels random spirit effects through Bardic Inspiration. Channeler at Level 3 grants the Guidance cantrip, while Spirits from Beyond turns every use of Bardic Inspiration into a chance to channel one of ten random spirits — each with its own effect — which you then unleash on a target of your choice. Empowered Channeling at Level 6 adds a damage/healing boost to spellcasting, an extra 3rd-level spell slot, and an always-prepared *Spirit Guardians*.
 
 ## Class Features
 
@@ -46,12 +46,12 @@ When you take a Bonus Action to give a creature a Bardic Inspiration die, you ca
 **Empowered Channeling**
 You gain the following benefits.
 
-**Power from Beyond.** Once per turn, when you cast a Bard spell with a spell slot that deals damage or restores Hit Points, roll 1d6. Add the number rolled to one of the spell's damage rolls or to the total Hit Points it restores.
+**Power from Beyond.** Your spells deal an extra 1d6 damage each time they deal damage, and your level 1+ spells restore an extra 1d6 Hit Points each time they heal.
 
-**Spiritual Manifestation.** You always have the *Spirit Guardians* spell prepared. In addition, you gain one 3rd-level spell slot that can be used only to cast *Spirit Guardians*. You regain this spell slot when you finish a Long Rest.
+**Spiritual Manifestation.** You always have the *Spirit Guardians* spell prepared. In addition, you gain one extra 3rd-level spell slot, which you can spend on any spell.
 
 ## Playstyle Notes
 
-The College of Spirits is the **randomized utility Bard**. Spirits from Beyond decouples Bardic Inspiration from its normal use — every time you'd hand out an Inspiration die, you also bank a channeled spirit to unleash later as a Magic action. Rolling gives you one of ten outcomes (healing, damage, buffs, teleport, fear, or invisibility with a damage burst), while Controlled Channeling lets you trade the randomness away by spending a full Inspiration use to pick a specific spirit up to your current die's number — a d6 Bard can only reach Wayfarer, while a d10 Bard (Level 5+) can reach Coward.
+The College of Spirits is the **randomized utility Bard**. Spirits from Beyond decouples Bardic Inspiration from its normal use — every time you'd hand out an Inspiration die, you also bank a channeled spirit to unleash later as a Magic action. Rolling gives you one of ten outcomes (healing, damage, buffs, teleport, fear, or invisibility with a damage burst), while Controlled Channeling lets you trade the randomness away by spending a full Inspiration use to pick a specific spirit up to your current die's number — a d6 Bard can only reach Wayfarer, while a d10 Bard (Level 10+) can reach Coward.
 
-Empowered Channeling at Level 6 layers a free 1d6 damage/healing rider onto spellcasting once per turn, and backs it with a dedicated *Spirit Guardians* slot that doesn't compete with your normal spell slots — giving the College of Spirits a durable AoE damage aura alongside its spirit-channeling identity.
+Empowered Channeling at Level 6 layers a free 1d6 damage/healing rider onto your spells, and backs it with an extra 3rd-level slot and an always-prepared *Spirit Guardians* — giving the College of Spirits a durable AoE damage aura alongside its spirit-channeling identity.

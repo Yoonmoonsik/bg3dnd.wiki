@@ -16,15 +16,15 @@ The College of Dance is a **Bard subclass** that channels music into movement �
 ### Level 3
 
 **Dazzling Footwork**
-While you aren't wearing armor or wielding a Shield, you gain the following benefits.
+You gain the following benefits.
 
-**Dance Virtuoso.** You have Advantage on any Charisma (Performance) check you make that involves you dancing.
+**Dance Virtuoso.** You have Advantage on Charisma (Performance) checks.
 
-**Unarmored Defense.** Your base Armor Class equals 10 plus your Dexterity and Charisma modifiers.
+**Unarmored Defense.** While you aren't wearing armor or wielding a Shield, your base Armor Class equals 10 plus your Dexterity and Charisma modifiers.
 
-**Agile Strikes.** When you expend a use of your Bardic Inspiration as part of an action, a Bonus Action, or a Reaction, you can make one Unarmed Strike as part of that action, Bonus Action, or Reaction.
+**Agile Strikes.** After you expend a use of your Bardic Inspiration, you can make one Unarmed Strike that costs no action. You can do this once per turn.
 
-**Bardic Damage.** You can use Dexterity instead of Strength for the attack and damage rolls of your Unarmed Strikes. When you deal damage with an Unarmed Strike, you can deal Bludgeoning damage equal to a roll of your Bardic Inspiration die plus your Proficiency Bonus plus your Dexterity modifier, instead of the strike's normal damage. This roll doesn't expend the die.
+**Bardic Damage.** You can use Dexterity instead of Strength for the attack and damage rolls of your Unarmed Strikes, and they deal extra damage equal to a roll of your Bardic Inspiration die plus your Proficiency Bonus. This roll doesn't expend the die. You also gain a bonus to melee unarmed attack rolls equal to half your Proficiency Bonus.
 
 ### Level 6
 
@@ -35,10 +35,10 @@ You can attack twice, instead of once, whenever you take the Attack action on yo
 You can take a Reaction and expend one use of your Bardic Inspiration to move up to half your Speed. Then one ally of your choice within 30 feet of you can also move up to half their Speed. None of this feature's movement provokes Opportunity Attacks.
 
 **Tandem Footwork**
-You can expend one use of your Bardic Inspiration to encourage allies within 30 feet of yourself. An encouraged ally gains a +5 bonus to its next Initiative roll.
+Outside combat, you can take an Action and expend one use of your Bardic Inspiration to encourage allies within 30 feet of yourself. An encouraged ally gains a +5 bonus to Initiative for the next combat.
 
 ## Playstyle Notes
 
-The College of Dance is the **mobile melee Bard**. Dazzling Footwork at Level 3 creates a complete unarmored identity — using 10+Dex+Cha as AC means a Bard with 18 Dex and 18 Cha has AC 18 without any armor investment. Agile Strikes and Bardic Damage turn Bardic Inspiration into an unarmed attack trigger — whenever you spend Inspiration for any purpose, you also punch something. The damage uses your Bardic die (d6 → d8 → d10) plus your Proficiency Bonus plus your Dexterity modifier, scaling well.
+The College of Dance is the **mobile melee Bard**. Dazzling Footwork at Level 3 creates a complete unarmored identity — using 10+Dex+Cha as AC means a Bard with 18 Dex and 18 Cha has AC 18 without any armor investment. Agile Strikes and Bardic Damage turn Bardic Inspiration into an unarmed attack trigger — once per turn, spending Inspiration for any purpose also lets you punch something. The damage uses your Bardic die (d6 → d8 → d10) plus your Proficiency Bonus plus your Dexterity modifier, scaling well.
 
 Extra Attack at Level 6 gives the Dance Bard two attacks plus Agile Strikes, creating a hybrid casting-and-melee turn structure. Inspiring Movement turns movement into a group benefit: spend one Inspiration die to move you and an ally simultaneously without Opportunity Attacks.

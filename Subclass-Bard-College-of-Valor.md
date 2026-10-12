@@ -28,10 +28,10 @@ Combat Inspiration replaces Bardic Inspiration on your action bar. The die you h
 You can attack twice, instead of once, whenever you take the Attack action on your turn.
 
 **War Magic**
-When you take the Attack action, you can replace one of the attacks with a casting of one of your Bard cantrips that has a casting time of an action.
+When you take the Attack action, you can replace one of the attacks with a casting of a cantrip that has a casting time of an action.
 
 ## Playstyle Notes
 
 The College of Valor is the **martial generalist** Bard. Combat Inspiration keeps the reactive timing of Bardic Inspiration and adds a defensive option: the holder can turn a hit into a miss with +4 AC, or add the die to an attack roll, damage roll, ability check, or saving throw. The die responds to whichever moment turns out to matter.
 
-War Magic at Level 6 creates an attack-and-cantrip turn: when you take the Attack action and get two attacks, you can fire one attack and replace the other with a Bard cantrip. This means *Vicious Mockery* or *Thunderclap* can fire alongside a sword swing in the same action. The combination of full martial kit (Medium Armor + Shield + Martial Weapons), Combat Inspiration's flexible timing, and War Magic's action economy makes the Valor Bard the strongest melee-capable option among the Bard colleges.
+War Magic at Level 6 creates an attack-and-cantrip turn: when you take the Attack action and get two attacks, you can fire one attack and replace the other with a cantrip. This means *Vicious Mockery* or *Thunderclap* can fire alongside a sword swing in the same action. The combination of full martial kit (Medium Armor + Shield + Martial Weapons), Combat Inspiration's flexible timing, and War Magic's action economy makes the Valor Bard the strongest melee-capable option among the Bard colleges.
