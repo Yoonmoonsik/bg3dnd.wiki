@@ -40,16 +40,18 @@ Your Subclass is chosen at **Level 3** and defines what your Rage draws from.
 ### Level 1
 
 **Rage**
-As a Bonus Action, you can enter a Rage that lasts for 1 minute. While raging, you gain the following benefits:
+As a Bonus Action, you can enter a Rage that lasts for 10 minutes. While raging, you gain the following benefits:
 
 - Advantage on Strength checks and saves
-- Bonus damage on Strength-based weapon attacks (+2 at Level 1, increasing with level)
+- Bonus damage on melee weapon attacks, melee Unarmed Strikes, and thrown objects (+2 at Level 1, +3 at Level 9)
 - Resistance to Bludgeoning, Piercing, and Slashing damage
-- You can't wear or don Heavy Armor while Raging
+- You can't cast or concentrate on spells
+
+These benefits don't apply while you wear Heavy Armor.
 
 You start with 2 Rage uses, and gain another at Levels 3, 6, and 12. You regain one expended use on a Short Rest and all of them on a Long Rest.
 
-While Raging you also gain **Extend Rage**, a Bonus Action that keeps the Rage going, and **End Rage**, which drops it early.
+In combat, your Rage ends early if a round passes without you attacking an enemy or taking damage. While Raging you also gain **Extend Rage**, a Bonus Action that keeps the Rage going, and **End Rage**, which drops it early.
 
 **Unarmored Defense**
 While not wearing armor, your Armor Class equals 10 + your Dexterity modifier + your Constitution modifier. You can use a Shield and still gain this benefit.
@@ -60,17 +62,17 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 ### Level 2
 
 **Danger Sense**
-You have Advantage on Dexterity saving throws, unless you are Incapacitated.
+You have Advantage on Dexterity saving throws, unless you are Blinded or Knocked Out.
 
 **Reckless Attack**
-When you make your first attack roll on your turn, you can decide to attack recklessly. Doing so gives you Advantage on attack rolls using Strength until the start of your next turn, but attack rolls against you have Advantage during that time.
+You gain Reckless Attack, a melee, unarmed, or thrown attack that makes you reckless until the start of your next turn: you have Advantage on melee, unarmed, and thrown attack rolls, but attack rolls against you have Advantage. When you make a melee or unarmed attack roll without Advantage, you can also go reckless at that moment to gain Advantage on the roll.
 
 ### Level 3
 
 **Primal Knowledge**
 You gain proficiency in another skill of your choice from the skill list available to Barbarians at level 1.
 
-In addition, while your Rage is active, you can channel primal power when you attempt certain tasks; whenever you make an ability check using one of the following skills, you can make it as a Strength check even if it normally uses a different ability: Acrobatics, Intimidation, Perception, Stealth, or Survival.
+In addition, while your Rage is active, your Strength modifier (if positive) is added to Acrobatics, Intimidation, Perception, Stealth, and Survival checks.
 
 **Subclass**
 Choose a subclass. See **Subclasses** below.
@@ -86,10 +88,10 @@ Your speed increases by 10 feet while you aren't wearing Heavy Armor.
 ### Level 7
 
 **Feral Instinct**
-You have Advantage on Initiative rolls.
+You gain a +3 bonus to Initiative and can't be Surprised.
 
 **Instinctive Pounce**
-As part of the Bonus Action you take to enter your Rage, you can move up to half your Speed.
+When you enter your Rage, you gain 4.5 m of extra movement that turn.
 
 ### Level 9
 
@@ -106,7 +108,7 @@ Once per Short Rest, when you would drop to 0 hit points while Enraged, you inst
 
 ## Playstyle Notes
 
-Feral Instinct (Initiative Advantage) into Reckless Attack into Brutal Strike is the Barbarian's core damage sequence — acting first sets up Reckless Advantage, which Brutal Strike converts into bonus damage plus forced movement or speed reduction on the same hit.
+Feral Instinct (Initiative bonus) into Reckless Attack into Brutal Strike is the Barbarian's core damage sequence — acting first sets up Reckless Advantage, which Brutal Strike converts into bonus damage plus forced movement or speed reduction on the same hit.
 
 Subclass choice defines the secondary identity:
 - **Path of the Berserker** — damage amplification; Retaliation turns incoming hits into free Reaction attacks, rewarding a tank positioning
@@ -114,6 +116,6 @@ Subclass choice defines the secondary identity:
 - **Path of the Giant** — Rage enlarges you and makes thrown weapons a real damage option; Elemental Cleaver adds elemental damage to the weapon you wield
 - **Path of the Wild Heart** — five animal Rages picked one at a time, with permanent Aspects and wilderness movement on top
 - **Path of the World Tree** — party sustain engine; Vitality of the Tree distributes Temp HP to allies each turn while Raging
-- **Path of the Zealot** — divine energy on every Rage hit; Warrior of the Gods provides a healing pool that makes death nearly impossible while Enraged
+- **Path of the Zealot** — divine energy on your first hit each turn while Raging; Warrior of the Gods provides a healing pool that makes death nearly impossible while Enraged
 - **Path of Wild Magic** — a random magical effect on every Rage; Bolstering Magic hands allies buffs and spell slots, the only Barbarian that supports casters
 - **Shadow Gnawer** — mobility and darkness control; Creeping Fog teleports 30 ft as an action, Consume Darkness heals in dim light or darkness

@@ -24,7 +24,7 @@ A Bonus Action, usable once per turn, that lets everyone within 3 m add their Pr
 ### Level 6
 
 **Bolstering Magic**
-Once per Long Rest you can spend an Action to bolster yourself or an ally you are standing next to with one of the following:
+You can spend an Action to bolster yourself or an ally you are standing next to with one of the following options. Each option has its own cooldown and can be used once per Long Rest:
 
 - **Boon** — a +1d4 bonus to Attack Rolls and Ability Checks
 - **Level 1 Spell Slot** — recover an expended Level 1 spell slot

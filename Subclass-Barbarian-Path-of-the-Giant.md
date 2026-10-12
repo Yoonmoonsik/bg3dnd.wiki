@@ -47,4 +47,4 @@ The pieces don't come together until Level 6, though. Before Elemental Cleaver y
 
 Growing a size while Raging matters beyond flavour. Larger creatures can throw larger things, which combines with Mighty Impel at Level 10 — picking up an enemy and throwing it deals your doubled Rage bonus and drops the target somewhere inconvenient, often off a ledge.
 
-Vaprak's Greed and Thaumaturgy are the quiet ones. The carry capacity boost is genuinely useful for a class that wants heavy things to throw, and Advantage on Intimidation makes a Strength-based Barbarian a workable face in dialogue, since Primal Knowledge at Level 3 already lets you make Intimidation checks with Strength while Raging.
+Vaprak's Greed and Thaumaturgy are the quiet ones. The carry capacity boost is genuinely useful for a class that wants heavy things to throw, and Advantage on Intimidation makes a Strength-based Barbarian a workable face in dialogue, since Primal Knowledge at Level 3 already adds your Strength modifier to Intimidation checks while Raging.

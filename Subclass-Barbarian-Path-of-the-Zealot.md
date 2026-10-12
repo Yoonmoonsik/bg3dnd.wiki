@@ -20,7 +20,7 @@ The Path of the Zealot is a **Barbarian subclass** that channels divine energy t
 On each of your turns while your Rage is active, the first creature you hit with a weapon or an Unarmed Strike takes extra damage equal to 1d6 plus half your Barbarian level (rounded down). The extra damage is Radiant or Necrotic, set via a hotbar toggle (Radiant by default) rather than chosen per hit — switch it whenever you like, it just isn't a per-attack choice.
 
 **Warrior of the Gods**
-You have a pool of four d12s that you can spend to heal yourself. As a Bonus Action, you can expend dice from the pool, roll them, and regain a number of Hit Points equal to the roll's total.
+You have a pool of four d12s that you can spend to heal yourself. As a Bonus Action, you can expend dice from the pool, roll them, and regain Hit Points equal to the roll's total plus your Constitution modifier.
 
 Your pool regains all expended dice when you finish a Long Rest. The pool's maximum number of dice increases by one at Barbarian Level 6 (5 dice) and again at Level 12 (6 dice).
 
@@ -32,7 +32,7 @@ While your Rage is active, you add a bonus equal to your Rage Damage bonus to yo
 ### Level 10
 
 **Zealous Presence**
-Once per Short Rest, as a Bonus Action, you unleash a battle cry infused with divine energy; creatures of your choice within 60 feet of you gain Advantage on attack rolls and saving throws until the start of your next turn.
+Once per Short Rest, as a Bonus Action during combat, you unleash a battle cry infused with divine energy; you and your allies within 18 m gain Advantage on attack rolls and saving throws until the start of your next turn.
 
 ## Playstyle Notes
 
