@@ -18,7 +18,7 @@ The High Roller is a **Gunslinger subclass** built around the base class's **Ris
 
 ### Poker Face
 
-You gain proficiency with all **Gaming Sets** and in **one skill of your choice**: Deception, Insight, or Perception.
+You gain proficiency in **one skill of your choice**: Deception, Insight, or Perception.
 
 Pick Deception, Insight, or Perception based on which social role the character fills.
 
@@ -29,13 +29,15 @@ By expending a **Risk Die**, you roll a **d20**.
 - On a **10 or higher**: the damage of your next ranged weapon attack is **doubled**.
 - On a **9 or lower**: the damage of your ranged weapon attacks **this turn is halved**.
 
+You can't use Liar's Dice again while either result is still active.
+
 Liar's Dice is a 55% chance to double your next shot vs. a 45% chance to halve all attacks this turn. Expected value is positive, but variance is real.
 
 ## Level 6 Features
 
 ### Risky Business
 
-Once per turn when you make an attack roll against an enemy **without Disadvantage**, you can choose to make the roll **with Disadvantage**. When you do, you **regain one expended Risk Die**.
+Once per turn, when you make a ranged weapon attack roll **without Disadvantage** and the roll would hit, you can choose to make the roll **with Disadvantage**. When you do, you **regain one expended Risk Die**.
 
 It runs on its own charge, separate from your Risk Dice, and that charge comes back at the start of every turn — so it really is once per turn, every turn.
 
