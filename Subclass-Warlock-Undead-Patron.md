@@ -2,7 +2,7 @@
 
 ## What Is the Undead Patron?
 
-The Undead Patron is a **fear and Necrotic damage Warlock subclass**. From Level 3 you can transform into an avatar of your patron's power to project Frightened conditions, at Level 6 your necrotic damage ignores Resistance, and at Level 10 you gain Necrotic Resistance plus a once-per-rest detonation that picks you back up when you drop.
+The Undead Patron is a **fear and Necrotic damage Warlock subclass**. From Level 3 you can transform into an avatar of your patron's power to project Frightened conditions, at Level 6 your necrotic damage ignores Resistance and your damaging spells can turn Necrotic, and at Level 10 you gain Necrotic Resistance plus a once-per-rest detonation that picks you back up when you drop.
 
 This is a **full progression subclass** with features at Levels 3, 6, and 10, and an expanding spell list across all odd levels through Level 9.
 
@@ -62,6 +62,18 @@ Grave Touched is a three-part passive that fundamentally changes how your necrot
 
 **Arcane Necrosis** — Necrotic damage from your attacks, Warlock spells, and Warlock features **ignores Resistance** to Necrotic damage. Creatures that would normally take half damage from necrotic sources take full damage from you.
 
+**Necrotic damage conversion** — `UndeadPatron_6_ArcaneNecrosis` is a toggle, on by default and placed on your hotbar. While it is on, damaging spells deal Necrotic damage instead of their usual type, including damage that arrives later — ongoing ticks, zones, retaliation, and riders.
+
+| CONVERTS | EXAMPLES |
+|---|---|
+| Cantrip damage | Eldritch Blast, Thunderclap, Frostbite, Poison Spray |
+| Spell damage | Arms of Hadar, Witch Bolt, Hellish Rebuke, Ray of Sickness |
+| Delayed and recurring damage | Hell's Lash ticks, Cloud of Daggers, Hunger of Hadar, Cloudkill, Phantasmal Force, Phantasmal Killer |
+| Retaliation | Armour of Agathys |
+| The spell's portion of weapon cantrips | Booming Blade, Green-Flame Blade, True Strike |
+
+Spells that already deal Necrotic damage, such as Chill Touch, Toll the Dead, Blight, Enervation, Vampiric Touch, and Hex, are unchanged. Converted damage benefits from Arcane Necrosis and Dreaded Necrosis like any other Necrotic damage.
+
 **Dreaded Necrosis** — When you deal Necrotic damage with a spell, you **cannot roll a 1** on any damage die. The floor on your necrotic output is raised permanently.
 
 **Undead Endurance** — You don't need to sleep, and **magic cannot put you to sleep**. Immunity to the Sleep condition and any magical sleep effect.
@@ -94,7 +106,7 @@ The Undead Patron is a **Charisma-based control and necrotic striker** that beco
 **Your combat identity:**
 - Open a fight with Form of Dread — the Temporary Hit Points land immediately, and every turn after that your first hit forces a Wisdom save or Frightened, which gives the target Disadvantage on attacks and stops it willingly moving toward you
 - Charges are the limit, not uptime — you only get your Charisma modifier's worth per Long Rest, so save the form for fights where a full minute of fear pressure matters
-- Blast with necrotic spells knowing Resistance does nothing from Level 6 onward
+- From Level 6, leave the Necrotic toggle on to turn your damage spells Necrotic, and Resistance does nothing against them
 - Your necrotic damage dice never land on 1 — consistent, reliable output
 - Magical sleep never works on you, and Frightened can't touch you while transformed
 - At Level 10 you resist Necrotic damage at all times and absorb it entirely while transformed, and the first time you drop each rest you stand back up with twice your Warlock level in Hit Points while everything within 9 meters takes the blast
