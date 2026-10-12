@@ -25,11 +25,10 @@ Eight martial classes gain Weapon Mastery. Most activate **2 weapon masteries**;
 
 ## How It Works
 
-Each weapon type has one Mastery property assigned to it. When your class grants Weapon Mastery, you **activate one property per weapon** you're proficient with — chosen in the level-up screen. **Those choices are permanent**: unlike the tabletop 5.5 rules, you can't swap them on a Long Rest.
+Each weapon type has one Mastery property assigned to it. When your class grants Weapon Mastery, you **pick Mastery properties** in the level-up screen, and every weapon you're proficient with that carries a picked property can use it — picking Sap, for example, covers Flails, Longswords, Maces, Morningstars, Spears, and War Picks at once. **Those choices are permanent**: unlike the tabletop 5.5 rules, you can't swap them on a Long Rest.
 
-That makes Mastery a build decision rather than a daily one — pick for the weapons you actually expect to carry from that level on: Cleave for crowd control, Vex for consistent damage, or Topple to set up your allies.
+That makes Mastery a build decision rather than a daily one — pick the properties of the weapons you actually expect to carry from that level on: Cleave for crowd control, Vex for consistent damage, or Topple to set up your allies.
 
 **Class synergies:**
 
-- **Fighter — Tactical Master (Level 9):** Can use a Mastery property for any weapon they're holding, even if it isn't that weapon's assigned property.
-- **Rogue — Cunning Strike (Level 5):** Interacts with Slow and Sap for extended debuff applications.
+- **Fighter — Tactical Master (Level 9):** When you make a weapon attack, you can additionally apply Push, Sap, or Slow to it, even if that isn't the weapon's assigned property.

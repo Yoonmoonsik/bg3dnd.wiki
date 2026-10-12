@@ -14,7 +14,7 @@
 ### Altered
 
 - +1 to Constitution.
-- Choose one: Natural Armor (AC 10 + Dexterity and Constitution modifiers), Natural Weapons (Unarmed Strikes deal 1d6), or Night Vision (Darkvision 60 ft, or +30 ft if you already have Darkvision).
+- You gain all three alterations: Natural Armor (while not wearing armor, AC equals 10 + your Dexterity and Constitution modifiers), Natural Weapons (Unarmed Strikes deal 1d6), and Night Vision (Darkvision of at least 12 m).
 
 ### Athlete
 
@@ -37,18 +37,18 @@
 
 - +1 to Intelligence, Wisdom, or Charisma.
 - Learn the Ray of Frost cantrip.
-- Frostbite: once per turn, when you hit a creature with an attack roll and deal Cold damage, that creature subtracts 1d4 from the next saving throw it makes before the end of your next turn.
+- Frostbite: once per turn, when you hit a creature with an attack roll and deal Cold damage, it suffers Bane for 2 turns (subtracting 1d4 from its attack rolls and saving throws).
 
 ### Crossbow Expert
 
 - +1 to Dexterity.
 - Being within 5 feet of an enemy doesn't impose Disadvantage on crossbow attack rolls.
-- Wounding: hitting a creature with a ranged attack has a chance to inflict the Gaping Wounds condition.
+- Wounding: when you hit a creature with a ranged weapon attack, it must succeed on a Constitution saving throw or suffer Gaping Wounds.
 
 ### Crusher
 
 - +1 to Strength or Constitution.
-- Push: on a hit dealing Bludgeoning damage, move the target 5 ft (no more than one size larger than you).
+- Push: on a weapon hit dealing Bludgeoning damage, push a Large or smaller target 5 ft.
 - Enhanced Critical: on a Critical Hit dealing Bludgeoning damage, attack rolls against that creature have Advantage until the start of your next turn.
 
 ### Cult of the Dragon Initiate
@@ -113,7 +113,7 @@
 
 - +1 to Constitution.
 - Defy Death: you have Advantage on Death Saving Throws.
-- Speedy Recovery: you regain the maximum possible Hit Points whenever you're healed.
+- Speedy Recovery: as a Bonus Action, expend one Hit Point Die, roll it, and regain Hit Points equal to the roll plus your Constitution modifier.
 
 ### Dwarven Fortitude
 
@@ -190,7 +190,7 @@
 *(Tiefling only)*
 
 - +1 to Intelligence or Charisma.
-- Reroll any 1s rolled on a spell's Fire damage dice.
+- When you roll Fire damage, any 1 on a damage die counts as a 2.
 - Whenever you cast a spell that deals Fire damage, you can wreathe yourself in flames until the end of your next turn — any creature that hits you with a melee attack while the flames last takes 1d4 Fire damage.
 
 ### Fury of the Frost Giant
@@ -213,7 +213,7 @@
 ### Grave Keeper
 
 - +1 to Constitution or Wisdom.
-- Gain one use of the Cleric's Channel Divinity, usable to create the Turn Undead effect. If you already have Channel Divinity, this adds a use to a class of your choice instead.
+- Gain one Channel Divinity use and the Turn Undead option to spend it on. If you already have Channel Divinity, the use is added to your existing pool.
 
 ### Great Weapon Master
 
@@ -251,7 +251,7 @@
 ### Heavy Armor Master
 
 - +1 to Strength or Constitution.
-- While wearing Heavy Armor, Bludgeoning, Piercing, and Slashing damage you take is reduced by your Proficiency Bonus.
+- While wearing Heavy Armor, nonmagical Bludgeoning, Piercing, and Slashing damage you take is reduced by your Proficiency Bonus.
 
 ### Infernal Constitution
 
@@ -268,7 +268,7 @@
 ### Keenness of the Stone Giant
 
 - +1 to Strength, Constitution, or Wisdom.
-- Cavernous Sight: you gain Darkvision up to 60 ft.
+- Cavernous Sight: your Darkvision range becomes at least 12 m.
 - Stone Throw: Bonus Action ranged attack up to 60 ft that deals 1d10 Force damage and knocks the target Prone on a failed Strength save. You choose between two versions — a Ranged Unarmed Attack that uses your Strength, or a Ranged Spell Attack that uses your spellcasting ability. Uses equal to your Proficiency Bonus per Long Rest.
 
 ### Lightly Armored
@@ -295,7 +295,7 @@
 ### Mage Slayer
 
 - +1 to Strength or Dexterity.
-- Concentration Breaker: when you damage a concentrating creature, it has Disadvantage on the Concentration saving throw.
+- Concentration Breaker: when you damage a concentrating creature with a melee attack, its Concentration breaks.
 - Guarded Mind: if you fail an Intelligence, Wisdom, or Charisma saving throw, you can turn it into a success instead. Once per Short or Long Rest.
 
 ### Magic Initiate (Cleric)
@@ -346,12 +346,12 @@
 ### Mythal Touched
 
 - +1 to Intelligence, Wisdom, or Charisma.
-- Once per turn after casting a spell with a slot, roll 1d20; on a 20, roll on the Wild Magic Surge table.
+- Whenever you cast a spell of Level 1 or higher, a d20 is rolled; on a 20, roll on the Wild Magic Surge table.
 
 ### Nimbleness
 
 - +1 to Dexterity.
-- +1 bonus to AC (lost while Incapacitated or holding a Shield).
+- +1 bonus to AC while you aren't holding a Shield.
 
 ### Orcish Fury
 
@@ -363,17 +363,18 @@
 ### Order's Resilience
 
 - +1 to Strength, Wisdom, or Charisma.
-- While using Stand as One, allies within 5 ft are immune to Prone and have Advantage on Strength saving throws.
+- While Stand as One is on, you and allies within 2 m are immune to Prone and have Advantage on Strength saving throws.
 
 ### Piercer
 
 - +1 to Strength or Dexterity.
-- On a hit, push the target 5 ft. Reroll one damage die on a critical hit.
+- Puncture: when you hit with an attack that deals Piercing damage, its damage dice are rerolled and you must use the new roll.
+- Enhanced Critical: a Critical Hit that deals Piercing damage rolls one additional damage die.
 
 ### Poisoner
 
 - +1 to Dexterity or Intelligence.
-- Potent Poison: your spells and attacks ignore Resistance to Poison damage, and Poison damage rolls of 1 are rerolled.
+- Potent Poison: your Poison damage ignores Resistance to Poison damage, and any 1 on a Poison damage die counts as a 2.
 - Brew Poison: gain a Poisoner's Kit and proficiency with it. When you deal Poison damage to a creature, it must succeed on a Constitution save or become Poisoned.
 
 ### Polearm Master
@@ -428,6 +429,8 @@
 
 - +1 to Dexterity.
 - Bypass Cover: ranged weapon attacks ignore High Ground penalties.
+- Firing in Melee: being within 5 feet of an enemy doesn't impose Disadvantage on your ranged weapon attack rolls.
+- Long Shots: your ranged weapon attacks reach 27 m, and you have Advantage on them against targets 18 m or farther away.
 
 ### Shield Master
 
@@ -468,14 +471,14 @@
 ### Spell Sniper
 
 - +1 to Intelligence, Wisdom, or Charisma.
-- Bypass Cover: ranged spell attacks ignore High Ground penalties.
-- Increased Range: spell range increases by 50%.
-- Casting in Melee: being within 5 feet of an enemy doesn't impose Disadvantage on your spell attack rolls.
+- Two toggles, only one of which can be active at a time:
+  - **Ranged** (on by default) — Bypass Cover: ranged spell attacks ignore High Ground penalties. Increased Range: spell range increases by 50%.
+  - **Melee** — Casting in Melee: your ranged spell attacks become melee spell attacks with a 3 m range, so being within 5 feet of an enemy doesn't impose Disadvantage on them.
 
 ### Spellfire Adept
 
 - +1 to Intelligence, Wisdom, or Charisma.
-- Your spells and attacks ignore Resistance to Radiant damage. When you deal Radiant damage with a spell, damage rolls of 1 are rerolled.
+- Your Radiant damage ignores Resistance to Radiant damage, and any 1 on a Radiant damage die counts as a 2.
 
 ### Spellfire Spark
 
@@ -488,7 +491,7 @@
 *(Dwarf or small race)*
 
 - +1 to Strength or Dexterity.
-- +5 speed. Proficiency in Acrobatics or Athletics (your choice), and Advantage on checks made with it to escape being Restrained.
+- Speed +5 ft. Proficiency in Acrobatics or Athletics (your choice), and Advantage on checks made with it to escape being Restrained.
 
 ### Strike of the Giants
 
@@ -519,7 +522,7 @@
 ### Tyro of the Gauntlet
 
 - +1 to Strength, Wisdom, or Charisma.
-- Stand as One: Reaction to prevent an ally within 5 ft from being pushed or pulled.
+- Stand as One: a toggle, on by default. While it's on, you and allies within 2 m can't be pushed or pulled, but you can't take Reactions.
 
 ### Vigor of the Hill Giant
 

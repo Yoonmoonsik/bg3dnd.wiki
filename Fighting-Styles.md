@@ -11,7 +11,7 @@ Granted by the Fighting Initiate feat or a class feature that lets you choose a 
 
 ## Blind Fighting
 
-- You can't be Blinded, ignore the Darkness surface for vision, and gain Darkvision out to 3m.
+- You can't be Blinded, and you gain Darkvision out to at least 3m.
 
 ## Defense
 
@@ -32,11 +32,11 @@ Granted by the Fighting Initiate feat or a class feature that lets you choose a 
 
 ## Interception
 
-- Reaction: when a creature you can see hits another creature within 3m of you with an attack roll, reduce the damage to that target by 1d10 + your Proficiency Bonus. Requires a Shield or a Simple or Martial weapon.
+- Reaction: when an attack roll hits an ally within 2m of you, reduce the damage to that ally by 1d10 + your Proficiency Bonus. You can't use it while Blinded, Prone, Incapacitated, or Restrained.
 
 ## Protection
 
-- Reaction: when a creature you can see attacks a target other than you within 3m of you, interpose your Shield to impose Disadvantage on that attack roll and all other attack rolls against the target until the start of your next turn, as long as you stay within 3m of it.
+- Reaction: while you have a Shield equipped, when a creature attacks an ally within 2m of you, impose Disadvantage on that attack roll. Until the start of your next turn, you can do the same against further attacks on allies within 2m without spending another Reaction.
 
 ## Thrown Weapon Fighting
 

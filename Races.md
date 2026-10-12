@@ -86,7 +86,8 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 ## Githyanki
 - **Martial Prodigy** — Proficiency with Light and Medium Armour, and with Shortsword, Longsword, and Greatsword
 - **Psychic Resistance** — Resistance to Psychic damage
-- Level 1: Mage Hand; Intelligence-based Psionic Leap (always prepared)
+- **Astral Knowledge** — As an Action, gain proficiency in every skill of one ability you choose
+- Level 1: Mage Hand (Intelligence, always prepared)
 - Level 3: Jump
 - Level 5: Misty Step
 
@@ -158,9 +159,9 @@ Choose a **Draconic Ancestry** at character creation to determine your Breath We
 - **Severed from Dreams** — After each Long Rest, gain proficiency in one skill of your choice until your next Long Rest (uses the Dream Knowledge action to choose)
 
 ## Orc
-- **Adrenaline Rush** — Take the Dash action as a Bonus Action, gaining Temporary Hit Points equal to your Proficiency Bonus. Uses equal to Proficiency Bonus; recharge on Short or Long Rest.
+- **Adrenaline Rush** — Take the Dash action as a Bonus Action, gaining Temporary Hit Points equal to your Proficiency Bonus. Uses equal to Proficiency Bonus; recharge on Long Rest.
 - **Darkvision** — See in darkness up to 60 ft
-- **Relentless Endurance** — When reduced to 0 Hit Points, regain 1 Hit Point instead (not from radiant damage or a critical hit). Once per Long Rest.
+- **Relentless Endurance** — When reduced to 0 Hit Points, regain 1 Hit Point instead of becoming Downed. Once per Long Rest.
 
 ## Tiefling
 - **Darkvision** — See in darkness up to 60 ft
