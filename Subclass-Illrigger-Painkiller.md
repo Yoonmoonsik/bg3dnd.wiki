@@ -22,13 +22,13 @@ You gain proficiency with **Heavy Armor**.
 
 ### Devastator
 
-As an Action, you make a weapon attack and choose a number of willing creatures up to your **Proficiency Bonus** that you can see within 30 feet of you. Each chosen creature can use its **Reaction** to make a weapon attack or cast a damage-dealing cantrip with a casting time of 1 action. **This can only be used once per Short Rest** — it isn't a freely repeatable Action.
+Without spending an action, you choose a number of allies up to your **Proficiency Bonus** within 9 m. For 2 turns, each chosen ally can use its **Reaction** to make a weapon attack or cast a damage-dealing cantrip with a casting time of 1 action. **This can only be used once per Short Rest.**
 
-Devastator multiplies the party's action economy: one of your Actions can generate up to Proficiency Bonus extra attacks from allies in the same moment, once per Short Rest.
+Devastator multiplies the party's action economy: at no action cost, it can generate up to Proficiency Bonus extra attacks from allies, once per Short Rest.
 
 ### Grand Strategist
 
-You can order your allies to follow your formation (no action required). Targets within 18 m gain **Dash and Disengage** for one turn, letting them move up to double Speed without provoking Opportunity Attacks. **Once per Short Rest.**
+You can order your allies to follow your formation (no action required). Up to your Proficiency Bonus allies within 18 m gain **Dash and Disengage** for one turn, letting them move up to double Speed without provoking Opportunity Attacks. **Once per Short Rest.**
 
 Grand Strategist is free repositioning for the party — escape a bad engagement, collapse onto a priority target, or spread out before an AoE — but like Devastator, it's a once-per-Short-Rest tool, not an always-available one.
 
@@ -46,11 +46,11 @@ When an ally within 30 feet of you who can hear you drops to 0 Hit Points withou
 
 ## Playstyle Summary
 
-The Painkiller is a **battlefield commander** that spends its own actions to multiply the party's.
+The Painkiller is a **battlefield commander** that multiplies the party's actions.
 
 **Your combat identity:**
 1. **Baleful Interdict** — mark your primary target; Dispater's Supremacy keys off it
-2. **Devastator** — once per Short Rest, your Action triggers up to Proficiency Bonus ally Reactions; save it for when allies have high-damage attacks ready
+2. **Devastator** — once per Short Rest and at no action cost, up to Proficiency Bonus allies gain a Reaction attack; save it for when allies have high-damage attacks ready
 3. **Grand Strategist** — once per Short Rest, free party-wide repositioning (Dash + Disengage) with no Opportunity Attacks
 4. **Dispater's Supremacy** at Level 7 — 19–20 crit range against the marked target
 5. **You Die on My Command!** at Level 11 — once per Short Rest, an ally that would go down stays at 1 HP

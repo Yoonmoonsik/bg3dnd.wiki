@@ -44,15 +44,15 @@ Choose one of the following:
 
 **Bravado** — While you are not wearing any armor, your Armor Class equals 10 + your Dexterity modifier + your Charisma modifier. You can use a shield and still gain this benefit.
 
-**Brutal** — When you hit a Large or smaller creature with an attack you make using a melee weapon wielded with two hands, you can push the target 10 feet horizontally.
+**Brutal** — When you hit a Large or smaller creature with a melee weapon attack, you push the target 10 feet horizontally.
 
 **Inexorable** — You gain a +1 bonus to saving throws for each hostile creature within 10 feet of you, to a maximum bonus of +5.
 
 **Lies** — You use your Charisma modifier in place of Strength or Dexterity for attack and damage rolls you make with melee weapons.
 
-**Lissome** — When you hit a creature with a melee weapon attack, you can move without provoking opportunity attacks.
+**Lissome** — When you make a melee weapon attack, you can move without provoking opportunity attacks for the rest of the turn.
 
-**Unfettered** — When you use your Baleful Interdict to place or burn a seal, its range is 60 feet instead of 30 feet. When you gain the Infernal Conduit feature at 6th level, its range is 30 feet instead of touch.
+**Unfettered** — When you use your Baleful Interdict to place or burn a seal, its range is 60 feet instead of 30 feet. When you gain the Infernal Conduit feature at 6th level, its range is 30 feet instead of touch. Your ranged weapon attacks also don't suffer Disadvantage for having an enemy beside you.
 
 **Interdiction Boon (a second, separate choice made at the same level)**
 
@@ -64,7 +64,7 @@ At Level 2 you also pick one **Interdiction Boon**, a separate choice from Infer
 - **Styx's Apathy** — When you burn a seal, the target can't take bonus actions or reactions until the end of its next turn.
 - **Swift Retribution** — When an interdicted creature provokes an opportunity attack from you, you can make that attack without spending your reaction, once per turn.
 
-At **Level 7** you gain access to five more Interdiction Boons: Acheron's Chain, Conflagrant Channel, Shadow Shroud, Unleash Hell, and Vengeful Shot.
+At **Level 7** you choose a second Interdiction Boon. The boon list also holds five Level 7 boons: Acheron's Chain, Conflagrant Channel, Shadow Shroud, Unleash Hell, and Vengeful Shot.
 
 ### Level 5
 
@@ -74,7 +74,10 @@ You can attack twice, instead of once, whenever you take the Attack action on yo
 ### Level 6
 
 **Infernal Conduit**
-You can strengthen your allies at the cost of yourself—or drain your enemy's life force for your own gain.
+You can strengthen your allies at the cost of yourself—or drain your enemy's life force for your own gain. Each option costs an Action and can be used once per Short Rest:
+
+- **Devour** — a creature within 1.5 m makes a Constitution saving throw, taking 3d12 Necrotic damage on a failure or half as much on a success, and you regain Hit Points equal to the damage dealt. The damage rises to 4d12 at Level 8, 5d12 at Level 10, and 6d12 at Level 12.
+- **Invigorate** — you lose half your current Hit Points, and a creature within 1.5 m regains the same amount.
 
 ### Level 10
 
@@ -98,8 +101,8 @@ Level 2 gives two separate choices: one **Infernal Discipline** and one **Interd
 - **Lies** — Charisma replaces Strength or Dexterity for melee attack and damage rolls.
 - **Bravado** — unarmoured Armour Class of 10 + Dexterity modifier + Charisma modifier, shield allowed.
 - **Inexorable** — up to +5 to saving throws while surrounded by hostile creatures.
-- **Brutal** — pushes Large or smaller targets 10 feet on a two-handed melee hit.
-- **Lissome** — move without provoking opportunity attacks after a melee hit.
+- **Brutal** — pushes Large or smaller targets 10 feet on a melee weapon hit.
+- **Lissome** — move without provoking opportunity attacks after a melee weapon attack.
 - **Unfettered** — doubles the range at which seals can be placed and burned.
 
 **Blood Price** at Level 10 adds a Hit Die roll to a failed saving throw, which stacks with the saving throw bonus from Inexorable.

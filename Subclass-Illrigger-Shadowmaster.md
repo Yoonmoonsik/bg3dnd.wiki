@@ -18,7 +18,7 @@ The Shadowmaster is an **Illrigger subclass** built around single-target elimina
 
 ### Marked for Death
 
-You have **Advantage on attack rolls against Interdicted creatures**.
+You have **Advantage on weapon attack rolls against Interdicted creatures**.
 
 ### Strike from the Dark
 
@@ -54,7 +54,7 @@ The Shadowmaster is a **single-target elimination specialist**: the Interdict is
 
 **Your combat identity:**
 1. **Baleful Interdict** — mark the kill target; every other feature keys off it
-2. **Marked for Death** — permanent Advantage against the mark, which also feeds Sneak-Attack-style reliability into seal burns
+2. **Marked for Death** — permanent Advantage on weapon attacks against the mark, which also switches on Strike from the Dark
 3. **Strike from the Dark** — once per turn, Proficiency Bonus d4s of extra damage on a melee hit with Advantage
 4. **Hell's Assassin** at Level 7 — reroll 1s and 2s on damage dice against the mark
 5. **Umbral Killer** at Level 11 — darkness vision, +10 Speed, Stealth Advantage, and Evasion-style Dexterity saves
