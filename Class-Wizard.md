@@ -36,7 +36,7 @@ Every Tradition except Bladesinger also grants **Savant**: two free spells of it
 ### Level 1
 
 **Arcane Recovery**
-When you finish a Short Rest, you can regain expended spell slots. The spell slots you regain can have a combined level equal to no more than half your Wizard level (rounded up), and none of the slots can be Level 6 or higher.
+As an Action outside combat, you can regain expended spell slots. The spell slots you regain can have a combined level equal to no more than half your Wizard level (rounded up), and none of the slots can be Level 6 or higher. That budget comes back when you finish a Long Rest, and you can split it across several uses.
 
 **Spellcasting**
 You cast spells using Intelligence as your spellcasting ability. You maintain a Spellbook and prepare a number of Wizard spells equal to your Intelligence modifier + your Wizard level.
@@ -53,7 +53,7 @@ Choose one of the following skills in which you have proficiency: Arcana, Histor
 
 The Wizard's advantage over other Intelligence casters is **spell list breadth**. Every Wizard spell ever scribed into your spellbook is accessible — you aren't limited to a fixed "spells known." Each day you prepare the right mix for the upcoming session, then swap for the next.
 
-Arcane Recovery gives the Wizard partial slot recovery on Short Rest (half Wizard level rounded up), extending spell resources across two Short Rests per Long Rest. At Level 9, that's recovering up to 5 levels of spell slots per Short Rest.
+Arcane Recovery gives the Wizard partial slot recovery between fights (half Wizard level rounded up, per Long Rest), extending spell resources through a long adventuring day. At Level 9, that's recovering up to 5 levels of spell slots.
 
 Scholar's Expertise in an academic skill compounds Intelligence: Arcana checks (identify magic effects), History (research and lore), Investigation (find traps, secrets). At 20 Intelligence with Expertise, you roll +10+5=+15 on the chosen skill — approaching auto-success on most checks.
 

@@ -25,7 +25,7 @@ When you finish a Long Rest, roll two d20s and record the numbers rolled. You ca
 ### Level 6
 
 **Expert Divination**
-When you cast a Divination spell of Level 2 or higher using a spell slot, you regain one expended spell slot. The slot you regain must be of a level lower than the spell you cast.
+When you cast a Divination spell using a spell slot of Level 2 or higher, you regain one expended spell slot exactly one level lower than the slot you used.
 
 ### Level 10
 
@@ -42,6 +42,6 @@ The Diviner is the **guaranteed outcome** Wizard subclass. Portent dice replace 
 
 The key is holding high-value Portent dice for the right moments. Rolling a 2 and a 19: the 2 goes on an enemy's Wisdom save against Hold Monster (the target automatically fails), the 19 goes on your attack roll against the toughest enemy of the day (automatic hit). Used this way, Portent effectively pre-decides the two most important rolls of each Long Rest cycle.
 
-Expert Divination at Level 6 creates a slot-recovery loop: casting Divination spells (Identify, Detect Magic, Divination, True Seeing) recovers a lower-level slot. At Level 9, casting a Level 5 Divination spell recovers a Level 4 slot. If you cast multiple Divination spells per day, this sustains your slot economy better than Arcane Recovery alone.
+Expert Divination at Level 6 creates a slot-recovery loop: casting Divination spells (Detect Thoughts, Mind Spike, See Invisibility, Arcane Eye) recovers a slot one level lower. Upcasting counts — at Level 9, Mind Spike cast with a Level 5 slot recovers a Level 4 slot. If you cast multiple Divination spells per day, this sustains your slot economy better than Arcane Recovery alone.
 
 The Third Eye at Level 10 gives you two once-a-day utility casts rather than a passive. See Invisibility is the one that decides fights: turn it on before walking into a room you expect ambushers in, and the invisible attackers lose their opening.

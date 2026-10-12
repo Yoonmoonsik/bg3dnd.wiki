@@ -17,7 +17,7 @@ The Sangromancer is a **Wizard subclass** that studies Sangromancy, or blood mag
 **Sangromancy Savant**
 Choose two Sangromancy spells, each no higher than Level 2, and add them to your spellbook for free. You add one more Sangromancy spell whenever a new tier of spell slots opens — at Levels 5, 7, 9, and 11 — and that spell may be of any level you have slots for. Sangromancy spells count as Wizard spells for you, including those that are not on the Wizard spell list.
 
-The picker draws from all 17 Sangromancy spells. If you have already learned all of them, a placeholder **Dummy Spell** appears so the level-up can still be confirmed. It does nothing if cast.
+The picker draws from all 18 Sangromancy spells. If you have already learned all of them, a placeholder **Dummy Spell** appears so the level-up can still be confirmed. It does nothing if cast.
 
 **Full-Blooded**
 You gain d12 Hit Point Dice equal to 1 plus your Wizard level (4 at Level 3, 13 at Level 12). Sangromancy spells cost Hit Point Dice, and you can pay that cost with these d12 dice instead of your d6 Wizard dice.

@@ -30,7 +30,7 @@ When you cast an Evocation spell that affects other creatures that you can see, 
 ### Level 10
 
 **Empowered Evocation**
-Whenever you cast an Evocation spell, you can add your Intelligence modifier to one damage roll of that spell.
+Your Evocation spells add your Intelligence modifier to their damage. The bonus applies to each damage roll the spell makes, so a spell that hits several times — such as each Magic Missile dart or Scorching Ray ray — adds it every time.
 
 ## Playstyle Notes
 
@@ -40,4 +40,4 @@ This transforms AOE Evocation into a targeted-damage tool: you hit every enemy i
 
 Potent Cantrip at Level 3 eliminates the "wasted action" problem: Fire Bolt misses don't result in zero damage. Half cantrip damage on a miss is a meaningful consolation — Fire Bolt (2d10 at Level 9) dealing 5-10 on a miss rather than zero.
 
-Empowered Evocation at Level 10 adds Intelligence modifier to one Evocation damage roll per cast. At 20 Intelligence (+5), every Fireball, Lightning Bolt, or Ice Storm gets +5 damage. This stacks with the Empowered Metamagic option (Sorcerer), making multiclass Sorcerer/Wizard Evokers particularly efficient.
+Empowered Evocation at Level 10 adds Intelligence modifier to every Evocation damage roll. At 20 Intelligence (+5), every Fireball, Lightning Bolt, or Ice Storm gets +5 damage. This stacks with the Empowered Metamagic option (Sorcerer), making multiclass Sorcerer/Wizard Evokers particularly efficient.

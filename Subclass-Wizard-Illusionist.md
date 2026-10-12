@@ -34,7 +34,7 @@ You always have the Summon Beast and Summon Fey spells prepared. You can cast th
 **Illusory Self**
 When a creature hits you with an attack roll, you can take a Reaction to interpose an illusory duplicate of yourself between the attacker and yourself. The attack automatically misses you, then the illusion dissipates.
 
-Once you use this feature, you can't use it again until you finish a Short or Long Rest. You can also restore your use of it by expending a level 2+ spell slot.
+The first use is free and comes back when you finish a Short or Long Rest. After that, you can still use it by expending a level 2+ spell slot along with your Reaction.
 
 ## Playstyle Notes
 
