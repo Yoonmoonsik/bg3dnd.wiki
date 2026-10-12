@@ -30,6 +30,7 @@ Your Subclass is chosen at **Level 3** and defines the magical heritage that sha
 | 1 | Innate Sorcery, Spellcasting |
 | 2 | Font of Magic, Metamagic |
 | 3 | Subclass |
+| 5 | Sorcerous Restoration |
 | 7 | Sorcery Incarnate |
 
 ### Level 1
@@ -47,10 +48,10 @@ You cast spells using Charisma as your spellcasting ability. You know a fixed nu
 **Font of Magic**
 You have Sorcery Points equal to your Sorcerer level, and they come back on a **Long Rest**. You can spend Sorcery Points to create spell slots, or convert spell slots back into Sorcery Points.
 
-*Creating a spell slot costs: 2 Points (Lv1), 3 (Lv2), 5 (Lv3). Converting a spell slot gives: 1 Point (Lv1), 2 (Lv2), 3 (Lv3).*
+*Creating a spell slot costs: 2 Points (Lv1), 3 (Lv2), 5 (Lv3), 6 (Lv4), 7 (Lv5). Converting a spell slot gives Points equal to its level: 1 (Lv1) through 5 (Lv5).*
 
 **Metamagic**
-You gain two Metamagic options. You gain additional options as you level.
+You gain two Metamagic options, and two more at Level 10.
 
 | METAMAGIC | COST | EFFECT |
 |---|---|---|
@@ -85,22 +86,27 @@ On Magic Missile, Scorching Ray, Snowball Swarm, and Darkbolt this adds a dart, 
 **Subclass**
 At Level 3, you choose a Subclass, which defines your bonus spell list and passive features. See **Subclasses** below.
 
+### Level 5
+
+**Sorcerous Restoration**
+As an Action outside combat, you regain Sorcery Points equal to half your maximum. Once you use this feature, you can't use it again until you finish a Long Rest.
+
 ### Level 7
 
 **Sorcery Incarnate**
-If you have no uses of Innate Sorcery left, you can use it if you spend 2 Sorcery Points when you take the Bonus Action to activate it.
+If you have no uses of Innate Sorcery left, you can use it if you spend 2 Sorcery Points when you take the Bonus Action to activate it. In addition, while Innate Sorcery is active, your spell save DC increases by 2 instead of 1.
 
 ## Playstyle Notes
 
 The Sorcerer's defining advantage is **Metamagic** — Quickened (Bonus Action cast), Twinned (an extra target), Heightened (Disadvantage on saves), Empowered (damage rolled with Advantage) — each reshaping a spell's output at Sorcery Point cost. Innate Sorcery's +1 DC and attack Advantage run for a full minute per activation; the key window is Heightened save-or-suck spells like Hold Person, where DC+1 plus Disadvantage compounds into near-guaranteed control. For a set of covered save-or-suck spells (Hold Person, Hold Monster, Sleep, Slow, Dominate Person/Beast, Confusion, Phantasmal Force, and others), the Disadvantage also carries over to the target's repeat saves to escape the effect on later turns, not just the initial save.
 
-Sorcery Points only recover on a Long Rest in this mod — Sorcerous Restoration's Short Rest partial recovery from tabletop 5e isn't implemented, so plan Metamagic and slot conversion spending around a single daily pool rather than expecting a mid-day top-up.
+Sorcery Points fully recover only on a Long Rest. From Level 5, Sorcerous Restoration gives one mid-day top-up of half your maximum, usable as an Action between fights, so plan Metamagic and slot conversion spending around one full pool plus that single refill.
 
 Subclass defines the secondary identity:
 - **Draconic** — Natural armor without a shield; elemental affinity adds Cha mod to matching damage
-- **Wild Magic** — Controlled chaos; Tides of Chaos gives guaranteed Advantage once per rest
+- **Wild Magic** — Controlled chaos; Tides of Chaos gives guaranteed Advantage and recharges whenever you cast a spell with a slot
 - **Clockwork** — Balanced defensive/control; Restore Balance denies Advantage/Disadvantage
-- **Aberrant** — Psionic spells cast without Verbal/Somatic for zero-cost Sorcery Point cost
+- **Aberrant** — Psionic spells cast with Sorcery Points instead of slots, silently and without a Verbal component; Psychic Resistance and Charm/Fear immunity
 - **Shadow** — Dark-themed spell list + death resistance + Hound of Ill Omen
 - **Spellfire** — Metamagic-triggered damage bonus; regain Sorcery Points from Counterspell
 - **Frost** — Cold-identity subclass; Cold damage bonus + Resistance + icy terrain control

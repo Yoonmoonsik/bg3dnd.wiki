@@ -1,6 +1,6 @@
 ## What Is the Shadow Magic?
 
-The Shadow Magic Sorcerer is a **darkness-themed Sorcerer subclass**. Shadow Spells at Level 3 provides a dark-themed spell list including Bane, Darkness, and Hunger of Hadar. Power of Shadow grants Eyes of the Dark (120ft Darkvision + a Sorcery-Point-cost Darkness cast) and Strength of the Grave (survive lethal hits with a Charisma save). At Level 6 you gain the **Hound of Ill Omen**, a Bonus Action summon that costs 3 Sorcery Points.
+The Shadow Magic Sorcerer is a **darkness-themed Sorcerer subclass**. Shadow Spells at Level 3 provides a dark-themed spell list including Bane, Darkness, and Hunger of Hadar. Power of Shadow grants Eyes of the Dark (24 m Darkvision, immunity to Blinded, and a Sorcery-Point-cost Darkness cast) and Strength of the Grave (survive one lethal hit per Long Rest). At Level 6 you gain the **Hound of Ill Omen**, a Bonus Action summon that costs 3 Sorcery Points.
 
 ## Class Features
 
@@ -28,9 +28,9 @@ When you reach certain Sorcerer levels, you always have the listed spells prepar
 
 You gain the following two abilities:
 
-**Eyes of the Dark** — You have Darkvision with a range of 120 feet. You can also cast Darkness by spending Sorcery Points instead of a spell slot.
+**Eyes of the Dark** — Your Darkvision range becomes at least 24 m, and you can't be Blinded. You can also cast Darkness by spending 2 Sorcery Points instead of a spell slot.
 
-**Strength of the Grave** — When damage reduces you to 0 Hit Points, you can make a Charisma saving throw (DC 5 + the damage taken). On a success, you instead drop to 1 Hit Point. You can't use this feature if you are reduced to 0 Hit Points by Radiant damage or by a Critical Hit. Once this feature is used successfully, you can't use it again until you finish a Long Rest.
+**Strength of the Grave** — When you're reduced to 0 Hit Points, you regain 1 Hit Point instead of becoming Downed. No saving throw is involved, and the damage type doesn't matter. Once this feature is used, you can't use it again until you finish a Long Rest.
 
 ### Level 6
 
@@ -41,9 +41,9 @@ A Bonus Action costing **3 Sorcery Points** that summons a shadow hound to fight
 
 The Shadow Magic Sorcerer is built around **survivability and stealth utility**, with the Hound of Ill Omen at Level 6 turning spare Sorcery Points into a body on the field.
 
-Strength of the Grave provides a functional "second life" once per Long Rest — making the Shadow Sorcerer harder to kill outright than a Sorcerer without it. The Charisma save (your primary stat) makes success likely except on very high damage spikes.
+Strength of the Grave provides a functional "second life" once per Long Rest — making the Shadow Sorcerer harder to kill outright than a Sorcerer without it. There is no save to fail, so the first hit that would drop you always leaves you standing at 1 Hit Point.
 
-Eyes of the Dark's Sorcery-Point Darkness spell creates obscured zones that the Shadow Sorcerer (with Darkvision 120ft) can operate inside freely, while other creatures without Devil's Sight-style vision are Blinded within it.
+Eyes of the Dark's Sorcery-Point Darkness spell creates obscured zones that the Shadow Sorcerer, immune to Blinded, can operate inside without being blinded, while other creatures without Devil's Sight-style vision are Blinded within it.
 
 ### Shadow Spells List
 

@@ -20,7 +20,7 @@ The Draconic Sorcery is a **Sorcerer subclass** descended from a draconic bloodl
 Choose your dragon ancestor — Black, Blue, Brass, Bronze, Copper, Gold, Green, Red, Silver, or White — which sets the damage type Elemental Affinity keys off at Level 6.
 
 **Draconic Resilience**
-While you aren't wearing armor, your base Armor Class equals 10 plus your Dexterity modifier plus your Charisma modifier.
+Your Hit Point maximum increases by 1 for each Sorcerer level you have. While you aren't wearing armor, your base Armor Class equals 10 plus your Dexterity modifier plus your Charisma modifier.
 
 *Example: at 20 Dex (+5) and 20 Cha (+5), your unarmored AC is 20 — matching full plate with no armour and no Dexterity cap.*
 
@@ -33,7 +33,7 @@ At Sorcerer level 3, you always have [Alter Self](Spells), [Chromatic Orb](Spell
 When you cast a Sorcerer spell that deals damage of the type associated with your draconic ancestry, add your Charisma modifier to that damage.
 
 **Elemental Affinity (Resistance)**
-Additionally, you can spend 1 Sorcery Point to gain Resistance to the damage type associated with your draconic ancestry for 1 hour.
+Additionally, when you cast a spell of that damage type, you can spend 1 Sorcery Point to gain Resistance to the damage type associated with your draconic ancestry until your next Long Rest.
 
 ## Playstyle Notes
 
@@ -41,6 +41,6 @@ The Draconic Sorcery is the **natural armor + elemental amplifier** Sorcerer sub
 
 Elemental Affinity at Level 6 adds Charisma modifier to all matching-damage spells. For a Fire dragon ancestor, every Fireball, Scorching Ray, and Fire Bolt gains +5 damage (at 20 Charisma) on top of normal dice. This applies to each instance of damage, so a Fireball hitting 5 creatures adds +5 to each creature's damage roll.
 
-The Elemental Resistance option (1 Sorcery Point for 1 hour) is extremely cost-efficient: Fire Resistance for an entire hour costs one Sorcery Point, reducing the most common elemental damage type by half for a full dungeon wing.
+The Elemental Resistance option is extremely cost-efficient: one Sorcery Point, offered when you cast a spell of your ancestry's type, buys Resistance until your next Long Rest — for a Red, Gold, or Brass Sorcerer that halves the most common elemental damage type for the rest of the day.
 
 Summon Dragon at Level 9 rounds the subclass out with a durable concentration summon that fights while you keep casting.

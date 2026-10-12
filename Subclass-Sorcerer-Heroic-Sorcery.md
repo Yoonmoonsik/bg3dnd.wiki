@@ -28,7 +28,7 @@ When you reach certain Sorcerer levels, you always have the following spells pre
 **Martial Sorcery**
 You gain the following benefits:
 
-*Heroic Soul.* At the start of each of your turns, you can spend 1 Sorcery Point to gain Temporary Hit Points equal to 1d6 plus your Sorcerer level (no action required).
+*Heroic Soul.* Once on each of your turns, you can spend 1 Sorcery Point to gain Temporary Hit Points equal to 1d6 plus your Sorcerer level (no action required).
 
 *Innate Bladework.* Whenever you attack with a weapon with which you have proficiency while your Innate Sorcery feature is active, you can use your Charisma modifier for the attack and damage rolls instead of using Strength or Dexterity.
 

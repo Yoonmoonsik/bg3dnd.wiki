@@ -31,9 +31,9 @@ When a creature you can see within 60 feet of yourself is about to roll a d20 wi
 ### Level 6
 
 **Bastion of Law**
-As a Magic action, you can expend 1 to 5 Sorcery Points to create a magical ward around yourself or another creature you can see within 30 feet of yourself. The ward is represented by a number of d8s equal to the number of Sorcery Points spent to create it. When the warded creature takes damage, it can expend a number of those dice, roll them, and reduce the damage taken by the total rolled on those dice.
+As a Magic action, you can expend 1 to 5 Sorcery Points to create a magical ward around yourself or another creature you can see within 30 feet of yourself. The ward is represented by a number of d8s equal to the number of Sorcery Points spent to create it. Each time the warded creature takes damage, one die is used up automatically and reduces that damage by 1d8.
 
-*Example: spending 5 Sorcery Points creates a 5d8 ward (average 22.5 damage reduction). The ward dice are consumed as damage is taken.*
+*Example: spending 5 Sorcery Points creates a 5d8 ward, which softens the next five instances of damage by 1d8 each (average 22.5 in total). The ward lasts until its dice are used up.*
 
 ## Playstyle Notes
 

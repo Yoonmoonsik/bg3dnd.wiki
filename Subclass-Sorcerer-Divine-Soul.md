@@ -24,9 +24,9 @@ Each time you reach Sorcerer level 3, 5, 7, and 9, you pick additional spells fr
 | LEVEL | PICKS | CHOSEN FROM |
 |---|---|---|
 | 3 | 2 cantrips | Bursting Sinew, Guidance, Holy Word, Light, Resistance, Sacred Flame, Spare the Dying, Thaumaturgy, Toll the Dead, Word of Radiance |
-| 3 | 2 Level 1 spells | Bane, Bless, Command, Create Destroy Water, Cure Wounds, Guiding Bolt, Healing Word, Inflict Wounds, Protection from Evil and Good, Sanctuary, Shield of Faith, Wardaway |
+| 3 | 2 Level 1 spells | Bane, Bless, Bloodbane Rune, Boil Blood, Command, Create Destroy Water, Cure Wounds, Guiding Bolt, Healing Word, Inflict Wounds, Protection from Evil and Good, Sanctuary, Shield of Faith, Wardaway |
 | 3 | 2 Level 2 spells | Aid, Blindness, Calm Emotions, Enhance Ability, Hold Person, Lesser Restoration, Prayer of Healing, Protection from Poison, Searing Orb, Silence, Spiritual Weapon, Warding Bond |
-| 5 | 2 Level 3 spells | Animate Dead, Astral Flood, Aura of Vitality, Beacon of Hope, Bestow Curse, Daylight, Feign Death, Glyph of Warding, Laeral's Silver Lance, Mass Healing Word, Protection from Energy, Remove Curse, Revivify, Speak with Dead, Spirit Guardians, Trollblood Infusion |
+| 5 | 2 Level 3 spells | Animate Dead, Astral Flood, Aura of Vitality, Beacon of Hope, Bestow Curse, Daylight, Extract Iron, Feign Death, Glyph of Warding, Laeral's Silver Lance, Mass Healing Word, Protection from Energy, Remove Curse, Revivify, Speak with Dead, Spirit Guardians, Trollblood Infusion |
 | 7 | 2 Level 4 spells | Banishment, Death Ward, Freedom of Movement, Guardian of Faith |
 | 9 | 2 Level 5 spells | Circle of Power, Contagion, Dawn, Dispel Evil and Good, Flame Strike, Greater Restoration, Holy Weapon, Insect Plague, Mass Cure Wounds, Planar Binding, Summon Celestial |
 

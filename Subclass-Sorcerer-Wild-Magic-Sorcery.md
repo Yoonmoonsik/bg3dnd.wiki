@@ -14,12 +14,12 @@ The Wild Magic Sorcery is a **Sorcerer subclass** where casting spells risks tri
 ### Level 3
 
 **Wild Magic Surge**
-Once per turn, you can roll 1d20 immediately after you cast a Sorcerer spell with a spell slot. If you roll a 20, roll on the Wild Magic Surge table to create a magical effect.
+Whenever you cast a spell of Level 1 or higher, a d20 is rolled automatically. If it rolls a 20, roll on the Wild Magic Surge table to create a magical effect.
 
 *Additionally: if you have the Tides of Chaos feature active when you cast a spell, the Wild Magic Surge check becomes automatic and the Tides of Chaos recharges.*
 
 **Tides of Chaos**
-You can give yourself Advantage on one D20 Test before you roll the d20. Once you do so, you must cast a Sorcerer spell with a spell slot or finish a Long Rest before you can use this feature again.
+You can give yourself Advantage on one D20 Test before you roll the d20. Once you do so, you must cast a spell with a spell slot or finish a Long Rest before you can use this feature again.
 
 ### Level 6
 
@@ -71,7 +71,7 @@ When a Wild Magic Surge triggers, roll 1d100 and apply the matching effect:
 
 ## Playstyle Notes
 
-The Wild Magic Sorcery is the **high-risk, high-reward** Sorcerer subclass. Wild Magic Surge can fire every spell cast (on a d20 roll of 20) or every spell cast after Tides of Chaos — with effects ranging from beneficial (automatic Fireball centered on the nearest enemy, gain 5d10 TempHP) to disruptive (random teleportation, polymorph into a sheep). The unpredictability is the design.
+The Wild Magic Sorcery is the **high-risk, high-reward** Sorcerer subclass. Wild Magic Surge can fire every spell cast (on a d20 roll of 20) or every spell cast after Tides of Chaos — with effects ranging from beneficial (Resistance to all damage, Bonus Action casting for a minute) to disruptive (becoming Frightened, turning into a sheep, a hostile Cambion). The unpredictability is the design.
 
 Tides of Chaos is the subclass's most reliable combat tool: guaranteed Advantage on any one d20 test, with no cost beyond losing the option until your next spell. Used on a critical saving throw or an attack roll against a high-AC enemy, this is functionally a free Luck feature.
 

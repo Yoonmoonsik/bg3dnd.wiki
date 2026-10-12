@@ -17,9 +17,9 @@ The Spellfire Sorcery is a **Sorcerer subclass** built around Metamagic synergy 
 
 **Spellfire Burst**
 Whenever you cast a spell or cantrip using a Metamagic option, you can unleash one of the following magical effects of your choice, once per turn:
-- Apply Bolstering Flames to an ally, buffing them.
-- Deal 1d4 Fire damage to an enemy.
-- Deal 1d4 Radiant damage to an enemy.
+- **Bolstering Flames** — you or an ally within 9 m gains Temporary Hit Points equal to 1d4 plus your Charisma modifier.
+- Deal 1d4 Fire damage to a creature within 9 m.
+- Deal 1d4 Radiant damage to a creature within 9 m.
 
 *Triggered specifically by using Metamagic on a spell or cantrip — not by spending Sorcery Points in general (e.g. converting a spell slot via Font of Magic doesn't trigger it).*
 
@@ -44,4 +44,4 @@ Absorb Spells at Level 6 creates a Counterspell economy loop: every spell you co
 
 Counterspell is on the Spellfire Spells list (always prepared at Level 5), ensuring you always have it ready without sacrificing a known spell slot.
 
-The Spellfire Spells list is hybrid offensive-support: Guiding Bolt (2d6 Radiant + Advantage on next attack against target), Scorching Ray, Aura of Vitality (2d6 healing as Bonus Action for 1 minute), Greater Restoration, Flame Strike. This gives the Spellfire Sorcerer meaningful healing options without being a dedicated healer.
+The Spellfire Spells list is hybrid offensive-support: Guiding Bolt (4d6 Radiant + Advantage on next attack against target), Scorching Ray, Aura of Vitality (2d6 healing as Bonus Action for 1 minute), Greater Restoration, Flame Strike. This gives the Spellfire Sorcerer meaningful healing options without being a dedicated healer.
