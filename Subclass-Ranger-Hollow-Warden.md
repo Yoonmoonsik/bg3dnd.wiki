@@ -2,7 +2,7 @@
 
 ## What Is the Hollow Warden?
 
-The Hollow Warden is a **transformation Ranger subclass**. Wrath of the Wild at Level 3 allows you to expend a Favored Enemy use to transform into a ghastly form — sprouting unnatural growths like bloody antlers or putrid fangs — for 1 minute, gaining +1 AC (+2 at Level 11), a fear aura that Frightens nearby enemies who fail a Wisdom save, and a Reaction to strike back at any enemy who lands a melee hit near you. Hungering Might at Level 7 adds Wisdom modifier to Constitution saves and heals you when you land a hit while Bloodied in Wrath form. Rot and Violence at Level 11 adds Wisdom modifier damage to weapon attacks against Frightened targets and spreads a Menacing Aura on applying Frightened.
+The Hollow Warden is a **transformation Ranger subclass**. Wrath of the Wild at Level 3 allows you to expend a Favored Enemy use to transform into a ghastly form — sprouting unnatural growths like bloody antlers or putrid fangs — for 1 minute, gaining +1 AC (+2 at Level 11), a fear aura that Frightens nearby enemies who fail a Wisdom save at the start of each of your turns, and a Reaction to strike back at any enemy who lands a melee hit near you. Hungering Might at Level 7 adds Wisdom modifier to Constitution saves and heals you when you land a hit while Bloodied in Wrath form. Rot and Violence at Level 11 adds Wisdom modifier damage to weapon attacks against Frightened targets and stops creatures you Frighten from healing or taking Reactions.
 
 ## Class Features
 
@@ -26,7 +26,7 @@ The following spells are always prepared and don't count against your prepared s
 **Wrath of the Wild**
 As a Bonus Action, you can expend a use of Favored Enemy to transform into a ghastly form for 1 minute or until you have the Incapacitated condition, die, or end the transformation (no action required). While transformed, you gain:
 - **+1 Armor Class** (+2 total starting at Ranger Level 11).
-- **Unnerving Aura**: at the start of their turn, enemies within 10 feet of you must succeed on a Wisdom saving throw or become Frightened until the end of their turn.
+- **Unnerving Aura**: when you transform (or an enemy enters the aura) and at the start of each of your turns, each enemy within 10 feet of you must succeed on a Wisdom saving throw against your spell save DC or become Frightened until the start of your next turn.
 - **Prowling Retribution**: whenever an enemy within melee range of you (or a nearby ally) lands a melee hit, you can use your Reaction to make a melee weapon attack against that enemy.
 
 ### Level 7
@@ -38,8 +38,8 @@ You gain a bonus to Constitution saving throws equal to your Wisdom modifier (mi
 
 **Rot and Violence**
 When transformed using Wrath of the Wild, you gain the following additional benefits:
-- Your weapon attacks deal bonus damage equal to your Wisdom modifier against Frightened targets.
-- When a creature becomes Frightened, you radiate a Menacing Aura.
+- **Ominous Strikes**: your weapon attacks deal bonus damage equal to your Wisdom modifier against Frightened targets.
+- **Menacing Aura**: when you make a creature Frightened (for example, through Unnerving Aura), it also can't regain Hit Points or take Reactions until the start of your next turn.
 
 ## Playstyle Notes
 
@@ -49,4 +49,4 @@ The Hollow Warden spell list reinforces the melee-brawler role: Wrathful Smite (
 
 Hungering Might at Level 7 adds Wisdom modifier to Constitution saves — one of the most important save types for maintaining Concentration spells (like Hunter's Mark). With high Wisdom, the Hollow Warden becomes extremely reliable at holding Concentration under damage. The self-heal (1d10 + Wisdom modifier, once per turn on a hit while Bloodied and transformed) also gives the Hollow Warden sustain for staying in the Unnerving Aura's melee range instead of kiting — it rewards attacking through the damage rather than backing off.
 
-Rot and Violence at Level 11 creates a Frightened damage synergy: apply Frightened (via Wrathful Smite or the Unnerving Aura), then deal Wisdom modifier bonus damage to all Frightened targets. Combined with Menacing Aura spreading Frightened to nearby creatures, this creates an aura loop in dense combat.
+Rot and Violence at Level 11 creates a Frightened damage synergy: apply Frightened (via Wrathful Smite or the Unnerving Aura), then deal Wisdom modifier bonus damage to all Frightened targets. Menacing Aura also shuts off those targets' healing and Reactions, so a Frightened enemy can neither recover nor make Opportunity Attacks as you reposition.

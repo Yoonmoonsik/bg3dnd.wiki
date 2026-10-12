@@ -45,7 +45,7 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 ### Level 2
 
 **Deft Explorer**
-You gain Expertise in one of your skill proficiencies, and you learn two languages of your choice.
+You gain Expertise in one of your skill proficiencies.
 
 **Fighting Style**
 Choose a Fighting Style from the Fighter list (Archery, Defense, Dueling, Great Weapon Fighting, Protection, Two-Weapon Fighting, Blind Fighting, Unarmed Fighting, Interception, or Thrown Weapon Fighting), or the Ranger-only Druidic Warrior: learn two Druid cantrips of your choice.
@@ -75,15 +75,15 @@ As a Magic action, you can give yourself a number of Temporary Hit Points equal 
 
 ## Playstyle Notes
 
-The Ranger's defining loop is **Hunter's Mark into Extra Attack**. Hunter's Mark adds 1d6 Slashing/Piercing to each hit against the marked target, which stacks multiplicatively with Extra Attack at Level 5. With two weapon attacks per turn and Hunter's Mark, the Ranger deals consistent single-target damage without burning spell slots — Favored Enemy's free casts sustain this indefinitely.
+The Ranger's defining loop is **Hunter's Mark into Extra Attack**. Hunter's Mark adds 1d6 Force damage to each weapon hit against the marked target, so Extra Attack at Level 5 doubles how often it triggers. With two weapon attacks per turn and Hunter's Mark, the Ranger deals consistent single-target damage without burning spell slots — Favored Enemy's free casts (two to four per Long Rest) cover several fights.
 
 Roving at Level 6 adds 10 feet to Speed as long as you aren't wearing Heavy Armor — Rangers in Medium Armor (as recommended) get 40 ft Speed, enabling ranged kiting or melee repositioning without a dash. Combined with the half-caster spell list's access to spells like Pass Without Trace and Conjure Barrage, the Ranger has tactical options that pure martials lack.
 
 Subclass defines the secondary identity:
-- **Gloom Stalker** — Initiative spike + obscured invisibility + Wisdom-scaled damage bonuses; excellent ambush opening
+- **Gloom Stalker** — Initiative spike + obscured invisibility + Dreadful Strike Psychic damage with Wisdom-scaled uses; excellent ambush opening
 - **Hunter** — Clean modular choice system; Superior Hunter's Prey at Level 11 chains Hunter's Mark damage to a second target
 - **Fey Wanderer** — Sustained Psychic damage on weapon hits + charm immunity + free Misty Step
-- **Winter Walker** — Cold damage identity with TempHP on Hunter's Mark casts and Con save scaling
-- **Hollow Warden** — Eldritch transformation subclass with Frightened synergy at Level 11
+- **Winter Walker** — Cold damage identity with TempHP on Hunter's Mark casts and a stunning Reaction at Level 11
+- **Hollow Warden** — Eldritch transformation subclass with Wisdom-boosted Constitution saves and Frightened synergy at Level 11
 - **Beast Master** — Companion-based action economy; Beast acts independently each turn
 - **Swarm Keeper** — Swarm-based forced movement and flying speed

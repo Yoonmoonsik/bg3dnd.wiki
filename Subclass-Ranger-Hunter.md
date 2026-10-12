@@ -20,7 +20,7 @@ While a creature is marked by your Hunter's Mark, your weapon attacks ignore tha
 *This differs from the rulebook.* By the rules, Hunter's Lore tells you whether a marked creature has any Immunities, Resistances, or Vulnerabilities, and what they are. BG3 hands that information out for free — Examine shows any creature's full resistance table to anyone, at any time, without marking anything — so a literal port would be a passive that prints text and does nothing, leaving the Hunter with Hunter's Prey alone at Level 3. The feature therefore spends the knowledge instead of displaying it: a hunter who has studied its prey knows where to put the arrow. It covers weapon attacks only, since the Ranger has nothing built around unarmed fighting, and physical damage only, so elemental damage carried by the weapon still meets the target's Resistances. Immunities are never bypassed — this cuts through partial protection, not absolute protection.
 
 **Hunter's Prey**
-You gain one of the following options of your choice. Whenever you finish a Short or Long Rest, you can swap the chosen option for the other one — the choice lives on a spell you cast on yourself out of combat, not on a locked-in level-up pick. Giant Killer was dropped in the 5.5 rules and is not offered.
+You gain one of the following options of your choice. Whenever you finish a Short or Long Rest, you can swap the chosen option for the other one — the choice lives on a spell you cast on yourself (no action required, once per Short Rest), not on a locked-in level-up pick. Giant Killer was dropped in the 5.5 rules and is not offered.
 
 **Colossus Slayer** — Once per turn, you deal an extra 1d8 damage to a creature you hit with a weapon if the creature is below its Hit Point Maximum.
 

@@ -27,9 +27,7 @@ The following spells are always prepared and don't count against your prepared s
 *Level 9:* Summon Fey
 
 **Otherworldly Glamour**
-You gain proficiency in one skill of your choice: Deception, Performance, or Persuasion. In addition, whenever you make a Charisma check, you gain a bonus to the check equal to your Wisdom modifier.
-
-*Applies to: Deception, Intimidation, Performance, Persuasion*
+You gain proficiency in one skill of your choice: Deception, Performance, or Persuasion. In addition, you add your Wisdom modifier to Deception, Intimidation, Performance, and Persuasion checks.
 
 ### Level 7
 

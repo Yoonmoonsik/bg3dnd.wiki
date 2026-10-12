@@ -17,7 +17,7 @@ The Winter Walker is a **Ranger subclass** built around Cold damage identity and
 ### Level 3
 
 **Frigid Explorer**
-Biting Cold. Once per turn, when you hit a creature with a weapon attack, you deal an extra 1d4 Cold damage (increasing to 1d6 at Ranger Level 11). Damage from your weapon attacks, Ranger spells, and Ranger features ignores Resistance to Cold damage. You also gain Resistance to Cold damage yourself.
+Biting Cold. Once per turn, when you hit a creature with a weapon attack, you deal an extra 1d4 Cold damage (increasing to 1d6 at Ranger Level 11). All Cold damage you deal ignores Resistance to Cold damage. You also gain Resistance to Cold damage yourself.
 
 **Hunter's Rime**
 When you cast Hunter's Mark, you gain Temporary Hit Points equal to **1d10 plus your Ranger level**. While a creature is marked by your Hunter's Mark, it also can't take the Disengage action.
@@ -32,7 +32,7 @@ The following spells are always prepared and don't count against your prepared s
 ### Level 7
 
 **Fortifying Soul**
-As a Magic action, choose a number of creatures you can see equal to your Wisdom modifier (minimum of one). Each chosen creature regains Hit Points equal to 1d10 plus your Ranger level and has Advantage on saving throws to avoid or end the Frightened condition for 1 hour.
+As a Magic action, choose a number of allies within 18 m equal to your Wisdom modifier (minimum of one). Each chosen creature regains Hit Points equal to 1d10 plus your Ranger level and has Advantage on saving throws to avoid or end the Frightened condition for 1 hour. Once you use this feature, you can't use it again until you finish a Long Rest.
 
 ### Level 11
 
