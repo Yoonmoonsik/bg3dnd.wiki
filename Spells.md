@@ -1,4 +1,4 @@
-﻿**94 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**95 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -273,7 +273,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 4
 
-*30 spells total, 30 with a scroll*
+*31 spells total, 30 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -282,6 +282,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_EvardsBlackTentacles.png) | Black Tentacles | Conjuration | Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_EvardsBlackTentacles.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Necromancy_Blight.png) | Blight | Necromancy | Druid, Sorcerer, Warlock, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Blight.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_CharmMonster.png) | Charm Monster | Enchantment | Bard, Druid, Sorcerer, Warlock, Wizard | Wisdom save (Advantage if you or allies are fighting it) or Charmed and Friendly until you or allies damage it; +1 target at 5th and 6th level | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_CharmMonster.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_CircleOfScarlet.png) | Circle of Scarlet | Evocation (Sangromancy) | Sorcerer, Warlock | Expend 4 Hit Point Dice; 20-ft Cylinder; Con save or Necrotic equal to the roll + mod, half on success; 20 Temporary HP if any fail; upcast: +5 | ❌ |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_Confusion.png) | Confusion | Enchantment | Bard, Druid, Sorcerer, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Confusion.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_ConjureMinorElementals.png) | Conjure Minor Elementals | Conjuration | Druid, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ConjureMinorElemental.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_ConjureWoodlandBeings.png) | Conjure Woodland Beings | Conjuration | Druid, Ranger | Nature spirits fill a 10-ft Emanation; creatures entering or ending a turn in it make a Wisdom save or take Force damage (half on success) | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ConjureWoodlandBeings.png) |
