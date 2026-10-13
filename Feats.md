@@ -368,7 +368,7 @@
 ### Piercer
 
 - +1 to Strength or Dexterity.
-- Puncture: when you hit with an attack that deals Piercing damage, its damage dice are rerolled and you must use the new roll.
+- Puncture: whenever you deal Piercing damage, roll the damage dice twice and use the higher result.
 - Enhanced Critical: a Critical Hit that deals Piercing damage rolls one additional damage die.
 
 ### Poisoner
@@ -412,7 +412,7 @@
 ### Savage Attacker
 
 - +1 to Strength or Dexterity.
-- Once per turn, reroll weapon damage dice and use the higher result.
+- When you make weapon attacks, roll your damage dice twice and use the higher result.
 
 ### Sentinel
 
