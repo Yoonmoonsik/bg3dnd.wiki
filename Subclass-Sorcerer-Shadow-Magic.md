@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Sorcerer-Shadow-Magic-ko)
+
 ## What Is the Shadow Magic?
 
 The Shadow Magic Sorcerer is a **darkness-themed Sorcerer subclass**. Shadow Spells at Level 3 provides a dark-themed spell list including Bane, Darkness, and Hunger of Hadar. Power of Shadow grants Eyes of the Dark (24 m Darkvision, immunity to Blinded, and a Sorcery-Point-cost Darkness cast) and Strength of the Grave (survive one lethal hit per Long Rest). At Level 6 you gain the **Hound of Ill Omen**, a Bonus Action summon that costs 3 Sorcery Points.

@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Warlock-Undead-Patron-ko)
+
 ![UndeadPatron](bg3dnd_icons/bg3dnd_class/300/done/UndeadPatron.png)
 
 ## What Is the Undead Patron?

@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Cleric-Nature-Domain-ko)
+
 ## What Is the Nature Domain?
 
 The Nature Domain is a **Cleric subclass** with a Druid-flavored toolkit. Acolyte of Nature at Level 3 expands the Cleric's toolkit with a Druid cantrip and a skill from the nature expertise list. Domain Spells cover nature's full range: animal friendship, growth, weather, and domination. Dampen Elements at Level 6 halves elemental damage to you or a nearby ally as a Reaction.

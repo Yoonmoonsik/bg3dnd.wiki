@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Gunslinger-High-Roller-ko)
+
 ![HighRoller](bg3dnd_icons/bg3dnd_class/300/done/HighRoller.png)
 
 ## What Is the High Roller?

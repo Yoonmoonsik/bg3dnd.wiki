@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Druid-Circle-of-the-Stars-ko)
+
 ## What Is the Circle of the Stars?
 
 The Circle of the Stars is a **Druid subclass** built around **Starry Form** — a 10-minute transformation that channels the power of three constellations. Starry Form offers three distinct buff forms: Archer adds a free radiant cantrip shot each turn, Chalice heals nearby allies when you cast restoration spells, and Dragon sets a floor of 10 on Concentration saving throws. Cosmic Omen at Level 6 provides a d6 modifier to rolls. Twinkling Constellations at Level 10 upgrades all three Starry Forms simultaneously.

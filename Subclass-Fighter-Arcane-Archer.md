@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Fighter-Arcane-Archer-ko)
+
 ## What Is the Arcane Archer?
 
 The Arcane Archer is a **Fighter subclass** that infuses physical ranged attacks with arcane magic through **Arcane Shots** — a limited pool of magical arrow effects that layer debuffs, damage, and control on top of standard weapon attacks. Arcane Shot at Level 3 gives four uses per Short Rest and a choice of arrow effects. Magic Arrow at Level 7 makes your arrows magical, and the charge pool grows to seven at Level 7 and ten at Level 10.

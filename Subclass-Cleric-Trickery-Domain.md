@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Cleric-Trickery-Domain-ko)
+
 ## What Is the Trickery Domain?
 
 The Trickery Domain is a Cleric subclass built around deception, illusion, and positional control. Where most Clerics plant themselves and hold ground, this one puts a second body on the field and works through it.

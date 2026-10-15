@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Rogue-Soulknife-ko)
+
 ![Soulknife](bg3dnd_icons/bg3dnd_class/300/done/Soulknife.png)
 
 ## What Is the Soulknife?

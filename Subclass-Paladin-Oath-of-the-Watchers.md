@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Paladin-Oath-of-the-Watchers-ko)
+
 ![Watchers](bg3dnd_icons/bg3dnd_class/300/done/Watchers.png)
 
 ## What Is the Oath of the Watchers?

@@ -1,4 +1,6 @@
-﻿## What Is the Light Domain?
+﻿**English** | [한국어](Subclass-Cleric-Light-Domain-ko)
+
+## What Is the Light Domain?
 
 The Light Domain is a **Cleric subclass** built around Radiant and Fire damage. The spell list includes Fireball, Wall of Fire, and Flame Strike alongside its unique Channel Divinity and a reaction system — **Warding Flare** — that scales directly with your Wisdom modifier.
 

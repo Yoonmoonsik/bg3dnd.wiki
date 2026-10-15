@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Paladin-Oath-of-Conquest-ko)
+
 ![Conquest](bg3dnd_icons/bg3dnd_class/300/done/Conquest.png)
 
 ## What Is the Oath of Conquest?

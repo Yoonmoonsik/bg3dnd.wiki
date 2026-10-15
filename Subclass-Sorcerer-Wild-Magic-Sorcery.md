@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Sorcerer-Wild-Magic-Sorcery-ko)
+
 ## What Is the Wild Magic Sorcery?
 
 The Wild Magic Sorcery is a **Sorcerer subclass** where casting spells risks triggering random magical effects from a Wild Magic Surge table. Wild Magic Surge at Level 3 rolls a d20 after casting a Sorcerer spell — on a 20, a random surge fires. Tides of Chaos gives you guaranteed Advantage on one d20 roll, but the next spell you cast (with a slot) automatically re-triggers a Wild Magic Surge check. Bend Luck at Level 6 spends 2 Sorcery Points to add or subtract 1d4 from any d20 roll you can see. The subclass's features are all in place by Level 6.

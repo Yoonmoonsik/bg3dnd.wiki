@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Fighter-Banneret-ko)
+
 ![Banneret](bg3dnd_icons/bg3dnd_class/300/done/Banneret.png)
 
 ## What Is the Banneret?

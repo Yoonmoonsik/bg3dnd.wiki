@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Sorcerer-Divine-Soul-ko)
+
 ![DivineSoul](bg3dnd_icons/bg3dnd_class/300/done/DivineSoul.png)
 
 ## What Is the Divine Soul?

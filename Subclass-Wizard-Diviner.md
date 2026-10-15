@@ -1,4 +1,6 @@
-﻿## What Is the Diviner?
+﻿**English** | [한국어](Subclass-Wizard-Diviner-ko)
+
+## What Is the Diviner?
 
 The Diviner is a **Wizard subclass** that bends fate using foreknowledge. Portent at Level 3 rolls two d20s each Long Rest — you can replace any attack roll, saving throw, or ability check (yours or another creature's) with one of those numbers. Expert Divination at Level 6 recovers a lower-level spell slot each time you cast a Level 2+ Divination spell. The Third Eye at Level 10 grants a permanent vision enhancement — darkvision, ethereal sight, or see invisibility.
 

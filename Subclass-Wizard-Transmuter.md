@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Wizard-Transmuter-ko)
+
 ## What Is the Transmuter?
 
 The Transmuter is a **Wizard subclass** built around altering bodies and matter. At Level 3 you create a Transmuter's Stone that grants whoever carries it Constitution saving throw proficiency and a benefit of your choice, and Wondrous Alteration makes Alter Self free once per Long Rest and stronger while it lasts. At Level 6, Empowered Transmutation lets a Transmutation spell target one more creature. At Level 10, Potent Stone adds a second stone, and Shape-Shifter makes Polymorph free once per Long Rest.

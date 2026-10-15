@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Wizard-Sangromancer-ko)
+
 ## What Is the Sangromancer?
 
 The Sangromancer is a **Wizard subclass** that studies Sangromancy, or blood magic. At Level 3, Sangromancy Savant adds Sangromancy spells to your spellbook for free, and Full-Blooded gives you a pool of d12 Hit Point Dice to fuel them. At Level 6, Sanguine Vigor raises your Hit Point maximum and heals you whenever you cast a Sangromancy spell with a spell slot. At Level 10, Blood for Blood lets you spend a Hit Point Die to add Necrotic damage to your damaging spells.

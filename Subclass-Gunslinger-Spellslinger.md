@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Gunslinger-Spellslinger-ko)
+
 ![Spellslinger](bg3dnd_icons/bg3dnd_class/300/done/Spellslinger.png)
 
 ## What Is the Spellslinger?

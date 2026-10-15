@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Paladin-Oath-of-the-Noble-Genies-ko)
+
 ![NobleGenie](bg3dnd_icons/bg3dnd_class/300/done/NobleGenie.png)
 
 ## What Is the Oath of the Noble Genies?

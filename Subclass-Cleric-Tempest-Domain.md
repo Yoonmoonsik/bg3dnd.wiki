@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Cleric-Tempest-Domain-ko)
+
 ## What Is the Tempest Domain?
 
 The Tempest Domain is a **Cleric subclass** that channels storm power into both offense and defense. At Level 3, Wrath of the Storm lets you release lightning or thunder as a Reaction when hit in melee, and Destructive Wrath maximizes thunder and lightning damage using Channel Divinity. Thunderbolt Strike at Level 6 pushes creatures 3 m whenever you deal Lightning or Thunder damage to them. The Tempest Domain also grants Heavy Armor and Martial Weapon proficiencies at Level 3.

@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Sorcerer-Heroic-Sorcery-ko)
+
 ![HeroicSorcery](bg3dnd_icons/bg3dnd_class/300/done/HeroicSorcery.png)
 
 ## What Is Heroic Sorcery?

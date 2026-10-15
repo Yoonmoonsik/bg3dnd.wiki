@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Wizard-Necromancer-ko)
+
 ## What Is the Necromancer?
 
 The Necromancer is a **Wizard subclass** built around raising and sustaining undead. The Necromancy Spellbook at Level 3 grants Necrotic Resistance, a Skeleton or Zombie familiar, and healing for undead whenever you cast a Necromancy spell with a spell slot. At Level 6, Grave Power lets your Necrotic damage ignore Resistance, and Undead Thralls makes Animate Dead raise more undead while every undead you create gains extra Hit Points and Necrotic damage. Harvest Undead at Level 10 lets you destroy one of your undead to regain Hit Points when you are Bloodied.

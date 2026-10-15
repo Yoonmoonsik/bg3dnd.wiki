@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Warlock-Fiend-Patron-ko)
+
 ## What Is the Fiend Patron?
 
 The Fiend Patron is a **Warlock subclass** built around fire spells and survivability — it converts nearby kills into Temporary HP.

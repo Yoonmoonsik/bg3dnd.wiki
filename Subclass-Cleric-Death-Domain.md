@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Cleric-Death-Domain-ko)
+
 ## What Is the Death Domain?
 
 The Death Domain is a **Cleric subclass** built around Necrotic damage. At Level 3, Reaper grants a cantrip from a fixed list of five and makes each of those five cantrips hit two targets at once, while Touch of Death spends Channel Divinity to add Necrotic damage to a melee hit. Inescapable Destruction at Level 6 makes your Necrotic damage bypass resistance entirely.

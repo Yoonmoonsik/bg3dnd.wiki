@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Rogue-Blade-of-Radiance-ko)
+
 ![BladeOfRadiance](bg3dnd_icons/bg3dnd_class/300/done/BladeOfRadiance.png)
 
 ## What Is the Blade of Radiance?

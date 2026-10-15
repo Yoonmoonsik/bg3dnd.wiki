@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Paladin-Oath-of-the-Ancients-ko)
+
 ## What Is the Oath of the Ancients?
 
 The Oath of the Ancients is a **Paladin subclass** that channels ancient nature magic and fey power. Nature's Wrath at Level 3 uses Channel Oath to Restrain nearby enemies with spectral vines. The Oath of the Ancients Spells provide nature-themed control and healing. Aura of Warding at Level 7 grants you and nearby allies Resistance to all spell damage.

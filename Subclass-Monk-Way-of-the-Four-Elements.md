@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Monk-Way-of-the-Four-Elements-ko)
+
 ## What Is the Way of the Four Elements?
 
 The Way of the Four Elements is a Monk subclass built around elemental attunement — freely switching which element you deal damage with and dealing elemental damage with every strike. This rework gives the Four Elements Monk a scaling elemental burst at Level 6 and flight at Level 11.

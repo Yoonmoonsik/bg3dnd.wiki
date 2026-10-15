@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Wizard-Enchanter-ko)
+
 ## What Is the Enchanter?
 
 The Enchanter is a **Wizard subclass** that takes creatures out of a fight instead of killing them. Enchanting Conversationalist at Level 3 turns Intelligence into social leverage, while Hypnotic Presence holds a nearby creature helpless for ten turns on an Intelligence-scaling resource. Split Enchantment at Level 6 is a Metamagic-style toggle that makes a single-target Enchantment spell catch a second creature, and Instinctive Charm at Level 10 turns an attack aimed at you back on the attacker's own side.

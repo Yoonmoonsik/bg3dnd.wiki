@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Monk-Way-of-the-Sun-Soul-ko)
+
 ![Sun Soul](bg3dnd_icons/bg3dnd_class/300/done/SunSoul.png)
 
 ## What Is the Way of the Sun Soul?

@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Rogue-Sanguine-Thief-ko)
+
 ![SanguineThief](bg3dnd_icons/bg3dnd_class/300/done/SanguineThief.png)
 
 ## What Is the Sanguine Thief?

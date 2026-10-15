@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Rogue-Thief-ko)
+
 ## What Is the Thief?
 
 The Thief is the **Bonus Action** Rogue subclass. Fast Hands at Level 3 lets you cast from a Spell Scroll as a Bonus Action, Second-Story Work adds a Bonus Action Throw and halves falling damage, and Supreme Sneak at Level 9 turns you Invisible for a Bonus Action with no cooldown at all.

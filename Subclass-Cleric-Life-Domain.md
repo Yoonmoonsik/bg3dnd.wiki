@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Cleric-Life-Domain-ko)
+
 ## What Is the Life Domain?
 
 The Life Domain is the **healing-focused Cleric subclass**, built around two passives — **Disciple of Life** and **Blessed Healer** — and a **Preserve Life** Channel Divinity with six scaling variants that distribute healing across multiple targets.

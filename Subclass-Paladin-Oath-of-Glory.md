@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Paladin-Oath-of-Glory-ko)
+
 ![Glory](bg3dnd_icons/bg3dnd_class/300/done/Glory.png)
 
 ## What Is the Oath of Glory?

@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Fighter-Viking-ko)
+
 ![Viking](bg3dnd_icons/bg3dnd_class/300/done/Viking.png)
 
 ## What Is the Viking?

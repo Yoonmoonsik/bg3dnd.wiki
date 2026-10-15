@@ -1,4 +1,6 @@
-﻿## What Is the Knowledge Domain?
+﻿**English** | [한국어](Subclass-Cleric-Knowledge-Domain-ko)
+
+## What Is the Knowledge Domain?
 
 The Knowledge Domain is a **Cleric subclass** built around skills, information, and psychic spells.
 

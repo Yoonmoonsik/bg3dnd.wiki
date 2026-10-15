@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Fighter-Eldritch-Knight-ko)
+
 ## What Is the Eldritch Knight?
 
 The Eldritch Knight is a **Fighter subclass** that combines martial combat with Intelligence-based spellcasting. Spellcasting at Level 3 provides a limited but impactful spell list with a bonded weapon. War Bond binds a weapon so it can't be disarmed and returns when thrown — and in this mod, you can bond a second weapon as well. War Magic at Level 7 lets you replace one of your attacks with a cantrip. Eldritch Strike at Level 10 causes your weapon hits to impose Disadvantage on the target's next saving throw against one of your spells.

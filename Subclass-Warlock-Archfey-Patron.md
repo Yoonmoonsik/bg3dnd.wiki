@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Warlock-Archfey-Patron-ko)
+
 ## What Is the Archfey Patron?
 
 The Archfey Patron is a **Warlock subclass** defined by mobility and repositioning. **Steps of the Fey** at Level 3 is a Misty Step-based system that starts with two variants — teleport and taunt, or teleport and grant Temporary Hit Points — and adds teleport and terrify and teleport and vanish at Level 6. Also at Level 6, **Misty Escape** gives you 2 turns of Invisibility and a free Misty Step as a Reaction when an enemy hits you, spending a Steps of the Fey charge. At Level 10, **Beguiling Defenses** grants Charm immunity and a Reaction that halves the damage of a hit against you.

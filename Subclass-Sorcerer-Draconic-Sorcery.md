@@ -1,4 +1,6 @@
-﻿## What Is the Draconic Sorcery?
+﻿**English** | [한국어](Subclass-Sorcerer-Draconic-Sorcery-ko)
+
+## What Is the Draconic Sorcery?
 
 The Draconic Sorcery is a **Sorcerer subclass** descended from a draconic bloodline. Draconic Resilience at Level 3 provides natural armor: base AC = 10 + Dexterity + Charisma, removing the need for Mage Armor. Elemental Affinity at Level 6 adds Charisma modifier to damage rolls of spells matching your dragon ancestor's damage type, and lets you spend 1 Sorcery Point to gain Resistance to that type. At Level 7, Arcane Eye and Charm Monster join the always-prepared list, and Summon Dragon follows at Level 9.
 

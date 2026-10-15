@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Monster-Hunter-Devourer-Guild-ko)
+
 ![DevourerGuild](bg3dnd_icons/bg3dnd_class/300/done/DevourerGuild.png)
 
 ## What Is the Devourer Guild?

@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Rogue-Arcane-Trickster-ko)
+
 ## What Is the Arcane Trickster?
 
 The Arcane Trickster is a **Rogue subclass** that layers Intelligence-based spellcasting onto the Rogue's core. Mage Hand Legerdemain at Level 3 lets you cast Mage Hand as a Bonus Action, turn the spectral hand invisible, and use it to pick a creature's pocket at range. Spellcasting gives access to the full Wizard spell list. Magical Ambush at Level 9 applies Disadvantage on saving throws against your spells when you're hidden or Invisible.

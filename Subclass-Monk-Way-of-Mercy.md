@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Monk-Way-of-Mercy-ko)
+
 ![Mercy](bg3dnd_icons/bg3dnd_class/300/done/Mercy.png)
 
 ## What Is the Way of Mercy?

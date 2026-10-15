@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Ranger-Beast-Master-ko)
+
 ## What Is the Beast Master?
 
 The Beast Master is a **Ranger subclass** built around an animal companion that takes its own turn in initiative. Ranger's Companion at Level 3 summons a beast of your choice, and Companion's Bond — also at Level 3 — adds your Wisdom modifier to its Armour Class, attack rolls, and damage rolls. Exceptional Training at Level 7 frees the companion's Bonus Action for Dash, Disengage, and Help, and Bestial Fury at Level 11 grants Extra Attack along with a Hunter's Mark rider.

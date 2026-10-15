@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Warlock-Celestial-Patron-ko)
+
 ![Celestial](bg3dnd_icons/bg3dnd_class/300/done/Celestial.png)
 
 ## What Is the Celestial Patron?

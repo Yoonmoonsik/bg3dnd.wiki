@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Cleric-Mind-Domain-ko)
+
 ![MindDomain](bg3dnd_icons/bg3dnd_class/300/done/MindDomain.png)
 
 ## What Is the Mind Domain?

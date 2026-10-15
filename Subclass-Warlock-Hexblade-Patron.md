@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Warlock-Hexblade-Patron-ko)
+
 ## What Is the Hexblade Patron?
 
 The Hexblade Patron is a **melee Warlock subclass** built around **Hex**. You can cast Hex without spending a Pact Magic slot, and every feature the subclass gains keys off a target you have cursed — extra rider effects on your hits, healing when a cursed enemy dies, and damage reduction when a cursed enemy hits you.

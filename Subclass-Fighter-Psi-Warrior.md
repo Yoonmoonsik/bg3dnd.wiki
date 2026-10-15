@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Fighter-Psi-Warrior-ko)
+
 ![PsiWarrior](bg3dnd_icons/bg3dnd_class/300/done/PsiWarrior.png)
 
 ## What Is the Psi Warrior?

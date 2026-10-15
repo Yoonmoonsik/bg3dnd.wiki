@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Monk-Way-of-the-Open-Hand-ko)
+
 ## What Is the Way of the Open Hand?
 
 The Way of the Open Hand is the control Monk subclass. Flurry of Blows becomes a toolkit — knock prone, push away, or strip reactions — and everything else in the subclass builds on that foundation.

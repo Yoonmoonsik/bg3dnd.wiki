@@ -115,7 +115,7 @@
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_Heroism.png) | 영웅심 | 환혹술 | 바드, 팔라딘 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Heroism.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_Hex.png) | 주술 | 환혹술 | 워락 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Hex.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_TashasHideousLaughter.png) | 끔찍한 웃음 | 환혹술 | 바드, 워락, 위저드 | 더 이상 대상의 지능이 4보다 높을 필요가 없음 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_TashasHideousLaughter.png) |
-| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_HungeringBlade.png) | 굶주린 칼날 | 사령술 | 워락, 팔라딘, 레인저 | 보조 행동, 10턴. 매 턴 첫 무기 또는 비무장 명중에 주문 시전 보정치만큼 사령 피해를 더하고 그만큼 임시 생명력을 얻음 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_HungeringBlade.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_HungeringBlade.png) | 굶주린 칼날 | 사령술 | 워락, 팔라딘, 레인저 | 보조 행동, 10턴. 매 턴 첫 무기 또는 맨손 명중에 주문 시전 보정치만큼 사령 피해를 더하고 그만큼 임시 생명력을 얻음 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_HungeringBlade.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Divination_HuntersMark.png) | 사냥꾼의 표식 | 예지술 | 레인저 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_HuntersMark.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_IceKnife.png) | 얼음 칼 | 창조술 | 드루이드, 소서러, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_IceKnife.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Necromancy_InflictWounds.png) | 상처 유발 | 사령술 | 클레릭 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_InflictWounds.png) |
@@ -343,7 +343,7 @@
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_SteelWindStrike.png) | 강철 바람의 일격 | 창조술 | 위저드 | 사라졌다가 최대 5체에게 근접 주문 공격(각 역장 6d10). 대상 하나의 곁으로 순간이동 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SteelWindStrike.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_PlanarAlly.png) | 천족 소환 | 창조술 | 클레릭 | 아군에게 임시 생명력을 주거나 치유할 수 있는 천상의 영혼 아군을 불러냄 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SummonCelestial.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Action_EndGameAlly_ZhentarimUnits.png) | 드래곤 소환 | 창조술 | 위저드 | 발톱으로 찢고 화염을 내뿜는 드래곤의 영혼 아군을 불러냄 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SummonDragon.png) |
-| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_SynapticStatic.png) | 시냅스 충격 | 환혹술 | 바드, 소서러, 워락, 위저드 | 지능 내성. 6m 구체에 정신 피해 8d6. 실패하면 시냅스 정전 적용 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SynapticStatic.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_SynapticStatic.png) | 시냅스 충격 | 환혹술 | 바드, 소서러, 워락, 위저드 | 지능 내성. 6m 구체에 정신 피해 8d6. 실패하면 시냅스 충격 적용 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SynapticStatic.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_Telekinesis.png) | 염력 | 변환술 | 소서러, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Telekinesis.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_WallOfStone.png) | 바위의 벽 | 방출술 | 드루이드, 소서러, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_WallOfStone.png) |
 

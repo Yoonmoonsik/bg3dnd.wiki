@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Wizard-Illusionist-ko)
+
 ## What Is the Illusionist?
 
 The Illusionist is a **Wizard subclass** that pushes Illusion magic into combat effectiveness. Improved Illusions at Level 3 removes Verbal components from Illusion spells, extends their ranges, and upgrades Minor Illusion to a Bonus Action. Phantasmal Creatures at Level 6 lets you cast Summon Beast or Summon Fey as free Illusion versions once per Long Rest — free conjuration that costs no slot. Illusory Self at Level 10 gives you a Reaction that makes one attack automatically miss, once per Short or Long Rest or by expending a level 2+ spell slot.

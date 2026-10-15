@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Ranger-Hunter-ko)
+
 ## What Is the Hunter?
 
 The Hunter is the **baseline Ranger subclass** — no transformation, no summoned companions, no exotic magic. It offers a clean choice system at Levels 3 and 7: pick one option from a list, tailoring your combat approach to single targets or groups, and swap that pick on any Short or Long Rest. Hunter's Lore at Level 3 lets your weapon attacks cut through the physical Resistances of whatever your Hunter's Mark is on. Superior Hunter's Prey at Level 11 automatically fires an extra 1d6 Force projectile at a second nearby creature whenever you hit your Hunter's Mark target.

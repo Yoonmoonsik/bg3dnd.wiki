@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Fighter-Champion-ko)
+
 ## What Is the Champion?
 
 The Champion is a **Fighter subclass** built around critical hits and raw athletic ability. It has no resource pool to manage and no per-encounter decisions to track — every feature is either always-on or triggers by itself. Improved Critical widens the critical range to 19-20 from Level 3 onward, Remarkable Athlete rewards each critical with free repositioning, a second Fighting Style arrives at Level 7, and Heroic Warrior at Level 10 hands you a reroll every single turn of combat.

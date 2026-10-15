@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Illrigger-Sanguine-Knight-ko)
+
 ![SanguineKnight](bg3dnd_icons/bg3dnd_class/300/done/SanguineKnight.png)
 
 ## What Is the Sanguine Knight?

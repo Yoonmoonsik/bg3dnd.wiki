@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Wizard-Evoker-ko)
+
 ## What Is the Evoker?
 
 The Evoker is a **Wizard subclass** built around raw Evocation damage maximization. Potent Cantrip at Level 3 ensures cantrip misses and saves still deal half damage — eliminating the total-miss scenario. Sculpt Spells at Level 6 protects chosen creatures in AOE Evocation spells, allowing allies to automatically succeed on saves and take no damage. Empowered Evocation at Level 10 adds Intelligence modifier to the damage rolls of all Evocation spells.

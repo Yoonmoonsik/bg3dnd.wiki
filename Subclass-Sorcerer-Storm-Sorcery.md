@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Sorcerer-Storm-Sorcery-ko)
+
 ## What Is the Storm Sorcery?
 
 The Storm Sorcery is a **Lightning/Thunder Sorcerer subclass**. Tempestuous Magic at Level 3 lets you fly up to 30 feet as a Bonus Action after casting a spell of Level 1 or higher. Heart of the Storm at Level 6 grants Resistance to Lightning and Thunder damage and deals automatic Lightning or Thunder damage to nearby enemies when you cast a spell of Level 1 or higher that deals that damage type. The Level 6 Storm Spells add a block of always-prepared weather magic on top.

@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Wizard-Conjurer-ko)
+
 ## What Is the Conjurer?
 
 The Conjurer is a **Wizard subclass** built around moving through space and reinforcing what it calls up. Benign Transposition at Level 3 is a Bonus Action teleport with Intelligence-scaling uses per Long Rest, and it can swap places with a willing ally instead of moving to an empty space. Distant Transposition at Level 6 doubles its range and lets a spell slot buy back a spent use, while Durable Summons shields your conjured creatures with Temporary Hit Points and broad damage Resistance. Focused Conjuration at Level 10 keeps your Concentration from breaking on damage.

@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Warlock-Great-Old-One-Patron-ko)
+
 ## What Is the Great Old One Patron?
 
 The Great Old One Patron is a debuff-focused Warlock subclass built around psychic damage and debilitation. Psychic Spells at Level 3 lets you convert your damage spells to Psychic and cast Enchantment and Illusion spells without speaking. Entropic Ward at Level 6 spends a Pact slot to impose Disadvantage on an incoming attack. Thought Shield at Level 10 gives Psychic resistance and reflects a point of it back, and Eldritch Hex lets you pick which ability score Hex cripples.

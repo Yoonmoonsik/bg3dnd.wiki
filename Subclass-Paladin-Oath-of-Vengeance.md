@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Paladin-Oath-of-Vengeance-ko)
+
 ## What Is the Oath of Vengeance?
 
 The Oath of Vengeance is a **Paladin subclass** built around relentless single-target pursuit and Opportunity Attack punishment. Vow of Enmity at Level 3 spends a Channel Oath use, and no action, to grant Advantage on all attacks against one target. Relentless Avenger at Level 7 reduces a struck enemy's Speed to 0 on an Opportunity Attack hit, and grants you increased movement on your next turn.

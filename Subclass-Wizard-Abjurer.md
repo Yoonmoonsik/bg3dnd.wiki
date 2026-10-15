@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Wizard-Abjurer-ko)
+
 ## What Is the Abjurer?
 
 The Abjurer is a **Wizard subclass** specialized in protection magic. Arcane Ward at Level 3 creates a persistent pool of protective charges that absorbs damage and recharges whenever you cast an Abjuration spell with a spell slot. Projected Ward at Level 6 extends that absorption to any creature within 30 feet as a Reaction. Spell Resistance at Level 10 grants Advantage on saving throws against spells and Resistance to spell damage.
