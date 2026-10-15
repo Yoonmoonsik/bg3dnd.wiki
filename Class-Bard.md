@@ -1,3 +1,5 @@
+**English** | [한국어](Class-Bard-ko)
+
 ## Subclasses
 
 | ![ChoreographyCollege](bg3dnd_icons/bg3dnd_class/140/done/ChoreographyCollege.png) | ![DanceCollege](bg3dnd_icons/bg3dnd_class/140/done/DanceCollege.png) | ![GlamourCollege](bg3dnd_icons/bg3dnd_class/140/done/GlamourCollege.png) | ![LoreCollege](bg3dnd_icons/bg3dnd_class/140/done/LoreCollege.png) |

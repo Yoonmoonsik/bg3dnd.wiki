@@ -1,3 +1,5 @@
+**English** | [한국어](Class-Sorcerer-ko)
+
 ## Subclasses
 
 | ![Aberrant](bg3dnd_icons/bg3dnd_class/140/done/Aberrant.png) | ![Clockwork](bg3dnd_icons/bg3dnd_class/140/done/Clockwork.png) | ![DivineSoul](bg3dnd_icons/bg3dnd_class/140/done/DivineSoul.png) | ![DraconicBloodline](bg3dnd_icons/bg3dnd_class/140/done/DraconicBloodline.png) |

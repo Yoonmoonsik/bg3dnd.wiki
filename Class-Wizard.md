@@ -1,3 +1,5 @@
+**English** | [한국어](Class-Wizard-ko)
+
 ## Subclasses
 
 | ![AbjurationSchool](bg3dnd_icons/bg3dnd_class/140/done/AbjurationSchool.png) | ![BladesingingSchool](bg3dnd_icons/bg3dnd_class/140/done/BladesingingSchool.png) | ![ConjurationSchool](bg3dnd_icons/bg3dnd_class/140/done/ConjurationSchool.png) | ![DivinationSchool](bg3dnd_icons/bg3dnd_class/140/done/DivinationSchool.png) |

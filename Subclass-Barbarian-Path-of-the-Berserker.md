@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Barbarian-Path-of-the-Berserker-ko)
+
 ## What Is the Path of the Berserker?
 
 The Path of the Berserker is a **Barbarian subclass** focused on direct damage amplification: Frenzy deals extra damage on a Reckless Attack, Mindless Rage shuts off mind control while Raging, and Retaliation turns a melee hit taken into a free Reaction counterattack.

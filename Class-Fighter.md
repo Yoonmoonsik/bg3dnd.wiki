@@ -1,3 +1,5 @@
+**English** | [한국어](Class-Fighter-ko)
+
 ## Subclasses
 
 | ![ArcaneArcher](bg3dnd_icons/bg3dnd_class/140/done/ArcaneArcher.png) | ![Banneret](bg3dnd_icons/bg3dnd_class/140/done/Banneret.png) | ![BattleMaster](bg3dnd_icons/bg3dnd_class/140/done/BattleMaster.png) | ![Cavalier](bg3dnd_icons/bg3dnd_class/140/done/Cavalier.png) |

@@ -1,3 +1,5 @@
+**English** | [한국어](Class-Gunslinger-ko)
+
 ![Gunslinger](bg3dnd_icons/bg3dnd_class/300/done/Gunslinger.png)
 
 ## Subclasses

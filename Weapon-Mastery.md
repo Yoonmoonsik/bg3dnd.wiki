@@ -1,3 +1,5 @@
+**English** | [한국어](Weapon-Mastery-ko)
+
 Every martial character has access to **Weapon Mastery** — a set of special properties tied to specific weapon types.
 
 Eight martial classes gain Weapon Mastery. Most activate **2 weapon masteries**; **Fighter** activates **3**, and Barbarian, Fighter, and Monster Hunter gain further choices as they level.

@@ -1,3 +1,5 @@
+**English** | [한국어](Class-Warlock-ko)
+
 ## Subclasses
 
 | ![Archfey](bg3dnd_icons/bg3dnd_class/140/done/Archfey.png) | ![Celestial](bg3dnd_icons/bg3dnd_class/140/done/Celestial.png) | ![Fiend](bg3dnd_icons/bg3dnd_class/140/done/Fiend.png) | ![GreatOldOne](bg3dnd_icons/bg3dnd_class/140/done/GreatOldOne.png) |

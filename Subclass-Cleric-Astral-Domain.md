@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Cleric-Astral-Domain-ko)
+
 ![AstralDomain](bg3dnd_icons/bg3dnd_class/300/done/AstralDomain.png)
 
 ## What Is the Astral Domain?

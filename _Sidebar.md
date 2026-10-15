@@ -1,4 +1,4 @@
-## [Home](Home)
+## [Home](Home) · [한국어](Home-ko)
 
 ## [Announcements and FAQ](https://github.com/Yoonmoonsik/bg3dnd/discussions/1499)
 

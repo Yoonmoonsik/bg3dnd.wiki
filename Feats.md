@@ -1,3 +1,5 @@
+**English** | [한국어](Feats-ko)
+
 98 feats drawn from multiple sourcebooks.
 
 ### Actor

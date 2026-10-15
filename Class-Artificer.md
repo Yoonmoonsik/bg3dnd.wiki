@@ -1,3 +1,5 @@
+**English** | [한국어](Class-Artificer-ko)
+
 ![Artificer](bg3dnd_icons/bg3dnd_class/300/done/Artificer.png)
 
 ## Subclasses

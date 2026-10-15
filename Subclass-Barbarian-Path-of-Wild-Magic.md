@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Barbarian-Path-of-Wild-Magic-ko)
+
 ## What Is the Path of Wild Magic?
 
 The Path of Wild Magic is a **Barbarian subclass** infused with untamed magic. Every Rage triggers a random magical effect, and its other features hand out buffs and spell slots to the party — making it the only Barbarian subclass that meaningfully supports casters.

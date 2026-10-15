@@ -1,3 +1,5 @@
+**English** | [한국어](Class-Cleric-ko)
+
 ## Subclasses
 
 | ![ApocalypseDomain](bg3dnd_icons/bg3dnd_class/140/done/ApocalypseDomain.png) | ![AstralDomain](bg3dnd_icons/bg3dnd_class/140/done/AstralDomain.png) | ![DeathDomain](bg3dnd_icons/bg3dnd_class/140/done/DeathDomain.png) | ![DragonDomain](bg3dnd_icons/bg3dnd_class/140/done/DragonDomain.png) |

@@ -1,3 +1,5 @@
+**English** | [한국어](Class-Illrigger-ko)
+
 ![Illrigger](bg3dnd_icons/bg3dnd_class/300/done/Illrigger.png)
 
 ## Subclasses

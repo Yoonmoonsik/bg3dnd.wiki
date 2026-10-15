@@ -1,3 +1,5 @@
+**English** | [한국어](Rules-ko)
+
 ## Dice Rolls
 
 ### Critical Failures

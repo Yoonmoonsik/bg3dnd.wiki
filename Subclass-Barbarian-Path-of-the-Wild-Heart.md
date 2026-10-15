@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Barbarian-Path-of-the-Wild-Heart-ko)
+
 ## What Is the Path of the Wild Heart?
 
 The Path of the Wild Heart is a Barbarian subclass that treats animals as kin. Instead of one Rage, you get five — each tied to a different animal — and you choose which one to enter every time you Rage. Later levels add permanent animal Aspects and wilderness mobility.

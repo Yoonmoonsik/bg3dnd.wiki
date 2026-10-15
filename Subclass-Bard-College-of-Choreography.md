@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Bard-College-of-Choreography-ko)
+
 ![ChoreographyCollege](bg3dnd_icons/bg3dnd_class/300/done/ChoreographyCollege.png)
 
 ## What Is the College of Choreography?

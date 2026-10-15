@@ -1,3 +1,5 @@
+**English** | [한국어](Class-Paladin-ko)
+
 ## Subclasses
 
 | ![Ancients](bg3dnd_icons/bg3dnd_class/140/done/Ancients.png) | ![Conquest](bg3dnd_icons/bg3dnd_class/140/done/Conquest.png) | ![Crown](bg3dnd_icons/bg3dnd_class/140/done/Crown.png) | ![Devotion](bg3dnd_icons/bg3dnd_class/140/done/Devotion.png) |

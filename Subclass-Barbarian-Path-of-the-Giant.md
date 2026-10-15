@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Barbarian-Path-of-the-Giant-ko)
+
 ## What Is the Path of the Giant?
 
 The Path of the Giant is a **Barbarian subclass** that draws on the primal power of giants. Its Rage physically enlarges you and turns throwing into a real damage option instead of a situational trick, and every later feature builds on either the size or the throw.

@@ -1,3 +1,5 @@
+**English** | [한국어](Class-Rogue-ko)
+
 ## Subclasses
 
 | ![ArachnoidStalker](bg3dnd_icons/bg3dnd_class/140/done/ArachnoidStalker.png) | ![ArcaneTrickster](bg3dnd_icons/bg3dnd_class/140/done/ArcaneTrickster.png) | ![Assassin](bg3dnd_icons/bg3dnd_class/140/done/Assassin.png) | ![BladeOfRadiance](bg3dnd_icons/bg3dnd_class/140/done/BladeOfRadiance.png) |

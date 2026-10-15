@@ -1,3 +1,5 @@
+**English** | [한국어](Subclass-Bard-College-of-Swords-ko)
+
 ## What Is the College of Swords?
 
 The College of Swords is a **Bard subclass** that trades the usual Bard support role for melee combat proficiency. Medium Armor, additional weapon training, and a Fighting Style at Level 3 give the Swords Bard a martial foundation. Blade Flourish channels Bardic Inspiration into weapon attacks with flexible effects — push, damage splash, or temporary AC. Extra Attack arrives at Level 6.

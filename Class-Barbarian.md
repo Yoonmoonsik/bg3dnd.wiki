@@ -1,3 +1,5 @@
+**English** | [한국어](Class-Barbarian-ko)
+
 ## Subclasses
 
 | ![BerserkerPath](bg3dnd_icons/bg3dnd_class/140/done/BerserkerPath.png) | ![Fractured](bg3dnd_icons/bg3dnd_class/140/done/Fractured.png) | ![GiantPath](bg3dnd_icons/bg3dnd_class/140/done/GiantPath.png) | ![TotemWarriorPath](bg3dnd_icons/bg3dnd_class/140/done/TotemWarriorPath.png) |
