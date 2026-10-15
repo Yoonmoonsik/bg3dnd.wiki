@@ -1,4 +1,4 @@
-﻿**96 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**97 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -273,7 +273,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 4
 
-*32 spells total, 30 with a scroll*
+*33 spells total, 30 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -307,6 +307,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_Stoneskin.png) | Stoneskin | Transmutation | Druid, Sorcerer, Wizard, Ranger |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_StoneSkin.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_ConjureUs.png) | Summon Aberration | Conjuration | Warlock, Wizard | Aberrant Spirit as an intellect devourer, spectator, or mind flayer; the mind flayer's aura deals Psychic damage to adjacent enemies (Wisdom save) | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SummonAberration.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_ConjureElemental_HigherLevel.png) | Summon Elemental | Conjuration | Druid, Wizard, Ranger | Elemental Spirit of Air, Earth, Fire, or Water; the element sets its resistances and Slam damage type, and the Air spirit can fly | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SummonElemental.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_ViscousSheath.png) | Viscous Sheath | Necromancy (Sangromancy) | Sorcerer, Warlock, Wizard | Expend 7 Hit Point Dice; creatures that hit you in melee within 5 ft take Necrotic equal to the roll + modifier; Reaction: Str save or drop the weapon | ❌ |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_VitriolicSphere.png) | Vitriolic Sphere | Evocation | Sorcerer, Wizard | 20-ft Sphere; Dexterity save or 10d4 Acid now and again at the end of the next turn; half damage on success | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_VitriolicSphere.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_WallOfFire.png) | Wall of Fire | Evocation | Druid, Sorcerer, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_WallOfFire.png) |
 
