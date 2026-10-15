@@ -1,4 +1,4 @@
-﻿**95 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+﻿**96 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -273,7 +273,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 4
 
-*31 spells total, 30 with a scroll*
+*32 spells total, 30 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -286,6 +286,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_Confusion.png) | Confusion | Enchantment | Bard, Druid, Sorcerer, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Confusion.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_ConjureMinorElementals.png) | Conjure Minor Elementals | Conjuration | Druid, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ConjureMinorElemental.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_ConjureWoodlandBeings.png) | Conjure Woodland Beings | Conjuration | Druid, Ranger | Nature spirits fill a 10-ft Emanation; creatures entering or ending a turn in it make a Wisdom save or take Force damage (half on success) | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ConjureWoodlandBeings.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_DarkSacrament.png) | Dark Sacrament | Evocation (Sangromancy) | Sorcerer, Warlock | Expend 4 Hit Point Dice; melee spell attack; Necrotic equal to the roll + 4d8; a kill grants a dark blessing for 10 min; upcast: +1d8 | ❌ |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_DeathWard.png) | Death Ward | Abjuration | Cleric, Paladin |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_DeathWard.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_DimensionDoor.png) | Dimension Door | Conjuration | Bard, Sorcerer, Warlock, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_DimensionDoor.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_DominateBeast.png) | Dominate Beast | Enchantment | Druid, Sorcerer, Ranger |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_DominateBeast.png) |
