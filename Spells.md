@@ -1,6 +1,6 @@
 ﻿**English** | [한국어](Spells-ko)
 
-**97 new spells and 45 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**97 new spells and 46 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -105,7 +105,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_FindFamiliar.png) | Find Familiar | Conjuration | Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FindFamiliar.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_FogCloud.png) | Fog Cloud | Conjuration | Druid, Sorcerer, Wizard, Ranger | Radius now 20 ft (up from 15 ft), +20 ft per slot level above 1st; range now 120 ft (up from 60 ft) | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FogCloud.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_Goodberry.png) | Goodberry | Transmutation | Druid, Ranger |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Goodberry.png) |
-| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_Grease.png) | Grease | Conjuration | Wizard, Artificer |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Grease.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_Grease.png) | Grease | Conjuration | Wizard, Artificer | Now nonflammable; the Prone save also triggers when a creature ends its turn in the grease | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Grease.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_GuidingBolt.png) | Guiding Bolt | Evocation | Cleric |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_GuidingBolt.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_HailOfThorns.png) | Hail of Thorns | Conjuration | Ranger |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_HailOfThorns.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_HealingWord.png) | Healing Word | Abjuration | Bard, Cleric, Druid | Now restores 2d4 + spellcasting modifier HP (up from 1d4) | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_HealingWord.png) |
