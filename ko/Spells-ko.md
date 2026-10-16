@@ -106,7 +106,7 @@
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_FindFamiliar.png) | 소환수 찾기 | 창조술 | 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FindFamiliar.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_FogCloud.png) | 안개구름 | 창조술 | 드루이드, 소서러, 위저드, 레인저 | 반경이 6m(기존 4.5m), 1레벨 초과 슬롯 레벨마다 +6m. 사거리 36m(기존 18m) | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FogCloud.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_Goodberry.png) | 맛있는 열매 | 변환술 | 드루이드, 레인저 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Goodberry.png) |
-| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_Grease.png) | 기름칠 | 창조술 | 위저드, 아티피서 | 이제 불이 붙지 않음. 기름 안에서 턴을 마칠 때도 넘어짐 내성 굴림 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Grease.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_Grease.png) | 기름칠 | 창조술 | 위저드, 아티피서 | 이제 기름 안에서 턴을 마칠 때도 넘어짐 내성 굴림 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Grease.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_GuidingBolt.png) | 유도 화살 | 방출술 | 클레릭 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_GuidingBolt.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_HailOfThorns.png) | 가시 세례 | 창조술 | 레인저 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_HailOfThorns.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_HealingWord.png) | 치유의 단어 | 방호술 | 바드, 클레릭, 드루이드 | 이제 생명력을 2d4 + 주문 시전 보정치만큼 회복(기존 1d4) | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_HealingWord.png) |
