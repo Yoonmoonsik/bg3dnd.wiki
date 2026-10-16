@@ -120,4 +120,4 @@ Subclass choice defines the secondary identity:
 - **Path of the World Tree** — party sustain engine; Vitality of the Tree distributes Temp HP to allies each turn while Raging
 - **Path of the Zealot** — divine energy on your first hit each turn while Raging; Warrior of the Gods provides a healing pool that makes death nearly impossible while Enraged
 - **Path of Wild Magic** — a random magical effect on every Rage; Bolstering Magic hands allies buffs and spell slots, the only Barbarian that supports casters
-- **Shadow Gnawer** — mobility and darkness control; Creeping Fog teleports 30 ft as an action, Consume Darkness heals in dim light or darkness
+- **Shadow Gnawer** — attrition and mobility; Shadow Smoke gives nearby enemies Disadvantage while raging, Creeping Fog teleports 9 m as an action, Consume Darkness heals in dim light or darkness
