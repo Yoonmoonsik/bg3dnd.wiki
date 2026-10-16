@@ -2,14 +2,14 @@
 setlocal EnableDelayedExpansion
 
 rem ============================================================================
-rem  build_bonusaction_icons.bat
+rem  build_bonusAction_bg_icons.bat
 rem
 rem  Takes bonus action icon PNGs dropped in this folder and runs the whole
 rem  pipeline in one go:
 rem     1) resize into the four wiki folders
 rem          1_Tooltip_380    380x380  plain resize
 rem          2_Controller_144 144x144  plain resize
-rem          3_Atlas_64        64x64   composited over BonusAction_bg.DDS
+rem          3_Atlas_64        64x64   composited over bonusAction_bg.DDS
 rem          4_Readme_48       48x48   plain resize  (used by Spells.md)
 rem     2) convert to DDS and copy into the mod
 rem          Assets/Tooltips/Icons                 380x380
@@ -24,13 +24,13 @@ rem  Usage: drop <IconName>.png in this folder and run this file.
 rem         The file name becomes the icon name and must match the
 rem         data "Icon" value in the stats, e.g. Spell_Frostbite.png
 rem
-rem         build_bonusaction_icons.bat /audit
+rem         build_bonusAction_bg_icons.bat /audit
 rem         reports consistency between the wiki folders, the mod and the
 rem         stats without touching anything.
 rem
-rem  NOTE: this file is a copy of build_action_icons.bat and differs in one
+rem  NOTE: this file is a copy of build_spell_bg_icons.bat and differs in one
 rem        place only - the 64x64 atlas tile is composited over
-rem        BonusAction_bg.DDS instead of spell_bg.DDS. Everything else, the
+rem        bonusAction_bg.DDS instead of spell_bg.DDS. Everything else, the
 rem        wiki folders and the mod targets included, is shared, so fix both
 rem        scripts whenever the pipeline changes.
 rem
@@ -77,7 +77,7 @@ set "DIR_MID=%WIKI_ACTION%2_Controller_%MID%"
 set "DIR_ATL=%WIKI_ACTION%3_Atlas_%ATLASPX%"
 set "DIR_RDM=%WIKI_ACTION%4_Readme_%README%"
 set "DIR_DONE=%WIKI_ACTION%done"
-set "ICONBG=%WIKI_ACTION%BonusAction_bg.DDS"
+set "ICONBG=%WIKI_ACTION%bonusAction_bg.DDS"
 
 set "ASSETS_BIG=%MOD_GUI%\Assets\Tooltips\Icons"
 set "ASSETS_MID=%MOD_GUI%\Assets\ControllerUIIcons\skills_png"
@@ -154,7 +154,7 @@ if not exist "%METADATA%" (
     goto :finish
 )
 if not exist "%ICONBG%" (
-    echo [ERROR] BonusAction_bg.DDS not found: %ICONBG%
+    echo [ERROR] bonusAction_bg.DDS not found: %ICONBG%
     set "RC=1"
     goto :finish
 )
@@ -249,7 +249,7 @@ if errorlevel 1 goto :icon_failed
 magick "%SRC%" -resize %README%x%README% -background none -gravity center -extent %README%x%README% "%DIR_RDM%\%N%.png"
 if errorlevel 1 goto :icon_failed
 
-echo   [2/4] atlas tile over BonusAction_bg
+echo   [2/4] atlas tile over bonusAction_bg
 magick "%ICONBG%" -resize %ATLASPX%x%ATLASPX% "(" "%SRC%" -resize %ATLASPX%x%ATLASPX% ")" -gravity center -composite "%DIR_ATL%\%N%.png"
 if errorlevel 1 goto :icon_failed
 

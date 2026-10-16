@@ -2,7 +2,7 @@
 setlocal EnableDelayedExpansion
 
 rem ============================================================================
-rem  build_action_icons.bat
+rem  build_spell_bg_icons.bat
 rem
 rem  Takes spell / action icon PNGs dropped in this folder and runs the whole
 rem  pipeline in one go:
@@ -24,7 +24,7 @@ rem  Usage: drop <IconName>.png in this folder and run this file.
 rem         The file name becomes the icon name and must match the
 rem         data "Icon" value in the stats, e.g. Spell_Frostbite.png
 rem
-rem         build_action_icons.bat /audit
+rem         build_spell_bg_icons.bat /audit
 rem         reports consistency between the wiki folders, the mod and the
 rem         stats without touching anything.
 rem
