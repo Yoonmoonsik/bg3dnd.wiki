@@ -77,7 +77,7 @@ As a Magic action, you can give yourself a number of Temporary Hit Points equal 
 
 ## Playstyle Notes
 
-The Ranger's defining loop is **Hunter's Mark into Extra Attack**. Hunter's Mark adds 1d6 Force damage to each attack roll that hits the marked target, so every extra attack — Extra Attack from Level 5 or an off-hand attack — is another chance to land it. Favored Enemy's free casts (two to four per Long Rest) keep the mark up across several fights without spending spell slots, so the Ranger's single-target damage stays consistent.
+The Ranger's defining tool is **Hunter's Mark**. It adds 1d6 Force damage to each attack roll that hits the marked target, so every extra attack — Extra Attack from Level 5 or an off-hand attack — is another chance to land it. Favored Enemy's free casts (two to four per Long Rest) keep the mark up across several fights without spending spell slots, so the Ranger's single-target damage stays consistent.
 
 Roving at Level 6 adds 10 feet to Speed as long as you aren't wearing Heavy Armor — Rangers in Medium Armor (as recommended) get 40 ft Speed, enabling ranged kiting or melee repositioning without a dash. Combined with the half-caster spell list's access to spells like Pass Without Trace and Conjure Barrage, the Ranger has tactical options that pure martials lack.
 

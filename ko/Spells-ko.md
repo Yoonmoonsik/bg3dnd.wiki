@@ -1,4 +1,4 @@
-<!-- source: Spells 851ef785b4 -->
+<!-- source: Spells 89097f660d -->
 [English](Spells) | **한국어**
 
 모든 주문 레벨에 걸쳐 **새 주문 97종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
@@ -30,7 +30,7 @@
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Necromancy_ChillTouch.png) | 냉기 손길 | 사령술 | 소서러, 워락, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ChillTouch.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_DancingLights.png) | 춤추는 빛 | 환영술 | 바드, 소서러, 위저드, 아티피서 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_DancingLights.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_EldritchBlast.png) | 섬뜩한 파동 | 방출술 | 워락 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_EldritchBlast.png) |
-| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_FingerGuns.png) | 손가락 총 | 방출술 | 바드, 소서러, 위저드, 아티피서 | 원거리 주문 공격, 역장 피해. 명중하면 무기 숙련술 늦추기를 적용 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FingerGuns.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_FingerGuns.png) | 손가락 총 | 방출술 | 바드, 소서러, 위저드, 아티피서 | 보조 행동. 손이 총이 되어 원거리 주문 공격으로 역장 피해 2d6을 주고, 명중하면 무기 숙련술 늦추기를 적용 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FingerGuns.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_FireBolt.png) | 화염살 | 방출술 | 소서러, 위저드, 아티피서 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FireBolt.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_Friends.png) | 친구 | 환혹술 | 바드, 소서러, 워락, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Friends.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_FrightfulStart.png) | 공포의 시작 | 환영술 | 바드, 소서러, 워락, 위저드 | 지혜 내성에 실패하면 다음 자기 턴이 시작될 때까지 겁에 질림 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FrightfulStart.png) |
