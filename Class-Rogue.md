@@ -35,7 +35,7 @@ Your Subclass is chosen at **Level 3** and defines your specialty.
 | 5 | Cunning Strike, Uncanny Dodge |
 | 6 | Expertise |
 | 7 | Evasion, Reliable Talent |
-| 11 | Improved Sneak Attack |
+| 11 | Improved Cunning Strike |
 
 ### Level 1
 
@@ -45,7 +45,7 @@ You gain Expertise in two of your skill proficiencies of your choice. Sleight of
 **Sneak Attack**
 Once per turn, you can deal extra damage to one creature you hit with an attack roll if you have Advantage on the roll and the attack uses a Finesse or Ranged weapon. The extra damage doesn't require Advantage if another enemy of the target is within 5 feet of it and you don't have Disadvantage on the roll.
 
-*Sneak Attack damage scales with Rogue level: 1d6 at Lv1 → 2d6 at Lv3 → 3d6 at Lv5 → 4d6 at Lv7 → 5d6 at Lv9 → 7d6 at Lv11 (the jump from 5d6 to 7d6 includes Improved Sneak Attack's +1d6).*
+*Sneak Attack damage scales with Rogue level: 1d6 at Lv1 → 2d6 at Lv3 → 3d6 at Lv5 → 4d6 at Lv7 → 5d6 at Lv9 → 6d6 at Lv11.*
 
 **Weapon Mastery**
 Choose two weapons whose Mastery properties you can apply when you attack with them. Mastery choices are made in the level-up screen and are locked in afterwards — they can't be swapped on a Long Rest.
@@ -89,8 +89,8 @@ Whenever you make an ability check that uses a skill or tool proficiency, treat 
 
 ### Level 11
 
-**Improved Sneak Attack**
-Your Sneak Attack's damage dice increase by an additional 1d6, for a total of 7d6 at Level 11.
+**Improved Cunning Strike**
+You can use up to two Cunning Strike effects when you deal Sneak Attack damage. You gain a second set of Cunning Strike toggles (Poison, Trip, Withdraw), separate from the Level 5 set; turn on one effect in each set to apply both alongside the same Sneak Attack.
 
 ## Playstyle Notes
 

@@ -34,6 +34,8 @@ You gain the **Cunning Strike: Terrify** option. While a target is Frightened, y
 
 **Cunning Strike: Terrify** — The target must succeed on a Wisdom saving throw, or it has the Frightened condition for 1 minute. At the end of each of its turns, the Frightened target repeats the save, ending the effect on itself on a success.
 
+At Level 11, the Improved Cunning Strike set also gains Terrify.
+
 ## Playstyle Notes
 
 The Scion of the Three is the **Intelligence-based reactive striker** Rogue subclass. Bloodthirst converts your party's hits into free teleport-attacks: every time an ally (or anyone else) hits an enemy within 30 feet that is at or below half its HP, you can teleport adjacent and melee attack as a Reaction — and each use also grants a bonus Sneak Attack charge, so Bloodthirst partly refuels itself. With Intelligence modifier uses per Long Rest, a high-Intelligence Scion (20 Int = +5 = 5 uses) can chain Bloodthirst across multiple thresholds as a single enemy is whittled down, or spread uses across several enemies.
