@@ -24,7 +24,7 @@ You can magically produce sticky, silken spider webs from your hands. As a Bonus
 
 *Web Swing* — Project a line of web at a point you can see within 30 feet and pull yourself to that point without provoking Opportunity Attacks. This targets ground you could stand on, so it works as a Bonus Action reposition even when there's nothing to attack.
 
-*Web* — You cast *Web* without a spell slot as part of the same Bonus Action, targeting a point within 60 feet. Like the spell, it requires Concentration. The webs dissolve after 10 turns, and a creature caught inside must succeed on a Dexterity saving throw or become Enwebbed. The area is much smaller than the full spell's — roughly a third of its radius.
+*Web* — You cast *Web* without a spell slot as part of the same Bonus Action, targeting a point within 60 feet. Like the spell, it requires Concentration. The webs fill a 2-meter radius and dissolve after 10 turns. Each creature in the webs when you cast it must succeed on a Dexterity saving throw or be Restrained for 2 turns. At the start of each of its turns, a Restrained creature makes a Strength (Athletics) check against your spell save DC and frees itself on a success. A creature that later enters the webs or starts its turn there makes the Dexterity saving throw against your spell save DC, as with the spell.
 
 Pulling Web and Web Swing cost only the Bonus Action. Casting *Web* also spends one of 2 web charges; you regain one expended charge when you finish a Short Rest and all of them on a Long Rest.
 
