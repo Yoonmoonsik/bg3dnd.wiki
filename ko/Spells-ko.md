@@ -1,4 +1,4 @@
-<!-- source: Spells 3bc146fd4a -->
+<!-- source: Spells 512c1034d9 -->
 [English](Spells) | **한국어**
 
 모든 주문 레벨에 걸쳐 **새 주문 97종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
@@ -213,7 +213,7 @@
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_MindWhip.png) | 타샤의 정신 채찍 | 환혹술 | 소서러, 위저드 | 지능 내성, 정신 피해. 실패하면 대상은 대응을 잃고 다음 턴에 행동과 보조 행동 중 하나만 함 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_MindWhip.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_TheftOfVitae.png) | 생명력 강탈 | 변환술 (혈마법) | 드루이드, 위저드 | 9m 이내 적이 피해를 받으면 대응. 생명력 주사위 2개 소모. 그 값만큼 사령 피해를 주고 다른 굴림만큼 임시 생명력 획득 | ❌ |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_WardingBond.png) | 수호의 결속 | 방호술 | 클레릭, 팔라딘 | 아군과 연결해 피해를 나누고 저항을 줌 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_WardingBond.png) |
-| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_Web.png) | 거미줄 | 창조술 | 소서러, 위저드 | 이제 시전할 때 민첩 내성을 강요. 실패한 크리처는 거미줄에 들어갈 때만이 아니라 즉시 거미줄에 걸림 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Web.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_Web.png) | 거미줄 | 창조술 | 소서러, 위저드 | 한 턴에 처음 거미줄에 들어가거나 거미줄 안에서 턴을 시작할 때 민첩 내성을 굴림. 근력(운동) 판정으로 탈출 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Web.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_WiltingSmite.png) | 시들게 하는 강타 | 변환술 (혈마법) | 팔라딘 | 근접 무기 명중 후 보조 행동. 생명력 주사위 2개를 소모해 그 값만큼 사령 피해를 더하고 다음 자기 턴까지 사령 취약성 | ❌ |
 
 ## 3레벨
