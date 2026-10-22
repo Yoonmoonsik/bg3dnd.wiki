@@ -1,7 +1,7 @@
-<!-- source: Spells 512c1034d9 -->
+<!-- source: Spells feb6b8ad82 -->
 [English](Spells) | **한국어**
 
-모든 주문 레벨에 걸쳐 **새 주문 97종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
+모든 주문 레벨에 걸쳐 **새 주문 98종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
 
 아래 표는 레벨마다 모든 직업이 쓸 수 있는 주문을 전부 보여 줍니다. 그 주문을 준비하거나 배울 수 있는 직업, 학파, 짧은 설명(새 주문과 개정 주문만), 시전할 수 있는 두루마리가 있는지를 표시합니다. 두루마리 사용 제한은 이 페이지 끝의 [주문 두루마리 제한](#주문-두루마리-제한)을 보세요.
 
@@ -148,7 +148,7 @@
 
 ## 2레벨
 
-*총 63종, 두루마리 57종*
+*총 64종, 두루마리 58종*
 
 | 아이콘 | 주문 | 학파 | 직업 | 설명 | 두루마리 |
 |---|---|---|---|---|:---:|
@@ -215,6 +215,7 @@
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_WardingBond.png) | 수호의 결속 | 방호술 | 클레릭, 팔라딘 | 아군과 연결해 피해를 나누고 저항을 줌 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_WardingBond.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_Web.png) | 거미줄 | 창조술 | 소서러, 위저드 | 한 턴에 처음 거미줄에 들어가거나 거미줄 안에서 턴을 시작할 때 민첩 내성을 굴림. 근력(운동) 판정으로 탈출 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Web.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_WiltingSmite.png) | 시들게 하는 강타 | 변환술 (혈마법) | 팔라딘 | 근접 무기 명중 후 보조 행동. 생명력 주사위 2개를 소모해 그 값만큼 사령 피해를 더하고 다음 자기 턴까지 사령 취약성 | ❌ |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Wrack.png) | 격통 | 사령술 | 클레릭 | 집중. 건강 내성에 실패하면 이동 속도가 절반이 되고 명중 굴림에 불리 보정. 대상은 자기 턴이 끝날 때마다 내성을 반복 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Wrack.png) |
 
 ## 3레벨
 

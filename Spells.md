@@ -1,6 +1,6 @@
 ﻿**English** | [한국어](Spells-ko)
 
-**97 new spells and 46 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**98 new spells and 46 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -147,7 +147,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 2
 
-*63 spells total, 57 with a scroll*
+*64 spells total, 58 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -214,6 +214,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_WardingBond.png) | Warding Bond | Abjuration | Cleric, Paladin | Link to an ally to share damage and grant resistances | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_WardingBond.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_Web.png) | Web | Conjuration | Sorcerer, Wizard | Dexterity save when a creature first enters the webs on a turn or starts its turn there; it escapes with a Strength (Athletics) check | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Web.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_WiltingSmite.png) | Wilting Smite | Transmutation (Sangromancy) | Paladin | Bonus Action after a melee weapon hit; expend 2 Hit Point Dice for extra Necrotic equal to their roll and Necrotic Vulnerability until your next turn | ❌ |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Wrack.png) | Wrack | Necromancy | Cleric | Concentration; Constitution save or Speed halved and Disadvantage on attack rolls; target repeats the save at the end of each of its turns | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Wrack.png) |
 
 ## Level 3
 
