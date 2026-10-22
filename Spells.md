@@ -1,6 +1,6 @@
 ﻿**English** | [한국어](Spells-ko)
 
-**98 new spells and 46 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**99 new spells and 46 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -316,10 +316,11 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 5
 
-*26 spells total, 26 with a scroll*
+*27 spells total, 27 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_AlustrielsMooncloak.png) | Alustriel's Mooncloak | Abjuration | Bard, Druid, Wizard | Concentration; 20-ft Emanation; allies in it get Half Cover and Cold/Lightning/Radiant Resistance; end it to escape Frightened/Restrained or heal 4d10 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_AlustrielsMooncloak.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Awaken.png) | Awaken | Transmutation | Bard, Druid | Intelligence save; on a failed save, a creature with Intelligence 3 or lower becomes Dominated by you until you finish a Long Rest | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Awaken.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_CircleOfPower.png) | Circle of Power | Abjuration | Cleric, Wizard | Concentration; 30-ft aura; you and allies in it have Advantage on saves against spells and take half damage from them | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_CircleOfPower.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_Cloudkill.png) | Cloudkill | Conjuration | Sorcerer, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_CloudKill.png) |

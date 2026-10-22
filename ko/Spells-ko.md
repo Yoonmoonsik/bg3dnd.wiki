@@ -1,7 +1,7 @@
-<!-- source: Spells feb6b8ad82 -->
+<!-- source: Spells b3ec77d5da -->
 [English](Spells) | **한국어**
 
-모든 주문 레벨에 걸쳐 **새 주문 98종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
+모든 주문 레벨에 걸쳐 **새 주문 99종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
 
 아래 표는 레벨마다 모든 직업이 쓸 수 있는 주문을 전부 보여 줍니다. 그 주문을 준비하거나 배울 수 있는 직업, 학파, 짧은 설명(새 주문과 개정 주문만), 시전할 수 있는 두루마리가 있는지를 표시합니다. 두루마리 사용 제한은 이 페이지 끝의 [주문 두루마리 제한](#주문-두루마리-제한)을 보세요.
 
@@ -317,10 +317,11 @@
 
 ## 5레벨
 
-*총 26종, 두루마리 26종*
+*총 27종, 두루마리 27종*
 
 | 아이콘 | 주문 | 학파 | 직업 | 설명 | 두루마리 |
 |---|---|---|---|---|:---:|
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_AlustrielsMooncloak.png) | 알루스트리엘의 달빛 망토 | 방호술 | 바드, 드루이드, 위저드 | 집중. 6m 방사. 자신과 범위 안 아군은 절반 엄폐, 냉기·번개·광휘 피해에 저항. 주문을 끝내 겁에 질림·구속에서 벗어나거나 4d10 회복 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_AlustrielsMooncloak.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Awaken.png) | 각성 | 변환술 | 바드, 드루이드 | 지능 내성. 실패하면 지능 3 이하 크리처는 자신이 긴 휴식을 마칠 때까지 지배됨 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Awaken.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_CircleOfPower.png) | 권능의 원 | 방호술 | 클레릭, 위저드 | 집중. 9m 오라. 자신과 오라 안 아군은 주문에 대한 내성 굴림에 유리 보정, 주문 피해 절반 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_CircleOfPower.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_Cloudkill.png) | 죽음 구름 | 창조술 | 소서러, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_CloudKill.png) |
