@@ -1,0 +1,24 @@
+**English** | [한국어](Items-ko)
+
+This page lists the equipment this mod adds to the game: 3 new weapon types and 6 unique magic weapons.
+
+## Weapons
+
+| WEAPON | TYPE | WHERE TO FIND |
+| :--- | :--- | :--- |
+| **Musket** | Martial Ranged Weapon | Ranged weapon traders and random weapon loot |
+| **Pistol** | Martial Ranged Weapon | Ranged weapon traders and random weapon loot |
+| **Whip** | Martial Melee Weapon | Melee weapon traders and random weapon loot |
+
+Each weapon also comes in **+1** and **+2** versions. The +1 versions appear in magic weapon traders' stock from level 3, and the +2 versions from level 6.
+
+## Unique Magic Weapons
+
+| WEAPON | TYPE | WHERE TO FIND |
+| :--- | :--- | :--- |
+| **Holy Avenger** | Longsword | Rosymorn Monastery, beside the Lathander prayer spot |
+| **Lucent Destroyer** | Musket | Crèche Y'llek, in the Blue Jay's Find buried chest |
+| **Moon Sickle** | Sickle | Emerald Grove, beside the sacred pool where the druids hold their ritual |
+| **Thunderbuss** | Pistol | Underdark - Ancient Forge, buried chest near the Animated Armour |
+| **True Name** | Longsword | Shadow-Cursed Lands, equipped by He Who Was (Servant of the Raven) |
+| **Voltedge** | Shortsword | Underdark, equipped by the Animated Armour in the Arcane Tower |

@@ -6,6 +6,7 @@
 - [Backgrounds](Backgrounds)
 - [Feats](Feats)
 - [Fighting Styles](Fighting-Styles)
+- [Items](Items)
 - [Races](Races)
 - [Rules](Rules)
 - [Spells](Spells)
