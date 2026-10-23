@@ -1,6 +1,6 @@
 ﻿**English** | [한국어](Spells-ko)
 
-**100 new spells and 46 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**101 new spells and 46 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -147,7 +147,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 2
 
-*64 spells total, 58 with a scroll*
+*65 spells total, 59 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -176,6 +176,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_EnhanceAbility.png) | Enhance Ability | Transmutation | Bard, Cleric, Druid, Sorcerer, Wizard, Ranger, Artificer |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_EnhanceAbility.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_EnlargeReduce.png) | Enlarge Reduce | Transmutation | Bard, Druid, Sorcerer, Wizard, Artificer |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Enlarge.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_Enthrall.png) | Enthrall | Enchantment | Bard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Enthrall.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_FiendFlesh.png) | Fiend Flesh | Transmutation | Bard, Cleric, Sorcerer, Warlock, Wizard | Concentration; touch a willing creature; Resistance to Cold, Fire, and Lightning damage and Immunity to Poison damage | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FiendFlesh.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_FindSteed.png) | Find Steed | Conjuration | Paladin | Summons a mount that can Dash, Disengage, Dodge, or Attack each turn; at 4+ damage, the rider makes a DC 8 Dexterity save or falls Prone | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FindSteed.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_FireRune.png) | Fire Rune | Evocation | Wizard | Bonus Action; rune a weapon for +1d8 Fire damage; expend the rune on a hit for another 2d6 Fire damage | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FireRune.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_FlameBlade.png) | Flame Blade | Evocation | Druid, Sorcerer |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FlameBlade.png) |

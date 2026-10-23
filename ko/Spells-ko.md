@@ -1,7 +1,7 @@
-<!-- source: Spells 77ce8f4ae1 -->
+<!-- source: Spells 7e27f9ee9e -->
 [English](Spells) | **한국어**
 
-모든 주문 레벨에 걸쳐 **새 주문 100종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
+모든 주문 레벨에 걸쳐 **새 주문 101종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
 
 아래 표는 레벨마다 모든 직업이 쓸 수 있는 주문을 전부 보여 줍니다. 그 주문을 준비하거나 배울 수 있는 직업, 학파, 짧은 설명(새 주문과 개정 주문만), 시전할 수 있는 두루마리가 있는지를 표시합니다. 두루마리 사용 제한은 이 페이지 끝의 [주문 두루마리 제한](#주문-두루마리-제한)을 보세요.
 
@@ -148,7 +148,7 @@
 
 ## 2레벨
 
-*총 64종, 두루마리 58종*
+*총 65종, 두루마리 59종*
 
 | 아이콘 | 주문 | 학파 | 직업 | 설명 | 두루마리 |
 |---|---|---|---|---|:---:|
@@ -177,6 +177,7 @@
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_EnhanceAbility.png) | 능력 강화 | 변환술 | 바드, 클레릭, 드루이드, 소서러, 위저드, 레인저, 아티피서 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_EnhanceAbility.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_EnlargeReduce.png) | 확대/축소 | 변환술 | 바드, 드루이드, 소서러, 위저드, 아티피서 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Enlarge.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_Enthrall.png) | 미혹 | 환혹술 | 바드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Enthrall.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_FiendFlesh.png) | 마족의 살점 | 변환술 | 바드, 클레릭, 소서러, 워락, 위저드 | 집중. 동의한 크리처를 만져 냉기·화염·번개 피해에 저항, 독 피해에 면역 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FiendFlesh.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_FindSteed.png) | 탈것 소환 | 창조술 | 팔라딘 | 매 턴 달리기·철수·회피·공격을 할 수 있는 탈것을 소환. 피해를 4 이상 받으면 탑승자는 난이도 8 민첩 내성에 실패할 경우 넘어짐 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FindSteed.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_FireRune.png) | 불의 룬 | 방출술 | 위저드 | 보조 행동. 무기에 룬을 새겨 화염 피해 +1d8. 명중 시 룬을 소모해 화염 피해 2d6 추가 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FireRune.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_FlameBlade.png) | 화염검 | 방출술 | 드루이드, 소서러 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FlameBlade.png) |
