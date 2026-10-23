@@ -1,6 +1,6 @@
 ﻿**English** | [한국어](Spells-ko)
 
-**101 new spells and 46 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**102 new spells and 46 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -352,7 +352,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 6
 
-*19 spells total, 19 with a scroll*
+*20 spells total, 20 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -370,6 +370,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_Heal.png) | Heal | Evocation | Cleric, Druid |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Heal.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_HeroesFeast.png) | Heroes Feast | Conjuration | Bard, Cleric, Druid |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_HeroesFeast.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_OttosIrresistibleDance.png) | Irresistible Dance | Enchantment | Bard, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_IrresistibleDance.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_MentalPrison.png) | Mental Prison | Illusion | Sorcerer, Warlock, Wizard | Concentration; 5d10 Psychic (Int save); on a failure Confused and Restrained; using an action or bonus action deals 10d10 Psychic and ends it | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_MentalPrison.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_PlanarAlly.png) | Planar Ally | Conjuration | Cleric | Now Concentration; summon a Cambion, Deva, or Djinni to fight alongside you | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_PlanarAlly.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_Sunbeam.png) | Sunbeam | Evocation | Cleric, Druid, Sorcerer, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Sunbeam.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_WallOfIce.png) | Wall of Ice | Evocation | Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_WallOfIce.png) |

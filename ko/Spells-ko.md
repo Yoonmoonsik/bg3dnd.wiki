@@ -1,7 +1,7 @@
-<!-- source: Spells 7e27f9ee9e -->
+<!-- source: Spells f69d2271e5 -->
 [English](Spells) | **한국어**
 
-모든 주문 레벨에 걸쳐 **새 주문 101종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
+모든 주문 레벨에 걸쳐 **새 주문 102종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
 
 아래 표는 레벨마다 모든 직업이 쓸 수 있는 주문을 전부 보여 줍니다. 그 주문을 준비하거나 배울 수 있는 직업, 학파, 짧은 설명(새 주문과 개정 주문만), 시전할 수 있는 두루마리가 있는지를 표시합니다. 두루마리 사용 제한은 이 페이지 끝의 [주문 두루마리 제한](#주문-두루마리-제한)을 보세요.
 
@@ -353,7 +353,7 @@
 
 ## 6레벨
 
-*총 19종, 두루마리 19종*
+*총 20종, 두루마리 20종*
 
 | 아이콘 | 주문 | 학파 | 직업 | 설명 | 두루마리 |
 |---|---|---|---|---|:---:|
@@ -371,6 +371,7 @@
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_Heal.png) | 치유 | 방출술 | 클레릭, 드루이드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Heal.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_HeroesFeast.png) | 영웅의 연회 | 창조술 | 바드, 클레릭, 드루이드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_HeroesFeast.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_OttosIrresistibleDance.png) | 오토의 참을 수 없는 춤 | 환혹술 | 바드, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_IrresistibleDance.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_MentalPrison.png) | 정신 감옥 | 환영술 | 소서러, 워락, 위저드 | 집중. 정신 피해 5d10(지능 내성). 실패하면 혼란·구속 상태가 되며, 행동이나 보조 행동을 쓰면 정신 피해 10d10을 받고 끝남 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_MentalPrison.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_PlanarAlly.png) | 이차원인 아군 | 창조술 | 클레릭 | 이제 집중 주문. 캠비온, 데바, 지니 중 하나를 소환해 함께 싸움 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_PlanarAlly.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_Sunbeam.png) | 햇살 | 방출술 | 클레릭, 드루이드, 소서러, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Sunbeam.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_WallOfIce.png) | 얼음의 벽 | 방출술 | 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_WallOfIce.png) |
