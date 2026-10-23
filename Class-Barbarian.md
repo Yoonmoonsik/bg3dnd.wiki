@@ -69,7 +69,7 @@ Choose two weapons whose Mastery properties you can apply when you attack with t
 You have Advantage on Dexterity saving throws, unless you are Blinded or Knocked Out.
 
 **Reckless Attack**
-You gain Reckless Attack, a melee, unarmed, or thrown attack that makes you reckless until the start of your next turn: you have Advantage on melee, unarmed, and thrown attack rolls, but attack rolls against you have Advantage. When you make a melee or unarmed attack roll without Advantage, you can also go reckless at that moment to gain Advantage on the roll.
+When you make a melee weapon attack, an Unarmed Strike, or a thrown attack, a reaction prompt lets you go reckless. With the Fierce Shot feat, the prompt also appears on ranged weapon attacks. The attack that triggers it gains Advantage. Until the start of your next turn, you have Advantage on melee, unarmed, and thrown attack rolls (and ranged weapon attack rolls with Fierce Shot), but attack rolls against you have Advantage.
 
 ### Level 3
 
@@ -100,7 +100,7 @@ When you enter your Rage, you gain 4.5 m of extra movement that turn.
 ### Level 9
 
 **Brutal Strike**
-If you use Reckless Attack, the target takes an extra 1d10 damage of the same type dealt by the weapon or Unarmed Strike, and you can cause one Brutal Strike effect of your choice.
+Choose Forceful Blow or Hamstring Blow with a toggle. While one is on, the attack that triggers Reckless Attack forgoes its Advantage, unless that attack has Disadvantage. If that attack hits with Strength, the target takes an extra 1d10 damage of the same type dealt by the weapon or Unarmed Strike, and the chosen effect applies. If it misses, Brutal Strike does nothing that turn. With both toggles off, Reckless Attack grants Advantage as usual and Brutal Strike does not apply.
 
 - **Forceful Blow.** The target is pushed 15 feet straight away from you. You can then move up to half your Speed straight toward the target without provoking Opportunity Attacks.
 - **Hamstring Blow.** The target's Speed is reduced by 15 feet until the start of your next turn. A target can be affected by only one Hamstring Blow at a time — the most recent one.
