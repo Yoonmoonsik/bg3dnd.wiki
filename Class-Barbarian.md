@@ -102,7 +102,7 @@ When you enter your Rage, you gain 4.5 m of extra movement that turn.
 **Brutal Strike**
 Choose Forceful Blow or Hamstring Blow with a toggle. While one is on, the attack that triggers Reckless Attack forgoes its Advantage, unless that attack has Disadvantage. If that attack hits with Strength, the target takes an extra 1d10 damage of the same type dealt by the weapon or Unarmed Strike, and the chosen effect applies. If it misses, Brutal Strike does nothing that turn. With both toggles off, Reckless Attack grants Advantage as usual and Brutal Strike does not apply.
 
-- **Forceful Blow.** The target is pushed 15 feet straight away from you. You can then move up to half your Speed straight toward the target without provoking Opportunity Attacks.
+- **Forceful Blow.** The target is pushed 15 feet straight away from you. You can then use Forceful Blow: Follow Through this turn to move straight toward that target. It costs no action or movement and doesn't provoke Opportunity Attacks.
 - **Hamstring Blow.** The target's Speed is reduced by 15 feet until the start of your next turn. A target can be affected by only one Hamstring Blow at a time — the most recent one.
 
 ### Level 11
