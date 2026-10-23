@@ -1,13 +1,15 @@
-<!-- source: Class-Barbarian 8ceeb3b525 -->
+<!-- source: Class-Barbarian 258dd0af37 -->
 [English](Class-Barbarian) | **한국어**
 
 ## 하위 직업
 
-| ![BerserkerPath](bg3dnd_icons/bg3dnd_class/140/done/BerserkerPath.png) | ![Fractured](bg3dnd_icons/bg3dnd_class/140/done/Fractured.png) | ![GiantPath](bg3dnd_icons/bg3dnd_class/140/done/GiantPath.png) | ![TotemWarriorPath](bg3dnd_icons/bg3dnd_class/140/done/TotemWarriorPath.png) |
+| ![BerserkerPath](bg3dnd_icons/bg3dnd_class/140/done/BerserkerPath.png) | ![Fractured](bg3dnd_icons/bg3dnd_class/140/done/Fractured.png) | ![GiantPath](bg3dnd_icons/bg3dnd_class/140/done/GiantPath.png) | ![MuscleWizard](bg3dnd_icons/bg3dnd_class/140/done/MuscleWizard.png) |
 |:---:|:---:|:---:|:---:|
-| [광전사의 길](Subclass-Barbarian-Path-of-the-Berserker-ko) | [균열자의 길](Subclass-Barbarian-Path-of-the-Fractured-ko) | [거인의 길](Subclass-Barbarian-Path-of-the-Giant-ko) | [야생 심장의 길](Subclass-Barbarian-Path-of-the-Wild-Heart-ko) |
-| ![WorldTreePath](bg3dnd_icons/bg3dnd_class/140/done/WorldTreePath.png) | ![ZealotPath](bg3dnd_icons/bg3dnd_class/140/done/ZealotPath.png) | ![WildMagicPath](bg3dnd_icons/bg3dnd_class/140/done/WildMagicPath.png) | ![ShadowGnawer](bg3dnd_icons/bg3dnd_class/140/done/ShadowGnawer.png) |
-| [세계수의 길](Subclass-Barbarian-Path-of-the-World-Tree-ko) | [광신자의 길](Subclass-Barbarian-Path-of-the-Zealot-ko) | [야생 마법의 길](Subclass-Barbarian-Path-of-Wild-Magic-ko) | [그림자 포식귀](Subclass-Barbarian-Shadow-Gnawer-ko) |
+| [광전사의 길](Subclass-Barbarian-Path-of-the-Berserker-ko) | [균열자의 길](Subclass-Barbarian-Path-of-the-Fractured-ko) | [거인의 길](Subclass-Barbarian-Path-of-the-Giant-ko) | [근육 마법사의 길](Subclass-Barbarian-Path-of-the-Muscle-Wizard-ko) |
+| ![TotemWarriorPath](bg3dnd_icons/bg3dnd_class/140/done/TotemWarriorPath.png) | ![WorldTreePath](bg3dnd_icons/bg3dnd_class/140/done/WorldTreePath.png) | ![ZealotPath](bg3dnd_icons/bg3dnd_class/140/done/ZealotPath.png) | ![WildMagicPath](bg3dnd_icons/bg3dnd_class/140/done/WildMagicPath.png) |
+| [야생 심장의 길](Subclass-Barbarian-Path-of-the-Wild-Heart-ko) | [세계수의 길](Subclass-Barbarian-Path-of-the-World-Tree-ko) | [광신자의 길](Subclass-Barbarian-Path-of-the-Zealot-ko) | [야생 마법의 길](Subclass-Barbarian-Path-of-Wild-Magic-ko) |
+| ![ShadowGnawer](bg3dnd_icons/bg3dnd_class/140/done/ShadowGnawer.png) |  |  |  |
+| [그림자 포식귀](Subclass-Barbarian-Shadow-Gnawer-ko) |  |  |  |
 
 하위 직업은 **3레벨**에 고르며, 격노가 어디에서 힘을 끌어오는지 정합니다.
 
@@ -117,6 +119,7 @@
 - **광전사의 길** — 피해 증폭. 보복이 받은 공격을 무료 대응 공격으로 바꿔 탱커 위치를 보상합니다
 - **균열자의 길** — 두 상태를 오가는 맨손 공격 전문가. 격노 중에는 맨손 공격 피해·간격·치명타 범위가 강해지고, 격노가 아닐 때는 기술과 보조 행동 활용이 좋아집니다
 - **거인의 길** — 격노하면 몸이 커지고 투척 무기가 실전 피해 수단이 됩니다. 원소 식칼이 손에 든 무기에 원소 피해를 더합니다
+- **근육 마법사의 길** — 무기 명중에 밀치기·허점 공격 봉쇄·역장 추가 피해 “소마법”이 실립니다. 격노 중에는 “주문”과 주문 내성 굴림 유리 보정이 열립니다
 - **야생 심장의 길** — 동물 격노 5종을 하나씩 고르고, 영구적인 형상과 야생 이동 능력을 더합니다
 - **세계수의 길** — 파티 유지력 엔진. 나무의 활력이 격노 중 매 턴 아군에게 임시 생명력을 나눠 줍니다
 - **광신자의 길** — 격노 중 매 턴 첫 명중에 신성한 힘을 더합니다. 신들의 전사의 치유 주사위 덕분에 격노 중에는 거의 죽지 않습니다

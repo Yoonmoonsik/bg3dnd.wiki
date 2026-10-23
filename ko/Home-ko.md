@@ -1,4 +1,4 @@
-<!-- source: Home c65481f59d -->
+<!-- source: Home 7e8ef53a73 -->
 [English](Home) | **한국어**
 
 발더스 게이트 3는 2014년 D&D 5판 규칙을 따릅니다. 이 모드는 게임을 **플레이어 핸드북(5.5 룰)** 으로 끌어올리고, 재너사의 안내서, 타샤의 가마솥, 포가튼 렐름 보충 자료, 반지의 제왕 롤플레잉 등 출간된 자료를 더해 직업, 재주, 주문, 종족, 규칙을 개편합니다.
@@ -10,7 +10,7 @@
 | 항목 | 설명 |
 | :--- | :--- |
 | [배경](Backgrounds-ko) | 배경 41종, 배경마다 고유한 출신 재주 부여 |
-| 직업 | 개편·확장된 직업 16종, 하위 직업 124종 |
+| 직업 | 개편·확장된 직업 16종, 하위 직업 125종 |
 | [재주](Feats-ko) | 모든 플레이 스타일을 아우르는 재주 90종 이상 |
 | [전투 방식](Fighting-Styles-ko) | 전투 입문자 재주나 직업 기능으로 고르는 전투 방식 12종 |
 | [아이템](Items-ko) | 새 무기 종류 3종과 고유 마법 무기 6종 |
@@ -24,7 +24,7 @@
 | 직업 | 하위 직업 |
 | :--- | :--- |
 | **[아티피서](Class-Artificer-ko)** | [연금장인](Subclass-Artificer-Alchemist-ko), [갑옷장인](Subclass-Artificer-Armorer-ko), [포술장인](Subclass-Artificer-Artillerist-ko), [전투장인](Subclass-Artificer-Battle-Smith-ko) |
-| **[바바리안](Class-Barbarian-ko)** | [광전사의 길](Subclass-Barbarian-Path-of-the-Berserker-ko), [균열자의 길](Subclass-Barbarian-Path-of-the-Fractured-ko), [거인의 길](Subclass-Barbarian-Path-of-the-Giant-ko), [야생 심장의 길](Subclass-Barbarian-Path-of-the-Wild-Heart-ko), [세계수의 길](Subclass-Barbarian-Path-of-the-World-Tree-ko), [광신자의 길](Subclass-Barbarian-Path-of-the-Zealot-ko), [야생 마법의 길](Subclass-Barbarian-Path-of-Wild-Magic-ko), [그림자 포식귀](Subclass-Barbarian-Shadow-Gnawer-ko) |
+| **[바바리안](Class-Barbarian-ko)** | [광전사의 길](Subclass-Barbarian-Path-of-the-Berserker-ko), [균열자의 길](Subclass-Barbarian-Path-of-the-Fractured-ko), [거인의 길](Subclass-Barbarian-Path-of-the-Giant-ko), [근육 마법사의 길](Subclass-Barbarian-Path-of-the-Muscle-Wizard-ko), [야생 심장의 길](Subclass-Barbarian-Path-of-the-Wild-Heart-ko), [세계수의 길](Subclass-Barbarian-Path-of-the-World-Tree-ko), [광신자의 길](Subclass-Barbarian-Path-of-the-Zealot-ko), [야생 마법의 길](Subclass-Barbarian-Path-of-Wild-Magic-ko), [그림자 포식귀](Subclass-Barbarian-Shadow-Gnawer-ko) |
 | **[바드](Class-Bard-ko)** | [안무의 대학](Subclass-Bard-College-of-Choreography-ko), [춤의 대학](Subclass-Bard-College-of-Dance-ko), [요술학파](Subclass-Bard-College-of-Glamour-ko), [전승학파](Subclass-Bard-College-of-Lore-ko), [달의 대학](Subclass-Bard-College-of-Moon-ko), [영혼의 대학](Subclass-Bard-College-of-Spirits-ko), [검술학파](Subclass-Bard-College-of-Swords-ko), [용맹학파](Subclass-Bard-College-of-Valor-ko) |
 | **[클레릭](Class-Cleric-ko)** | [종말 권역](Subclass-Cleric-Apocalypse-Domain-ko), [영계 권역](Subclass-Cleric-Astral-Domain-ko), [죽음 권역](Subclass-Cleric-Death-Domain-ko), [드래곤 권역](Subclass-Cleric-Dragon-Domain-ko), [용광로 권역](Subclass-Cleric-Forge-Domain-ko), [무덤 권역](Subclass-Cleric-Grave-Domain-ko), [지식 권역](Subclass-Cleric-Knowledge-Domain-ko), [생명 권역](Subclass-Cleric-Life-Domain-ko), [빛 권역](Subclass-Cleric-Light-Domain-ko), [정신 권역](Subclass-Cleric-Mind-Domain-ko), [자연 권역](Subclass-Cleric-Nature-Domain-ko), [그림자 권역](Subclass-Cleric-Shadow-Domain-ko), [폭풍 권역](Subclass-Cleric-Tempest-Domain-ko), [기만 권역](Subclass-Cleric-Trickery-Domain-ko), [황혼 권역](Subclass-Cleric-Twilight-Domain-ko), [전쟁 권역](Subclass-Cleric-War-Domain-ko) |
 | **[드루이드](Class-Druid-ko)** | [용의 회합](Subclass-Druid-Circle-of-Dragons-ko), [꿈의 회합](Subclass-Druid-Circle-of-Dreams-ko), [땅의 회합](Subclass-Druid-Circle-of-the-Land-ko), [달의 회합](Subclass-Druid-Circle-of-the-Moon-ko), [바다의 회합](Subclass-Druid-Circle-of-the-Sea-ko), [포자의 회합](Subclass-Druid-Circle-of-the-Spores-ko), [별의 회합](Subclass-Druid-Circle-of-the-Stars-ko), [불굴의 회합](Subclass-Druid-Circle-of-the-Unbroken-ko) |

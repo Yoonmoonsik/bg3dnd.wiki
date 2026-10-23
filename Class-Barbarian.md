@@ -2,11 +2,13 @@
 
 ## Subclasses
 
-| ![BerserkerPath](bg3dnd_icons/bg3dnd_class/140/done/BerserkerPath.png) | ![Fractured](bg3dnd_icons/bg3dnd_class/140/done/Fractured.png) | ![GiantPath](bg3dnd_icons/bg3dnd_class/140/done/GiantPath.png) | ![TotemWarriorPath](bg3dnd_icons/bg3dnd_class/140/done/TotemWarriorPath.png) |
+| ![BerserkerPath](bg3dnd_icons/bg3dnd_class/140/done/BerserkerPath.png) | ![Fractured](bg3dnd_icons/bg3dnd_class/140/done/Fractured.png) | ![GiantPath](bg3dnd_icons/bg3dnd_class/140/done/GiantPath.png) | ![MuscleWizard](bg3dnd_icons/bg3dnd_class/140/done/MuscleWizard.png) |
 |:---:|:---:|:---:|:---:|
-| [Path of the Berserker](Subclass-Barbarian-Path-of-the-Berserker) | [Path of the Fractured](Subclass-Barbarian-Path-of-the-Fractured) | [Path of the Giant](Subclass-Barbarian-Path-of-the-Giant) | [Path of the Wild Heart](Subclass-Barbarian-Path-of-the-Wild-Heart) |
-| ![WorldTreePath](bg3dnd_icons/bg3dnd_class/140/done/WorldTreePath.png) | ![ZealotPath](bg3dnd_icons/bg3dnd_class/140/done/ZealotPath.png) | ![WildMagicPath](bg3dnd_icons/bg3dnd_class/140/done/WildMagicPath.png) | ![ShadowGnawer](bg3dnd_icons/bg3dnd_class/140/done/ShadowGnawer.png) |
-| [Path of the World Tree](Subclass-Barbarian-Path-of-the-World-Tree) | [Path of the Zealot](Subclass-Barbarian-Path-of-the-Zealot) | [Path of Wild Magic](Subclass-Barbarian-Path-of-Wild-Magic) | [Shadow Gnawer](Subclass-Barbarian-Shadow-Gnawer) |
+| [Path of the Berserker](Subclass-Barbarian-Path-of-the-Berserker) | [Path of the Fractured](Subclass-Barbarian-Path-of-the-Fractured) | [Path of the Giant](Subclass-Barbarian-Path-of-the-Giant) | [Path of the Muscle Wizard](Subclass-Barbarian-Path-of-the-Muscle-Wizard) |
+| ![TotemWarriorPath](bg3dnd_icons/bg3dnd_class/140/done/TotemWarriorPath.png) | ![WorldTreePath](bg3dnd_icons/bg3dnd_class/140/done/WorldTreePath.png) | ![ZealotPath](bg3dnd_icons/bg3dnd_class/140/done/ZealotPath.png) | ![WildMagicPath](bg3dnd_icons/bg3dnd_class/140/done/WildMagicPath.png) |
+| [Path of the Wild Heart](Subclass-Barbarian-Path-of-the-Wild-Heart) | [Path of the World Tree](Subclass-Barbarian-Path-of-the-World-Tree) | [Path of the Zealot](Subclass-Barbarian-Path-of-the-Zealot) | [Path of Wild Magic](Subclass-Barbarian-Path-of-Wild-Magic) |
+| ![ShadowGnawer](bg3dnd_icons/bg3dnd_class/140/done/ShadowGnawer.png) |  |  |  |
+| [Shadow Gnawer](Subclass-Barbarian-Shadow-Gnawer) |  |  |  |
 
 Your Subclass is chosen at **Level 3** and defines what your Rage draws from.
 
@@ -116,6 +118,7 @@ Subclass choice defines the secondary identity:
 - **Path of the Berserker** — damage amplification; Retaliation turns incoming hits into free Reaction attacks, rewarding a tank positioning
 - **Path of the Fractured** — dual-state Unarmed Strike specialist; strong Unarmed Strike damage, reach, and crit range while Raging, skill and Bonus Action utility while not
 - **Path of the Giant** — Rage enlarges you and makes thrown weapons a real damage option; Elemental Cleaver adds elemental damage to the weapon you wield
+- **Path of the Muscle Wizard** — weapon hits carry “Cantrips” that push, block Opportunity Attacks, or add Force damage; Rage unlocks “Spells” and Advantage on saves against spells
 - **Path of the Wild Heart** — five animal Rages picked one at a time, with permanent Aspects and wilderness movement on top
 - **Path of the World Tree** — party sustain engine; Vitality of the Tree distributes Temp HP to allies each turn while Raging
 - **Path of the Zealot** — divine energy on your first hit each turn while Raging; Warrior of the Gods provides a healing pool that makes death nearly impossible while Enraged
