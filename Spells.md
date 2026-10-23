@@ -1,6 +1,6 @@
 ﻿**English** | [한국어](Spells-ko)
 
-**99 new spells and 46 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**100 new spells and 46 revised spells** have been added across all spell levels, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -276,7 +276,7 @@ Each table below lists every spell available at that level across all classes, i
 
 ## Level 4
 
-*33 spells total, 30 with a scroll*
+*34 spells total, 31 with a scroll*
 
 | Icon | Spell | School | Classes | Description | Scroll |
 |---|---|---|---|---|:---:|
@@ -305,6 +305,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Illusion_PhantasmalKiller.png) | Phantasmal Killer | Illusion | Bard, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_PhantasmalKiller.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_Polymorph.png) | Polymorph | Transmutation | Bard, Druid, Sorcerer, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Polymorph.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_OtilukesResilientSphere.png) | Resilient Sphere | Abjuration | Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ResilientSphere.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_ShadowOfMoil.png) | Shadow of Moil | Necromancy | Warlock | Concentration; you are Heavily Obscured and darken the light within 10 ft; Radiant Resistance; creatures within 10 ft that hit you take 2d8 Necrotic | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ShadowOfMoil.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_SpellfireStorm.png) | Spellfire Storm | Evocation | Sorcerer, Wizard | 20-ft radius; Constitution save or 4d10 Radiant (half on success); casting a spell inside requires a Constitution save or the spell is wasted | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SpellfireStorm.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_StaggeringSmite.png) | Staggering Smite | Evocation | Paladin |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_StaggeringSmite.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_Stoneskin.png) | Stoneskin | Transmutation | Druid, Sorcerer, Wizard, Ranger |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_StoneSkin.png) |

@@ -1,7 +1,7 @@
-<!-- source: Spells b3ec77d5da -->
+<!-- source: Spells 77ce8f4ae1 -->
 [English](Spells) | **한국어**
 
-모든 주문 레벨에 걸쳐 **새 주문 99종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
+모든 주문 레벨에 걸쳐 **새 주문 100종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
 
 아래 표는 레벨마다 모든 직업이 쓸 수 있는 주문을 전부 보여 줍니다. 그 주문을 준비하거나 배울 수 있는 직업, 학파, 짧은 설명(새 주문과 개정 주문만), 시전할 수 있는 두루마리가 있는지를 표시합니다. 두루마리 사용 제한은 이 페이지 끝의 [주문 두루마리 제한](#주문-두루마리-제한)을 보세요.
 
@@ -277,7 +277,7 @@
 
 ## 4레벨
 
-*총 33종, 두루마리 30종*
+*총 34종, 두루마리 31종*
 
 | 아이콘 | 주문 | 학파 | 직업 | 설명 | 두루마리 |
 |---|---|---|---|---|:---:|
@@ -306,6 +306,7 @@
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Illusion_PhantasmalKiller.png) | 환영 살해자 | 환영술 | 바드, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_PhantasmalKiller.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Transmutation_Polymorph.png) | 변신 | 변환술 | 바드, 드루이드, 소서러, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Polymorph.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_OtilukesResilientSphere.png) | 오틸루크의 탄성 구체 | 방호술 | 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ResilientSphere.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_ShadowOfMoil.png) | 모일의 그림자 | 사령술 | 워락 | 집중. 심하게 가려지고 3m 이내의 빛이 어두워짐. 광휘 피해 저항. 3m 이내에서 자신을 적중한 크리처는 사령 2d8 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ShadowOfMoil.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_SpellfireStorm.png) | 주문화염 폭풍 | 방출술 | 소서러, 위저드 | 반경 6m. 건강 내성에 실패하면 광휘 4d10(성공 시 절반). 안에서 주문을 시전하려면 건강 내성에 성공해야 하며 실패하면 주문이 낭비됨 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SpellfireStorm.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_StaggeringSmite.png) | 충격의 강타 | 방출술 | 팔라딘 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_StaggeringSmite.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_Stoneskin.png) | 바위 피부 | 변환술 | 드루이드, 소서러, 위저드, 레인저 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_StoneSkin.png) |
