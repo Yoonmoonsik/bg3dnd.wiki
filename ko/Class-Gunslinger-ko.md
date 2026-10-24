@@ -1,4 +1,4 @@
-<!-- source: Class-Gunslinger 05cdf6474a -->
+<!-- source: Class-Gunslinger 0add12bceb -->
 [English](Class-Gunslinger) | **한국어**
 
 ![Gunslinger](bg3dnd_icons/bg3dnd_class/300/done/Gunslinger.png)
@@ -19,7 +19,7 @@
 | **생명력 주사위** | ![D8](bg3dnd_icons/bg3dnd_action/4_Readme_48/HitPointDice08.png) 건슬링어 레벨당 D8 |
 | **내성 굴림 숙련** | 민첩, 매력 |
 | **기술 숙련** | *2개 선택:* 곡예, 동물 조련, 운동, 기만, 통찰, 협박, 포착, 설득, 손재주, 은신 |
-| **무기 숙련** | 일반 무기, 장궁, 손 쇠뇌, 중쇠뇌(피스톨과 머스킷은 손 쇠뇌와 중쇠뇌 숙련을 씀) |
+| **무기 숙련** | 일반 무기, 장궁, 손 쇠뇌, 중쇠뇌(피스톨은 손 쇠뇌 숙련, 머스킷과 블런더버스는 중쇠뇌 숙련을 씀) |
 | **갑옷 훈련** | 경갑 |
 
 ## 직업 특성

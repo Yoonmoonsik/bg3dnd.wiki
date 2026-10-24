@@ -1,14 +1,15 @@
 **English** | [한국어](Items-ko)
 
-This page lists the equipment this mod adds to the game: 3 new weapon types and 6 unique magic weapons.
+This page lists the equipment this mod adds to the game: 4 new weapon types and 6 unique magic weapons.
 
 ## Weapons
 
-| WEAPON | TYPE | WHERE TO FIND |
-| :--- | :--- | :--- |
-| **Musket** | Martial Ranged Weapon | Ranged weapon traders and random weapon loot |
-| **Pistol** | Martial Ranged Weapon | Ranged weapon traders and random weapon loot |
-| **Whip** | Martial Melee Weapon | Melee weapon traders and random weapon loot |
+| WEAPON | TYPE | MASTERY PROPERTY | WHERE TO FIND |
+| :--- | :--- | :--- | :--- |
+| **Blunderbuss** | Martial Ranged Weapon | Push | Ranged weapon traders and random weapon loot |
+| **Musket** | Martial Ranged Weapon | Slow | Ranged weapon traders and random weapon loot |
+| **Pistol** | Martial Ranged Weapon | Vex | Ranged weapon traders and random weapon loot |
+| **Whip** | Martial Melee Weapon | Slow | Melee weapon traders and random weapon loot |
 
 Each weapon also comes in **+1** and **+2** versions. The +1 versions appear in magic weapon traders' stock from level 3, and the +2 versions from level 6.
 
