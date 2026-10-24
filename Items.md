@@ -13,6 +13,8 @@ This page lists the equipment this mod adds to the game: 4 new weapon types and 
 
 Each weapon also comes in **+1** and **+2** versions. The +1 versions appear in magic weapon traders' stock from level 3, and the +2 versions from level 6.
 
+The Blunderbuss also has **Scatter**: being within 5 feet of an enemy doesn't impose Disadvantage on your ranged attack rolls with it.
+
 ## Unique Magic Weapons
 
 | WEAPON | TYPE | WHERE TO FIND |
