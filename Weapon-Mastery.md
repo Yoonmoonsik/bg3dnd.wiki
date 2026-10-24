@@ -22,7 +22,7 @@ Eight martial classes gain Weapon Mastery. Most activate **2 weapon masteries**;
 | **Vex** | Handaxe, Rapier, Shortsword, Hand Crossbow, Shortbow, Pistol | On a hit, gain Advantage on your next attack against the same target. |
 | **Slow** | Club, Javelin, Longbow, Light Crossbow, Musket, Whip | On a hit, reduce the target's Speed by 10 feet until the start of your next turn. |
 | **Topple** | Battleaxe, Quarterstaff, Maul, Trident | On a hit, force a Constitution save or knock the target Prone. |
-| **Push** | Greatclub, Warhammer, Pike, Heavy Crossbow | On a hit, push the target 10 feet away from you. |
+| **Push** | Greatclub, Warhammer, Pike, Heavy Crossbow, Blunderbuss | On a hit, push the target 10 feet away from you. |
 | **Sap** | Flail, Longsword, Mace, Morningstar, Spear, War Pick | On a hit, the target has Disadvantage on its next attack roll. |
 
 ## How It Works
