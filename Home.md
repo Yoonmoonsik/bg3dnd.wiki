@@ -12,7 +12,7 @@
 | Classes | 16 overhauled and expanded classes, 125 subclasses |
 | [Feats](Feats) | 90+ feats spanning every playstyle |
 | [Fighting Styles](Fighting-Styles) | 12 combat styles selectable by Fighting Initiate or a class feature |
-| [Items](Items) | 4 new weapon types and 6 unique magic weapons |
+| [Items](Items) | 4 new weapon types and 7 unique magic weapons |
 | [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 15 new subraces |
 | [Rules](Rules) | 17 rule changes affecting every character |
 | [Spells](Spells) | 102 new spells and 46 revised spells, full spell lists by level, and scroll rules |

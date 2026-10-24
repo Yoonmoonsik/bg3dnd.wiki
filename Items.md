@@ -1,6 +1,6 @@
 **English** | [한국어](Items-ko)
 
-This page lists the equipment this mod adds to the game: 4 new weapon types and 6 unique magic weapons.
+This page lists the equipment this mod adds to the game: 4 new weapon types and 7 unique magic weapons.
 
 ## Weapons
 
@@ -19,6 +19,7 @@ The Blunderbuss also has **Scatter**: being within 5 feet of an enemy doesn't im
 
 | WEAPON | TYPE | WHERE TO FIND |
 | :--- | :--- | :--- |
+| **Giant Slayer Blunderbuss** | Blunderbuss | Moonrise Towers, sold by the bugbear trader |
 | **Holy Avenger** | Longsword | Rosymorn Monastery, beside the Lathander prayer spot |
 | **Lucent Destroyer** | Musket | Crèche Y'llek, in the Blue Jay's Find buried chest |
 | **Moon Sickle** | Sickle | Emerald Grove, beside the sacred pool where the druids hold their ritual |
