@@ -9,7 +9,7 @@
 | FEATURE | DESCRIPTION |
 | :--- | :--- |
 | [Backgrounds](Backgrounds) | [Background Browser](https://yoonmoonsik.github.io/bg3dnd/backgrounds.html) |
-| Classes | 16 overhauled and expanded classes, 125 subclasses |
+| Classes | [Class Browser](https://yoonmoonsik.github.io/bg3dnd/classes.html) |
 | [Feats](Feats) | [Feat Browser](https://yoonmoonsik.github.io/bg3dnd/feats.html) |
 | [Fighting Styles](Fighting-Styles) | [Fighting Style Browser](https://yoonmoonsik.github.io/bg3dnd/fighting-styles.html) |
 | [Items](Items) | 4 new weapon types and 7 unique magic weapons |
