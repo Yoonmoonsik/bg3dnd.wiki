@@ -174,7 +174,7 @@
 ### Fey Touched
 
 - +1 to Intelligence, Wisdom, or Charisma.
-- Learn Misty Step and one 1st-level divination or enchantment spell, always prepared; gain one 1st-level and one 2nd-level spell slot to cast them.
+- Learn Misty Step and one 1st-level divination or enchantment spell, always prepared; cast each of them once per Long Rest without a spell slot.
 
 ### Fierce Shot
 
@@ -409,7 +409,7 @@
 ### Rune Shaper
 
 - +1 to Intelligence, Wisdom, or Charisma.
-- Learn two runes of your choice from the Rune Spells table, and their associated 1st-level spells. Gain one 1st-level spell slot usable only to cast those spells (you can also cast them with any other spell slot).
+- Learn two runes of your choice from the Rune Spells table, and their associated 1st-level spells. Once per Long Rest, cast one of those spells without a spell slot (you can also cast them with any spell slot).
 
 ### Savage Attacker
 
@@ -425,7 +425,7 @@
 ### Shadow Touched
 
 - +1 to Intelligence, Wisdom, or Charisma.
-- Learn Invisibility and one 1st-level illusion or necromancy spell, always prepared; gain one 1st-level and one 2nd-level spell slot to cast them.
+- Learn Invisibility and one 1st-level illusion or necromancy spell, always prepared; cast each of them once per Long Rest without a spell slot.
 
 ### Sharpshooter
 
