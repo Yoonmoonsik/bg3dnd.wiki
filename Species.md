@@ -3,7 +3,7 @@
 All species have been reworked with updated traits and spell progression by level.
 
 ## <img src="bg3dnd_icons/bg3dnd_race/HumanAasimar.png" width="32" valign="middle"> Aasimar
-*Selectable as a Human subrace*
+*Selectable as a Human subspecies*
 
 <img src="bg3dnd_race_faces/cropped/Race_HumanAasimar_Male.png" width="200" alt="Aasimar male"> <img src="bg3dnd_race_faces/cropped/Race_HumanAasimar_Female.png" width="200" alt="Aasimar female">
 
@@ -14,7 +14,7 @@ All species have been reworked with updated traits and spell progression by leve
 - **Celestial Revelation** *(Level 3)* — Transform as a Bonus Action (choose Necrotic Shroud, Heavenly Wings, or Inner Radiance). Lasts 1 minute, once per Long Rest. Each option deals extra damage equal to your Proficiency Bonus on attacks/spells.
 
 ## <img src="bg3dnd_icons/bg3dnd_race/Changeling.png" width="32" valign="middle"> Changeling
-*Selectable as a Human subrace*
+*Selectable as a Human subspecies*
 
 <img src="bg3dnd_race_faces/cropped/Race_HumanChangeling_Male.png" width="200" alt="Changeling male"> <img src="bg3dnd_race_faces/cropped/Race_HumanChangeling_Female.png" width="200" alt="Changeling female">
 
@@ -22,7 +22,7 @@ All species have been reworked with updated traits and spell progression by leve
 - **Shape-Shifter** — As an action, shape-shift to change your appearance; gain Advantage on Charisma checks while shape-shifted. Use an action again to revert to your true form.
 
 ## <img src="bg3dnd_icons/bg3dnd_race/Dhampir.png" width="32" valign="middle"> Dhampir
-*Selectable as a Human, Elf, Drow, Tiefling, Dwarf, Halfling, Gnome, or Orc subrace*
+*Selectable as a Human, Elf, Drow, Tiefling, Dwarf, Halfling, Gnome, or Orc subspecies*
 
 - **Darkvision** — See in darkness up to 60 ft
 - **Speed** — 35 ft base movement
@@ -141,7 +141,7 @@ Same traits as [Dhampir](#-dhampir).
 - Prestidigitation (cantrip, always prepared)
 
 ## <img src="bg3dnd_icons/bg3dnd_race/Goliath.png" width="32" valign="middle"> Goliath
-*Selectable as a Human subrace*
+*Selectable as a Human subspecies*
 
 <img src="bg3dnd_race_faces/cropped/Race_HumanGoliath_Male.png" width="200" alt="Goliath male"> <img src="bg3dnd_race_faces/cropped/Race_HumanGoliath_Female.png" width="200" alt="Goliath female">
 
@@ -196,7 +196,7 @@ Same traits as [Dhampir](#-dhampir).
 Same traits as [Dhampir](#-dhampir).
 
 ## <img src="bg3dnd_icons/bg3dnd_race/Kalashtar.png" width="32" valign="middle"> Kalashtar
-*Selectable as a Human subrace*
+*Selectable as a Human subspecies*
 
 <img src="bg3dnd_race_faces/cropped/Race_HumanKalashtar_Male.png" width="200" alt="Kalashtar male"> <img src="bg3dnd_race_faces/cropped/Race_HumanKalashtar_Female.png" width="200" alt="Kalashtar female">
 

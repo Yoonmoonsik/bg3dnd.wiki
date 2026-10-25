@@ -10,12 +10,12 @@
 | :--- | :--- |
 | [Backgrounds](Backgrounds) | 41 backgrounds, each granting a unique Origin Feat |
 | Classes | 16 overhauled and expanded classes, 125 subclasses |
-| [Feats](Feats) | 90+ feats spanning every playstyle |
+| [Feats](Feats) | 98 feats spanning every playstyle |
 | [Fighting Styles](Fighting-Styles) | 12 combat styles selectable by Fighting Initiate or a class feature |
 | [Items](Items) | 4 new weapon types and 7 unique magic weapons |
 | [Rules](Rules) | 17 rule changes affecting every character |
-| [Species](Species) | All species rebuilt with overhauled traits and species spells — plus 15 new subraces |
-| [Spells](Spells) | 102 new spells and 46 revised spells, full spell lists by level, and scroll rules |
+| [Species](Species) | All species rebuilt with overhauled traits and species spells — 46 subspecies |
+| [Spells](Spells) | 313 spells, full spell lists by level, and scroll rules |
 | [Weapon Mastery](Weapon-Mastery) | 8 combat properties tied to weapon types |
 
 ## Classes

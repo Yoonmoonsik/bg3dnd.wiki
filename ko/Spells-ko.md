@@ -1,7 +1,7 @@
-<!-- source: Spells f69d2271e5 -->
+<!-- source: Spells 6525b89651 -->
 [English](Spells) | **한국어**
 
-모든 주문 레벨에 걸쳐 **새 주문 102종과 개정 주문 46종**이 추가되었으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
+모든 주문 레벨에 걸쳐 **주문 313종**(새 주문 103종, 개정 주문 46종 포함)이 있으며, 새 무기, 갑옷, 화기, 그리고 세계 곳곳에 배치된 고유 전리품도 함께 추가되었습니다.
 
 아래 표는 레벨마다 모든 직업이 쓸 수 있는 주문을 전부 보여 줍니다. 그 주문을 준비하거나 배울 수 있는 직업, 학파, 짧은 설명(새 주문과 개정 주문만), 시전할 수 있는 두루마리가 있는지를 표시합니다. 두루마리 사용 제한은 이 페이지 끝의 [주문 두루마리 제한](#주문-두루마리-제한)을 보세요.
 
@@ -18,7 +18,7 @@
 
 ## 소마법
 
-*총 41종, 두루마리 39종*
+*총 42종, 두루마리 40종*
 
 | 아이콘 | 주문 | 학파 | 직업 | 설명 | 두루마리 |
 |---|---|---|---|---|:---:|
@@ -34,6 +34,7 @@
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_FireBolt.png) | 화염살 | 방출술 | 소서러, 위저드, 아티피서 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FireBolt.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_Friends.png) | 친구 | 환혹술 | 바드, 소서러, 워락, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Friends.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_FrightfulStart.png) | 공포의 시작 | 환영술 | 바드, 소서러, 워락, 위저드 | 지혜 내성에 실패하면 다음 자기 턴이 시작될 때까지 겁에 질림 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_FrightfulStart.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Frostbite.png) | 동상 | 방출술 | 드루이드, 소서러, 워락, 위저드, 아티피서 | 사거리 18m. 건강 내성에 실패하면 냉기 피해(레벨에 따라 증가)를 입고 다음 무기 명중 굴림에 불리 보정을 받음. 지면을 얼림 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Frostbite.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_GreenFlameBlade.png) | 녹염의 검 | 방출술 | 소서러, 워락, 위저드, 아티피서 | 근접 공격. 명중하면 초록 불꽃이 대상에게서 1.5m 이내 크리처에게 옮겨붙음 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_GreenFlameBlade.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Divination_Guidance.png) | 인도 | 예지술 | 클레릭, 드루이드, 아티피서 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Guidance.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_Hellfire.png) | 지옥불 | 방출술 | 소서러, 워락, 위저드 | 매력 내성. 화염 피해와 사령 피해, 각각 레벨에 따라 증가 | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Hellfire.png) |
@@ -66,7 +67,7 @@
 
 ## 1레벨
 
-*총 75종, 두루마리 63종*
+*총 74종, 두루마리 63종*
 
 | 아이콘 | 주문 | 학파 | 직업 | 설명 | 두루마리 |
 |---|---|---|---|---|:---:|
@@ -127,8 +128,7 @@
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Necromancy_RayOfSickness.png) | 독 광선 | 사령술 | 소서러, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_RayOfSickness.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_Sanctuary.png) | 성역 | 방호술 | 클레릭, 아티피서 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Sanctuary.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Evocation_SearingSmite.png) | 작열의 강타 | 방출술 | 팔라딘 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SearingSmite.png) |
-| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Shield.png) | 방어막 | 방호술 | 소서러 |  | ❌ |
-| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Shield.png) | 방어막 | 방호술 | 위저드 |  | ❌ |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Shield.png) | 방어막 | 방호술 | 소서러, 위저드 |  | ❌ |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Abjuration_ShieldOfFaith.png) | 신앙의 방패 | 방호술 | 클레릭, 팔라딘 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_ShieldOfFaith.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_ShroudBlood.png) | 피의 장막 | 환영술 (혈마법) | 바드, 드루이드, 레인저, 위저드 | 집중. 생명력 주사위 1개 소모. 9m 이내 동의한 크리처 하나(또는 자신)가 공격하거나 피해를 주거나 주문을 시전할 때까지 투명. 업캐스트: 대상 +1 | ❌ |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Enchantment_Sleep.png) | 수면 | 환혹술 | 바드, 소서러, 위저드 |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_Sleep.png) |
