@@ -1,1 +1,0 @@
-Note: These wiki pages are AI-generated, so they may not always be accurate. If anything on this page looks wrong, please report it in the [Wiki Report](https://github.com/Yoonmoonsik/bg3dnd/discussions/categories/wiki-report) category in Discussions — the maintainer will review and fix it.
