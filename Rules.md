@@ -90,7 +90,7 @@ Spell scrolls can only be used if the spell appears on your class or subclass sp
 
 For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-level spell slots. A character could meet this requirement with 5 levels in Wizard, or with a combination such as 4 levels in Wizard and 3 levels in Arcane Trickster. However, a character with 4 levels in Cleric and 3 levels in Arcane Trickster would not qualify, since Wall of Fire does not appear on the Cleric spell list.
 
-- The Classes filter of the [spell browser](https://yoonmoonsik.github.io/bg3dnd/) shows which classes have a spell on their list, and therefore which classes can use a scroll of it.
+- The Classes filter of the [spell browser](https://yoonmoonsik.github.io/bg3dnd/spells.html) shows which classes have a spell on their list, and therefore which classes can use a scroll of it.
 - These third-caster (1/3 caster) subclasses are treated as having Wizard spellcasting ability for this purpose, once they've gained their spellcasting feature:
   - [Arcane Trickster](Subclass-Rogue-Arcane-Trickster)
   - [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin)
