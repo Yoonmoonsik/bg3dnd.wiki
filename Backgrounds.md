@@ -4,47 +4,47 @@
 
 | Background | Skills | Origin Feat | Inspiration |
 |---|---|---|:---:|
-| Acolyte | Insight, Religion | [Magic Initiate (Cleric)](Feats#magic-initiate-cleric) | |
-| Charlatan | Deception, Sleight of Hand | [Skilled](Feats#skilled) | |
-| Chondathan Freebooter | Athletics, Sleight of Hand | [Skilled](Feats#skilled) | ✓ |
-| Criminal | Stealth, Sleight of Hand | [Alert](Feats#alert) | |
-| Dead Magic Dweller | Medicine, Survival | [Healer](Feats#healer) | ✓ |
-| Dragon Cultist | Deception, Stealth | [Cult of the Dragon Initiate](Feats#cult-of-the-dragon-initiate) | ✓ |
-| Emerald Enclave Caretaker | Nature, Survival | [Emerald Enclave Fledgling](Feats#emerald-enclave-fledgling) | ✓ |
-| Entertainer | Acrobatics, Performance | [Musician](Feats#musician) | |
-| Experiment | Intimidation, Medicine | [Altered](Feats#altered) | ✓ |
-| Farmer | Animal Handling, Nature | [Tough](Feats#tough) | ✓ |
-| Flaming Fist Mercenary | Intimidation, Perception | [Tough](Feats#tough) | ✓ |
-| Folk Hero | Animal Handling, Survival | [Tough](Feats#tough) | |
-| Genie Touched | Perception, Persuasion | [Magic Initiate (Wizard)](Feats#magic-initiate-wizard) | ✓ |
-| Giant Foundling | Intimidation, Survival | [Strike of the Giants](Feats#strike-of-the-giants) | ✓ |
-| Guide | Stealth, Survival | [Magic Initiate (Druid)](Feats#magic-initiate-druid) | ✓ |
-| Guild Artisan | Insight, Persuasion | [Skilled](Feats#skilled) | |
-| Harper | Performance, Sleight of Hand | [Harper Agent](Feats#harper-agent) | ✓ |
-| Haunted One | Medicine, Intimidation | [Alert](Feats#alert) | |
-| Hermit | Medicine, Religion | [Healer](Feats#healer) | ✓ |
-| Ice Fisher | Animal Handling, Athletics | [Alert](Feats#alert) | ✓ |
-| Knight of the Gauntlet | Athletics, Medicine | [Tyro of the Gauntlet](Feats#tyro-of-the-gauntlet) | ✓ |
-| Lords' Alliance Vassal | Insight, Persuasion | [Lords' Alliance Agent](Feats#lords-alliance-agent) | ✓ |
-| Merchant | Animal Handling, Persuasion | [Lucky](Feats#lucky) | ✓ |
-| Moonwell Pilgrim | Nature, Performance | [Magic Initiate (Druid)](Feats#magic-initiate-druid) | ✓ |
-| Mulhorandi Tomb Raider | Investigation, Religion | [Lucky](Feats#lucky) | ✓ |
-| Mythalkeeper | Arcana, History | [Lucky](Feats#lucky) | ✓ |
-| Noble | History, Persuasion | [Skilled](Feats#skilled) | |
-| Outlander | Athletics, Survival | [Tough](Feats#tough) | |
-| Purple Dragon Squire | Animal Handling, Insight | [Purple Dragon Rook](Feats#purple-dragon-rook) | ✓ |
-| Rashemi Wanderer | Intimidation, Perception | [Tough](Feats#tough) | ✓ |
-| Rest Warden | Religion, Survival | [Grave Keeper](Feats#grave-keeper) | ✓ |
-| Sage | Arcana, History | [Magic Initiate (Wizard)](Feats#magic-initiate-wizard) | |
-| Sailor | Acrobatics, Perception | [Tavern Brawler](Feats#tavern-brawler) | ✓ |
-| Scribe | Investigation, Perception | [Skilled](Feats#skilled) | ✓ |
-| Shadowmasters Exile | Acrobatics, Stealth | [Savage Attacker](Feats#savage-attacker) | ✓ |
-| Soldier | Athletics, Intimidation | [Savage Attacker](Feats#savage-attacker) | |
-| Spellfire Initiate | Arcana, Perception | [Spellfire Spark](Feats#spellfire-spark) | ✓ |
-| Urchin | Stealth, Sleight of Hand | [Savage Attacker](Feats#savage-attacker) | |
-| Wayfarer | Insight, Stealth | [Lucky](Feats#lucky) | ✓ |
-| Wicker Weaver | Religion, Survival | [Charm Twister](Feats#charm-twister) | ✓ |
-| Zhentarim Mercenary | Intimidation, Perception | [Zhentarim Ruffian](Feats#zhentarim-ruffian) | ✓ |
+| Acolyte | Insight, Religion | [Magic Initiate (Cleric)](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Magic%20Initiate%3A%20Cleric) | |
+| Charlatan | Deception, Sleight of Hand | [Skilled](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Skilled) | |
+| Chondathan Freebooter | Athletics, Sleight of Hand | [Skilled](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Skilled) | ✓ |
+| Criminal | Stealth, Sleight of Hand | [Alert](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Alert) | |
+| Dead Magic Dweller | Medicine, Survival | [Healer](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Healer) | ✓ |
+| Dragon Cultist | Deception, Stealth | [Cult of the Dragon Initiate](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Cult%20of%20the%20Dragon%20Initiate) | ✓ |
+| Emerald Enclave Caretaker | Nature, Survival | [Emerald Enclave Fledgling](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Emerald%20Enclave%20Fledgling) | ✓ |
+| Entertainer | Acrobatics, Performance | [Musician](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Musician) | |
+| Experiment | Intimidation, Medicine | [Altered](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Altered) | ✓ |
+| Farmer | Animal Handling, Nature | [Tough](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Tough) | ✓ |
+| Flaming Fist Mercenary | Intimidation, Perception | [Tough](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Tough) | ✓ |
+| Folk Hero | Animal Handling, Survival | [Tough](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Tough) | |
+| Genie Touched | Perception, Persuasion | [Magic Initiate (Wizard)](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Magic%20Initiate%3A%20Wizard) | ✓ |
+| Giant Foundling | Intimidation, Survival | [Strike of the Giants](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Strike%20of%20the%20Giants) | ✓ |
+| Guide | Stealth, Survival | [Magic Initiate (Druid)](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Magic%20Initiate%3A%20Druid) | ✓ |
+| Guild Artisan | Insight, Persuasion | [Skilled](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Skilled) | |
+| Harper | Performance, Sleight of Hand | [Harper Agent](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Harper%20Agent) | ✓ |
+| Haunted One | Medicine, Intimidation | [Alert](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Alert) | |
+| Hermit | Medicine, Religion | [Healer](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Healer) | ✓ |
+| Ice Fisher | Animal Handling, Athletics | [Alert](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Alert) | ✓ |
+| Knight of the Gauntlet | Athletics, Medicine | [Tyro of the Gauntlet](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Tyro%20of%20the%20Gauntlet) | ✓ |
+| Lords' Alliance Vassal | Insight, Persuasion | [Lords' Alliance Agent](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Lords%27%20Alliance%20Agent) | ✓ |
+| Merchant | Animal Handling, Persuasion | [Lucky](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Lucky) | ✓ |
+| Moonwell Pilgrim | Nature, Performance | [Magic Initiate (Druid)](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Magic%20Initiate%3A%20Druid) | ✓ |
+| Mulhorandi Tomb Raider | Investigation, Religion | [Lucky](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Lucky) | ✓ |
+| Mythalkeeper | Arcana, History | [Lucky](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Lucky) | ✓ |
+| Noble | History, Persuasion | [Skilled](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Skilled) | |
+| Outlander | Athletics, Survival | [Tough](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Tough) | |
+| Purple Dragon Squire | Animal Handling, Insight | [Purple Dragon Rook](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Purple%20Dragon%20Rook) | ✓ |
+| Rashemi Wanderer | Intimidation, Perception | [Tough](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Tough) | ✓ |
+| Rest Warden | Religion, Survival | [Grave Keeper](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Grave%20Keeper) | ✓ |
+| Sage | Arcana, History | [Magic Initiate (Wizard)](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Magic%20Initiate%3A%20Wizard) | |
+| Sailor | Acrobatics, Perception | [Tavern Brawler](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Tavern%20Brawler) | ✓ |
+| Scribe | Investigation, Perception | [Skilled](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Skilled) | ✓ |
+| Shadowmasters Exile | Acrobatics, Stealth | [Savage Attacker](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Savage%20Attacker) | ✓ |
+| Soldier | Athletics, Intimidation | [Savage Attacker](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Savage%20Attacker) | |
+| Spellfire Initiate | Arcana, Perception | [Spellfire Spark](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Spellfire%20Spark) | ✓ |
+| Urchin | Stealth, Sleight of Hand | [Savage Attacker](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Savage%20Attacker) | |
+| Wayfarer | Insight, Stealth | [Lucky](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Lucky) | ✓ |
+| Wicker Weaver | Religion, Survival | [Charm Twister](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Charm%20Twister) | ✓ |
+| Zhentarim Mercenary | Intimidation, Perception | [Zhentarim Ruffian](https://yoonmoonsik.github.io/bg3dnd/feats.html#q=Zhentarim%20Ruffian) | ✓ |
 
 ## How Origin Feats Work
 

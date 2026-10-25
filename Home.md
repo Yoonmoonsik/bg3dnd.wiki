@@ -10,7 +10,7 @@
 | :--- | :--- |
 | [Backgrounds](Backgrounds) | 41 backgrounds, each granting a unique Origin Feat |
 | Classes | 16 overhauled and expanded classes, 125 subclasses |
-| [Feats](Feats) | 98 feats spanning every playstyle |
+| [Feats](Feats) | [Feat Browser](https://yoonmoonsik.github.io/bg3dnd/feats.html) |
 | [Fighting Styles](Fighting-Styles) | 12 combat styles selectable by Fighting Initiate or a class feature |
 | [Items](Items) | 4 new weapon types and 7 unique magic weapons |
 | [Rules](Rules) | 17 rule changes affecting every character |
