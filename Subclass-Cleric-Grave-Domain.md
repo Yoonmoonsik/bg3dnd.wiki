@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Grave-Domain-ko)
+**English** | [한국어](클레릭-무덤-권역)
 
 ![GraveDomain](bg3dnd_icons/bg3dnd_class/300/done/GraveDomain.png)
 

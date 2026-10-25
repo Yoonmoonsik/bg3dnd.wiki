@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Paladin-Oath-of-Conquest-ko)
+**English** | [한국어](팔라딘-정복의-맹세)
 
 ![Conquest](bg3dnd_icons/bg3dnd_class/300/done/Conquest.png)
 

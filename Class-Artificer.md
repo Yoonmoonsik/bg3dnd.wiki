@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Artificer-ko)
+**English** | [한국어](아티피서)
 
 ![Artificer](bg3dnd_icons/bg3dnd_class/300/done/Artificer.png)
 

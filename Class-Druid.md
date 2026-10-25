@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Druid-ko)
+**English** | [한국어](드루이드)
 
 ## Druid Circles
 

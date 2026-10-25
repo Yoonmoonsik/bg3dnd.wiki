@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Paladin-Oath-of-Vengeance-ko)
+**English** | [한국어](팔라딘-복수의-맹세)
 
 ## What Is the Oath of Vengeance?
 

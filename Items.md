@@ -1,4 +1,4 @@
-**English** | [한국어](Items-ko)
+**English** | [한국어](아이템)
 
 This page lists the equipment this mod adds to the game: 4 new weapon types and 7 unique magic weapons.
 

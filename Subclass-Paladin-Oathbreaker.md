@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Paladin-Oathbreaker-ko)
+**English** | [한국어](팔라딘-맹세-파기자)
 
 ## What Is the Oathbreaker?
 

@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Barbarian-Shadow-Gnawer-ko)
+**English** | [한국어](바바리안-그림자-포식귀)
 
 ![ShadowGnawer](bg3dnd_icons/bg3dnd_class/300/done/ShadowGnawer.png)
 

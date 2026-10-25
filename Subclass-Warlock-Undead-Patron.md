@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Warlock-Undead-Patron-ko)
+**English** | [한국어](워락-언데드-후원자)
 
 ![UndeadPatron](bg3dnd_icons/bg3dnd_class/300/done/UndeadPatron.png)
 

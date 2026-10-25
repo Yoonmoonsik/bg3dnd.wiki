@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Illrigger-Hellspeaker-ko)
+**English** | [한국어](일리거-헬스피커)
 
 ![Hellspeaker](bg3dnd_icons/bg3dnd_class/300/done/Hellspeaker.png)
 

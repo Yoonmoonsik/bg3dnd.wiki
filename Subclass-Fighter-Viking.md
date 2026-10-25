@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Fighter-Viking-ko)
+**English** | [한국어](파이터-바이킹)
 
 ![Viking](bg3dnd_icons/bg3dnd_class/300/done/Viking.png)
 

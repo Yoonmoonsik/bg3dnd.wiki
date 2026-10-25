@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Monk-Way-of-the-Kensei-ko)
+**English** | [한국어](몽크-검성의-길)
 
 ![Kensei](bg3dnd_icons/bg3dnd_class/300/done/Kensei.png)
 

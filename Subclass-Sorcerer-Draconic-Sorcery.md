@@ -1,4 +1,4 @@
-﻿**English** | [한국어](Subclass-Sorcerer-Draconic-Sorcery-ko)
+﻿**English** | [한국어](소서러-드래곤-혈통)
 
 ## What Is the Draconic Sorcery?
 

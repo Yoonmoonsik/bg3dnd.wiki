@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Bard-ko)
+**English** | [한국어](바드)
 
 ## Subclasses
 

@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Sorcerer-Clockwork-Sorcery-ko)
+**English** | [한국어](소서러-태엽-마법)
 
 ![Clockwork](bg3dnd_icons/bg3dnd_class/300/done/Clockwork.png)
 

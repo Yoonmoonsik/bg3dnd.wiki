@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Sorcerer-ko)
+**English** | [한국어](소서러)
 
 ## Subclasses
 

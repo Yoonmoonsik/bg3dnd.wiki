@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Dragon-Domain-ko)
+**English** | [한국어](클레릭-드래곤-권역)
 
 ![DragonDomain](bg3dnd_icons/bg3dnd_class/300/done/DragonDomain.png)
 

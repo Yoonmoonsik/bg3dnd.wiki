@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Ranger-ko)
+**English** | [한국어](레인저)
 
 ## Subclasses
 

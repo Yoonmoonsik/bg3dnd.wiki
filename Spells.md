@@ -1,4 +1,4 @@
-﻿**English** | [한국어](Spells-ko)
+﻿**English** | [한국어](주문)
 
 **313 spells** are available across all spell levels, including 103 new and 46 revised spells, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 

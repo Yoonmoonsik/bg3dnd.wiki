@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Barbarian-Path-of-the-Zealot-ko)
+**English** | [한국어](바바리안-광신자의-길)
 
 ![ZealotPath](bg3dnd_icons/bg3dnd_class/300/done/ZealotPath.png)
 

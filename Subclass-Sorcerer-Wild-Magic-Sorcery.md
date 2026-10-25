@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Sorcerer-Wild-Magic-Sorcery-ko)
+**English** | [한국어](소서러-야생-마법)
 
 ## What Is the Wild Magic Sorcery?
 

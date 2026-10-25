@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Bard-College-of-Lore-ko)
+**English** | [한국어](바드-전승학파)
 
 ## What Is the College of Lore?
 

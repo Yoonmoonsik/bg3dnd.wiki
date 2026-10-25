@@ -1,4 +1,4 @@
-﻿**English** | [한국어](Subclass-Cleric-Light-Domain-ko)
+﻿**English** | [한국어](클레릭-빛-권역)
 
 ## What Is the Light Domain?
 

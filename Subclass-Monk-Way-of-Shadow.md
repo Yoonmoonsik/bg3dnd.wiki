@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Monk-Way-of-Shadow-ko)
+**English** | [한국어](몽크-그림자의-길)
 
 ## What Is the Way of Shadow?
 

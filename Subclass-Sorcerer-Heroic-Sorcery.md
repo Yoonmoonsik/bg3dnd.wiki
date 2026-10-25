@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Sorcerer-Heroic-Sorcery-ko)
+**English** | [한국어](소서러-영웅-마법)
 
 ![HeroicSorcery](bg3dnd_icons/bg3dnd_class/300/done/HeroicSorcery.png)
 

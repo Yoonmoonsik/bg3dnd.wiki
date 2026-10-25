@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Rogue-Sanguine-Thief-ko)
+**English** | [한국어](로그-핏빛-도둑)
 
 ![SanguineThief](bg3dnd_icons/bg3dnd_class/300/done/SanguineThief.png)
 

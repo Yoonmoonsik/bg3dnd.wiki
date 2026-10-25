@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Warlock-Archfey-Patron-ko)
+**English** | [한국어](워락-대요정-후원자)
 
 ## What Is the Archfey Patron?
 

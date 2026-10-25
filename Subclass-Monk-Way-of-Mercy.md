@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Monk-Way-of-Mercy-ko)
+**English** | [한국어](몽크-자비의-전사)
 
 ![Mercy](bg3dnd_icons/bg3dnd_class/300/done/Mercy.png)
 

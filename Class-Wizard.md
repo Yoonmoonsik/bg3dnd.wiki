@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Wizard-ko)
+**English** | [한국어](위저드)
 
 ## Subclasses
 

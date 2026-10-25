@@ -1,4 +1,4 @@
-**English** | [한국어](Species-ko)
+**English** | [한국어](종족)
 
 All species have been reworked with updated traits and spell progression by level.
 

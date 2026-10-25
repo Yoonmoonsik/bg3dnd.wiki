@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Barbarian-Path-of-Wild-Magic-ko)
+**English** | [한국어](바바리안-야생-마법의-길)
 
 ## What Is the Path of Wild Magic?
 

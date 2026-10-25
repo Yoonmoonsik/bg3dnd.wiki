@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Tempest-Domain-ko)
+**English** | [한국어](클레릭-폭풍-권역)
 
 ## What Is the Tempest Domain?
 

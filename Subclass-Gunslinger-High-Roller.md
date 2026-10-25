@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Gunslinger-High-Roller-ko)
+**English** | [한국어](건슬링어-하이-롤러)
 
 ![HighRoller](bg3dnd_icons/bg3dnd_class/300/done/HighRoller.png)
 

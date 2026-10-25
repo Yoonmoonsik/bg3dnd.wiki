@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Monk-Way-of-the-Open-Hand-ko)
+**English** | [한국어](몽크-열린-손의-길)
 
 ## What Is the Way of the Open Hand?
 

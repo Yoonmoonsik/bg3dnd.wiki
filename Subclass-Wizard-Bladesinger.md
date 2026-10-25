@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Wizard-Bladesinger-ko)
+**English** | [한국어](위저드-칼날노래)
 
 ## What Is the Bladesinger?
 

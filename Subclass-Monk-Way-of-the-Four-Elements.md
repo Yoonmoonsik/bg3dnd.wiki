@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Monk-Way-of-the-Four-Elements-ko)
+**English** | [한국어](몽크-사원소의-길)
 
 ## What Is the Way of the Four Elements?
 

@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Sorcerer-Shadow-Magic-ko)
+**English** | [한국어](소서러-그림자-마법)
 
 ## What Is the Shadow Magic?
 

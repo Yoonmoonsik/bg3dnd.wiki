@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Twilight-Domain-ko)
+**English** | [한국어](클레릭-황혼-권역)
 
 ![TwilightDomain](bg3dnd_icons/bg3dnd_class/300/done/TwilightDomain.png)
 

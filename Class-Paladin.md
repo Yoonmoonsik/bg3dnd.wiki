@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Paladin-ko)
+**English** | [한국어](팔라딘)
 
 ## Subclasses
 

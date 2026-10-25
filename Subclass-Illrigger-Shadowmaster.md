@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Illrigger-Shadowmaster-ko)
+**English** | [한국어](일리거-그림자-대가)
 
 ![Shadowmaster](bg3dnd_icons/bg3dnd_class/300/done/Shadowmaster.png)
 

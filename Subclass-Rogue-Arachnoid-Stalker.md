@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Rogue-Arachnoid-Stalker-ko)
+**English** | [한국어](로그-거미-추적자)
 
 ![ArachnoidStalker](bg3dnd_icons/bg3dnd_class/300/done/ArachnoidStalker.png)
 

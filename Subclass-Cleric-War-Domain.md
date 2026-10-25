@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-War-Domain-ko)
+**English** | [한국어](클레릭-전쟁-권역)
 
 ## What Is the War Domain?
 

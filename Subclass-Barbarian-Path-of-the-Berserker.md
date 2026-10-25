@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Barbarian-Path-of-the-Berserker-ko)
+**English** | [한국어](바바리안-광전사의-길)
 
 ## What Is the Path of the Berserker?
 

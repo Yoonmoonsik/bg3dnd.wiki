@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Sorcerer-Spellfire-Sorcery-ko)
+**English** | [한국어](소서러-주문화염-마법)
 
 ![Spellfire](bg3dnd_icons/bg3dnd_class/300/done/Spellfire.png)
 

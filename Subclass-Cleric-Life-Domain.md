@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Life-Domain-ko)
+**English** | [한국어](클레릭-생명-권역)
 
 ## What Is the Life Domain?
 

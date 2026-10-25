@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Barbarian-Path-of-the-Muscle-Wizard-ko)
+**English** | [한국어](바바리안-근육-마법사의-길)
 
 ![MuscleWizard](bg3dnd_icons/bg3dnd_class/300/done/MuscleWizard.png)
 

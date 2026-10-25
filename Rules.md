@@ -1,4 +1,4 @@
-**English** | [한국어](Rules-ko)
+**English** | [한국어](규칙)
 
 ## Dice Rolls
 

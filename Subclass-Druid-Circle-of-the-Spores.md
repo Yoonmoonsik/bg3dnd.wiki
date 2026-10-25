@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Druid-Circle-of-the-Spores-ko)
+**English** | [한국어](드루이드-포자의-회합)
 
 ## What Is the Circle of the Spores?
 

@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Fighter-Eldritch-Knight-ko)
+**English** | [한국어](파이터-비술-기사)
 
 ## What Is the Eldritch Knight?
 

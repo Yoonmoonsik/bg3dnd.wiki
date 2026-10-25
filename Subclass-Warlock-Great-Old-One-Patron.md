@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Warlock-Great-Old-One-Patron-ko)
+**English** | [한국어](워락-고대의-지배자-후원자)
 
 ## What Is the Great Old One Patron?
 

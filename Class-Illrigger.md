@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Illrigger-ko)
+**English** | [한국어](일리거)
 
 ![Illrigger](bg3dnd_icons/bg3dnd_class/300/done/Illrigger.png)
 

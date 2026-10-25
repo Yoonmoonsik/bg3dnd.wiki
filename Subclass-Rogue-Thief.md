@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Rogue-Thief-ko)
+**English** | [한국어](로그-도둑)
 
 ## What Is the Thief?
 

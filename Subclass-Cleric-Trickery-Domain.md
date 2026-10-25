@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Trickery-Domain-ko)
+**English** | [한국어](클레릭-기만-권역)
 
 ## What Is the Trickery Domain?
 

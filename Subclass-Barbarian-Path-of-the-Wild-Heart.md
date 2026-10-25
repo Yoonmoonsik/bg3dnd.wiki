@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Barbarian-Path-of-the-Wild-Heart-ko)
+**English** | [한국어](바바리안-야생-심장의-길)
 
 ## What Is the Path of the Wild Heart?
 

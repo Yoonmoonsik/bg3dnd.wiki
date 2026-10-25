@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Wizard-Enchanter-ko)
+**English** | [한국어](위저드-환혹술사)
 
 ## What Is the Enchanter?
 

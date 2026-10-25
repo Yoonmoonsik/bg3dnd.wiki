@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Paladin-Oath-of-the-Watchers-ko)
+**English** | [한국어](팔라딘-감시자의-맹세)
 
 ![Watchers](bg3dnd_icons/bg3dnd_class/300/done/Watchers.png)
 

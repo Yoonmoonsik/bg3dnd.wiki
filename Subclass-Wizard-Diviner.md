@@ -1,4 +1,4 @@
-﻿**English** | [한국어](Subclass-Wizard-Diviner-ko)
+﻿**English** | [한국어](위저드-예지술사)
 
 ## What Is the Diviner?
 

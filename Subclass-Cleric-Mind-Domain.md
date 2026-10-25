@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Mind-Domain-ko)
+**English** | [한국어](클레릭-정신-권역)
 
 ![MindDomain](bg3dnd_icons/bg3dnd_class/300/done/MindDomain.png)
 

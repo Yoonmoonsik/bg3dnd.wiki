@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Druid-Circle-of-the-Sea-ko)
+**English** | [한국어](드루이드-바다의-회합)
 
 ![CircleOfTheSea](bg3dnd_icons/bg3dnd_class/300/done/CircleOfTheSea.png)
 

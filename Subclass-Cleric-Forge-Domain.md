@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Forge-Domain-ko)
+**English** | [한국어](클레릭-용광로-권역)
 
 ![ForgeDomain](bg3dnd_icons/bg3dnd_class/300/done/ForgeDomain.png)
 

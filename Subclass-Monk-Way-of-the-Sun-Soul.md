@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Monk-Way-of-the-Sun-Soul-ko)
+**English** | [한국어](몽크-태양혼의-길)
 
 ![Sun Soul](bg3dnd_icons/bg3dnd_class/300/done/SunSoul.png)
 

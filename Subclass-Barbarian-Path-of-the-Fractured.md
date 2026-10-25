@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Barbarian-Path-of-the-Fractured-ko)
+**English** | [한국어](바바리안-균열자의-길)
 
 ![Fractured](bg3dnd_icons/bg3dnd_class/300/done/Fractured.png)
 

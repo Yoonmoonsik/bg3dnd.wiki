@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Rogue-Scion-of-the-Three-ko)
+**English** | [한국어](로그-삼악신의-후예)
 
 ## What Is the Scion of the Three?
 

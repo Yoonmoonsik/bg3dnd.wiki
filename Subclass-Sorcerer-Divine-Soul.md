@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Sorcerer-Divine-Soul-ko)
+**English** | [한국어](소서러-신성한-영혼)
 
 ![DivineSoul](bg3dnd_icons/bg3dnd_class/300/done/DivineSoul.png)
 

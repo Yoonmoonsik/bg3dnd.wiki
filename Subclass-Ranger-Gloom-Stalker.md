@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Ranger-Gloom-Stalker-ko)
+**English** | [한국어](레인저-어둠-추적자)
 
 ## What Is the Gloom Stalker?
 

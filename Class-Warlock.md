@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Warlock-ko)
+**English** | [한국어](워락)
 
 ## Subclasses
 

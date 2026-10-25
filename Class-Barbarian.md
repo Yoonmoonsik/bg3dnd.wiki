@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Barbarian-ko)
+**English** | [한국어](바바리안)
 
 ## Subclasses
 

@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Druid-Circle-of-the-Stars-ko)
+**English** | [한국어](드루이드-별의-회합)
 
 ## What Is the Circle of the Stars?
 

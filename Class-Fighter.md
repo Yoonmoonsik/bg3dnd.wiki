@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Fighter-ko)
+**English** | [한국어](파이터)
 
 ## Subclasses
 

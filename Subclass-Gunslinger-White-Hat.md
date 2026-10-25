@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Gunslinger-White-Hat-ko)
+**English** | [한국어](건슬링어-화이트-햇)
 
 ![WhiteHat](bg3dnd_icons/bg3dnd_class/300/done/WhiteHat.png)
 

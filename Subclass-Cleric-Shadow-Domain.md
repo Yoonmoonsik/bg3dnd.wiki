@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Shadow-Domain-ko)
+**English** | [한국어](클레릭-그림자-권역)
 
 ![ShadowDomain](bg3dnd_icons/bg3dnd_class/300/done/ShadowDomain.png)
 

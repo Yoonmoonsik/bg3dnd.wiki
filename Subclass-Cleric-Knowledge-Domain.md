@@ -1,4 +1,4 @@
-﻿**English** | [한국어](Subclass-Cleric-Knowledge-Domain-ko)
+﻿**English** | [한국어](클레릭-지식-권역)
 
 ## What Is the Knowledge Domain?
 

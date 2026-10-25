@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Rogue-Blade-of-Radiance-ko)
+**English** | [한국어](로그-광휘의-검)
 
 ![BladeOfRadiance](bg3dnd_icons/bg3dnd_class/300/done/BladeOfRadiance.png)
 

@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Fighter-Arcane-Archer-ko)
+**English** | [한국어](파이터-비전-궁수)
 
 ## What Is the Arcane Archer?
 

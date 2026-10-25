@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Rogue-Arcane-Trickster-ko)
+**English** | [한국어](로그-비전-괴도)
 
 ## What Is the Arcane Trickster?
 

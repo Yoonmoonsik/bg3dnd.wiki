@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Wizard-Sangromancer-ko)
+**English** | [한국어](위저드-혈마법사)
 
 ## What Is the Sangromancer?
 

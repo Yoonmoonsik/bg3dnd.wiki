@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Ranger-Winter-Walker-ko)
+**English** | [한국어](레인저-겨울-걸음꾼)
 
 ![WinterWalker](bg3dnd_icons/bg3dnd_class/300/done/WinterWalker.png)
 

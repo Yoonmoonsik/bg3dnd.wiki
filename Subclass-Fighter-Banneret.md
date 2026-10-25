@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Fighter-Banneret-ko)
+**English** | [한국어](파이터-배너렛)
 
 ![Banneret](bg3dnd_icons/bg3dnd_class/300/done/Banneret.png)
 

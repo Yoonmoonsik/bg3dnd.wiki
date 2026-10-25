@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Sorcerer-Aberrant-Sorcery-ko)
+**English** | [한국어](소서러-괴이-마법)
 
 ![Aberrant](bg3dnd_icons/bg3dnd_class/300/done/Aberrant.png)
 

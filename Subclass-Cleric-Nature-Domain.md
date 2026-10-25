@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Nature-Domain-ko)
+**English** | [한국어](클레릭-자연-권역)
 
 ## What Is the Nature Domain?
 

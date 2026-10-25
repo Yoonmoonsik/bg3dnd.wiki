@@ -1,4 +1,4 @@
-**English** | [한국어](Feats-ko)
+**English** | [한국어](재주)
 
 98 feats drawn from multiple sourcebooks.
 

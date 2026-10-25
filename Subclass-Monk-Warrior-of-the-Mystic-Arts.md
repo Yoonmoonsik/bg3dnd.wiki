@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Monk-Warrior-of-the-Mystic-Arts-ko)
+**English** | [한국어](몽크-신비술의-전사)
 
 ![Mystic Arts](bg3dnd_icons/bg3dnd_class/300/done/MysticArts.png)
 

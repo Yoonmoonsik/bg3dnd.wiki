@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Rogue-ko)
+**English** | [한국어](로그)
 
 ## Subclasses
 

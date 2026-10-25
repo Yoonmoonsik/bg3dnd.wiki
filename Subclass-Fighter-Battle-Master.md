@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Fighter-Battle-Master-ko)
+**English** | [한국어](파이터-전투의-대가)
 
 ## What Is the Battle Master?
 

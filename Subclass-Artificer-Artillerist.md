@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Artificer-Artillerist-ko)
+**English** | [한국어](아티피서-포술장인)
 
 ![Artillerist](bg3dnd_icons/bg3dnd_class/300/done/Artillerist.png)
 

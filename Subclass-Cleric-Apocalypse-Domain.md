@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Apocalypse-Domain-ko)
+**English** | [한국어](클레릭-종말-권역)
 
 ![ApocalypseDomain](bg3dnd_icons/bg3dnd_class/300/done/ApocalypseDomain.png)
 

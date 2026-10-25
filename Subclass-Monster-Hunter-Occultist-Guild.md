@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Monster-Hunter-Occultist-Guild-ko)
+**English** | [한국어](괴물-사냥꾼-오컬트-길드)
 
 ![OccultistGuild](bg3dnd_icons/bg3dnd_class/300/done/OccultistGuild.png)
 

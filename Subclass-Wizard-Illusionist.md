@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Wizard-Illusionist-ko)
+**English** | [한국어](위저드-환영술사)
 
 ## What Is the Illusionist?
 

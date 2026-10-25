@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Wizard-Transmuter-ko)
+**English** | [한국어](위저드-변환술사)
 
 ## What Is the Transmuter?
 

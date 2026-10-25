@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Artificer-Alchemist-ko)
+**English** | [한국어](아티피서-연금장인)
 
 ![Alchemist](bg3dnd_icons/bg3dnd_class/300/done/Alchemist.png)
 

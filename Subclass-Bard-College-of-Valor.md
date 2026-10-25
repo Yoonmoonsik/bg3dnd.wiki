@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Bard-College-of-Valor-ko)
+**English** | [한국어](바드-용맹학파)
 
 ## What Is the College of Valor?
 

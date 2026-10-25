@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Ranger-Beast-Master-ko)
+**English** | [한국어](레인저-야수-조련사)
 
 ## What Is the Beast Master?
 

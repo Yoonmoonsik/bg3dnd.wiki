@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Druid-Circle-of-Dreams-ko)
+**English** | [한국어](드루이드-꿈의-회합)
 
 ![CircleOfDreams](bg3dnd_icons/bg3dnd_class/300/done/CircleOfDreams.png)
 

@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Ranger-Hollow-Warden-ko)
+**English** | [한국어](레인저-공허-감시자)
 
 ![HollowWarden](bg3dnd_icons/bg3dnd_class/300/done/HollowWarden.png)
 

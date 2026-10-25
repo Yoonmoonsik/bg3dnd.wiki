@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Barbarian-Path-of-the-World-Tree-ko)
+**English** | [한국어](바바리안-세계수의-길)
 
 ![WorldTreePath](bg3dnd_icons/bg3dnd_class/300/done/WorldTreePath.png)
 

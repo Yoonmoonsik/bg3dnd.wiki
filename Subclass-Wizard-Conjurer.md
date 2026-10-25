@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Wizard-Conjurer-ko)
+**English** | [한국어](위저드-창조술사)
 
 ## What Is the Conjurer?
 

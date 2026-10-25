@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Illrigger-Sanguine-Knight-ko)
+**English** | [한국어](일리거-핏빛-기사)
 
 ![SanguineKnight](bg3dnd_icons/bg3dnd_class/300/done/SanguineKnight.png)
 

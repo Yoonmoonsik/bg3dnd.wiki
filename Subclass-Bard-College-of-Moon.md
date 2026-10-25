@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Bard-College-of-Moon-ko)
+**English** | [한국어](바드-달의-대학)
 
 ![MoonCollege](bg3dnd_icons/bg3dnd_class/300/done/MoonCollege.png)
 

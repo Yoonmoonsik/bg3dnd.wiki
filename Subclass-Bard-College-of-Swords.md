@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Bard-College-of-Swords-ko)
+**English** | [한국어](바드-검술학파)
 
 ## What Is the College of Swords?
 

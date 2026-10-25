@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Sorcerer-Storm-Sorcery-ko)
+**English** | [한국어](소서러-폭풍-마법)
 
 ## What Is the Storm Sorcery?
 

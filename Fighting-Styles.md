@@ -1,4 +1,4 @@
-**English** | [한국어](Fighting-Styles-ko)
+**English** | [한국어](전투-방식)
 
 Granted by the Fighting Initiate feat or a class feature that lets you choose a Fighting Style. Blessed Warrior is available only to Paladins and Druidic Warrior only to Rangers.
 

@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Astral-Domain-ko)
+**English** | [한국어](클레릭-영계-권역)
 
 ![AstralDomain](bg3dnd_icons/bg3dnd_class/300/done/AstralDomain.png)
 

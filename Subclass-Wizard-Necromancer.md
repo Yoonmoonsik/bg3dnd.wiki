@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Wizard-Necromancer-ko)
+**English** | [한국어](위저드-사령술사)
 
 ## What Is the Necromancer?
 

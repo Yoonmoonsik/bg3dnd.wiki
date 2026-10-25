@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Bard-College-of-Glamour-ko)
+**English** | [한국어](바드-요술학파)
 
 ## What Is the College of Glamour?
 

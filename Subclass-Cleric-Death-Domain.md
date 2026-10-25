@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Cleric-Death-Domain-ko)
+**English** | [한국어](클레릭-죽음-권역)
 
 ## What Is the Death Domain?
 

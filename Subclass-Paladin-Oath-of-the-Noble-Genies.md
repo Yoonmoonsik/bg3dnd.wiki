@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Paladin-Oath-of-the-Noble-Genies-ko)
+**English** | [한국어](팔라딘-고귀한-지니의-맹세)
 
 ![NobleGenie](bg3dnd_icons/bg3dnd_class/300/done/NobleGenie.png)
 

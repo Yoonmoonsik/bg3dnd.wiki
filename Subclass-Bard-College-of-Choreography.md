@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Bard-College-of-Choreography-ko)
+**English** | [한국어](바드-안무의-대학)
 
 ![ChoreographyCollege](bg3dnd_icons/bg3dnd_class/300/done/ChoreographyCollege.png)
 

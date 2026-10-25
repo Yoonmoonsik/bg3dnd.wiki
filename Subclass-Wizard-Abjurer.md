@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Wizard-Abjurer-ko)
+**English** | [한국어](위저드-방호술사)
 
 ## What Is the Abjurer?
 

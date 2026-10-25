@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Druid-Circle-of-the-Moon-ko)
+**English** | [한국어](드루이드-달의-회합)
 
 ## What Is the Circle of the Moon?
 

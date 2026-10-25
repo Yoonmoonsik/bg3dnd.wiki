@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Paladin-Oath-of-the-Crown-ko)
+**English** | [한국어](팔라딘-왕관의-맹세)
 
 ## What Is the Oath of the Crown?
 

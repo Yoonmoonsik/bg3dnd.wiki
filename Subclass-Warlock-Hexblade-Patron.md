@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Warlock-Hexblade-Patron-ko)
+**English** | [한국어](워락-주술칼날-후원자)
 
 ## What Is the Hexblade Patron?
 

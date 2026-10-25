@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Artificer-Battle-Smith-ko)
+**English** | [한국어](아티피서-전투장인)
 
 ![BattleSmith](bg3dnd_icons/bg3dnd_class/300/done/BattleSmith.png)
 

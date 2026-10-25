@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Illrigger-Architect-of-Ruin-ko)
+**English** | [한국어](일리거-파멸의-건축가)
 
 ![ArchitectOfRuin](bg3dnd_icons/bg3dnd_class/300/done/ArchitectOfRuin.png)
 

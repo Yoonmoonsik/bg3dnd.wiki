@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Wizard-Evoker-ko)
+**English** | [한국어](위저드-방출술사)
 
 ## What Is the Evoker?
 

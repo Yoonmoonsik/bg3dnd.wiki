@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Fighter-Champion-ko)
+**English** | [한국어](파이터-투사)
 
 ## What Is the Champion?
 

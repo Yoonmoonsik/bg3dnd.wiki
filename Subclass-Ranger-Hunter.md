@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Ranger-Hunter-ko)
+**English** | [한국어](레인저-사냥꾼)
 
 ## What Is the Hunter?
 

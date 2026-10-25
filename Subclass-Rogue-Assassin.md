@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Rogue-Assassin-ko)
+**English** | [한국어](로그-암살자)
 
 ## What Is the Assassin?
 

@@ -1,4 +1,4 @@
-**English** | [한국어](Weapon-Mastery-ko)
+**English** | [한국어](무기-숙련술)
 
 Every martial character has access to **Weapon Mastery** — a set of special properties tied to specific weapon types.
 

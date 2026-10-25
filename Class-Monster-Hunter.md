@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Monster-Hunter-ko)
+**English** | [한국어](괴물-사냥꾼)
 
 ![MonsterHunter](bg3dnd_icons/bg3dnd_class/300/done/MonsterHunter.png)
 

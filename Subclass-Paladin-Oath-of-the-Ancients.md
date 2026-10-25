@@ -1,4 +1,4 @@
-**English** | [한국어](Subclass-Paladin-Oath-of-the-Ancients-ko)
+**English** | [한국어](팔라딘-선조의-맹세)
 
 ## What Is the Oath of the Ancients?
 

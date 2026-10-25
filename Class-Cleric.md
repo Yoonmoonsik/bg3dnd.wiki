@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Cleric-ko)
+**English** | [한국어](클레릭)
 
 ## Subclasses
 

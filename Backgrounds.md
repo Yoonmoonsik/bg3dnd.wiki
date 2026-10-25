@@ -1,4 +1,4 @@
-**English** | [한국어](Backgrounds-ko)
+**English** | [한국어](배경)
 
 41 backgrounds are available. Each grants 2 skill proficiencies and an Origin Feat at character creation. Backgrounds marked ✓ in the Inspiration column don't gain Inspiration from in-game events — instead, they have a chance to gain it after every Long Rest (see [Inspiration from Background](Rules#inspiration-from-background)).
 

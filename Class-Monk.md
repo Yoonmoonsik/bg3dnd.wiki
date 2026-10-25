@@ -1,4 +1,4 @@
-**English** | [한국어](Class-Monk-ko)
+**English** | [한국어](몽크)
 
 ## Subclasses
 
