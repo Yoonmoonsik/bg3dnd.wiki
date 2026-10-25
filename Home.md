@@ -8,7 +8,7 @@
 
 | FEATURE | DESCRIPTION |
 | :--- | :--- |
-| [Backgrounds](Backgrounds) | 41 backgrounds, each granting a unique Origin Feat |
+| [Backgrounds](Backgrounds) | [Background Browser](https://yoonmoonsik.github.io/bg3dnd/backgrounds.html) |
 | Classes | 16 overhauled and expanded classes, 125 subclasses |
 | [Feats](Feats) | [Feat Browser](https://yoonmoonsik.github.io/bg3dnd/feats.html) |
 | [Fighting Styles](Fighting-Styles) | 12 combat styles selectable by Fighting Initiate or a class feature |
