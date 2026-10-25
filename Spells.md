@@ -1,6 +1,6 @@
 ﻿**English** | [한국어](주문)
 
-**313 spells** are available across all spell levels, including 102 new and 124 revised spells, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
+**313 spells** are available across all spell levels, including 103 new and 123 revised spells, along with new weapons, armor, firearms, and unique loot with specific locations in the world.
 
 Each table below lists every spell available at that level across all classes, including which classes can prepare/learn it, its school, a short description (new/revised spells only), and whether a castable scroll exists. For scroll usability restrictions, see [Spell Scroll Restrictions](#spell-scroll-restrictions) at the end of this page.
 
@@ -269,7 +269,7 @@ Each table below lists every spell available at that level across all classes, i
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_SpiritGuardians.png) | Spirit Guardians | Conjuration | Cleric |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SpiritGuardians.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_StinkingCloud.png) | Stinking Cloud | Conjuration | Bard, Sorcerer, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_StinkingCloud.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Conjuration_SummonFey.png) | Summon Fey: Red Cap | Conjuration | Druid, Warlock, Wizard, Ranger | Conjure a fey spirit with multiple mood options | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SummonFey.png) |
-| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Necromancy_AnimateDead_Zombie.png) | Summon Undead: Ghoul | Necromancy | Cleric, Warlock, Wizard | Conjure an Undead Spirit ally in the form of a ghoul whose Rotting Claw paralyzes Poisoned targets and whose Festering Aura can poison nearby enemies | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SummonUndead.png) |
+| ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Necromancy_AnimateDead_Zombie.png) | Summon Undead: Ghoul | Necromancy | Warlock, Wizard | Conjure an Undead Spirit ally in the form of a ghoul whose Rotting Claw paralyzes Poisoned targets and whose Festering Aura can poison nearby enemies | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_SummonUndead.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_TidalWave.png) | Tidal Wave | Conjuration | Druid, Sorcerer, Wizard | 30x10x10-ft wave; Dexterity save or 4d8 Bludgeoning and Prone (half damage on success); douses fire and removes Burning | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_TidalWave.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_TrollbloodInfusion.png) | Trollblood Infusion | Transmutation | Bard, Cleric, Druid, Warlock | Touch; the creature regains 5 HP at the start of each of its turns and has Advantage on Death Saving Throws | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_TrollbloodInfusion.png) |
 | ![icon](bg3dnd_icons/bg3dnd_action/4_Readme_48/Spell_Necromancy_VampiricTouch.png) | Vampiric Touch | Necromancy | Sorcerer, Warlock, Wizard |  | ![icon](bg3dnd_icons/bg3dnd_item/scrolls/48/Item_LOOT_SCROLL_VampiricTouch.png) |
