@@ -106,10 +106,8 @@ For example, a Scroll of Wall of Fire (a level 4 spell) requires level 3 spell s
 - Cantrip scrolls have no restriction.
 - Scrolls of Revivify and Detect Thoughts have no restriction.
 
-### Topple
-
-Topple knocks a creature Prone. The target makes a Strength or Dexterity saving throw (whichever is higher) against a DC of 8 plus your Strength modifier and Proficiency Bonus. If you have Martial Arts and your Dexterity is at least as high as your Strength, use your Dexterity modifier instead.
-
 ### Unarmed Strike
 
 ***Shove.*** Shoving a creature takes an action. The target makes a Strength or Dexterity saving throw (whichever is higher) against a DC of 8 plus your Strength modifier and Proficiency Bonus. If you have Martial Arts and your Dexterity is at least as high as your Strength, use your Dexterity modifier instead. If you have Extra Attack, you can replace one of your attacks with a Shove.
+
+***Topple.*** Topple knocks a creature Prone. The target makes a Strength or Dexterity saving throw (whichever is higher) against a DC of 8 plus your Strength modifier and Proficiency Bonus. If you have Martial Arts and your Dexterity is at least as high as your Strength, use your Dexterity modifier instead.

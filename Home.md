@@ -13,7 +13,7 @@
 | [Feats](Feats) | [Feat Browser](https://yoonmoonsik.github.io/bg3dnd/feats.html) |
 | [Fighting Styles](Fighting-Styles) | [Fighting Style Browser](https://yoonmoonsik.github.io/bg3dnd/fighting-styles.html) |
 | [Items](Items) | 4 new weapon types and 7 unique magic weapons |
-| [Rules](Rules) | 17 rule changes affecting every character |
+| [Rules](Rules) | 16 rule changes affecting every character |
 | [Species](Species) | [Species Browser](https://yoonmoonsik.github.io/bg3dnd/species.html) |
 | [Spells](Spells) | [Spell Browser](https://yoonmoonsik.github.io/bg3dnd/spells.html) |
 | [Weapon Mastery](Weapon-Mastery) | [Weapon Mastery Browser](https://yoonmoonsik.github.io/bg3dnd/weapon-mastery.html) |
