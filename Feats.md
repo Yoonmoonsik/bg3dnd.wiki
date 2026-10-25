@@ -33,7 +33,7 @@
 ### Charm Twister
 
 - +1 to Intelligence, Wisdom, or Charisma.
-- Always have Bless and Hex prepared, plus gain one 1st-level spell slot that can only be used to cast them.
+- Always have Bless and Hex prepared; cast one of them once per Long Rest without a spell slot.
 
 ### Cold Caster
 
