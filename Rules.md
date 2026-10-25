@@ -84,7 +84,26 @@ You can only expend one spell slot per turn — for example, you can't cast a sp
 
 ### Spell Scrolls
 
-This mod adds scrolls that don't exist in vanilla BG3, and every new spell added by this mod also received a matching scroll. See [Spell Scroll Restrictions](Spells#spell-scroll-restrictions) for the full restriction rules and list of restricted spells.
+This mod adds scrolls that don't exist in vanilla BG3, and every new spell added by this mod also received a matching scroll.
+
+Spell scrolls can only be used if the spell appears on your class or subclass spell list, and your highest spell slot must be at least one level lower than the scroll's spell level. When determining spell slot levels for a multiclass character, only levels in classes and subclasses that have the spell on their spell list are counted.
+
+For example, a Scroll of Wall of Fire (4th-level spell) requires access to 3rd-level spell slots. A character could meet this requirement with 5 levels in Wizard, or with a combination such as 4 levels in Wizard and 3 levels in Arcane Trickster. However, a character with 4 levels in Cleric and 3 levels in Arcane Trickster would not qualify, since Wall of Fire does not appear on the Cleric spell list.
+
+- The Classes filter of the [spell browser](https://yoonmoonsik.github.io/bg3dnd/) shows which classes have a spell on their list, and therefore which classes can use a scroll of it.
+- These third-caster (1/3 caster) subclasses are treated as having Wizard spellcasting ability for this purpose, once they've gained their spellcasting feature:
+  - [Arcane Trickster](Subclass-Rogue-Arcane-Trickster)
+  - [Architect of Ruin](Subclass-Illrigger-Architect-of-Ruin)
+  - [Eldritch Knight](Subclass-Fighter-Eldritch-Knight)
+  - [Occultist Guild](Subclass-Monster-Hunter-Occultist-Guild)
+  - [Spellslinger](Subclass-Gunslinger-Spellslinger)
+- The third-caster [Warrior of the Mystic Arts](Subclass-Monk-Warrior-of-the-Mystic-Arts) is treated as having Sorcerer spellcasting ability for this purpose, once it has gained its spellcasting feature.
+
+- Half-caster classes ([Artificer](Class-Artificer), [Paladin](Class-Paladin), and [Ranger](Class-Ranger)) contribute half their levels, rounded down, when combined with other casters. On their own they use their class's own spell slot table instead — a level 5 Paladin has 2nd-level spell slots and can therefore use 3rd-level scrolls such as Blinding Smite.
+- Cantrip scrolls are never restricted, since cantrips cannot normally be inscribed onto a scroll and exist here only as a handful of special cases.
+- Restrictions apply to scrolls of any spell level, from 1st level upward.
+- Scrolls of Revivify are always exempt from this restriction and can be used by any character, regardless of class.
+- Scrolls of Detect Thoughts are also exempt. Their use condition was removed because Act 3 dialogues that offer a Detect Thoughts option crashed the game as soon as the option appeared.
 
 ## Equipment and Items
 

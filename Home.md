@@ -15,7 +15,7 @@
 | [Items](Items) | 4 new weapon types and 7 unique magic weapons |
 | [Rules](Rules) | 17 rule changes affecting every character |
 | [Species](Species) | All species rebuilt with overhauled traits and species spells — 46 subspecies |
-| [Spells](Spells) | 313 spells, full spell lists by level, and scroll rules |
+| [Spells](Spells) | [Spell Browser](https://yoonmoonsik.github.io/bg3dnd/) |
 | [Weapon Mastery](Weapon-Mastery) | 8 combat properties tied to weapon types |
 
 ## Classes
