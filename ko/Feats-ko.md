@@ -1,4 +1,4 @@
-<!-- source: Feats 8fa7a0c9af -->
+<!-- source: Feats 6ac81fb32a -->
 [English](Feats) | **한국어**
 
 여러 자료집에서 가져온 재주 98종입니다. 순서는 영어 이름의 알파벳순입니다.

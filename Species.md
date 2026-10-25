@@ -1,6 +1,6 @@
-**English** | [한국어](Races-ko)
+**English** | [한국어](Species-ko)
 
-All races have been reworked with updated traits and spell progression by level.
+All species have been reworked with updated traits and spell progression by level.
 
 ## <img src="bg3dnd_icons/bg3dnd_race/HumanAasimar.png" width="32" valign="middle"> Aasimar
 *Selectable as a Human subrace*

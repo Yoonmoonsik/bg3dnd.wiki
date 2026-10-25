@@ -490,7 +490,7 @@
 
 ### Squat Nimbleness
 
-*(Dwarf or small race)*
+*(Dwarf or Small species)*
 
 - +1 to Strength or Dexterity.
 - Speed +5 ft. Proficiency in Acrobatics or Athletics (your choice), and Advantage on checks made with it to escape being Restrained.

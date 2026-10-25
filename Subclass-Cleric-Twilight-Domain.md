@@ -39,12 +39,12 @@ Your Domain grants an expanding spell list that is **always prepared** and doesn
 
 A passive that triggers immediately on taking this Domain:
 
-- **Superior Darkvision** — Your Darkvision extends to 24 meters, double the usual racial range.
+- **Superior Darkvision** — Your Darkvision extends to 24 meters, double the usual species range.
 - **Shareable** — You unlock an Action that grants the same Darkvision to allies within 9 meters (30 feet).
 
 The shared Darkvision has no duration limit — it stays until removed. You only need to cast it once per ally, so in practice this is something you do out of combat before entering a dark area.
 
-> *24 meters is the longest Darkvision available to a player character. Handing it to a party with no Darkvision races is a genuine exploration upgrade, not just a combat one — it removes the need to carry light sources that give away your position.*
+> *24 meters is the longest Darkvision available to a player character. Handing it to a party with no Darkvision species is a genuine exploration upgrade, not just a combat one — it removes the need to carry light sources that give away your position.*
 
 ### Vigilant Blessing
 

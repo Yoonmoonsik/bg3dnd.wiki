@@ -1,5 +1,5 @@
-<!-- source: Races 95629c97f2 -->
-[English](Races) | **한국어**
+<!-- source: Species 7084c3f364 -->
+[English](Species) | **한국어**
 
 모든 종족의 특성과 레벨별 주문 진행을 개편했습니다.
 

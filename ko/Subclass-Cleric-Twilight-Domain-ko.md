@@ -1,4 +1,4 @@
-<!-- source: Subclass-Cleric-Twilight-Domain da739cd0fc -->
+<!-- source: Subclass-Cleric-Twilight-Domain ea8a3a1a05 -->
 [English](Subclass-Cleric-Twilight-Domain) | **한국어**
 
 ![TwilightDomain](bg3dnd_icons/bg3dnd_class/300/done/TwilightDomain.png)

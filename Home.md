@@ -1,4 +1,4 @@
-﻿Baldur's Gate 3 runs on the 2014 D&D 5e ruleset. This mod upgrades it to the **Player's Handbook (5.5e)** and goes further — drawing from Xanathar's Guide, Tasha's Cauldron, Forgotten Realms supplements, Lord of the Rings Roleplaying, and other published sources to overhaul classes, feats, spells, races, and rules.
+﻿Baldur's Gate 3 runs on the 2014 D&D 5e ruleset. This mod upgrades it to the **Player's Handbook (5.5e)** and goes further — drawing from Xanathar's Guide, Tasha's Cauldron, Forgotten Realms supplements, Lord of the Rings Roleplaying, and other published sources to overhaul classes, feats, spells, species, and rules.
 
 **English** | [한국어](Home-ko)
 
@@ -13,8 +13,8 @@
 | [Feats](Feats) | 90+ feats spanning every playstyle |
 | [Fighting Styles](Fighting-Styles) | 12 combat styles selectable by Fighting Initiate or a class feature |
 | [Items](Items) | 4 new weapon types and 7 unique magic weapons |
-| [Races](Races) | All races rebuilt with overhauled traits and racial spells — plus 15 new subraces |
 | [Rules](Rules) | 17 rule changes affecting every character |
+| [Species](Species) | All species rebuilt with overhauled traits and species spells — plus 15 new subraces |
 | [Spells](Spells) | 102 new spells and 46 revised spells, full spell lists by level, and scroll rules |
 | [Weapon Mastery](Weapon-Mastery) | 8 combat properties tied to weapon types |
 

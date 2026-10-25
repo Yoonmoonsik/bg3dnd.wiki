@@ -7,8 +7,8 @@
 - [Feats](Feats)
 - [Fighting Styles](Fighting-Styles)
 - [Items](Items)
-- [Races](Races)
 - [Rules](Rules)
+- [Species](Species)
 - [Spells](Spells)
 - [Weapon Mastery](Weapon-Mastery)
 
